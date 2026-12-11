@@ -1,16 +1,35 @@
 {
   "term": {
     "name": "Fall 2026",
-    "months": [8, 9, 10, 11, 12],
+    "months": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
     "year": 2026
   },
   "meetingSchedule": {
-    "daysOfWeek": [2, 4],
+    "daysOfWeek": [
+      2,
+      4
+    ],
     "startDate": "2026-08-25",
     "endDate": "2026-12-09",
-    "excludedDates": ["2026-09-07", "2026-10-01", "2026-10-08", "2026-11-19"],
+    "excludedDates": [
+      "2026-09-07",
+      "2026-10-01",
+      "2026-10-08",
+      "2026-11-19",
+      "2026-12-03",
+      "2026-12-08"
+    ],
     "excludedRanges": [
-      { "start": "2026-11-23", "end": "2026-11-27" }
+      {
+        "start": "2026-11-23",
+        "end": "2026-11-27"
+      }
     ],
     "location": "Little Rock, AR",
     "headerTitle": "Class meetings (Tuesdays & Thursdays)",
@@ -57,6 +76,16 @@
     {
       "date": "2026-12-01",
       "title": "Final exam announcement: schedule, coverage, and Agentic DQ exclusion.",
+      "url": "w13/2026-12-01.html#final-exam-announcement"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Class canceled; instructor at a conference. December 1 was the last class meeting.",
+      "url": "w13/2026-12-01.html#final-exam-announcement"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "No class; December 1 was the last class meeting.",
       "url": "w13/2026-12-01.html#final-exam-announcement"
     },
     {
