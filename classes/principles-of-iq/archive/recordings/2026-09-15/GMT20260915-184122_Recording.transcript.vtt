@@ -1,0 +1,2522 @@
+WEBVTT
+
+1
+00:00:04.220 --> 00:00:09.779
+John Talburt: Okay, so again, I apologize for the failure to record last Thursday.
+
+2
+00:00:10.100 --> 00:00:13.879
+John Talburt: And I did re-record, the best of my memory.
+
+3
+00:00:14.260 --> 00:00:16.620
+John Talburt: And that recording is out there.
+
+4
+00:00:17.500 --> 00:00:24.529
+John Talburt: I'm going to pick up… pretty much where I left off on the recording I made the other day.
+
+5
+00:00:24.930 --> 00:00:27.850
+John Talburt: And I think it's quite relevant to your
+
+6
+00:00:28.420 --> 00:00:32.229
+John Talburt: A homework assignment that you're working on now.
+
+7
+00:00:32.390 --> 00:00:34.390
+John Talburt: How's that going? Anybody?
+
+8
+00:00:34.720 --> 00:00:38.539
+John Talburt: Have any questions, today about the assignment?
+
+9
+00:00:42.300 --> 00:00:46.639
+Lucia Izevbigie: I wanted to ask if we could use Excel to do it.
+
+10
+00:00:48.510 --> 00:00:55.699
+John Talburt: Yeah, you can use Excel, or you can use the OpenRefine, or, you know, there are other tools if you want to download them.
+
+11
+00:00:56.150 --> 00:00:56.420
+Lucia Izevbigie: Oh.
+
+12
+00:00:56.690 --> 00:00:58.110
+John Talburt: Thank you. Yeah.
+
+13
+00:00:58.440 --> 00:01:01.029
+John Talburt: Yeah, just use whatever's convenient for you.
+
+14
+00:01:04.410 --> 00:01:05.810
+John Talburt: Anything else?
+
+15
+00:01:07.740 --> 00:01:11.769
+John Talburt: Well, if you think of anything, let me know. So, a couple of things,
+
+16
+00:01:12.110 --> 00:01:23.560
+John Talburt: In the resources, in the course shell, in the regular course shell, Let me, bring that up.
+
+17
+00:01:26.100 --> 00:01:33.280
+John Talburt: So here in your course shell, of course, I've been posting the slides, and so… There's the syllabus.
+
+18
+00:01:33.710 --> 00:01:37.880
+John Talburt: But you'll notice that there's also a resources folder.
+
+19
+00:01:38.550 --> 00:01:42.139
+John Talburt: And I've, put a couple of beside your textbook.
+
+20
+00:01:43.010 --> 00:01:45.550
+John Talburt: And I, and I put…
+
+21
+00:01:45.770 --> 00:01:53.730
+John Talburt: a copy of the ISO 8061 standard. So we only talked about it in more or less general terms.
+
+22
+00:01:54.220 --> 00:01:58.160
+John Talburt: this, standard that I put out there, the PDF,
+
+23
+00:01:58.300 --> 00:02:01.890
+John Talburt: Has all the details of the activities and…
+
+24
+00:02:02.120 --> 00:02:04.399
+John Talburt: Results that you should be getting.
+
+25
+00:02:05.030 --> 00:02:08.970
+John Talburt: But also, I put out a couple of things that you might find interesting.
+
+26
+00:02:09.350 --> 00:02:12.139
+John Talburt: A couple of papers that were published,
+
+27
+00:02:12.330 --> 00:02:17.839
+John Talburt: One, very recently, this paper by Erlinger and others.
+
+28
+00:02:18.370 --> 00:02:26.429
+John Talburt: It is talking a little bit about how we're beginning to use AI in information quality.
+
+29
+00:02:26.940 --> 00:02:32.440
+John Talburt: And it's a paper about data quality rule generation using large language models.
+
+30
+00:02:33.150 --> 00:02:38.880
+John Talburt: so, if you read it, or if you're interested in it, it's,
+
+31
+00:02:39.530 --> 00:02:47.849
+John Talburt: Talks about how you have a set of rules, like you're doing right now. You're developing a set of rules to analyze a particular file.
+
+32
+00:02:48.310 --> 00:02:50.349
+John Talburt: For certain defects.
+
+33
+00:02:50.950 --> 00:02:55.839
+John Talburt: Or certain anomalies that are related to the product that you're building.
+
+34
+00:02:56.230 --> 00:02:57.610
+John Talburt: And,
+
+35
+00:02:59.230 --> 00:03:05.980
+John Talburt: So, in this paper, it talks about starting with that, but having, using AI to analyze the
+
+36
+00:03:06.190 --> 00:03:12.000
+John Talburt: Things that, where you discover that there was another thing you needed to check for.
+
+37
+00:03:12.400 --> 00:03:30.090
+John Talburt: And have the LLM start looking for those, and start adding to your rule set. It's an interesting paper. It's not the only way that we're using AI now, but it's a… thought it was interesting. Also, Lisa Erlinger, one of the authors, is
+
+38
+00:03:30.470 --> 00:03:33.489
+John Talburt: I was on her committee. She's an Austrian woman.
+
+39
+00:03:33.760 --> 00:03:39.789
+John Talburt: But I met her at our conference, and she asked me to be on her dissertation committee.
+
+40
+00:03:40.420 --> 00:03:44.630
+John Talburt: I'll see that I need to.
+
+41
+00:03:44.960 --> 00:03:45.980
+John Talburt: Change.
+
+42
+00:03:48.660 --> 00:03:50.289
+John Talburt: Makes that available.
+
+43
+00:03:53.560 --> 00:03:55.050
+John Talburt: Thought I had done that.
+
+44
+00:03:58.060 --> 00:04:00.450
+John Talburt: The other is,
+
+45
+00:04:06.340 --> 00:04:13.560
+John Talburt: Another paper that I put out there is this paper, and this is an older paper. This is a paper by Dr. Wong.
+
+46
+00:04:13.760 --> 00:04:17.170
+John Talburt: Who wrote… who's one of the authors of the textbook.
+
+47
+00:04:17.730 --> 00:04:20.129
+John Talburt: The journey to data quality.
+
+48
+00:04:20.990 --> 00:04:25.370
+John Talburt: And I thought you might find this one, because I've been talking about this a lot.
+
+49
+00:04:25.860 --> 00:04:35.680
+John Talburt: And this is a research paper that establishes this idea that in information quality, you really need to manage it as a product.
+
+50
+00:04:35.880 --> 00:04:39.530
+John Talburt: Again, that goes back to how we borrow so many of the
+
+51
+00:04:39.750 --> 00:04:45.039
+John Talburt: Quality concepts from manufacturing and total quality management.
+
+52
+00:04:45.480 --> 00:04:52.479
+John Talburt: And you'll see a lot of the concepts in this paper we've talked about, or have already talked about.
+
+53
+00:04:52.630 --> 00:04:57.670
+John Talburt: And the principles, for example, the four…
+
+54
+00:04:58.170 --> 00:05:06.730
+John Talburt: concepts, or the four principles that you need to manage products efficiently. And we're gonna actually go over those again today.
+
+55
+00:05:07.300 --> 00:05:08.710
+John Talburt: So,
+
+56
+00:05:08.890 --> 00:05:16.209
+John Talburt: Anyway, that's out there. I'm not giving you an assignment on it yet, but if you're interested in pursuing that.
+
+57
+00:05:16.820 --> 00:05:19.879
+John Talburt: You're welcome to do that.
+
+58
+00:05:21.640 --> 00:05:24.319
+John Talburt: Okay, so let's get back to,
+
+59
+00:05:27.320 --> 00:05:30.030
+John Talburt: Today, if I can find it… now, here it is.
+
+60
+00:05:30.240 --> 00:05:31.310
+John Talburt: Okay.
+
+61
+00:05:31.520 --> 00:05:39.010
+John Talburt: So, I covered a little bit of this already in the recording, but I'm gonna go back over it just to be complete.
+
+62
+00:05:39.140 --> 00:05:41.930
+John Talburt: The section on assessing data quality.
+
+63
+00:05:42.130 --> 00:05:45.360
+John Talburt: Which is kind of what you're doing right now with your…
+
+64
+00:05:45.670 --> 00:05:48.300
+John Talburt: The exercises that we've been working with.
+
+65
+00:05:50.100 --> 00:05:54.059
+John Talburt: So, we talked about this…
+
+66
+00:05:54.270 --> 00:05:58.899
+John Talburt: gathering the requirements. And so, again, I wanted to emphasize that
+
+67
+00:05:59.540 --> 00:06:06.620
+John Talburt: You know, the first assignment you had where you were looking at the,
+
+68
+00:06:07.520 --> 00:06:11.149
+John Talburt: I believe you're looking at the movie, file.
+
+69
+00:06:11.940 --> 00:06:15.240
+John Talburt: You couldn't really… Mike…
+
+70
+00:06:16.110 --> 00:06:22.380
+John Talburt: a data quality assessment. You could look at it, and you could look for the anomalies and things that didn't look right.
+
+71
+00:06:22.780 --> 00:06:39.239
+John Talburt: But without knowing exactly what product you're building, and using that to build requirements, you can't really measure and improve data quality until you have metrics. And in order to have a metric, you have to have a requirement, right?
+
+72
+00:06:39.370 --> 00:06:47.260
+John Talburt: If you're requiring parts to be of a certain size, or a certain diameter, or weight, or configuration.
+
+73
+00:06:47.550 --> 00:06:56.560
+John Talburt: You need to know that before you can say this part is not fit to go into what I'm building. So the same thing's true for data.
+
+74
+00:06:57.160 --> 00:07:02.899
+John Talburt: Whether the data is fit to go in as a contribution to the product you're building.
+
+75
+00:07:03.040 --> 00:07:06.440
+John Talburt: You have to understand what are the requirements.
+
+76
+00:07:06.630 --> 00:07:09.780
+John Talburt: So think of them like tolerances for parts.
+
+77
+00:07:10.700 --> 00:07:18.829
+John Talburt: And unfortunately, you don't always know, so for the files I gave you, I just gave you the data, I didn't give you the requirements.
+
+78
+00:07:19.390 --> 00:07:26.149
+John Talburt: And so, sometimes we have to develop those requirements, and that's exactly what you're doing in the second assignment.
+
+79
+00:07:26.610 --> 00:07:29.079
+John Talburt: You're looking at the… at the…
+
+80
+00:07:29.220 --> 00:07:35.880
+John Talburt: at what we're trying to build, I described the product that we're trying to build, some of the requirements for it.
+
+81
+00:07:36.010 --> 00:07:39.299
+John Talburt: and ask, is this data that I'm giving you
+
+82
+00:07:39.550 --> 00:07:41.929
+John Talburt: This, file of grade data.
+
+83
+00:07:42.180 --> 00:07:56.560
+John Talburt: Is it adequate, or is it fit for purpose of building this product? So here is a case where you're having to come up with your own requirements from the requirements for the product.
+
+84
+00:07:58.660 --> 00:08:14.230
+John Talburt: So this kind of gives us what we call a data assessment triangle. We really need data requirements, and then the data. We look at the data, call that data profiling, where we're looking at the data. So, you did that in your first assignment.
+
+85
+00:08:14.500 --> 00:08:23.199
+John Talburt: where you were using OpenRefine, or maybe some of you are using other tools, but I wanted you to experiment with OpenRefine.
+
+86
+00:08:23.300 --> 00:08:24.860
+John Talburt: To look at the data.
+
+87
+00:08:25.180 --> 00:08:33.840
+John Talburt: And so, and the reason the errors go both ways is if you have documented requirements, then you can apply those to the data.
+
+88
+00:08:34.250 --> 00:08:48.000
+John Talburt: that you're looking at, and say, do the data really satisfy these requirements? On the other hand, if you're just given the data and an overall, like in the second assignment.
+
+89
+00:08:48.130 --> 00:08:57.340
+John Talburt: this idea that you want to use that data to build a certain product, but you don't have data requirements, then what I'm asking you to do is
+
+90
+00:08:57.590 --> 00:09:02.640
+John Talburt: And start building those data requirements based on knowing what's in the product.
+
+91
+00:09:02.860 --> 00:09:07.400
+John Talburt: Or what you're trying to do with the product, and then what data that you have.
+
+92
+00:09:08.570 --> 00:09:16.899
+John Talburt: Now, the other part, and I'm not asking you to do this, is when you're building the product, how are you going to architect the data?
+
+93
+00:09:17.140 --> 00:09:32.320
+John Talburt: what file… are you going to do transformations of the data? Are you going to store it? How do you get from the input data to the data product that you're trying to build? And that's really more your data architecture.
+
+94
+00:09:32.700 --> 00:09:38.450
+John Talburt: And again, that's missing, so all I'm asking you to do right now is just back here.
+
+95
+00:09:38.600 --> 00:09:44.819
+John Talburt: Is, given the data and the product that you're trying to build, what kind of requirements
+
+96
+00:09:45.030 --> 00:09:53.260
+John Talburt: Do you need to impose on that data file, so that it meets those requirements to be fit
+
+97
+00:09:53.590 --> 00:09:55.549
+John Talburt: To build that product.
+
+98
+00:09:56.120 --> 00:10:01.780
+John Talburt: So, so we're working with this triangle right now.
+
+99
+00:10:01.910 --> 00:10:10.259
+John Talburt: Now, actually, we're actually doing, we're going one step farther, which we would call information quality assessment, because
+
+100
+00:10:10.390 --> 00:10:28.579
+John Talburt: One of the things that I've given you is the product that we're trying to build. Now, I'm not asking you to understand the value of that product at this point. We're not to that stage yet. But if we want to go beyond data quality assessment into information quality assessment.
+
+101
+00:10:28.670 --> 00:10:32.050
+John Talburt: Then information quality brings value into the picture.
+
+102
+00:10:32.770 --> 00:10:47.749
+John Talburt: So again, that goes back to our definition of information quality. It's maximizing and minimizing… maximizing the value and minimizing the risk of the data that you have, and also ensuring that
+
+103
+00:10:47.840 --> 00:10:53.330
+John Talburt: The product that you're building is creating value for the user of that product.
+
+104
+00:10:53.500 --> 00:11:06.339
+John Talburt: So it's a two-sided definition. Are you creating value for your organization, and also, are you creating value for the consumers of the information, product, or service that you're building?
+
+105
+00:11:08.640 --> 00:11:17.349
+John Talburt: So again, many people leave a gap here, and unfortunately, many organizations that I've had the
+
+106
+00:11:17.870 --> 00:11:21.750
+John Talburt: Opportunity to assess or to look at
+
+107
+00:11:22.110 --> 00:11:32.849
+John Talburt: They don't start that way. They don't really start with the product and understanding, you know, is this something that's creating value for the users?
+
+108
+00:11:33.140 --> 00:11:42.340
+John Talburt: And before they dig into looking at data specifications and data profiling and data architecture.
+
+109
+00:11:42.450 --> 00:11:44.810
+John Talburt: They kind of get the cart before the horse.
+
+110
+00:11:46.150 --> 00:11:55.679
+John Talburt: And again, most companies that I look at are pretty good at the left side of it. They're pretty good at profiling the data, establishing data specifications.
+
+111
+00:11:55.910 --> 00:11:58.290
+John Talburt: What they're not so good about
+
+112
+00:11:58.440 --> 00:12:02.420
+John Talburt: Is really relating that to the product that they're building.
+
+113
+00:12:02.790 --> 00:12:05.249
+John Talburt: And the value of that product.
+
+114
+00:12:08.900 --> 00:12:19.080
+John Talburt: And so this is sort of relevant, again, to your current assignment. How do we express these data requirements? And this is where we bring dimensions into the picture.
+
+115
+00:12:19.870 --> 00:12:24.260
+John Talburt: Excuse me, sometimes they're also called characteristics.
+
+116
+00:12:25.530 --> 00:12:28.469
+John Talburt: Typically, we call them data quality dimensions.
+
+117
+00:12:28.750 --> 00:12:33.179
+John Talburt: And, now, again, this is one of the cases where
+
+118
+00:12:33.470 --> 00:12:39.729
+John Talburt: Remember, we made this analogy between the manufacturing process of manufacturing physical product.
+
+119
+00:12:40.340 --> 00:12:57.110
+John Talburt: And then make the analogy of what we're trying to do with building information product. And it's a great analogy, again, you know, we have the raw materials, they come in, we process them through programs, and then we ultimately create some kind of product for users.
+
+120
+00:12:57.600 --> 00:13:02.709
+John Talburt: However, there are a couple places where it kind of falls down.
+
+121
+00:13:03.140 --> 00:13:11.239
+John Talburt: I'm saying necessarily falls down, but it's not quite as clear, and again, we go back to this idea that when we're building
+
+122
+00:13:11.400 --> 00:13:15.299
+John Talburt: Physical products, and we're using physical materials
+
+123
+00:13:15.670 --> 00:13:21.260
+John Talburt: rather than digital material. We're using metal, we're using…
+
+124
+00:13:21.390 --> 00:13:31.209
+John Talburt: liquids, paints, all kinds of things that are physical, then the characteristics of those are pretty well known. We don't have a lot of argument about it.
+
+125
+00:13:31.640 --> 00:13:50.320
+John Talburt: However, that's not quite true for data, because data is a different… it's not a physical thing, it's something that's stored inside of a computer. And, so we can't pick it up, we can't put calipers, we can't measure it, but we still can establish what we call dimensions.
+
+126
+00:13:50.640 --> 00:13:54.899
+John Talburt: And because these dimensions are a little subjective, a little soft.
+
+127
+00:13:55.330 --> 00:13:59.969
+John Talburt: Different people come up with different ideas of what these dimensions should be.
+
+128
+00:14:00.520 --> 00:14:09.249
+John Talburt: So, the one we like to use is the Wong Strong Framework, because this one has more academic backing to it.
+
+129
+00:14:09.380 --> 00:14:18.900
+John Talburt: the study is more rigorous and coming up. Many of the frameworks are just ad hoc, come up… they were come… were developed by consultants.
+
+130
+00:14:19.200 --> 00:14:24.379
+John Talburt: Which is another problem. In other words, consultants try to differentiate themselves.
+
+131
+00:14:24.610 --> 00:14:34.209
+John Talburt: Consultant A doesn't want to look like Consultant B, they want to look original. So, the consultants in the data quality world…
+
+132
+00:14:34.360 --> 00:14:43.319
+John Talburt: Sort of intentionally made different data quality dimensional frameworks so that they would be distinctive for their particular practice.
+
+133
+00:14:43.900 --> 00:14:51.740
+John Talburt: So, some of these, for example, McGilray's dimensional framework is a little bit different.
+
+134
+00:14:52.020 --> 00:14:58.229
+John Talburt: And then there's actually some ISO standards for What they call characteristics.
+
+135
+00:14:59.070 --> 00:15:04.640
+John Talburt: And there are many others. So, for example, the Wongstrong has 16 in it.
+
+136
+00:15:04.770 --> 00:15:13.629
+John Talburt: Accuracy, believability, objectivity, reputation, Value added, relevancy, timeliness, completeness.
+
+137
+00:15:14.790 --> 00:15:27.370
+John Talburt: Amount of data, interpretability, ease of understanding, representational consistency, conciseness of representation, manipulability, access, and security, so…
+
+138
+00:15:27.610 --> 00:15:39.140
+John Talburt: quite comprehensive. And again, this was done from an academic study, a survey of people, data workers, and asking them how did they describe the fitness or the
+
+139
+00:15:39.220 --> 00:15:57.520
+John Talburt: the characteristics of data, and they did a lot of work to try to reconcile things that they felt like were synonyms, where people were using different terms to talk about the same thing. And there's a paper on that. Matter of fact, I think I'll get that paper and put it out in the resources, if you're interested.
+
+140
+00:15:58.020 --> 00:16:05.820
+John Talburt: So, this is the one that typically we like to use in our program, because it is academically sound.
+
+141
+00:16:06.250 --> 00:16:15.479
+John Talburt: Others have kind of borrowed from this, and borrowed from other sources, and then from their own experience. McGilvery currently has 12.
+
+142
+00:16:16.040 --> 00:16:21.600
+John Talburt: Now, one thing I really like about hers is that she starts off with data specifications.
+
+143
+00:16:21.930 --> 00:16:28.190
+John Talburt: which I just got through talking about, saying, well, you can't really understand the quality of
+
+144
+00:16:28.380 --> 00:16:32.460
+John Talburt: of data, you've given a data set, like I gave you.
+
+145
+00:16:32.740 --> 00:16:40.339
+John Talburt: You can't really assess or understand the quality of it without having data requirements, or she calls data specifications.
+
+146
+00:16:40.690 --> 00:16:42.010
+John Talburt: So…
+
+147
+00:16:42.220 --> 00:16:53.200
+John Talburt: in talking about… she calls this, like, a dimension of the data. It's not really part of the data, but it's something you really need to be able to assess the quality. So I thought that was interesting.
+
+148
+00:16:53.790 --> 00:17:08.649
+John Talburt: And then she sort of lumps together a lot of things that are in the Wong-Strong framework as different things, like timeliness, completeness, amount of data. She sort of groups those together as one thing she calls data integrity fundamentals.
+
+149
+00:17:09.250 --> 00:17:12.120
+John Talburt: So, again, she's taking a different approach.
+
+150
+00:17:12.220 --> 00:17:16.079
+John Talburt: She's also concerned about duplication of data.
+
+151
+00:17:16.710 --> 00:17:27.130
+John Talburt: accuracy. This is something that you'll find in every framework, because, again, if you ask anybody about what you think constitutes quality data.
+
+152
+00:17:27.349 --> 00:17:31.440
+John Talburt: Typically, the first thing that comes to their mind would be accuracy.
+
+153
+00:17:31.780 --> 00:17:35.079
+John Talburt: And even though it's interesting that almost every
+
+154
+00:17:35.480 --> 00:17:40.059
+John Talburt: data quality process that I've ever looked at.
+
+155
+00:17:40.380 --> 00:17:46.260
+John Talburt: Will immediately claim that one of the things that they're looking at is accuracy.
+
+156
+00:17:46.720 --> 00:17:53.620
+John Talburt: In many, many cases, maybe even the majority of cases, they are not really measuring accuracy.
+
+157
+00:17:54.010 --> 00:18:10.149
+John Talburt: Again, to measure accuracy, you have to compare your data against data that's known to be accurate, or that you believe to be accurate, so that you can compare and see, does your data match what really accurate data is?
+
+158
+00:18:10.660 --> 00:18:13.930
+John Talburt: And so, this is often not the case.
+
+159
+00:18:14.170 --> 00:18:20.699
+John Talburt: Instead, we often substitute validation for accuracy.
+
+160
+00:18:24.350 --> 00:18:32.140
+John Talburt: In other words, validation is just, does it… does it look like it's accurate? In other words, does it… is it reasonable?
+
+161
+00:18:32.310 --> 00:18:38.820
+John Talburt: It's not way out of line. It's not a birthdate in the future. It's not a birth date that's 200 years old.
+
+162
+00:18:39.030 --> 00:18:54.729
+John Talburt: It seems like it fits all of the… checks all the boxes that a good birthday should have, but it still begs the question, is it really the birthdate of that particular person that you're describing?
+
+163
+00:18:54.840 --> 00:19:07.899
+John Talburt: And to do that, you would really need to go to the Department of Health, or check it against driver's licenses that you believe to be reliable, because when they got the license, they had to present their date of birth.
+
+164
+00:19:08.050 --> 00:19:18.260
+John Talburt: Or things like that. Or maybe you talk to them, maybe you call them up and ask them, you know, is this really your date of birth? Or have them authenticate in some way.
+
+165
+00:19:18.570 --> 00:19:29.200
+John Talburt: And that would be verifying, and you would… you would have true accuracy. But as you can see, that's very difficult to do. Extremely difficult, especially if you have a large amount of data.
+
+166
+00:19:29.320 --> 00:19:36.989
+John Talburt: it's really difficult to establish the true accuracy. So many people say they're doing accuracy, but they're really just
+
+167
+00:19:37.180 --> 00:19:40.630
+John Talburt: Validating the data to see if it looks reasonable.
+
+168
+00:19:43.290 --> 00:19:58.589
+John Talburt: So, another one she has is consistency and synchronization. The consistency's a big one, I'll talk more about that. Timeliness and availability, is the data timely for what I'm trying to use it for? It varies considerably, right? If I'm using it.
+
+169
+00:19:58.700 --> 00:20:05.269
+John Talburt: to provide stock quotes to people on a real-time system. The timeliness is super short, right?
+
+170
+00:20:05.590 --> 00:20:14.410
+John Talburt: But again, if it's date of birth information, you know, it doesn't… I mean, it's gonna remain the same if it's accurate.
+
+171
+00:20:14.780 --> 00:20:18.290
+John Talburt: So you don't need to update it and change it constantly.
+
+172
+00:20:18.820 --> 00:20:30.479
+John Talburt: in between might be, like, a customer address, right? A customer… maybe they moved. Typically, people… we used to say that people moved every 5 years, now it's more like every 2 years.
+
+173
+00:20:30.850 --> 00:20:32.780
+John Talburt: On average.
+
+174
+00:20:34.150 --> 00:20:42.539
+John Talburt: Ease of use and manipulability, this is a concept she introduced. Coverage, this is one that's very common, we see this.
+
+175
+00:20:43.040 --> 00:20:48.960
+John Talburt: Here in McGilvery, she's calling it data coverage. Over in Wong Strong, it's called completeness of the data.
+
+176
+00:20:49.420 --> 00:20:52.149
+John Talburt: But they're talking about the same concept.
+
+177
+00:20:52.260 --> 00:20:54.179
+John Talburt: Of the coverage of the data.
+
+178
+00:20:55.020 --> 00:21:00.840
+John Talburt: This one's sort of unique to Danette, is the presentation quality, how well
+
+179
+00:21:01.070 --> 00:21:06.339
+John Talburt: I think it really relates… relates to, over in the Wongstrong, the…
+
+180
+00:21:06.710 --> 00:21:17.740
+John Talburt: the understanding of the data, ease of understanding. How well can you look at the data and understand what it's about? And that's very similar to her presentation quality.
+
+181
+00:21:18.420 --> 00:21:25.070
+John Talburt: And then again, she lumps together several things that are separate in the long-strong perception, relevance, and trust.
+
+182
+00:21:25.330 --> 00:21:33.260
+John Talburt: That goes back to, The longstrong's believable, believability, objectivity, and reputation.
+
+183
+00:21:33.890 --> 00:21:36.269
+John Talburt: describing the same thing. How does…
+
+184
+00:21:36.420 --> 00:21:40.630
+John Talburt: How do the users perceive the data to be?
+
+185
+00:21:40.810 --> 00:21:42.909
+John Talburt: whether it's accurate or… I mean…
+
+186
+00:21:43.400 --> 00:21:56.840
+John Talburt: For example, you can… a user could perceive the accurate… the data that they're using to be accurate, they feel like it's accurate, when it's really not, or vice versa. Maybe the data is really accurate, but for some reason.
+
+187
+00:21:57.110 --> 00:22:01.080
+John Talburt: The users have lost trust in it, and they perceive it to be not accurate.
+
+188
+00:22:01.590 --> 00:22:05.369
+John Talburt: So this is another thing when doing data quality assessment.
+
+189
+00:22:05.820 --> 00:22:08.289
+John Talburt: You can look at the actual data.
+
+190
+00:22:08.610 --> 00:22:16.169
+John Talburt: But for these other dimensions, like believability, like relevance, like trust, like objectivity.
+
+191
+00:22:16.510 --> 00:22:23.340
+John Talburt: Those have to be gained from the users of the data, or even, in some cases, the providers of the data.
+
+192
+00:22:23.450 --> 00:22:29.330
+John Talburt: So not everything can be assessed by just looking at the data in the organization.
+
+193
+00:22:29.560 --> 00:22:31.659
+John Talburt: You sometimes have to reach out.
+
+194
+00:22:31.790 --> 00:22:36.080
+John Talburt: To the producers of the data, the consumers of the data.
+
+195
+00:22:36.340 --> 00:22:48.790
+John Talburt: and get their opinions, and so then this also means that sometimes a reconciliation is necessary, right? You do a survey, and you survey the, say, the producers of the data.
+
+196
+00:22:48.880 --> 00:23:03.799
+John Talburt: How accurate do they think the data is that they're producing? And you survey the users of the data and ask them, how accurate do you think the data is that you're using? And there can often be a discrepancy that needs to be reconciled.
+
+197
+00:23:05.900 --> 00:23:09.220
+John Talburt: Data decay, how fast does the data go bad?
+
+198
+00:23:09.810 --> 00:23:20.030
+John Talburt: how well… how easy is it to use in your system? This kind of goes into the data architecture question of being able to use the data effectively.
+
+199
+00:23:20.900 --> 00:23:33.169
+John Talburt: ISO sort of has an in-between. Again, accuracy always shows up, even though we may not actually be measuring it, even though we may claim it. It always shows up that something
+
+200
+00:23:33.570 --> 00:23:41.810
+John Talburt: And for some people, that's all information quality is, it's just accurate data. But we can see there are many, many other aspects to it.
+
+201
+00:23:42.070 --> 00:23:52.079
+John Talburt: Completeness, again, this is one that's sort of universal. Consistency is universal. Credibility, again, that gets back into believability.
+
+202
+00:23:52.220 --> 00:23:55.890
+John Talburt: Currentness, they call it, currentness instead of timeliness.
+
+203
+00:23:56.010 --> 00:24:04.340
+John Talburt: Accessibility, We have access in the, And the long strong.
+
+204
+00:24:04.820 --> 00:24:13.100
+John Talburt: Compliance, again, this is sort of like McGilvery's data specifications. Are you complying with the requirements?
+
+205
+00:24:13.570 --> 00:24:15.490
+John Talburt: Confidentiality.
+
+206
+00:24:15.720 --> 00:24:23.189
+John Talburt: What, you know, how do we classify the data in terms of confidence? And that's relative to the organization.
+
+207
+00:24:23.400 --> 00:24:28.589
+John Talburt: Efficiency, again, this kind of gets back to transactability.
+
+208
+00:24:29.010 --> 00:24:31.129
+John Talburt: And ease of use.
+
+209
+00:24:32.170 --> 00:24:36.709
+John Talburt: Precision, this is an idea that, is a very…
+
+210
+00:24:38.260 --> 00:24:48.339
+John Talburt: Important in many, many applications, but not a lot of applications, and that is how… if your data, especially if it's data, quantitative data about something.
+
+211
+00:24:48.690 --> 00:24:51.029
+John Talburt: How precise is it, Rod?
+
+212
+00:24:51.330 --> 00:24:56.340
+John Talburt: So, am I measuring things down to the…
+
+213
+00:24:56.440 --> 00:24:59.630
+John Talburt: To the millimeter, or down to the kilometer.
+
+214
+00:24:59.850 --> 00:25:04.300
+John Talburt: How precise do my, my, my data have to be…
+
+215
+00:25:04.900 --> 00:25:09.119
+John Talburt: Traceability, this is something that's very important these days. Can I…
+
+216
+00:25:09.350 --> 00:25:12.869
+John Talburt: Trace the history of data as it moves through the process.
+
+217
+00:25:13.250 --> 00:25:15.679
+John Talburt: Some people call this lineage.
+
+218
+00:25:16.160 --> 00:25:18.239
+John Talburt: But it's the idea of…
+
+219
+00:25:18.450 --> 00:25:23.200
+John Talburt: Can I follow how the data that comes in goes through my processes?
+
+220
+00:25:23.310 --> 00:25:26.329
+John Talburt: And how does it end up in the product that I'm building?
+
+221
+00:25:27.040 --> 00:25:30.359
+John Talburt: Understandability, again, this is sort of like,
+
+222
+00:25:30.800 --> 00:25:37.099
+John Talburt: some of the ease of understanding that we see in one straw. So you can see there's a lot of variation
+
+223
+00:25:37.210 --> 00:25:41.970
+John Talburt: In the way people look at these, ideas,
+
+224
+00:25:43.660 --> 00:25:59.030
+John Talburt: But again, it's not so important which one we use, necessarily, is that we're thinking in broad terms, not just about this idea of accuracy of data, but all of these other aspects, do we take them into consideration.
+
+225
+00:25:59.260 --> 00:26:04.410
+John Talburt: And when we're doing an assessment, we may not use all of these. In fact, most of the time, we don't.
+
+226
+00:26:04.830 --> 00:26:12.570
+John Talburt: But it's good to know in the big picture, that dimensions of data are quite broad.
+
+227
+00:26:12.800 --> 00:26:22.380
+John Talburt: They're not just, you know, how complete and how accurate is the data. There are many other things that need to be considered that are characteristics of the data.
+
+228
+00:26:24.210 --> 00:26:33.779
+John Talburt: Oh, I'm sorry, this is another one. Here, portability, that can be an important one, too. How well can you move the data from one system to another?
+
+229
+00:26:33.920 --> 00:26:39.700
+John Talburt: And by the way, we'll talk a little bit about this when we talk about more about standards.
+
+230
+00:26:39.880 --> 00:26:46.159
+John Talburt: There's many standards now that are being produced. There's an ISO standard about the portability of data.
+
+231
+00:26:46.670 --> 00:26:49.009
+John Talburt: Even the ownership of data.
+
+232
+00:26:49.380 --> 00:26:56.769
+John Talburt: If I buy a system, and I put data in it, and I use the system, and I decide to buy another system, or use another system.
+
+233
+00:26:57.130 --> 00:27:05.490
+John Talburt: Do I actually have the rights to take the data out of the first system and put it in the other system? Sometimes this can be a legal issue.
+
+234
+00:27:05.810 --> 00:27:09.220
+John Talburt: And how easy is it to move from one system to the other?
+
+235
+00:27:09.480 --> 00:27:16.560
+John Talburt: And we see that this is becoming more and more… people are more aware of this, even vendors of systems.
+
+236
+00:27:16.670 --> 00:27:21.960
+John Talburt: Are aware that you… you want to save the… for example, in…
+
+237
+00:27:22.300 --> 00:27:31.320
+John Talburt: in Word, if you're using Word, you can save the document that you're using. It can be portable in the sense that
+
+238
+00:27:31.440 --> 00:27:39.170
+John Talburt: You can certainly save it in the Word format, so it can… but there, particularly, would probably only be used by
+
+239
+00:27:39.520 --> 00:27:48.829
+John Talburt: other Word… by Word programs or word compatibility programs, but you have options, right? You can save it as just plain text.
+
+240
+00:27:49.050 --> 00:27:51.250
+John Talburt: Save it as a PDF document.
+
+241
+00:27:51.510 --> 00:27:56.160
+John Talburt: So, vendors are aware of this idea of portability now.
+
+242
+00:27:58.410 --> 00:28:02.779
+John Talburt: And another concept in the ISO is recoverability.
+
+243
+00:28:03.080 --> 00:28:06.620
+John Talburt: And that's really more from an operational standpoint.
+
+244
+00:28:06.930 --> 00:28:10.980
+John Talburt: You know, how can I recover if my system goes down?
+
+245
+00:28:11.520 --> 00:28:19.180
+John Talburt: I don't really consider that to be a characteristic of the data, but more characteristics of the systems you're using.
+
+246
+00:28:20.040 --> 00:28:27.060
+John Talburt: So, again, we're… the ones we're going to be concerned with, at least initially, are just… we're going to start with the basic ones.
+
+247
+00:28:27.450 --> 00:28:32.260
+John Talburt: Ones that, you know, when you're looking at the data, many of you, when you did the,
+
+248
+00:28:32.410 --> 00:28:35.610
+John Talburt: Movie, you all pretty much came up with these.
+
+249
+00:28:35.790 --> 00:28:42.630
+John Talburt: It's pretty obvious, oftentimes, that there's missing data. The data are not complete.
+
+250
+00:28:44.020 --> 00:28:49.659
+John Talburt: Are they consistently represented? And it's something that everyone picked up on on the movie data, yeah.
+
+251
+00:28:49.780 --> 00:28:51.220
+John Talburt: Sometimes,
+
+252
+00:28:51.720 --> 00:29:00.509
+John Talburt: they were… would say a movie with a lowercase m, and sometimes they would say movie with an uppercase. They weren't consistent in how they were
+
+253
+00:29:00.650 --> 00:29:02.890
+John Talburt: Representing. The idea is that
+
+254
+00:29:03.070 --> 00:29:10.960
+John Talburt: If you see a certain value, it has a meaning, and if you want to express that meaning, you use that same value. You're always consistent about
+
+255
+00:29:11.890 --> 00:29:23.289
+John Talburt: validity, and this is, again, what we often substitute for accuracy, sometimes out of necessity, right? Because if we really wanted to do accuracy.
+
+256
+00:29:23.430 --> 00:29:29.369
+John Talburt: We would need to compare our data to some standard that we know to already be accurate.
+
+257
+00:29:29.690 --> 00:29:32.160
+John Talburt: Right, so if you were trying to verify the
+
+258
+00:29:32.520 --> 00:29:41.839
+John Talburt: the directors of these… this movie was the right director, you would go to some other, what you felt was an authoritative source, right?
+
+259
+00:29:42.080 --> 00:29:43.750
+John Talburt: You would go to…
+
+260
+00:29:43.910 --> 00:29:58.220
+John Talburt: Some film repository, or maybe something online that you could look up, and everyone agrees that, yes, for this particular movie, that clearly was the director, and that's represented correctly in your data.
+
+261
+00:29:58.330 --> 00:30:05.029
+John Talburt: It could be quite tedious to do that if you have to do them one-off. But still, that's what's required for accuracy.
+
+262
+00:30:05.190 --> 00:30:09.110
+John Talburt: You have to go to some authoritative source and verify
+
+263
+00:30:09.220 --> 00:30:14.900
+John Talburt: That what the data you have is the correct data, according to that authoritative source.
+
+264
+00:30:15.330 --> 00:30:18.200
+John Talburt: So maybe that's the company that made the movie.
+
+265
+00:30:18.660 --> 00:30:23.720
+John Talburt: Or you get a copy of the movie, and you look at the trailer credits.
+
+266
+00:30:23.830 --> 00:30:29.510
+John Talburt: verify that, yeah, this is what they claim in the movie. That's who the director was.
+
+267
+00:30:30.050 --> 00:30:31.070
+John Talburt: So…
+
+268
+00:30:31.320 --> 00:30:43.120
+John Talburt: Validity, though, doesn't require that, and that's the reason people use it so much, is that validity is something you do on the data, that all you need to have is just the data itself.
+
+269
+00:30:43.620 --> 00:30:45.139
+John Talburt: And so,
+
+270
+00:30:45.300 --> 00:30:56.409
+John Talburt: Validia's saying, I'm looking at the data, and by applying certain rules, it falls within those categories of
+
+271
+00:30:56.580 --> 00:30:59.320
+John Talburt: of what I think is reasonable, again, and the
+
+272
+00:30:59.730 --> 00:31:02.729
+John Talburt: The example I like to use is date of birth, right?
+
+273
+00:31:02.870 --> 00:31:09.030
+John Talburt: So you have validation rules. You could get very fine, you could say, well…
+
+274
+00:31:09.900 --> 00:31:25.910
+John Talburt: I can look at the month, and if the month is July, then I can have the day to be anything from 1 to 31. But if the month is February, then it can't be anything beyond 29, right?
+
+275
+00:31:26.140 --> 00:31:39.719
+John Talburt: And I could even go farther. I could say, well, it can only be 29 if the year part of the date is a leap year, right? Otherwise, the February day should be no more than 28.
+
+276
+00:31:39.720 --> 00:31:47.060
+John Talburt: So I could do things like that. And I could do broader things, say, well, if this… semantically, if this is representing a date of birth.
+
+277
+00:31:47.100 --> 00:31:51.930
+John Talburt: It can't be a future date. It can't be, oh, we know that people don't…
+
+278
+00:31:52.190 --> 00:32:04.730
+John Talburt: live past a certain age, so it would be unreasonable if it was more than 100 years old. Could be true, but again, we're looking for reasonableness here.
+
+279
+00:32:05.070 --> 00:32:10.709
+John Talburt: Especially if this is customer data. And again, if this is customer data, and we're saying.
+
+280
+00:32:10.960 --> 00:32:20.100
+John Talburt: You know, maybe we expect the customers to actually be in a certain age range. Maybe, you know, for certain types of
+
+281
+00:32:20.200 --> 00:32:21.939
+John Talburt: Products that we're selling.
+
+282
+00:32:22.070 --> 00:32:29.920
+John Talburt: We require them to be 18 years or older, and so we can apply a rule to say, for today's date.
+
+283
+00:32:30.060 --> 00:32:43.469
+John Talburt: and I look at the date of birth, would that person now be 18 years or older? So these are just rules, these are validation rules that say that it looks reasonable, it… it… if it…
+
+284
+00:32:43.550 --> 00:32:52.579
+John Talburt: It's asymmetrical in the sense that we say, well, if it doesn't follow that rule, if it is a future date, then we know that it's not correct.
+
+285
+00:32:53.050 --> 00:32:59.309
+John Talburt: However, the converse is not true. Just because it satisfies all the rules that we talked about.
+
+286
+00:32:59.880 --> 00:33:12.410
+John Talburt: All the… the date configuration is correct, it's not a future date, it's not an unreasonably old date, it falls within… it's a reasonable… then we say it passes validation.
+
+287
+00:33:12.600 --> 00:33:17.390
+John Talburt: But it does not tell us that it's the actual date of birth for that person.
+
+288
+00:33:17.520 --> 00:33:28.069
+John Talburt: We don't know. It's just a… it reasonably could be, but we don't know that it really is. We'd have to go, again, verify by some authoritative source.
+
+289
+00:33:28.170 --> 00:33:30.629
+John Talburt: Department of Health, driver's license.
+
+290
+00:33:30.830 --> 00:33:44.920
+John Talburt: interview. This is often done when we verify dates when you go into the hospital for admission, right? They want to know your date of birth, and so it's a direct first-person verification.
+
+291
+00:33:46.570 --> 00:33:52.509
+John Talburt: And again, we just talked about this. So, are the values correct, which is different from valid values?
+
+292
+00:33:53.280 --> 00:34:04.410
+John Talburt: Redundancy, you know, are there unnecessary inconsistent duplication? Sometimes in certain files, we don't want duplication, and other times, it's fine.
+
+293
+00:34:05.010 --> 00:34:11.670
+John Talburt: And timeliness isn't needed. It's not mean… timeliness does not mean that it's always
+
+294
+00:34:11.940 --> 00:34:26.769
+John Talburt: available as soon as possible. It just needs to be, are the values available in the time that they're required? For what? Required for what? Well, again, this is taking the product view. We're going to use this data for some…
+
+295
+00:34:26.900 --> 00:34:30.360
+John Talburt: product that we're building. Otherwise, why would we collect it?
+
+296
+00:34:30.889 --> 00:34:36.199
+John Talburt: And… and we need to know, and so that… that tells us
+
+297
+00:34:36.630 --> 00:34:46.879
+John Talburt: Again, like you're doing right now, if you know what kind of product you're building, then that tells you, for the source data that you're putting into it, what are the requirements for it.
+
+298
+00:34:50.510 --> 00:34:54.260
+John Talburt: And we can think of the coverage, or the completeness.
+
+299
+00:34:54.840 --> 00:35:00.059
+John Talburt: In a couple of ways. One is the breadth, and this is what we often think about.
+
+300
+00:35:00.630 --> 00:35:08.459
+John Talburt: Breadth of coverage means if we have a certain population that we're trying to gather information for, like all of our customers.
+
+301
+00:35:09.240 --> 00:35:14.440
+John Talburt: Do we have, an entry in our file, or our product master?
+
+302
+00:35:14.600 --> 00:35:27.149
+John Talburt: for every product that we're selling, or in our customer master for every customer that we have. In other words, is it complete in the sense of the breadth of coverage.
+
+303
+00:35:27.150 --> 00:35:38.639
+John Talburt: If I have a certain target population, all of my products, all of my customers, all of my vendors, do… are they all represented in the data? Am I covered
+
+304
+00:35:38.790 --> 00:35:39.779
+John Talburt: That way.
+
+305
+00:35:41.380 --> 00:35:48.179
+John Talburt: And reference data, which are codes, do I have all the building codes for the buildings on my campus?
+
+306
+00:35:48.420 --> 00:35:49.719
+John Talburt: Etc.
+
+307
+00:35:50.380 --> 00:36:09.530
+John Talburt: Now, another way to look at completeness is the depth of completeness, or the depth of coverage. And so now we're talking about the amount of data that's in each record. So, in the customer master, yeah, maybe we have the complete breadth of coverage. I've got a record in my master for every customer that I have.
+
+308
+00:36:09.680 --> 00:36:27.280
+John Talburt: But what about the depth of coverage for each one of those? Do I have, for example, both a current address and a previous address? Did I collect the phone number? Do I have the email? Etc? That's the depth of coverage per item that I… and my breadth of coverage.
+
+309
+00:36:28.330 --> 00:36:30.960
+John Talburt: How much information is in each record?
+
+310
+00:36:31.960 --> 00:36:40.980
+John Talburt: So, again, we've talked about this before, and we've already seen an example of it in the data that you've been looking at. That's the problem of missing values.
+
+311
+00:36:41.580 --> 00:36:47.450
+John Talburt: Now, missing values can take several forms. One is a null value. However.
+
+312
+00:36:47.560 --> 00:36:52.380
+John Talburt: No values, for those of you that are technical, you probably understand this.
+
+313
+00:36:52.590 --> 00:37:01.819
+John Talburt: But a null value only is… exists in a database system, a relational database system. It's an artifact
+
+314
+00:37:02.100 --> 00:37:03.870
+John Talburt: Of a database system.
+
+315
+00:37:04.390 --> 00:37:10.179
+John Talburt: You don't see null values in other types of data stores, like comma-separated values.
+
+316
+00:37:10.490 --> 00:37:12.329
+John Talburt: that I'm giving you.
+
+317
+00:37:12.690 --> 00:37:17.549
+John Talburt: Then you really don't technically have a null value.
+
+318
+00:37:18.120 --> 00:37:25.530
+John Talburt: so, and it's important in the sense that, for example, if you're doing SQL queries.
+
+319
+00:37:25.880 --> 00:37:33.890
+John Talburt: And you asked for… Tell me, for a particular item, a particular column in my database.
+
+320
+00:37:34.470 --> 00:37:40.949
+John Talburt: There's a logical distinction between null values and black values.
+
+321
+00:37:41.290 --> 00:37:49.329
+John Talburt: And if you look for one and not the other, you can sometimes get erroneous results, or at least inconsistent results.
+
+322
+00:37:50.000 --> 00:37:56.029
+John Talburt: That's different than an empty value. An empty value is where I just don't have anything.
+
+323
+00:37:56.520 --> 00:38:04.960
+John Talburt: But that's absolutely different than a null value, because in a database system, a null value means that I haven't defined the value.
+
+324
+00:38:05.520 --> 00:38:10.630
+John Talburt: Whereas in empty values, I've defined a value, I just don't have any characters for it.
+
+325
+00:38:11.280 --> 00:38:15.089
+John Talburt: So, it's a defined fields that don't contain any data.
+
+326
+00:38:15.640 --> 00:38:20.649
+John Talburt: But a null value is, I haven't defined a value.
+
+327
+00:38:20.840 --> 00:38:23.889
+John Talburt: I haven't defined the field, actually.
+
+328
+00:38:25.020 --> 00:38:26.499
+John Talburt: And they're different.
+
+329
+00:38:26.860 --> 00:38:33.579
+John Talburt: But again, you only need to worry about null values if you're doing SQL queries in a relational database.
+
+330
+00:38:34.050 --> 00:38:40.360
+John Talburt: In the data we're working with, these files of data, these Comma separated.
+
+331
+00:38:40.700 --> 00:38:49.040
+John Talburt: values, files, you're not gonna have null. You can have empty values, An empty value,
+
+332
+00:38:49.340 --> 00:38:51.399
+John Talburt: Would be where you…
+
+333
+00:38:51.540 --> 00:39:04.720
+John Talburt: have two commas, right? If you've got a comma-separated file, and you've got a record, and you're supposed to have, you know, a name in a field, but if you look at that field, it's just two commas next together.
+
+334
+00:39:05.100 --> 00:39:14.929
+John Talburt: then that's an empty value, right? There's nothing in between those two commas. There was supposed to be something, a name, a zip code, something was supposed to go in there.
+
+335
+00:39:15.030 --> 00:39:19.019
+John Talburt: You still put the commas so that you can keep the data straight.
+
+336
+00:39:19.560 --> 00:39:22.860
+John Talburt: But two commas next together.
+
+337
+00:39:23.060 --> 00:39:27.560
+John Talburt: Or whatever your separator is, is telling you you have an empty bay, there's nothing there.
+
+338
+00:39:27.690 --> 00:39:30.080
+John Talburt: In Python, these are often read.
+
+339
+00:39:30.230 --> 00:39:35.320
+John Talburt: as, as a special character that they, produce in Python.
+
+340
+00:39:36.040 --> 00:39:43.389
+John Talburt: Blank values are different still. Blank values are fields that only contain blank characters or whitespace.
+
+341
+00:39:43.500 --> 00:39:47.100
+John Talburt: So the commas, if you think of a comma-separated file.
+
+342
+00:39:47.440 --> 00:39:52.459
+John Talburt: The two commas are spread apart, but you can't see anything in there, right?
+
+343
+00:39:52.750 --> 00:40:00.740
+John Talburt: That just means that there's blanks that separate the two commas, or maybe some kind of white space you can't see, like a…
+
+344
+00:40:00.990 --> 00:40:02.770
+John Talburt: Like a tab character.
+
+345
+00:40:03.220 --> 00:40:08.160
+John Talburt: somebody hit the tab, and so the two commas are a tab space apart.
+
+346
+00:40:08.280 --> 00:40:11.170
+John Talburt: But there's nothing in there, it's blank.
+
+347
+00:40:11.340 --> 00:40:19.459
+John Talburt: I say there's nothing. There's something in there, it's just that they're not very interesting. They're either blank characters, or white space, or both.
+
+348
+00:40:19.710 --> 00:40:21.849
+John Talburt: So that could be a missing value.
+
+349
+00:40:22.110 --> 00:40:26.020
+John Talburt: And then the one that tricks people up are the placeholder bays.
+
+350
+00:40:26.310 --> 00:40:32.559
+John Talburt: So again, in the example you had of the movies, you said, you know, on the movie description.
+
+351
+00:40:32.750 --> 00:40:35.990
+John Talburt: It just said, you know, movie description, movie description.
+
+352
+00:40:36.160 --> 00:40:42.510
+John Talburt: And it really wasn't the description, it was just something that was put in there to hold that place.
+
+353
+00:40:42.710 --> 00:40:49.029
+John Talburt: And so those are then missing values, because The description is missing.
+
+354
+00:40:49.150 --> 00:40:54.030
+John Talburt: Even though there's something that says, description…
+
+355
+00:40:54.270 --> 00:41:06.839
+John Talburt: It's not a description, and so it's… and this often happens when people are… we have data operators keying in values, and… and you'll see this often, right? When you fill out a form.
+
+356
+00:41:07.060 --> 00:41:16.130
+John Talburt: there'll often be a little asterisk, and that asterisk indicates this is a required value. It's not going to let you hit enter and submit that form.
+
+357
+00:41:16.440 --> 00:41:20.160
+John Talburt: If one of those is empty or black.
+
+358
+00:41:20.630 --> 00:41:27.160
+John Talburt: So, but you want to get it in, and you don't know exactly what you're supposed to put in there, so you make up something.
+
+359
+00:41:27.320 --> 00:41:35.709
+John Talburt: And you put in there, right? You don't want to give your true email, so you give John Doe at, you know, X.com.
+
+360
+00:41:35.820 --> 00:41:44.770
+John Talburt: So you're, you're forcing that in, and so this often is what creates the default values, and that can be very hard to detect.
+
+361
+00:41:44.970 --> 00:42:01.780
+John Talburt: for example, you need to put in a date, so the operator just… they're entering data. They didn't get a date on the form that was given to them that they're supposed to enter, and so they just make up a date. Usually, it's July the 1st of the current year, or
+
+362
+00:42:02.030 --> 00:42:03.200
+John Talburt: Some other year.
+
+363
+00:42:04.640 --> 00:42:06.880
+John Talburt: So those are the tricky ones to find.
+
+364
+00:42:07.200 --> 00:42:15.140
+John Talburt: And they take a lot of different forms. You see often not applicable, none, question mark, to be determined.
+
+365
+00:42:15.280 --> 00:42:19.130
+John Talburt: One that fooled me a long time ago when I was working at a company.
+
+366
+00:42:19.280 --> 00:42:27.349
+John Talburt: is NMN, And that turns out to be a typical abbreviation for no middle name.
+
+367
+00:42:27.670 --> 00:42:32.149
+John Talburt: Or a default date, like January 1st, 1900.
+
+368
+00:42:32.660 --> 00:42:49.200
+John Talburt: So… but these are… these placeholders are missing values because they're not the true value. It's not that they're incorrect, they weren't trying to guess what the real value was, they just said, I need to get through this form entry, and so I'm putting a value in.
+
+369
+00:42:52.180 --> 00:42:55.940
+John Talburt: So, consistent representation,
+
+370
+00:42:56.100 --> 00:43:05.749
+John Talburt: or what we call data standardization is another thing that we run into. And again, you see this a lot, and most of you picked this up on the movie Fault.
+
+371
+00:43:06.030 --> 00:43:12.439
+John Talburt: is where you're… It's not a matter of correctness, it's not a matter of accuracy.
+
+372
+00:43:12.630 --> 00:43:20.139
+John Talburt: And it's not a matter of missing values, it's just being consistent in the way that you represent things.
+
+373
+00:43:20.250 --> 00:43:21.840
+John Talburt: Dates are a big one.
+
+374
+00:43:23.050 --> 00:43:25.939
+John Talburt: There's so many ways, and we know, for example.
+
+375
+00:43:26.060 --> 00:43:32.180
+John Talburt: that, it can be very ambiguous, right? So, 5787,
+
+376
+00:43:32.350 --> 00:43:39.730
+John Talburt: for the U.S. would be May the 7th, but in Europe and other countries, it would be July the 5th.
+
+377
+00:43:40.080 --> 00:43:44.590
+John Talburt: Because they, they represent… A different way of doing it.
+
+378
+00:43:45.030 --> 00:43:51.969
+John Talburt: Now, there is a standard, and something that I would like for all of you in this class, whenever you're using a date, to follow.
+
+379
+00:43:52.330 --> 00:43:57.550
+John Talburt: And that's the ISO standard for… and I try to do this when I'm doing things,
+
+380
+00:43:58.180 --> 00:44:10.679
+John Talburt: as much as possible. I'm signing documents and it asks for a date. I try to render the date in the ISO standard, which is much less ambiguous. And the idea of the ISO standard
+
+381
+00:44:10.820 --> 00:44:14.689
+John Talburt: Is that you're descending, you're taking the longest.
+
+382
+00:44:15.010 --> 00:44:20.059
+John Talburt: And the next longest, and the next, till you get down to the shortest.
+
+383
+00:44:20.190 --> 00:44:24.009
+John Talburt: So, for days, the longest would be the year.
+
+384
+00:44:24.440 --> 00:44:30.710
+John Talburt: Right, so you put the year, and you put it as a four-digit year, so that we try to avoid, remember the problem we have in the
+
+385
+00:44:30.950 --> 00:44:38.140
+John Talburt: Back in the year 2000, Where people were just putting the last two digits of the year.
+
+386
+00:44:38.250 --> 00:44:40.950
+John Talburt: And so when we came to the year 2000,
+
+387
+00:44:41.130 --> 00:44:51.990
+John Talburt: Then it started becoming ambiguous what we mean, because, again, in this century, we've got an 18, well, we're at 26 right now.
+
+388
+00:44:52.120 --> 00:44:56.210
+John Talburt: And so there was a 1926, and there's a 2026.
+
+389
+00:44:56.320 --> 00:44:59.679
+John Talburt: So we need to put the full four digits to be clear.
+
+390
+00:45:00.070 --> 00:45:09.619
+John Talburt: So, we start with the longest, which is 1997, then the next longest would be the month, and again, we express it as a full two digits.
+
+391
+00:45:10.090 --> 00:45:11.580
+John Talburt: 05.
+
+392
+00:45:11.810 --> 00:45:14.060
+John Talburt: And that would be May.
+
+393
+00:45:14.220 --> 00:45:20.900
+John Talburt: And then, The last would be the day, which is the shortest.
+
+394
+00:45:21.050 --> 00:45:29.209
+John Talburt: If we're just using year, month, day. Now, the same thing applies, there's actually an ISO standard for time that does the same thing.
+
+395
+00:45:29.320 --> 00:45:38.679
+John Talburt: And it would say, okay, if we were going to follow this by a certain time on May the 12th, we would put the hour in a 24-hour format.
+
+396
+00:45:39.050 --> 00:45:41.189
+John Talburt: And, with two digits.
+
+397
+00:45:41.460 --> 00:45:44.830
+John Talburt: So, if it was, noon, would be 12.
+
+398
+00:45:45.210 --> 00:45:50.780
+John Talburt: And then, then the hour, again, is 2 digits, so…
+
+399
+00:45:50.930 --> 00:46:00.790
+John Talburt: I'm sorry, the minute. So we put the hours, two digits, then we would put the minute, then we put the second, and then we can even go on farther. We can put
+
+400
+00:46:00.960 --> 00:46:10.410
+John Talburt: milliseconds, and so forth. So, this is the idea of the standard representation. So, again, I would like for all of you to begin using this.
+
+401
+00:46:10.690 --> 00:46:18.539
+John Talburt: Because this is part of information and data quality, and we want to use standard representations
+
+402
+00:46:18.690 --> 00:46:20.720
+John Talburt: And this one is the one that…
+
+403
+00:46:20.980 --> 00:46:27.000
+John Talburt: is the least ambiguous and the most useful is the ISO standard.
+
+404
+00:46:27.750 --> 00:46:33.729
+John Talburt: Phone numbers, again, we get all over the place here, and even for U.S. numbers.
+
+405
+00:46:33.920 --> 00:46:37.620
+John Talburt: Where we have an area code, a prefix, and a number.
+
+406
+00:46:37.830 --> 00:46:41.280
+John Talburt: There are many, many ways that people express them.
+
+407
+00:46:41.600 --> 00:46:51.929
+John Talburt: They put dashes, they put periods, they put nothing, so forth. And then it's even worse, we have countries, we're looking at something international.
+
+408
+00:46:52.070 --> 00:46:56.390
+John Talburt: then we have a country prefix, right? And then…
+
+409
+00:46:56.580 --> 00:47:05.139
+John Talburt: Not only do we have a country prefix, but the numbers themselves may be shorter or longer than we have here in the U.S.
+
+410
+00:47:05.400 --> 00:47:08.339
+John Talburt: In the U.S, we use a 10-digit number.
+
+411
+00:47:08.450 --> 00:47:11.780
+John Talburt: But other countries, you have more digits or fewer digits.
+
+412
+00:47:12.190 --> 00:47:15.859
+John Talburt: And then you have a country prefix, so it's very…
+
+413
+00:47:16.340 --> 00:47:20.140
+John Talburt: Getting all of these straight, is a big problem.
+
+414
+00:47:21.880 --> 00:47:33.019
+John Talburt: And then, often, then, you will see their extensions. So, in many cases, you dial a number, and then you have to also then enter an extension, which goes on to that. How do you express that?
+
+415
+00:47:33.940 --> 00:47:37.480
+John Talburt: So this is all about the fact there's so many variations.
+
+416
+00:47:37.830 --> 00:47:47.839
+John Talburt: Again, for names, we often run into the fact that names are parsed or unparsed. Parsed meaning that we're separating out the components.
+
+417
+00:47:48.140 --> 00:48:03.569
+John Talburt: So a name like mine might be John R. Talbert, but in other files, it might be captured as a first name John, a middle name, or middle initial R, and last name Talburt. Then you have punctuation. What do you do with punctuation?
+
+418
+00:48:03.860 --> 00:48:11.439
+John Talburt: For example, Irish names are, would be… Bailey O'Brien.
+
+419
+00:48:11.930 --> 00:48:17.519
+John Talburt: And often it's expressed with an apostrophe, but then you might…
+
+420
+00:48:17.660 --> 00:48:22.340
+John Talburt: Capture, your standard might be, well, no, we don't want any special characters.
+
+421
+00:48:22.540 --> 00:48:29.979
+John Talburt: So we concatenate the O with the last name Brian, or we treat it like a middle initial, Bailey, O'Brien.
+
+422
+00:48:30.570 --> 00:48:37.000
+John Talburt: Probably is not very useful. But again, these are all decisions about how do I standardize the data?
+
+423
+00:48:37.170 --> 00:48:41.180
+John Talburt: And then, again, with names, we often have
+
+424
+00:48:42.370 --> 00:48:48.420
+John Talburt: titles, and those can be prefix titles, or they can be suffix titles. So, for example, I have
+
+425
+00:48:48.550 --> 00:48:56.630
+John Talburt: A prefix title of doctor, But I also have an earned certification, IQ Certified Professional.
+
+426
+00:48:56.740 --> 00:49:00.219
+John Talburt: Which I can use as a suffix title.
+
+427
+00:49:01.600 --> 00:49:09.649
+John Talburt: And then there are other titles not related to that, but our generational titles and generational suffixes, so…
+
+428
+00:49:10.390 --> 00:49:16.379
+John Talburt: These are often things like junior, senior, Second, third, so forth.
+
+429
+00:49:17.380 --> 00:49:26.750
+John Talburt: So it gets very complicated, and so we need rules for those. And that's, again, if we're assessing data quality and we have a name file.
+
+430
+00:49:26.910 --> 00:49:28.530
+John Talburt: How do we assess?
+
+431
+00:49:28.660 --> 00:49:33.069
+John Talburt: that this is… Done correctly,
+
+432
+00:49:33.580 --> 00:49:43.990
+John Talburt: Well, we have to have some standard that says… some requirement that says we're going to do it a certain way, and we follow that requirement.
+
+433
+00:49:44.370 --> 00:49:51.370
+John Talburt: So we can't just look at data and say, well, it's good or it's bad, without knowing what are the requirements for it.
+
+434
+00:49:53.290 --> 00:50:00.640
+John Talburt: And by the way, I just wanted to make a comment here. We talked about consistent representation, and previously we talked about completeness.
+
+435
+00:50:01.470 --> 00:50:08.220
+John Talburt: And in my experience, And looking at organizations and looking at their data.
+
+436
+00:50:08.780 --> 00:50:14.430
+John Talburt: I think these are the two most common data quality issues that people have.
+
+437
+00:50:14.850 --> 00:50:18.820
+John Talburt: They have missing data, data that they need, but they don't have.
+
+438
+00:50:19.830 --> 00:50:24.969
+John Talburt: And then, by far, they have inconsistent representation.
+
+439
+00:50:25.520 --> 00:50:29.389
+John Talburt: In other words, their data is not consistent, represented.
+
+440
+00:50:29.680 --> 00:50:36.440
+John Talburt: And I like to use medical term here in the… To me, the,
+
+441
+00:50:36.730 --> 00:50:42.850
+John Talburt: The missing data is an acute problem. It's acute in that it's serious.
+
+442
+00:50:43.260 --> 00:50:47.980
+John Talburt: But it's… but it's immediately solvable, right?
+
+443
+00:50:48.670 --> 00:50:53.000
+John Talburt: It's like having a, you know, a headache. You can…
+
+444
+00:50:53.160 --> 00:50:58.199
+John Talburt: Take an aspirin for it, and you can fix it, and the headache goes away.
+
+445
+00:50:58.430 --> 00:51:04.019
+John Talburt: Same thing with missing data. I've got missing data, I really need it, but… I,
+
+446
+00:51:04.660 --> 00:51:12.040
+John Talburt: Once I obtain that data, then I've got it, I don't have to worry about it anymore, it stays there as long as I don't lose it somehow.
+
+447
+00:51:12.690 --> 00:51:16.719
+John Talburt: So, missing data is an acute problem.
+
+448
+00:51:16.800 --> 00:51:32.859
+John Talburt: However, what's worse is that the consistent representation is a chronic problem. Chronic being it's something I have to deal with constantly. I can't really… it's like diabetes or other problems that I have to constantly deal with. It keeps…
+
+449
+00:51:32.960 --> 00:51:44.610
+John Talburt: It keeps coming back. I can't just give one insulin injection and everything is fine. I have to keep monitoring, I have to keep watching and treat it continuously.
+
+450
+00:51:44.780 --> 00:51:56.749
+John Talburt: So, it's a chronic problem. And the same thing is true with consistent representation, because I might get all of my data cleaned up and consistent and following all of my data requirements.
+
+451
+00:51:56.880 --> 00:51:58.340
+John Talburt: For the format.
+
+452
+00:51:58.550 --> 00:52:08.400
+John Talburt: But then I get new data in, and it's got the same problems. I have to fix those. Every time I get new data, then I have to fix that problem.
+
+453
+00:52:08.520 --> 00:52:12.909
+John Talburt: So, this is often, what I see…
+
+454
+00:52:13.090 --> 00:52:21.279
+John Talburt: Is that the two big problems for most people have in dealing with their data are missing data and inconsistent data.
+
+455
+00:52:22.960 --> 00:52:28.720
+John Talburt: And we talked about data… valid values, so this gets into the area of data validation.
+
+456
+00:52:30.910 --> 00:52:39.249
+John Talburt: And really, when valid values, all we're asking is, are the data rational? Are they reasonable? Are the values reasonable?
+
+457
+00:52:39.540 --> 00:52:44.880
+John Talburt: And so we often do, like, for example, dates, ranges, right? So our…
+
+458
+00:52:45.040 --> 00:52:50.980
+John Talburt: We have certain ranges that the dates have to fall in, or even when we're looking at
+
+459
+00:52:51.190 --> 00:52:52.760
+John Talburt: the,
+
+460
+00:52:53.680 --> 00:53:02.260
+John Talburt: like the month, and then we say, well, are the month and the day reasonable? If the month, again, is February, and
+
+461
+00:53:02.650 --> 00:53:06.930
+John Talburt: And the day is 30, that's an unreasonable combination.
+
+462
+00:53:07.110 --> 00:53:11.180
+John Talburt: Can't happen. So, we can detect things like that.
+
+463
+00:53:11.640 --> 00:53:31.020
+John Talburt: Set membership is another, right? So, the account type is supposed to be either A, B, or C, so we can set a rule to check, and if it's something else, then we can say we can kick it out and say, this is invalid, because it doesn't follow the rule of certain values that are allowable.
+
+464
+00:53:31.510 --> 00:53:32.999
+John Talburt: And so…
+
+465
+00:53:33.470 --> 00:53:45.579
+John Talburt: You know, this is very common in address values, where we say the standard is, or the requirement is, that we're using a U.S. postal standard for state names.
+
+466
+00:53:45.800 --> 00:53:50.699
+John Talburt: our state codes, like AR for Arkansas, CA for California.
+
+467
+00:53:50.890 --> 00:53:57.039
+John Talburt: So we have a table that we go to, and we say, okay, here's the state code.
+
+468
+00:53:57.150 --> 00:54:03.920
+John Talburt: Then here's the code in the state field. Supposed to be a state code. Is it one of the allowable ones?
+
+469
+00:54:04.680 --> 00:54:11.700
+John Talburt: And then we have to look field to field as well, right? So… Reasonable things like, well.
+
+470
+00:54:11.820 --> 00:54:17.559
+John Talburt: termination date and hire date, right? So the termination date should be after the hire date.
+
+471
+00:54:17.750 --> 00:54:32.369
+John Talburt: Right, to be reasonable. So is this a re… again, it's not accuracy, because we don't know if that's the actual date the person was terminated on, or the actual date they were hired, but it's a reasonability check, or a rational check, to say.
+
+472
+00:54:32.450 --> 00:54:45.230
+John Talburt: Well, if this is not true, then there's something wrong. There's some error somewhere. So again, we can detect certain kinds of errors when things are in error that need to be fixed.
+
+473
+00:54:45.450 --> 00:54:53.529
+John Talburt: But if they follow the rules, if the termination date is after the hire date, we say, well, that's valid.
+
+474
+00:54:53.830 --> 00:55:00.640
+John Talburt: it's reasonable, but it doesn't say that it's accurate. So again, this is the asymmetry
+
+475
+00:55:00.900 --> 00:55:15.900
+John Talburt: of the garbage in, garbage out. The idea that when we… we can detect when an error occurs, but… but if we apply a rule, but if the rule is satisfied, it doesn't mean
+
+476
+00:55:16.070 --> 00:55:17.720
+John Talburt: That there's not an error.
+
+477
+00:55:20.590 --> 00:55:31.390
+John Talburt: And so, accuracy, then, as we've talked several times, are the values actually correct? And it's the most difficult dimension to assess, because I have to have
+
+478
+00:55:31.650 --> 00:55:40.530
+John Talburt: some other… data to compare against, and it needs to be data that I believe to be accurate.
+
+479
+00:55:41.230 --> 00:55:42.909
+John Talburt: Or is asserted to be accurate.
+
+480
+00:55:43.670 --> 00:55:50.719
+John Talburt: And again, we're… people are constantly confusing accuracy with validity… validity, or validation.
+
+481
+00:55:51.380 --> 00:55:58.300
+John Talburt: And again, we've used this example, John Doe has a date of birth, given as 1975.
+
+482
+00:55:58.610 --> 00:56:04.279
+John Talburt: December the 3rd, which, again, we're using the ISO format here.
+
+483
+00:56:04.980 --> 00:56:11.359
+John Talburt: And so that's a reasonable date of birth. I don't know John Doe, but it could be that's his age.
+
+484
+00:56:11.960 --> 00:56:20.430
+John Talburt: it meets the required format, it falls in an acceptable range of dates of birth.
+
+485
+00:56:20.710 --> 00:56:23.859
+John Talburt: And therefore, it is… we can say it's a valid value.
+
+486
+00:56:24.000 --> 00:56:26.669
+John Talburt: But it doesn't say that it's an acre bay.
+
+487
+00:56:26.860 --> 00:56:33.970
+John Talburt: We have to go to some other source to verify that that actually is the date for this John Doe.
+
+488
+00:56:35.350 --> 00:56:42.530
+John Talburt: So they're asymmetrical, as I mentioned. Values that fail validation are likely incorrect or inaccurate.
+
+489
+00:56:43.150 --> 00:56:46.889
+John Talburt: But values that pass validation are not necessarily accurate.
+
+490
+00:56:47.410 --> 00:56:53.100
+John Talburt: In other words, some inaccurate values may pass validation, often do.
+
+491
+00:56:54.070 --> 00:57:01.580
+John Talburt: So you can have inaccurate dates of birth, and they're perfectly valid in the sense that they don't violate any of the rules.
+
+492
+00:57:01.720 --> 00:57:05.019
+John Talburt: But it's… they're not actually the true date of birth.
+
+493
+00:57:06.740 --> 00:57:12.840
+John Talburt: So, data redundancy is another thing that often occurs in data, and again.
+
+494
+00:57:13.040 --> 00:57:15.940
+John Talburt: We really need requirements to know
+
+495
+00:57:16.140 --> 00:57:18.389
+John Talburt: If it's a bad thing or not.
+
+496
+00:57:19.060 --> 00:57:33.009
+John Talburt: And for example, if we're looking at a customer master, we're expecting there to only be one record per customer, one and only one record per customer. So, redundancy, having multiple
+
+497
+00:57:33.240 --> 00:57:35.010
+John Talburt: Copies of the same
+
+498
+00:57:35.570 --> 00:57:49.250
+John Talburt: customer in our customer master would be a bad thing. And so, again, this would be a requirement that we would impose on that particular file. We would say the customer master, one of the requirements is there's no redundancy.
+
+499
+00:57:49.720 --> 00:57:55.419
+John Talburt: Each customer is represented one, and only one time would be our requirement.
+
+500
+00:57:55.840 --> 00:57:58.530
+John Talburt: However, if we're looking at sales data.
+
+501
+00:57:58.930 --> 00:58:04.199
+John Talburt: We want a lot of redundancy, right? So, redundancy's not a big issue, it's a desirable.
+
+502
+00:58:04.350 --> 00:58:05.550
+John Talburt: We want…
+
+503
+00:58:05.800 --> 00:58:11.239
+John Talburt: The same customer to buy many times, or we want the same product to be sold many times.
+
+504
+00:58:11.520 --> 00:58:13.349
+John Talburt: Because that's a good thing.
+
+505
+00:58:13.510 --> 00:58:18.139
+John Talburt: So, redundancy, again, like all of these, depend on the requirement.
+
+506
+00:58:18.790 --> 00:58:22.339
+John Talburt: But it is the root cause of many data quality issues.
+
+507
+00:58:22.780 --> 00:58:27.539
+John Talburt: Because… and it's easy to lose synchronization, so what often happens is
+
+508
+00:58:27.970 --> 00:58:33.630
+John Talburt: You've got student name and address stored in two different places in the organization.
+
+509
+00:58:34.420 --> 00:58:41.620
+John Talburt: But… But the student's change of address is only updated in one copy, and so it creates
+
+510
+00:58:41.810 --> 00:58:49.299
+John Talburt: a conflict, we've got a redundancy. We've got two versions of the student record.
+
+511
+00:58:49.750 --> 00:58:55.519
+John Talburt: And this can lead to over-counting and under-counting, right? So, go back to our customer master.
+
+512
+00:58:55.780 --> 00:59:05.710
+John Talburt: You know, if we've got duplicate customer records in the masters, then those duplicates look like they're different customers from an assessment standpoint.
+
+513
+00:59:05.760 --> 00:59:20.610
+John Talburt: when we were counting customers, we say, well, if there's supposed to be only one customer, one record per customer in my customer master, all I do is just count the records in the customer master, and I'll know how many customers I've got.
+
+514
+00:59:20.750 --> 00:59:26.399
+John Talburt: But again, if I have redundancy, if the same customer has been put in there multiple times.
+
+515
+00:59:26.620 --> 00:59:33.480
+John Talburt: And they seem like different customers, when in reality, they're the same, then I'm over-counting my customers.
+
+516
+00:59:34.970 --> 00:59:41.550
+John Talburt: So, the same customer record in the customer has 2 or 3 times, overcount customers.
+
+517
+00:59:42.140 --> 00:59:43.490
+John Talburt: But,
+
+518
+00:59:43.900 --> 00:59:53.929
+John Talburt: the same product recorded in a product master. In other words, again, in my product master, I would expect that there's only one record for each product that I'm selling.
+
+519
+00:59:54.330 --> 01:00:07.200
+John Talburt: But if I have multiples in there, now, I'm undercounting the total number of sales for the product. So a product… so I've got an A record and a B record, but they represent the same product.
+
+520
+01:00:07.610 --> 01:00:14.220
+John Talburt: then I don't see that. I see I've got so many sales of the A product, and so many sales of the B product.
+
+521
+01:00:14.410 --> 01:00:22.529
+John Talburt: But they're actually the same product. I don't have A plus… I don't have the counts for A plus B, and so now I'm undercounting.
+
+522
+01:00:22.670 --> 01:00:24.549
+John Talburt: That product.
+
+523
+01:00:24.660 --> 01:00:27.760
+John Talburt: Depending on which one of the records that I'm looking at.
+
+524
+01:00:30.520 --> 01:00:33.980
+John Talburt: So data profiling, which is what you've been doing, is,
+
+525
+01:00:34.650 --> 01:00:38.990
+John Talburt: A process for examining a dataset that collects statistics about it.
+
+526
+01:00:39.150 --> 01:00:43.760
+John Talburt: And, and also, in many cases, relationships between records.
+
+527
+01:00:46.340 --> 01:01:03.360
+John Talburt: And so what happens is that the data profiling statistics that you collect become the real data specification. If you're not given data specification, and you need to try to develop them, then that's the way that it's often done, is by going in and doing profiles of the data.
+
+528
+01:01:03.640 --> 01:01:08.010
+John Talburt: But what's really important, and one of the things I really want to impress on you.
+
+529
+01:01:08.560 --> 01:01:12.310
+John Talburt: Is, and it may seem obvious.
+
+530
+01:01:13.430 --> 01:01:20.699
+John Talburt: But it's not, is that you have to look at the data. And here's the problem that many organizations have.
+
+531
+01:01:21.260 --> 01:01:24.850
+John Talburt: They have requirements for the data.
+
+532
+01:01:26.180 --> 01:01:28.159
+John Talburt: And they assume…
+
+533
+01:01:28.920 --> 01:01:42.639
+John Talburt: that the data follows those requirements. So, in their mind, the managers and people working with the data salespeople have in their mind that data looks a certain way, because that's the way that it's supposed to look.
+
+534
+01:01:43.720 --> 01:01:53.199
+John Talburt: But surprisingly, when you actually go in and look at the data, you find that it's not the way that it was supposed to be.
+
+535
+01:01:53.660 --> 01:02:03.860
+John Talburt: things happen. Like I say, you get new data in, it's not checked properly, the data requirements are not applied.
+
+536
+01:02:03.980 --> 01:02:23.349
+John Talburt: Correctly, and so bad data starts creeping in, and it accumulates. And so, again, people imagine that the data looks a certain way when the data actually doesn't. So it really requires really going in and actually looking at the data. That's one thing that profiling can help.
+
+537
+01:02:24.260 --> 01:02:29.500
+John Talburt: And it's actually, it's a lot of fun. It brings out the detective in people, I think.
+
+538
+01:02:29.850 --> 01:02:43.769
+John Talburt: And, you know, for example, if you go into a company file, you're working there, and you look at… all of a sudden, for a certain amount of time anyway, you know things that other people really don't know, because they didn't look at it.
+
+539
+01:02:44.110 --> 01:02:57.549
+John Talburt: And it lets you be creative, and it's a lot of fun when you have good tools. So, for example, the Open Refine gives you a nice way to go in and quickly look to see what are all the different values in a column, right?
+
+540
+01:02:57.570 --> 01:03:06.130
+John Talburt: You go to that facet, and you click on it, and you say, I'm looking at, I'm looking at, for example, character or string data.
+
+541
+01:03:06.170 --> 01:03:10.650
+John Talburt: And I click on that, and then immediately it pops up and says, you know, I've got
+
+542
+01:03:10.810 --> 01:03:14.970
+John Talburt: You know, 10 values of A and 15 values of B.
+
+543
+01:03:15.230 --> 01:03:21.719
+John Talburt: and 16 values of C, and then I've got 20 empty values, or blank values.
+
+544
+01:03:22.120 --> 01:03:26.400
+John Talburt: So, again, it's… it's fun, it's easy to do.
+
+545
+01:03:27.030 --> 01:03:31.710
+John Talburt: So here's, an analysis that…
+
+546
+01:03:31.870 --> 01:03:37.610
+John Talburt: When we're looking at data, we want to consider Three, and maybe dimensions.
+
+547
+01:03:38.160 --> 01:03:42.140
+John Talburt: In this case, we're not talking about the data quality dimensions.
+
+548
+01:03:42.280 --> 01:03:45.500
+John Talburt: We're really more or less talking about spatial type dimensions.
+
+549
+01:03:46.530 --> 01:03:51.570
+John Talburt: Just thinking about, like, in geometry, where I have a single line.
+
+550
+01:03:51.760 --> 01:04:10.980
+John Talburt: And then I have a… which is one-dimensional, and I have a plane, which… where I've got an X and a Y axis. It's two-dimensional, and then I've got three dimensions, I've got an X and a Y and a Z, a vertical dimension. So this is what I'm talking about here, not talking about data quality dimensions, but…
+
+551
+01:04:11.280 --> 01:04:18.659
+John Talburt: and this was developed by a guy named Ed Lindsay, who wrote a book, called Three-Dimensional Analysis.
+
+552
+01:04:18.960 --> 01:04:21.079
+John Talburt: Data profiling techniques.
+
+553
+01:04:21.660 --> 01:04:32.030
+John Talburt: So again, our linear, our sort of line dimension, and this is mostly based around the idea of looking at tabular files, like you've been looking at.
+
+554
+01:04:32.330 --> 01:04:36.079
+John Talburt: You've been looking at tables, right? They have rows and columns.
+
+555
+01:04:36.360 --> 01:04:47.080
+John Talburt: When you go into a relational database, we add another dimension, and that's relationships between tables, right? So, in a database, you have multiple tables.
+
+556
+01:04:47.320 --> 01:04:53.969
+John Talburt: Then there's relationships, reasonably call it a relational database. So we have relations between tables.
+
+557
+01:04:54.160 --> 01:05:00.780
+John Talburt: So that's what he was talking about. This was mostly in the day when everybody was using relational databases.
+
+558
+01:05:01.010 --> 01:05:08.240
+John Talburt: We still use relational databases now, but… Now we're also adding
+
+559
+01:05:08.400 --> 01:05:11.470
+John Talburt: What we call unnormalized, data.
+
+560
+01:05:11.790 --> 01:05:14.130
+John Talburt: Denormalized data.
+
+561
+01:05:14.350 --> 01:05:21.760
+John Talburt: That doesn't fit exactly the definition of relational database, but still, the same concept holds.
+
+562
+01:05:22.360 --> 01:05:27.660
+John Talburt: So, we want to look at all the values that are in a particular column.
+
+563
+01:05:28.270 --> 01:05:30.969
+John Talburt: And then we have dependency profiling.
+
+564
+01:05:31.170 --> 01:05:41.440
+John Talburt: Which is, within… A table that says, do the relationships between columns might follow certain rules.
+
+565
+01:05:41.770 --> 01:05:45.239
+John Talburt: They gave you one earlier, right? So, if we were looking at
+
+566
+01:05:45.420 --> 01:05:55.080
+John Talburt: an HR table about employees, and we had a column for hire date and a column for termination, or leaving date.
+
+567
+01:05:55.130 --> 01:06:10.429
+John Talburt: Then again, we would have a rule that says, well, the leaving date needs to be after the hire date, right? So that would be an example of, within a table, we have certain rules or dependencies.
+
+568
+01:06:10.520 --> 01:06:12.470
+John Talburt: the, requirements.
+
+569
+01:06:13.220 --> 01:06:16.609
+John Talburt: But then also, we have between tables.
+
+570
+01:06:16.930 --> 01:06:22.600
+John Talburt: And we have dependencies and these relationships between them.
+
+571
+01:06:23.300 --> 01:06:25.939
+John Talburt: So, in column analysis.
+
+572
+01:06:26.110 --> 01:06:30.370
+John Talburt: There's a lot of things we can look at. The degree of uniqueness of a value.
+
+573
+01:06:30.760 --> 01:06:33.460
+John Talburt: Frequency of the unique values.
+
+574
+01:06:35.040 --> 01:06:53.319
+John Talburt: You see this, the frequency of unique values is what you see when you use the, open refine, and you clicked on the facet, and again, it told you there were 5 unique values in there, each value, how often it occurred, and then also if you had null values, or…
+
+575
+01:06:53.380 --> 01:06:55.820
+John Talburt: I'm sorry, blank values that would tell you that.
+
+576
+01:06:55.960 --> 01:07:01.500
+John Talburt: So, those are all unique values within that column, and you get the frequency of those.
+
+577
+01:07:02.500 --> 01:07:09.629
+John Talburt: Some, and this, I'm not sure that you can do this in OpenRefine, is the frequency of unique patterns, right?
+
+578
+01:07:10.090 --> 01:07:13.389
+John Talburt: So, I'll give you an example.
+
+579
+01:07:13.660 --> 01:07:24.119
+John Talburt: Here would be, like, suppose you're looking at address rows, rows that contain addresses, and one of the columns is the state code, right, that we talked about.
+
+580
+01:07:24.350 --> 01:07:29.820
+John Talburt: And you're following the USPS standards for state code, they are…
+
+581
+01:07:29.980 --> 01:07:32.950
+John Talburt: for Arkansas and CA for California, etc.
+
+582
+01:07:33.760 --> 01:07:47.239
+John Talburt: Now, that would be here, if you… if you did the frequency of unique values, it would tell you how many ARs you have, how many CAs you have, and so forth. How many different unique values.
+
+583
+01:07:47.480 --> 01:07:54.219
+John Talburt: But patterns… In patterns, we're looking at patterns, and this is mostly for string values.
+
+584
+01:07:54.460 --> 01:07:57.499
+John Talburt: So here, the pattern that we're expecting
+
+585
+01:07:57.700 --> 01:08:06.269
+John Talburt: is that all of the values would be two capital letters, right? That would be the pattern we were looking for.
+
+586
+01:08:06.390 --> 01:08:10.240
+John Talburt: So, if all of the state codes
+
+587
+01:08:10.880 --> 01:08:13.990
+John Talburt: Followed the rules and were too,
+
+588
+01:08:14.270 --> 01:08:23.050
+John Talburt: capital letters together, then that would be the… you would only have one pattern. It would say everything follows the pattern of two capital letters.
+
+589
+01:08:23.740 --> 01:08:35.489
+John Talburt: Now, it wouldn't tell you that there… it wouldn't be a validation that all of them followed the USPS standards, it would just say that they're all two capital letters.
+
+590
+01:08:36.160 --> 01:08:41.199
+John Talburt: If you had something else, for example, somebody put in ARK for Arkansas.
+
+591
+01:08:41.300 --> 01:08:58.459
+John Talburt: then you would get another pattern. You would see, well, most of them follow the pattern of 2 capital letters, but there's another value that follows the pattern of 3 capital letters. Or maybe they put it in as a cap… you know, ARK, where A was capital and R and K were lowercase.
+
+592
+01:08:58.600 --> 01:09:00.130
+John Talburt: The old way of doing it.
+
+593
+01:09:00.319 --> 01:09:13.900
+John Talburt: then you would see, oh, but there's a pattern of a capital letter followed by two lowercases, and that would be a different pattern than the two capital letters. So, patterns can be very helpful for looking for anomalies
+
+594
+01:09:14.050 --> 01:09:24.929
+John Talburt: Rather than just looking for every unique base, especially if there are a lot of unique bays, right? So, potentially, there's 50, or maybe, actually, if you consider the codes for
+
+595
+01:09:25.670 --> 01:09:27.870
+John Talburt: Guam and some of the dependents.
+
+596
+01:09:28.180 --> 01:09:31.230
+John Talburt: I think there's, like, 54 or 56.
+
+597
+01:09:31.460 --> 01:09:32.470
+John Talburt: patterns.
+
+598
+01:09:32.689 --> 01:09:34.789
+John Talburt: For state codes.
+
+599
+01:09:35.069 --> 01:09:46.019
+John Talburt: And so, rather than look at all of those to… and see if there's some outlying alumni, I might just look and see what patterns do they follow, because I know what patterns I want.
+
+600
+01:09:46.660 --> 01:09:50.610
+John Talburt: And then, you know, how many null values I have, what's the percentage.
+
+601
+01:09:51.120 --> 01:09:55.979
+John Talburt: What it believes the data type is, these string values, these numeric values.
+
+602
+01:09:56.190 --> 01:10:10.300
+John Talburt: outlier values, in other words, what are… if you think about sorting all the values in order, what are the values that sort of come first and come last, right? If I think of alphabetical,
+
+603
+01:10:10.620 --> 01:10:15.069
+John Talburt: things. Often, this is where I find
+
+604
+01:10:15.420 --> 01:10:21.909
+John Talburt: The problems are these outlier values. Values that are very large, or values that are very small.
+
+605
+01:10:22.930 --> 01:10:26.189
+John Talburt: The largest,
+
+606
+01:10:26.470 --> 01:10:33.909
+John Talburt: In terms… if I'm thinking about strings, it's in collation. I might also be interested in outlier values.
+
+607
+01:10:34.220 --> 01:10:36.779
+John Talburt: Strings that are very long, right?
+
+608
+01:10:37.510 --> 01:10:39.900
+John Talburt: Or strains that are very short.
+
+609
+01:10:40.240 --> 01:10:43.449
+John Talburt: Or come very early in the, in the order.
+
+610
+01:10:43.800 --> 01:10:48.129
+John Talburt: average values. Here's an actual,
+
+611
+01:10:49.430 --> 01:10:58.359
+John Talburt: an example that, came out. Now, this didn't come out of OpenRefine, it came out of another tool, but it's an example of column profiling.
+
+612
+01:10:58.540 --> 01:11:01.020
+John Talburt: For a particular column. In this case.
+
+613
+01:11:01.460 --> 01:11:04.010
+John Talburt: The name of the column is just Field 12.
+
+614
+01:11:04.160 --> 01:11:08.420
+John Talburt: And that was intentionally left ambiguous, because
+
+615
+01:11:08.600 --> 01:11:13.360
+John Talburt: And I was using it, because I wanted people to kind of guess
+
+616
+01:11:13.570 --> 01:11:16.940
+John Talburt: What… what the column was being used for.
+
+617
+01:11:18.620 --> 01:11:25.659
+John Talburt: And so it gives a lot of interesting things here. Ordinal position just says it's the 12th field, it's the 12th column.
+
+618
+01:11:25.800 --> 01:11:27.970
+John Talburt: In, in this, table.
+
+619
+01:11:28.850 --> 01:11:34.840
+John Talburt: There's a count of rows It's 10,081.
+
+620
+01:11:35.560 --> 01:11:42.250
+John Talburt: however, 324 of those are null values.
+
+621
+01:11:43.140 --> 01:11:46.340
+John Talburt: And, the,
+
+622
+01:11:48.790 --> 01:11:56.809
+John Talburt: the null… the blank count. There's no blanks, but there's null. So this was a relational database, and so again.
+
+623
+01:11:56.940 --> 01:12:02.369
+John Talburt: You'll see here in this that there's actually a difference between
+
+624
+01:12:02.840 --> 01:12:10.199
+John Talburt: In other words, it's reporting a difference between null values and blank values, because in a relational database, they're not the same.
+
+625
+01:12:11.620 --> 01:12:18.699
+John Talburt: So, anyway, looks like we're running time. We can… I'll pick up on this next time.
+
+626
+01:12:19.440 --> 01:12:22.550
+John Talburt: I think…
+
+627
+01:12:28.300 --> 01:12:31.350
+John Talburt: I'm trying to get my cursor associated.
+
+628
+01:12:33.420 --> 01:12:39.299
+John Talburt: Okay, so I'm gonna stop here. Any quick question or comment before we leave today?
+
+629
+01:12:41.990 --> 01:12:47.620
+John Talburt: Anyway, I'm looking forward to reviewing your assignments. I'll do that next time.
+
+630
+01:12:48.290 --> 01:12:52.199
+John Talburt: So with that, I'm going to close the recording.
+

@@ -1,0 +1,2177 @@
+WEBVTT
+
+00:00:03.000 --> 00:00:06.000
+Well, hello, everyone.
+
+00:00:06.000 --> 00:00:14.000
+Again, this is another lost recording makeup. So I'm going to go back over the lecture
+
+00:00:14.000 --> 00:00:16.000
+that I gave
+
+00:00:16.000 --> 00:00:19.000
+On Tuesday, October the 13th
+
+00:00:19.000 --> 00:00:26.000
+But before I do that, I also made two announcements in that class
+
+00:00:26.000 --> 00:00:33.000
+The first one is, I was a little disappointed with what happened on the midterm exam
+
+00:00:33.000 --> 00:00:36.000
+So what I've decided to do is
+
+00:00:36.000 --> 00:00:41.000
+Let anyone who wants to retake that exam next week
+
+00:00:41.000 --> 00:00:48.000
+And I will say more in our class this Thursday, October
+
+00:00:48.000 --> 00:00:51.000
+15
+
+00:00:51.000 --> 00:01:00.000
+But anyway, and so you'll have a chance to retake it if you're not happy with how you did on the first go-around
+
+00:01:00.000 --> 00:01:06.000
+So that's the first announcement. The second one is that
+
+00:01:06.000 --> 00:01:09.000
+We'll have a special guest speaker this Thursday
+
+00:01:09.000 --> 00:01:13.000
+October 15th. It'll be
+
+00:01:13.000 --> 00:01:20.000
+Peter Benson, who is the president and director of the
+
+00:01:20.000 --> 00:01:24.000
+Electronic Commerce Code Management Association
+
+00:01:24.000 --> 00:01:30.000
+And they're very much involved with the ISO data quality standards
+
+00:01:30.000 --> 00:01:35.000
+And he's going to be speaking to us about those standards
+
+00:01:35.000 --> 00:01:44.000
+And I think you'll find this very interesting. So I hope you'll either be able to attend or hear the recording
+
+00:01:44.000 --> 00:01:46.000
+Assuming I can get it recorded
+
+00:01:46.000 --> 00:02:00.000
+Okay, so with that, let me go ahead and launch into the lecture I gave and try to recreate it best I can. So we're starting on a new set of lectures
+
+00:02:00.000 --> 00:02:05.000
+on statistics, we've got 3 or 4 lectures on that
+
+00:02:05.000 --> 00:02:11.000
+Broadly speaking, it's divided into two areas
+
+00:02:11.000 --> 00:02:14.000
+Today, we're going to talk about descriptive statistics
+
+00:02:14.000 --> 00:02:18.000
+So let me go ahead and get started with that
+
+00:02:18.000 --> 00:02:22.000
+As opposed to inferential statistics.
+
+00:02:22.000 --> 00:02:24.000
+So
+
+00:02:24.000 --> 00:02:30.000
+When we collect data, especially when we have a lot of data
+
+00:02:30.000 --> 00:02:37.000
+then it's very difficult for us, maybe not so much for AI and computers, but
+
+00:02:37.000 --> 00:02:43.000
+to really look and get a lot of information out of that much detail. We've
+
+00:02:43.000 --> 00:02:47.000
+hundreds of thousands of data points or records to look at
+
+00:02:47.000 --> 00:02:52.000
+So we need ways of sort of summarizing and organizing
+
+00:02:52.000 --> 00:03:01.000
+And that's called descriptive statistics. When we summarize collected data and we look at some kind of overall measurements
+
+00:03:01.000 --> 00:03:05.000
+And that's what we're going to talk about in this recording.
+
+00:03:05.000 --> 00:03:16.000
+That's opposed to inferential statistics, where what is the data telling us? Can we reach any conclusions beyond what we see
+
+00:03:16.000 --> 00:03:21.000
+In this large group of, or that large data set
+
+00:03:21.000 --> 00:03:24.000
+So we're going to start with descriptives
+
+00:03:24.000 --> 00:03:28.000
+In other words, inferential is what are the data really telling me?
+
+00:03:28.000 --> 00:03:33.000
+Now, there's some important concepts and terminology that we're going to use
+
+00:03:33.000 --> 00:03:35.000
+So population
+
+00:03:35.000 --> 00:03:44.000
+is simply all the things that we're considering in any particular context, or for any particular problem that we're analyzing.
+
+00:03:44.000 --> 00:03:51.000
+It's the totality of everything that we're considering, and then we call that the population
+
+00:03:51.000 --> 00:04:01.000
+Of course, we get that sort of from the idea of person population, but it really doesn't matter. It can just be data points or readings or records
+
+00:04:01.000 --> 00:04:08.000
+But anyway, it's everything that we're talking about. And for example
+
+00:04:08.000 --> 00:04:12.000
+You know, oftentimes we're, especially when we're talking about
+
+00:04:12.000 --> 00:04:21.000
+The elections coming up, we're interested in citizens, maybe voting citizens, or people who are registered to vote. That's a very large population
+
+00:04:21.000 --> 00:04:31.000
+several hundred million, I'm not sure exactly how big the registered voting population is, but I'm sure it's greater than 200 million
+
+00:04:31.000 --> 00:04:38.000
+But it could be just data, it could be customer sales record for a particular time period
+
+00:04:38.000 --> 00:04:47.000
+It could be all a particular type of student at a certain university, like here or some other
+
+00:04:47.000 --> 00:05:01.000
+So the main thing about a population, it needs to be clear exactly who's in it and who's not, or what is in it and what's not in it. In other words, it's well-defined
+
+00:05:01.000 --> 00:05:02.000
+I know
+
+00:05:02.000 --> 00:05:06.000
+The whole idea is that populations are very large
+
+00:05:06.000 --> 00:05:12.000
+And it's very hard to get anything but overall summarization
+
+00:05:12.000 --> 00:05:17.000
+And if we really want to make particular calculations
+
+00:05:17.000 --> 00:05:20.000
+about that population
+
+00:05:20.000 --> 00:05:23.000
+We often have to resort to sampling
+
+00:05:23.000 --> 00:05:27.000
+So we take some sample of the population, some selected portion
+
+00:05:27.000 --> 00:05:40.000
+And the reason for doing that is that it often is just not possible or it's certainly impractical to reach every member of the population. We don't
+
+00:05:40.000 --> 00:05:45.000
+We can't necessarily examine every
+
+00:05:45.000 --> 00:05:57.000
+Every atom of the population. So what we try to do is to understand the characteristics of the overall population by looking at samples
+
+00:05:57.000 --> 00:05:59.000
+And so the whole idea of sampling is
+
+00:05:59.000 --> 00:06:03.000
+is to overcome this issue that we can
+
+00:06:03.000 --> 00:06:14.000
+get to, for example, take the voter, the US citizen registered voter example, right? Say there are several hundred
+
+00:06:14.000 --> 00:06:22.000
+Or at least a couple hundred million of registered voters in the U.S. So it would be impossible to interview all of them
+
+00:06:22.000 --> 00:06:30.000
+To get their voting, you know, prediction of their preference for who they're going to vote for, so forth.
+
+00:06:30.000 --> 00:06:41.000
+So what we try to do then is take some sample of that population and then extract our statistic from that sample
+
+00:06:41.000 --> 00:06:50.000
+With the hope that the statistic of the sample is representative of the whole population, and that's really the goal of sampling
+
+00:06:50.000 --> 00:07:00.000
+The goal of sampling is to minimize the difference between the characteristics of the sample and the population that we took the sample from
+
+00:07:00.000 --> 00:07:10.000
+So again, if we're trying to predict how all registered voters are going to vote in this midterm election, are they going to vote Republican
+
+00:07:10.000 --> 00:07:12.000
+Democrat or independent
+
+00:07:12.000 --> 00:07:14.000
+or some other
+
+00:07:14.000 --> 00:07:16.000
+Canada
+
+00:07:16.000 --> 00:07:19.000
+or party, then
+
+00:07:19.000 --> 00:07:27.000
+We would take a sample, and we would say, okay, within this sample, you know, 42% of plan to vote this way
+
+00:07:27.000 --> 00:07:31.000
+53% this way, and
+
+00:07:31.000 --> 00:07:34.000
+2% another way, and so forth
+
+00:07:34.000 --> 00:07:47.000
+Now, the question is, that's the way the sample, what the sample told us, but how do we know that that's what's really in the population? And so this is all everything that we want to talk about tonight
+
+00:07:47.000 --> 00:07:50.000
+Is the… how… how can we measure
+
+00:07:50.000 --> 00:07:53.000
+Now
+
+00:07:53.000 --> 00:07:58.000
+Again, there's some nomenclature that we need to be clear about
+
+00:07:58.000 --> 00:08:02.000
+So this is the idea of a parameter versus a sample statistic.
+
+00:08:02.000 --> 00:08:07.000
+So, when we talk about a parameter of the population
+
+00:08:07.000 --> 00:08:09.000
+We mean that at some measure
+
+00:08:09.000 --> 00:08:15.000
+That describes a characteristic over the entire population.
+
+00:08:15.000 --> 00:08:25.000
+In our example of the voters, what we really want to know is the parameter of voting preference in this whole population of voters
+
+00:08:25.000 --> 00:08:31.000
+Which way are they going to vote
+
+00:08:31.000 --> 00:08:40.000
+And so we use the word parameter and also symbolically, we typically use Greek letters for that. This is just tradition and statistics
+
+00:08:40.000 --> 00:08:46.000
+So back to our some of our examples
+
+00:08:46.000 --> 00:08:50.000
+Excuse me.
+
+00:08:50.000 --> 00:08:56.000
+If we wanted to know the average height of all the female students at a particular state university
+
+00:08:56.000 --> 00:08:59.000
+That could be our goal
+
+00:08:59.000 --> 00:09:09.000
+But it might not be feasible or practical to interview each one of those students and ask them and get permission to take their height
+
+00:09:09.000 --> 00:09:15.000
+In order to calculate the overall average, the average overall, the female student
+
+00:09:15.000 --> 00:09:18.000
+So a sample statistic
+
+00:09:18.000 --> 00:09:33.000
+is a statistic that we derive from the sample that we took from the population. So parameter means it's a measure over the entire population. Sample statistic means it's a measure just over the sample
+
+00:09:33.000 --> 00:09:44.000
+And again, the traditionally, the sample statistics we use regular Latin letters or ordinary letters of the alphabet
+
+00:09:44.000 --> 00:09:48.000
+Versus for parameters using Greek letters
+
+00:09:48.000 --> 00:09:51.000
+And so in this case or this example
+
+00:09:51.000 --> 00:09:57.000
+If our sample is a particular course, like Intro to Information Quality
+
+00:09:57.000 --> 00:10:01.000
+And we think there's no reason why
+
+00:10:01.000 --> 00:10:08.000
+particularly tall or short female students would be taking this class, we could say, well, it seems like a fair sample
+
+00:10:08.000 --> 00:10:22.000
+So we'll measure all of the students in this class consent in to have their height measured. So we'll measure their height, take the average, and we'll say, okay, based on our sample, if the average height was
+
+00:10:22.000 --> 00:10:25.000
+5.6, 5 feet 6 inches
+
+00:10:25.000 --> 00:10:33.000
+then we would say, okay, then that's our best estimate of the overall population of students
+
+00:10:33.000 --> 00:10:40.000
+At Big State University, our female students at Big State University. Again, we're trying to
+
+00:10:40.000 --> 00:10:52.000
+To take the sample as a way to calculate the parameter that we're interested in, which is the average height of all the students at the female students at the university.
+
+00:10:52.000 --> 00:11:05.000
+So this leads to the idea of what we call a sampling error. And so that's the difference between the number that we get from a sample and the actual number for the population
+
+00:11:05.000 --> 00:11:21.000
+So back to our average height example, right? What we're really after is the average height of all the female students at that university. But what we have is the average height of a sample of those students, all the female students
+
+00:11:21.000 --> 00:11:24.000
+that we're taking the IQ Principles course
+
+00:11:24.000 --> 00:11:27.000
+So the question is
+
+00:11:27.000 --> 00:11:33.000
+And there will always be some difference between what we find in the sample and what we find in population
+
+00:11:33.000 --> 00:11:44.000
+But what we're really after is how can we control it or minimize that so that when we do take a statistic from the sample
+
+00:11:44.000 --> 00:11:49.000
+It's very close to the actual parameter of that population
+
+00:11:49.000 --> 00:11:59.000
+And of course, if we knew the true value of the population parameter, then we wouldn't need a sample to estimate it, right? There wouldn't be any point in all the statistics.
+
+00:11:59.000 --> 00:12:12.000
+So really all this only applies when it's not possible to interact with every member of the population
+
+00:12:12.000 --> 00:12:22.000
+Now, the traditional way that we try to assure that the sample statistic is close to the value of the population parameter
+
+00:12:22.000 --> 00:12:28.000
+is to create the sample in some way that it's random, that a random sample
+
+00:12:28.000 --> 00:12:32.000
+There's some… that there's no bias or prejudice
+
+00:12:32.000 --> 00:12:34.000
+And so, you know.
+
+00:12:34.000 --> 00:12:39.000
+I guess it's debatable if we're at a university and we have
+
+00:12:39.000 --> 00:12:45.000
+the class, and we say, you know, is that class a random sample
+
+00:12:45.000 --> 00:12:50.000
+of the female students at the university
+
+00:12:50.000 --> 00:12:54.000
+And, you know, it depends, right? Like so many things
+
+00:12:54.000 --> 00:13:04.000
+There is certainly a bias in it as far as, you know, what their major is. They wouldn't be taking an information quality course if their major didn't require it
+
+00:13:04.000 --> 00:13:09.000
+So we're already biased in the sense that
+
+00:13:09.000 --> 00:13:12.000
+We know that we're only getting students for a certain
+
+00:13:12.000 --> 00:13:20.000
+program of study, but the question becomes, is that really a bias in what we're trying to measure, which is their height
+
+00:13:20.000 --> 00:13:25.000
+So we could argue then that there's no particular bias there because
+
+00:13:25.000 --> 00:13:31.000
+people who are taller or shorter or know are more, less
+
+00:13:31.000 --> 00:13:39.000
+more or less inclined to major in topics or programs that require that particular course.
+
+00:13:39.000 --> 00:13:44.000
+So, I think if the sample was fairly large
+
+00:13:44.000 --> 00:13:53.000
+Then we would say that that's probably a fairly random sample.
+
+00:13:53.000 --> 00:13:59.000
+Now, not all random sampling is the same. Typically, we use four types of random sampling
+
+00:13:59.000 --> 00:14:05.000
+The one that we think about conceptually, which is one of the harder ones to do
+
+00:14:05.000 --> 00:14:08.000
+is simple or total random sampling
+
+00:14:08.000 --> 00:14:09.000
+We're
+
+00:14:09.000 --> 00:14:15.000
+We don't… where everything is totally random
+
+00:14:15.000 --> 00:14:20.000
+That becomes very difficult to do sometimes, especially for a large population
+
+00:14:20.000 --> 00:14:22.000
+And so
+
+00:14:22.000 --> 00:14:24.000
+Some of the other methods
+
+00:14:24.000 --> 00:14:27.000
+Our systematic sampling
+
+00:14:27.000 --> 00:14:30.000
+Stratified sampling and cluster sampling
+
+00:14:30.000 --> 00:14:33.000
+So let's talk about each of those four
+
+00:14:33.000 --> 00:14:39.000
+So simple random sampling is that we need some way
+
+00:14:39.000 --> 00:14:46.000
+to assign a number to each member of the population
+
+00:14:46.000 --> 00:14:52.000
+And then we need a way that we can randomly generate numbers in that range
+
+00:14:52.000 --> 00:14:58.000
+So if we've got 100,000 members of the population
+
+00:14:58.000 --> 00:15:02.000
+And we want to truly
+
+00:15:02.000 --> 00:15:11.000
+randomly sample, then we somehow need to assign 100,000 unique identifiers to each member of the population
+
+00:15:11.000 --> 00:15:22.000
+And then, from, you know, from 1 to 100,000, we could just assign them a number. And then we need a random number generator
+
+00:15:22.000 --> 00:15:31.000
+Some way to generate, maybe, like they do in bingo, they put… or lottery, they put numbered balls in a cage and swing it around.
+
+00:15:31.000 --> 00:15:35.000
+Typically, we would want to use some kind of computer algorithm to do that
+
+00:15:35.000 --> 00:15:41.000
+But then we would want to randomly generate numbers from 1 to 100,000
+
+00:15:41.000 --> 00:15:50.000
+And, you know, if we needed 30 of those, we would generate 30 random numbers in that range, and that would now be our sample
+
+00:15:50.000 --> 00:15:55.000
+We'd go pull those 30 that we generated numbers for
+
+00:15:55.000 --> 00:16:02.000
+But assigning these unique numbers to a population is not always practical
+
+00:16:02.000 --> 00:16:11.000
+And so even though it's sort of the purest form of sampling, it can be difficult to do
+
+00:16:11.000 --> 00:16:16.000
+So, for example, we've got light bulbs coming off an assembly line
+
+00:16:16.000 --> 00:16:23.000
+You know, how do we… some of them haven't even been manufactured yet. How do we assign them
+
+00:16:23.000 --> 00:16:35.000
+A number, especially if they're coming off, and we want to do this in real time, right? So, we've already got a hundred of them built. So yeah, we could say we could number those from 1 to 100.
+
+00:16:35.000 --> 00:16:45.000
+But then, as we use our random sampling generator from 1 to 100, now the next 20 or 30 comes out, and the number has increased.
+
+00:16:45.000 --> 00:16:54.000
+So this is just one of the things we run up against when we try to number the members of the population.
+
+00:16:54.000 --> 00:16:59.000
+So it would be fine if we already had in a warehouse a certain number of
+
+00:16:59.000 --> 00:17:10.000
+of light bulbs that were already built and waiting to be shipped, then potentially we could come up with a good way to number each one of those. Maybe we could number each
+
+00:17:10.000 --> 00:17:14.000
+carton, and each carton has a fixed amount
+
+00:17:14.000 --> 00:17:21.000
+We could then build a number that would be unique to each light bulb and all the cartons that are in the warehouse
+
+00:17:21.000 --> 00:17:27.000
+And then we could pull a random sample, although it might not be that much fun
+
+00:17:27.000 --> 00:17:34.000
+And that number would tell us which carton we need to go in and which light bulb we needed to pull to test
+
+00:17:34.000 --> 00:17:38.000
+So it has a lot of issues associated with it
+
+00:17:38.000 --> 00:17:50.000
+So what is often done, and this is what I've mostly done in my work, especially when I was working at Axiom Corporation, this is the way we did sampling. We called it systematic sampling
+
+00:17:50.000 --> 00:17:57.000
+And what we do is that we just select from the population at preset intervals
+
+00:17:57.000 --> 00:18:01.000
+And so this would kind of solve the light bulb problem we were talking about a while ago.
+
+00:18:01.000 --> 00:18:13.000
+We could say, well, okay, what we're going to do, every 50th light bulb that comes off the end of the assembly line, we're going to pull that over, and we're going to test it to see
+
+00:18:13.000 --> 00:18:18.000
+If it lights up or how long it lasts, whatever our
+
+00:18:18.000 --> 00:18:24.000
+Quality control requirements are for those light bulbs.
+
+00:18:24.000 --> 00:18:31.000
+And more typically when we're working with data rather than physical products like light bulbs
+
+00:18:31.000 --> 00:18:37.000
+That it might be something like we take every hundredth row in a database table
+
+00:18:37.000 --> 00:18:45.000
+And we pulled that row out and examined it for whatever. Again, whatever requirement that we have, data quality requirement
+
+00:18:45.000 --> 00:18:50.000
+And so sometimes we call this method Nthing. In other words, we're going to take
+
+00:18:50.000 --> 00:19:04.000
+Each n items will count to n and then take an item. So N is could be like here, 50 or 100 or whatever
+
+00:19:04.000 --> 00:19:16.000
+Now, one that's even more relevant to data quality, so certainly the systematic sampling works in data quality and data as well as it does in manufacturing. It's
+
+00:19:16.000 --> 00:19:25.000
+First used in manufacturing, and we can use it… again, we're following the manufacturing model for our data quality management.
+
+00:19:25.000 --> 00:19:30.000
+So we can use anything in data quality
+
+00:19:30.000 --> 00:19:37.000
+However, the problem with the systematic sampling, even if I have a very large
+
+00:19:37.000 --> 00:19:41.000
+Especially when I have a very large data set
+
+00:19:41.000 --> 00:19:48.000
+And then to get a reasonable size sample, I might have to use a very large number in
+
+00:19:48.000 --> 00:19:52.000
+And again, what we're assuming here
+
+00:19:52.000 --> 00:20:01.000
+is that… suppose that it's so large that I'm only going to take every thousandth record out of a database.
+
+00:20:01.000 --> 00:20:07.000
+So it's got a million records. I'm only going to
+
+00:20:07.000 --> 00:20:09.000
+out of
+
+00:20:09.000 --> 00:20:18.000
+Another of them account to 1,000 takea road, another 1,000 take a road, and so forth. I'm ending by 1,000
+
+00:20:18.000 --> 00:20:33.000
+So, you can see if the data really are uniformly distributed, that's not a big problem. But suppose many of the issues that you're looking for are coming at the front of or the end of this file
+
+00:20:33.000 --> 00:20:40.000
+And so you might skip over almost all of them, or maybe all of them in the first sample
+
+00:20:40.000 --> 00:20:48.000
+Because you skip over the first thousand records, and then only take the next record, the 1,000th record
+
+00:20:48.000 --> 00:20:51.000
+So the things that you might be looking for
+
+00:20:51.000 --> 00:20:57.000
+are all kind of clustered at the beginning of this file. If it's not uniformly distributed.
+
+00:20:57.000 --> 00:21:04.000
+So a better method often is to do what we call stratified sampling
+
+00:21:04.000 --> 00:21:15.000
+And in stratified sampling, we're going to divide the population, but instead of dividing it into equal segments of like 1,000 or 50 records or whatever
+
+00:21:15.000 --> 00:21:25.000
+We're going to build groups based on some feature, one or it could be more than one, but some feature of that population
+
+00:21:25.000 --> 00:21:31.000
+And to give you, and each of those groups is called a stratum
+
+00:21:31.000 --> 00:21:35.000
+And the groups in general are called strata
+
+00:21:35.000 --> 00:21:41.000
+And then typically what we do is draw now if we're in the randomness comes in
+
+00:21:41.000 --> 00:21:49.000
+We… these… the thing about these strata is they're not all necessarily the same size, like we were doing before.
+
+00:21:49.000 --> 00:21:51.000
+So
+
+00:21:51.000 --> 00:21:54.000
+We have these groups, these strata
+
+00:21:54.000 --> 00:22:06.000
+And, we're going to pull a sample… a random sample from each strata. And since the strata are much smaller than the overall, or presumably smaller
+
+00:22:06.000 --> 00:22:08.000
+than the overall population
+
+00:22:08.000 --> 00:22:14.000
+then it's easier to do the random sample. However, the real reason is
+
+00:22:14.000 --> 00:22:18.000
+that we require a little bit
+
+00:22:18.000 --> 00:22:23.000
+of a prior knowledge about what we're looking for, right?
+
+00:22:23.000 --> 00:22:25.000
+So
+
+00:22:25.000 --> 00:22:31.000
+And by the way, then, the sample statistic has to be weighted
+
+00:22:31.000 --> 00:22:33.000
+By the size of the
+
+00:22:33.000 --> 00:22:38.000
+stratum rather than the entire population. We'll look at an example of that.
+
+00:22:38.000 --> 00:22:43.000
+But here in stratified sampling, it requires me to
+
+00:22:43.000 --> 00:22:55.000
+somewhat knowledgeable about what I'm looking for and I can give you an example from my own experiences working with a company that generated credit reports
+
+00:22:55.000 --> 00:23:00.000
+And they were generating thousands of these credit reports every day
+
+00:23:00.000 --> 00:23:07.000
+And they wanted to sample to check and see, you know, what errors or problems might be
+
+00:23:07.000 --> 00:23:09.000
+in these credit reports
+
+00:23:09.000 --> 00:23:13.000
+However, they knew from their own experience
+
+00:23:13.000 --> 00:23:24.000
+The credit reports that were more likely to have some kind of issues were credit reports that had more than one Social Security number in it
+
+00:23:24.000 --> 00:23:28.000
+Or more than one last name in it
+
+00:23:28.000 --> 00:23:33.000
+Unlike in the case where a woman gets married and changes her last name
+
+00:23:33.000 --> 00:23:39.000
+that those were the ones that are more likely to have problems where credit records get mixed up.
+
+00:23:39.000 --> 00:23:44.000
+So this would be an ideal way then to do
+
+00:23:44.000 --> 00:23:46.000
+These
+
+00:23:46.000 --> 00:24:03.000
+Well, this is what I suggested as a way to do it, is when these credit reports were produced, we would flag them as the ones that had multiple social security numbers and or changes in the last name
+
+00:24:03.000 --> 00:24:09.000
+And so those would form groups and then we would sample from each of those groups
+
+00:24:09.000 --> 00:24:14.000
+And by targeting those groups or having groups
+
+00:24:14.000 --> 00:24:25.000
+Where we knew we were more likely to find things than that kept us away from this problem that we have. And anything is that we might skip over certain things
+
+00:24:25.000 --> 00:24:30.000
+But again, this requires have some knowledge about the data that you're looking at
+
+00:24:30.000 --> 00:24:35.000
+And here's another example. This one's a little… it's very similar
+
+00:24:35.000 --> 00:24:41.000
+We want to estimate error rate in degree plans. So instead of errors in the credit report
+
+00:24:41.000 --> 00:24:46.000
+We're looking to errors in a degree student degree plan at some university
+
+00:24:46.000 --> 00:24:56.000
+And again, we know we have some knowledge. So historically, we know that errors are more likely in degree plans for students with transfer credits
+
+00:24:56.000 --> 00:25:00.000
+And for students who have changed in major
+
+00:25:00.000 --> 00:25:09.000
+Change their major while they were at the university. So those are two conditions. So that leads us to four types of strata
+
+00:25:09.000 --> 00:25:21.000
+And we can see in this table, so there are degree plans that don't have transfer and there was no change in major. And that's the majority. It's like 4,000 of those
+
+00:25:21.000 --> 00:25:30.000
+And then there are those that have transfer credits but don't have a change in major, and there's 600 of those, much smaller
+
+00:25:30.000 --> 00:25:34.000
+And then even smaller are those degree plans
+
+00:25:34.000 --> 00:25:41.000
+that where there's no transfer credit, but there was a change in major, and there's 300 of those
+
+00:25:41.000 --> 00:25:51.000
+And then there are those the most problematic ones that have both transfer credits and changes in major, but there's not that many, only 100.
+
+00:25:51.000 --> 00:25:55.000
+So altogether we have 5,000 degree plans
+
+00:25:55.000 --> 00:26:02.000
+And this is the distribution of those by count by the characteristics, the two characteristics
+
+00:26:02.000 --> 00:26:14.000
+And so we go in and we pull the same size sample out of each one, maybe it's 30. We pull 30 degree plans out of each one of those four strata
+
+00:26:14.000 --> 00:26:22.000
+So when we do that and we examine the sample out of the first stratum, the big one, the 4000
+
+00:26:22.000 --> 00:26:26.000
+It turns out we only find 1% of those have errors in them
+
+00:26:26.000 --> 00:26:30.000
+And then for the 600,
+
+00:26:30.000 --> 00:26:36.000
+There was transfer, but no change in major. We find 3% error rate there
+
+00:26:36.000 --> 00:26:42.000
+And then for the ones that didn't have transfer, but they did have a change of major
+
+00:26:42.000 --> 00:26:45.000
+There are 300 of those, 2% of those had a problem
+
+00:26:45.000 --> 00:26:56.000
+And then finally, the most problematic, the ones that had both transfer and change in major, but there were only 100, but we found 7% errors in that sample
+
+00:26:56.000 --> 00:27:02.000
+So we're taking the same size sample, but we're sampling out of these strata
+
+00:27:02.000 --> 00:27:07.000
+That are representative of some feature
+
+00:27:07.000 --> 00:27:17.000
+that we know has an influence on what we're sampling for or looking for. So again, what we have to do is apply a weight, right? So 80%
+
+00:27:17.000 --> 00:27:23.000
+Of the records didn't have any transfer or change in major 4,000 out of 5,000
+
+00:27:23.000 --> 00:27:35.000
+So that's the way we apply it to that. So even though, well, we found 1% errors in that, we're assigning a weight of 80% to that 1%.
+
+00:27:35.000 --> 00:27:38.000
+So the adjusted error is 0.8
+
+00:27:38.000 --> 00:27:45.000
+Because that 1% represents 80% of the population, that 1% error
+
+00:27:45.000 --> 00:27:48.000
+Then we go down to the next stratum
+
+00:27:48.000 --> 00:27:58.000
+Where we had transfer, but no change in major. Those 600. And when we pulled a sample out of that, the sample of 30, and examined
+
+00:27:58.000 --> 00:28:05.000
+It turned out that in that sample, 3% had errors. But again, since 600 only
+
+00:28:05.000 --> 00:28:11.000
+represents 12% of the overall population. We apply 12% to
+
+00:28:11.000 --> 00:28:12.000
+that
+
+00:28:12.000 --> 00:28:21.000
+Excuse me, that error rate. And so we keep doing that. We apply 6% weight to the 2% errors that we found
+
+00:28:21.000 --> 00:28:24.000
+And the third stratum
+
+00:28:24.000 --> 00:28:25.000
+And then
+
+00:28:25.000 --> 00:28:31.000
+We apply a 2%, because only 2% of all the degree plans
+
+00:28:31.000 --> 00:28:43.000
+had the two characteristics, both transfer and change and major. So even though we found a lot of errors in this, we can't say, well, 7% of the whole set of degree, 5,000 degree
+
+00:28:43.000 --> 00:28:48.000
+probably have an error in it, because we chose the ones more likely. We
+
+00:28:48.000 --> 00:28:51.000
+We sort of pre-biased our
+
+00:28:51.000 --> 00:28:57.000
+sampling by some knowledge that we had of the population
+
+00:28:57.000 --> 00:29:03.000
+So that 7% error rate only gets a 2% weight. So when we apply the weights
+
+00:29:03.000 --> 00:29:08.000
+We see on the right-hand side the adjusted error
+
+00:29:08.000 --> 00:29:14.000
+Then what we now estimate is the overall error rate for all 5,000
+
+00:29:14.000 --> 00:29:17.000
+is 1.42%.
+
+00:29:17.000 --> 00:29:24.000
+So only about one and a half percent is our estimate of the overall air rate, even though we're finding
+
+00:29:24.000 --> 00:29:29.000
+7% and 3% in some of the strata
+
+00:29:29.000 --> 00:29:31.000
+So this is the idea
+
+00:29:31.000 --> 00:29:41.000
+stratified sampling, but again, what the issue is that we need to know, have some knowledge about
+
+00:29:41.000 --> 00:29:46.000
+That would influence our sampling. So, if we want to go back to the
+
+00:29:46.000 --> 00:29:50.000
+hat of the women
+
+00:29:50.000 --> 00:29:54.000
+The women students at this university
+
+00:29:54.000 --> 00:30:08.000
+Even though information quality doesn't seem to have any factor. Another factor might well be, you know, whether they're athletes, especially if they were like on the basketball team or the volleyball team
+
+00:30:08.000 --> 00:30:14.000
+They might tend to be taller. And so we might think about stratifying
+
+00:30:14.000 --> 00:30:22.000
+the students by their major as a way to do it, those that are in athletic
+
+00:30:22.000 --> 00:30:33.000
+majors and those that are not. Anyway, just… that's how we might apply the same idea of stratification, but we need to identify some feature
+
+00:30:33.000 --> 00:30:36.000
+that has an influence on what we're looking for
+
+00:30:36.000 --> 00:30:47.000
+Now, the final one is cluster sampling, and it's quite subjective, but it mostly comes out of this voter polling that people do during elections
+
+00:30:47.000 --> 00:30:52.000
+But the whole line, and it can be applied to other things as well, though
+
+00:30:52.000 --> 00:30:58.000
+But, here, what we're… when we have a very dispersed population
+
+00:30:58.000 --> 00:31:10.000
+And again, we can't visit every member of the population here. We're mostly talking about people, but it could apply to certain data situations
+
+00:31:10.000 --> 00:31:16.000
+Then what we do is the total population is divided into clusters
+
+00:31:16.000 --> 00:31:23.000
+And it's sort of the opposite of stratified. In stratified, we separate them into groups, or strata
+
+00:31:23.000 --> 00:31:26.000
+Based on
+
+00:31:26.000 --> 00:31:29.000
+Some characteristic that makes them different
+
+00:31:29.000 --> 00:31:36.000
+Whereas what we're trying to do in cluster sampling, we're trying to divide into clusters, smaller clusters
+
+00:31:36.000 --> 00:31:46.000
+Where we think the clusters are all representative, in other words, there's nothing special about the clusters. There's no bias in the clusters
+
+00:31:46.000 --> 00:31:54.000
+It's like where people live or, you know, in cities and towns or certain areas
+
+00:31:54.000 --> 00:32:06.000
+But again, that's quite subjective to say, you know, we think that this cluster is pretty representative of, you know, like the US, if we're thinking about
+
+00:32:06.000 --> 00:32:13.000
+The selection sorts of things. But again, the idea here is
+
+00:32:13.000 --> 00:32:21.000
+is we're trying to get it down to a manageable amount. So, these clusters, the members of these clusters
+
+00:32:21.000 --> 00:32:25.000
+it's feasible to go in and pull a sample out of these clusters
+
+00:32:25.000 --> 00:32:29.000
+So we do random sampling again on the clusters
+
+00:32:29.000 --> 00:32:30.000
+And
+
+00:32:30.000 --> 00:32:32.000
+Then
+
+00:32:32.000 --> 00:32:44.000
+But again, we're giving all of these clusters equal weight. It's not like the stratification because in stratification, the clusters were built because they
+
+00:32:44.000 --> 00:32:50.000
+some characteristic that would influence the parameter that we were trying to estimate
+
+00:32:50.000 --> 00:33:03.000
+But in this cluster sampling, what we're doing is subjectively saying this segment of the population seems to be just like the overall population. This sample seems like the overall.
+
+00:33:03.000 --> 00:33:08.000
+So in that way, we can more directly
+
+00:33:08.000 --> 00:33:13.000
+compute in another way we would compute the sample statistic
+
+00:33:13.000 --> 00:33:22.000
+Then we have confidence that that sample statistic is very… tends to be very representative of the population parameter
+
+00:33:22.000 --> 00:33:36.000
+So, so that sampling, and again, the whole idea of what we're trying to do is understand what is the sampling error. In other words, how do we pull samples
+
+00:33:36.000 --> 00:33:41.000
+So that when we extract information from the sample
+
+00:33:41.000 --> 00:33:49.000
+We know that it's very close to what should be happening in the overall population.
+
+00:33:49.000 --> 00:33:56.000
+Like the average head or voter preference, things like that, errors in the degree plans.
+
+00:33:56.000 --> 00:34:01.000
+Now, so let's talk a little bit about the descriptive. Again, you know.
+
+00:34:01.000 --> 00:34:08.000
+The idea is that descriptive statistics is where we're grouping and summarized data. We're trying to get a big picture
+
+00:34:08.000 --> 00:34:16.000
+And we're intentionally trying to lose much of the detail that was in there because there's too much. We just can't comprehend it.
+
+00:34:16.000 --> 00:34:19.000
+But in exchange
+
+00:34:19.000 --> 00:34:26.000
+We get a clear overall picture of some of the essential characteristics of the raw data without having
+
+00:34:26.000 --> 00:34:34.000
+Visually go in and look at all the different data. We can summarize it in different ways
+
+00:34:34.000 --> 00:34:37.000
+So just to give you an idea
+
+00:34:37.000 --> 00:34:45.000
+Suppose that we were looking at a sample of salaries of employees in a company to the nearest thousands of dollars
+
+00:34:45.000 --> 00:34:48.000
+And we took a sample of 40 values
+
+00:34:48.000 --> 00:34:58.000
+So, you know, the first one's making $62,000 and $54,075,000. And you can see just looking at these 40
+
+00:34:58.000 --> 00:35:01.000
+It's pretty hard to tell much about it. I mean
+
+00:35:01.000 --> 00:35:08.000
+We can see that there's no particularly very high values, or particularly any very low values
+
+00:35:08.000 --> 00:35:11.000
+But they're pretty well scattered around
+
+00:35:11.000 --> 00:35:17.000
+And so how do we take all these 40 values and
+
+00:35:17.000 --> 00:35:26.000
+And treat them in a way that we can make more sense out of it or understand more about what the overall characteristics are
+
+00:35:26.000 --> 00:35:29.000
+So one is we could do value frequency
+
+00:35:29.000 --> 00:35:34.000
+Not really that helpful in this case. So what we're talking about here
+
+00:35:34.000 --> 00:35:36.000
+is that we're
+
+00:35:36.000 --> 00:35:43.000
+We've got some repeated values and so how often are values repeated? And you can see there's not very much.
+
+00:35:43.000 --> 00:35:50.000
+Here, 75 is repeated four times, but most of them, it's only 1 or 2 times.
+
+00:35:50.000 --> 00:35:56.000
+But it's still one way, and it can be very helpful in certain situations.
+
+00:35:56.000 --> 00:36:02.000
+So we find here there's 23 distinct values and not too helpful.
+
+00:36:02.000 --> 00:36:06.000
+Now, something that might be a little more is frequency distribution
+
+00:36:06.000 --> 00:36:15.000
+So here, instead of looking at each individual value, we look at ranges or categories of values, or sometimes called classes
+
+00:36:15.000 --> 00:36:20.000
+So typically a way to do this is through what we call class frequency
+
+00:36:20.000 --> 00:36:26.000
+We're the class is a certain range of values
+
+00:36:26.000 --> 00:36:32.000
+And then we can look at a frequency distribution which puts all these different classes together
+
+00:36:32.000 --> 00:36:34.000
+So let's
+
+00:36:34.000 --> 00:36:41.000
+And sometimes we work with what's called cumulative frequency. We'll talk about that
+
+00:36:41.000 --> 00:36:51.000
+So here's again, we're all talking about the same data set that we saw back in the earlier slide, the salaries in a particular organization.
+
+00:36:51.000 --> 00:37:00.000
+So instead of looking at each individual salary, we're looking at ranges of salary. So we've got five classes
+
+00:37:00.000 --> 00:37:06.000
+The class interval from 50 to 59, 60 to 69, and so on
+
+00:37:06.000 --> 00:37:12.000
+And then what we do is we count how many of those salaries fall into each one of these intervals.
+
+00:37:12.000 --> 00:37:20.000
+So there's 8 in the first interval, 12 in the 60 to 69, 10 in the 70 to 79, and so on.
+
+00:37:20.000 --> 00:37:25.000
+And again, sometimes we're interested in how this accumulates
+
+00:37:25.000 --> 00:37:36.000
+So in the cumulative frequency, yes, there's only 8 in the first, but if we take the first and second together, the 8 and the 12, when there's 20
+
+00:37:36.000 --> 00:37:49.000
+And then we go to the next class that has 10. We go now from 20 to 30 overall. And of course, in the end, we get to the full 40, because each one of those has to fall into one of those classes.
+
+00:37:49.000 --> 00:37:52.000
+Because the classes are mutually exclusive
+
+00:37:52.000 --> 00:37:57.000
+And then the same thing, we can look at relative frequency
+
+00:37:57.000 --> 00:38:09.000
+Rather than looking at the actual frequency, we look at its percentage of frequency, right? So eight is 20% of the overall 40 values in the sample
+
+00:38:09.000 --> 00:38:12.000
+12 is 30
+
+00:38:12.000 --> 00:38:15.000
+10 is 25%, and so forth.
+
+00:38:15.000 --> 00:38:23.000
+And then we can also look at the relative frequency for the cumulative as well, right?
+
+00:38:23.000 --> 00:38:27.000
+So in the first class, it's the same 20
+
+00:38:27.000 --> 00:38:32.000
+is the cumulative frequency. But when we get to the next class
+
+00:38:32.000 --> 00:38:34.000
+We're adding those together
+
+00:38:34.000 --> 00:38:38.000
+So now we've got 50
+
+00:38:38.000 --> 00:38:41.000
+fall in those first two ranges
+
+00:38:41.000 --> 00:38:45.000
+And then 75% in the first three ranges and so forth.
+
+00:38:45.000 --> 00:38:54.000
+So, again, this is another way to look at it. Still not necessarily the best, but it's a good way to organize
+
+00:38:54.000 --> 00:39:05.000
+And think about, again, like most people, we like pictures better than numbers. And so even though we've reduced the numbers down
+
+00:39:05.000 --> 00:39:10.000
+By looking at frequencies or looking at cumulative frequencies
+
+00:39:10.000 --> 00:39:16.000
+We can still go and look at it in a chart form
+
+00:39:16.000 --> 00:39:20.000
+So histogram is just a bar chart of the frequency distribution
+
+00:39:20.000 --> 00:39:29.000
+And a frequency polygon is just a line graph of those frequency distributions where we basically connect
+
+00:39:29.000 --> 00:39:32.000
+the top midpoints of each class interval
+
+00:39:32.000 --> 00:39:39.000
+So here, we can tell a lot more about it here. Again, we're looking at the same 40 numbers
+
+00:39:39.000 --> 00:39:41.000
+But now it's a much clearer that
+
+00:39:41.000 --> 00:39:49.000
+Most of our… we're kind of weighted down on the lower end. The largest frequency set is the
+
+00:39:49.000 --> 00:39:54.000
+60 to $69,000 salary
+
+00:39:54.000 --> 00:40:07.000
+And then we can tell a little bit more about it that there's not that many in the high ranking 90 to 96,000
+
+00:40:07.000 --> 00:40:12.000
+And then, again, we can take a step… personally, I like the bar chart best
+
+00:40:12.000 --> 00:40:16.000
+But you can take it by, you know, turning it into a line graph
+
+00:40:16.000 --> 00:40:19.000
+By connecting the
+
+00:40:19.000 --> 00:40:22.000
+The midpoint to the tops of those bars
+
+00:40:22.000 --> 00:40:26.000
+And again, we see the same sort of
+
+00:40:26.000 --> 00:40:34.000
+thing going on. So we can tell more about it, especially when we get to a pictorial representation
+
+00:40:34.000 --> 00:40:41.000
+So those are ways to sort of summarize the overall set of numbers
+
+00:40:41.000 --> 00:40:47.000
+But generally, we're interested in a couple of particular things about the set of numbers
+
+00:40:47.000 --> 00:40:51.000
+One, we're kind of interested in
+
+00:40:51.000 --> 00:40:58.000
+Where is the middle? What's the middle of this set of numbers?
+
+00:40:58.000 --> 00:41:03.000
+And we typically use three different methods
+
+00:41:03.000 --> 00:41:14.000
+Or three different ways of talking about what do we mean by the center, or statisticians like to say, central tendency
+
+00:41:14.000 --> 00:41:17.000
+So
+
+00:41:17.000 --> 00:41:22.000
+The first one that we
+
+00:41:22.000 --> 00:41:27.000
+generally think about is an average, right? And so the statisticians like to call it a mean
+
+00:41:27.000 --> 00:41:40.000
+But it's just the average. I add up all the numbers and divide by the number of numbers, and that's the mean. The median is the true middle in terms of if I arranged all of the values in ascending order
+
+00:41:40.000 --> 00:41:45.000
+then what is the middle value in that list?
+
+00:41:45.000 --> 00:41:50.000
+And of course, there is a single middle value if there's an odd number, right?
+
+00:41:50.000 --> 00:42:02.000
+But if there's an even number, what we generally do, there's two middle numbers. There's one on the lower side and one on the upper side. Then we take the average of those two as the median
+
+00:42:02.000 --> 00:42:11.000
+And then another one is probably not the one that's most useful, but it's still used in some cases, called the mode
+
+00:42:11.000 --> 00:42:18.000
+And the mode is just simply the most common value. But the problem there is there's not always the most common value
+
+00:42:18.000 --> 00:42:25.000
+If you have a data set where none of the values repeat, then anything could be the mode
+
+00:42:25.000 --> 00:42:36.000
+But if you do have repetitions, you could have two or three or four or more values that have the same amount of repetition. So which one do you select as the mode?
+
+00:42:36.000 --> 00:42:40.000
+So mode is not as useful. Mean and median can be quite useful
+
+00:42:40.000 --> 00:42:53.000
+So the mean is just we add up all the values. So we're using the mathematical notation here where capital sigma means sum or add up
+
+00:42:53.000 --> 00:42:57.000
+the… and if we have n values
+
+00:42:57.000 --> 00:42:59.000
+That we're looking at
+
+00:42:59.000 --> 00:43:04.000
+Then we sum from 1 to n. In other words, this just says add up all the values
+
+00:43:04.000 --> 00:43:08.000
+and divide that by n, which is the number of bags
+
+00:43:08.000 --> 00:43:13.000
+So we're all quite familiar with this, I think
+
+00:43:13.000 --> 00:43:19.000
+Where this X about all the values that are in our data set and we numbered them
+
+00:43:19.000 --> 00:43:23.000
+From 1 to N.
+
+00:43:23.000 --> 00:43:25.000
+So
+
+00:43:25.000 --> 00:43:31.000
+Now, again, this is where we're going to start running into some issues about
+
+00:43:31.000 --> 00:43:35.000
+that we mentioned earlier about the way statisticians like to look at things
+
+00:43:35.000 --> 00:43:42.000
+So now, what if we're talking about the mean of a population that has N members in it, like a million
+
+00:43:42.000 --> 00:43:48.000
+Then what we say is that mean is represented by mu. So here we are
+
+00:43:48.000 --> 00:43:53.000
+And instead of using M for the mean, we're using mu because it's a Greek letter
+
+00:43:53.000 --> 00:43:56.000
+That basically means
+
+00:43:56.000 --> 00:44:00.000
+But again, to follow the tradition of the statisticians
+
+00:44:00.000 --> 00:44:09.000
+The mean of the population is represented by mu, and so again, we just add up all the members of the population and divide by n.
+
+00:44:09.000 --> 00:44:17.000
+And it's the same. The only thing is, if we're talking about a sample statistic or a statistic out of a sample
+
+00:44:17.000 --> 00:44:19.000
+The sample mean
+
+00:44:19.000 --> 00:44:25.000
+is… and the sample has N, we're using a lowercase letter for the count
+
+00:44:25.000 --> 00:44:28.000
+is X bar
+
+00:44:28.000 --> 00:44:32.000
+I would just hated that statisticians use this
+
+00:44:32.000 --> 00:44:37.000
+Because it's so hard to type. You either have to go to a formula
+
+00:44:37.000 --> 00:44:48.000
+Or some, I think, word functions have an overbar or something. I forget what they call it. Anyway, it's hard. But again, it's a Latin letter, just as a special
+
+00:44:48.000 --> 00:44:50.000
+accent on it
+
+00:44:50.000 --> 00:44:58.000
+And again, it's calculated exactly the same way. I add up all the values that are in the sample and divide by the sample size.
+
+00:44:58.000 --> 00:45:08.000
+The only distinction here is what am I talking about? Am I talking about the mean of the overall population or am I talking about the mean of the sample
+
+00:45:08.000 --> 00:45:16.000
+And the fact is, really, it doesn't make a lot of sense, because even though we can label the mean of the population as mu.
+
+00:45:16.000 --> 00:45:22.000
+We can't generally go over and calculate it, because if we could calculate it
+
+00:45:22.000 --> 00:45:33.000
+Then we don't need any sampling, right? We can add up all the members of the entire population and divide by the size of the population, we can directly compute mu
+
+00:45:33.000 --> 00:45:37.000
+But again, most of what we will be doing is estimating mu
+
+00:45:37.000 --> 00:45:45.000
+Estimating the population average by looking at averages in samples
+
+00:45:45.000 --> 00:45:48.000
+And so again
+
+00:45:48.000 --> 00:45:58.000
+If the sample, you know, the difference between what we get from the sample and what the actual value of the parameter is, is called the sampling error
+
+00:45:58.000 --> 00:46:05.000
+But again, we don't usually know mu, so we're… so typically what we do is we estimate
+
+00:46:05.000 --> 00:46:10.000
+When we calculate this sample mean
+
+00:46:10.000 --> 00:46:15.000
+How much confidence do we have that that sample mean
+
+00:46:15.000 --> 00:46:21.000
+is very close to the actual population mean
+
+00:46:21.000 --> 00:46:25.000
+That the sampling error is small
+
+00:46:25.000 --> 00:46:33.000
+And we can't usually directly calculate the sampling error because, again, that would require knowing
+
+00:46:33.000 --> 00:46:34.000
+What the
+
+00:46:34.000 --> 00:46:44.000
+The parameter values for the entire population, which means that we don't have any work to do. We don't need the sample because we already know what we're looking for
+
+00:46:44.000 --> 00:46:49.000
+So again, this is sort of the odd thing about… so we work in confidence level
+
+00:46:49.000 --> 00:46:51.000
+In other words
+
+00:46:51.000 --> 00:46:57.000
+What if we need to only need to know with 80% confidence that this sample
+
+00:46:57.000 --> 00:46:59.000
+statistic
+
+00:46:59.000 --> 00:47:01.000
+is
+
+00:47:01.000 --> 00:47:04.000
+represents the overall population
+
+00:47:04.000 --> 00:47:06.000
+To some degree
+
+00:47:06.000 --> 00:47:15.000
+Or what if we need to be 90% confident or 95% confident or even 99% confident
+
+00:47:15.000 --> 00:47:18.000
+That what we're seeing in the sample
+
+00:47:18.000 --> 00:47:27.000
+Excuse me, is the same as what we see in the population
+
+00:47:27.000 --> 00:47:32.000
+So again, going back to those 40 numbers that we've been looking at all along
+
+00:47:32.000 --> 00:47:37.000
+The sample mean for those 40 salary numbers was a little over
+
+00:47:37.000 --> 00:47:41.000
+71,000.
+
+00:47:41.000 --> 00:47:48.000
+And again, we have a nice Excel to the rescue function that will calculate averages for us.
+
+00:47:48.000 --> 00:47:52.000
+Now, this brings us to the median, which is a little interesting
+
+00:47:52.000 --> 00:47:55.000
+So the median of a group of values
+
+00:47:55.000 --> 00:47:59.000
+You first have to arrange them in order
+
+00:47:59.000 --> 00:48:01.000
+by their size and magnitude
+
+00:48:01.000 --> 00:48:11.000
+And if you have an odd number of values, the median is that middle value. So there'll always be a middle one if I count out an odd number of things
+
+00:48:11.000 --> 00:48:18.000
+Then there's going to be a middle number. And I don't mean middle number in terms of its
+
+00:48:18.000 --> 00:48:25.000
+greater than or larger, just that it's in the middle of however… in other words.
+
+00:48:25.000 --> 00:48:30.000
+If I've got, you know, 101
+
+00:48:30.000 --> 00:48:31.000
+values
+
+00:48:31.000 --> 00:48:35.000
+That's an odd number. And so
+
+00:48:35.000 --> 00:48:41.000
+The 51st value, if I arrange all those in order, would be the middle value.
+
+00:48:41.000 --> 00:48:51.000
+But if there's actually an even 100, I would have to take the 50th value and the 51st value. I have two middle values
+
+00:48:51.000 --> 00:48:57.000
+And take the average of those two
+
+00:48:57.000 --> 00:49:03.000
+I just said that. If it's an even number of values, the median is the average of the two middle items
+
+00:49:03.000 --> 00:49:16.000
+So that's going to be true for that salary sample, right? Because how many values were in the salary sample? There were 40. And 40 is a
+
+00:49:16.000 --> 00:49:26.000
+an even number. So what I have to do to calculate the median for those 40 values is take the 40 values and range them in order from smallest to largest
+
+00:49:26.000 --> 00:49:32.000
+Count over to the 20th value
+
+00:49:32.000 --> 00:49:41.000
+And take that value and then count go over to the 21st value, take that value and take the average of those two values
+
+00:49:41.000 --> 00:49:50.000
+And so you can see that even though that the median here is 69.5, and that's not one of the numbers in the sample
+
+00:49:50.000 --> 00:49:52.000
+But that is a media
+
+00:49:52.000 --> 00:50:04.000
+Because it's the average between the 20th and the 21st value, the two middle values of 40.
+
+00:50:04.000 --> 00:50:08.000
+And again, we have a nice median function in Excel.
+
+00:50:08.000 --> 00:50:10.000
+And again, mode
+
+00:50:10.000 --> 00:50:17.000
+problematic. It's easy to define. It's the most frequently occurring value in the data set
+
+00:50:17.000 --> 00:50:22.000
+And again, going back to the 40 salary values that we started with
+
+00:50:22.000 --> 00:50:28.000
+67 is the most common value in that set is 67.
+
+00:50:28.000 --> 00:50:35.000
+And there's a mode function, but it's again, you have to be really careful about using mode
+
+00:50:35.000 --> 00:50:42.000
+Because there may not even be a mode. In other words, there may not be any value that occurs more than one time
+
+00:50:42.000 --> 00:50:44.000
+So in that case
+
+00:50:44.000 --> 00:50:49.000
+Either think of… it doesn't have a mode, or every number is the is the mode
+
+00:50:49.000 --> 00:50:56.000
+But here's the one that's more problematic is that you could have more than one mode in the sense that
+
+00:50:56.000 --> 00:51:10.000
+that, you know, one value occurs five times and another value occurs five times, and all the rest of them occur less than 5 times. So which one is the mode, right? You've got two modes, you might say.
+
+00:51:10.000 --> 00:51:16.000
+Because there's two values that occur five times, and everything else occurs less than five times.
+
+00:51:16.000 --> 00:51:23.000
+So which one do you choose? Well, I can tell you right now, Excel just randomly chooses one of them
+
+00:51:23.000 --> 00:51:28.000
+So here's an interesting question that you should be able to do in your head
+
+00:51:28.000 --> 00:51:30.000
+If I look at this sample
+
+00:51:30.000 --> 00:51:37.000
+of values. I've got value 3, 4, 4, 8, and 11 are my values
+
+00:51:37.000 --> 00:51:40.000
+Then we can ask the question, what's the mean
+
+00:51:40.000 --> 00:51:42.000
+What's the media
+
+00:51:42.000 --> 00:51:43.000
+And what's the mode
+
+00:51:43.000 --> 00:51:49.000
+So the mean means that we have to do a little bit of calculation here, right?
+
+00:51:49.000 --> 00:51:52.000
+Because we need to add all these up
+
+00:51:52.000 --> 00:51:56.000
+and then divide by 5, because there's 5 values there
+
+00:51:56.000 --> 00:52:03.000
+So, if we add them up, we can see the two fourths give us 8, with the other 8 is 16
+
+00:52:03.000 --> 00:52:11.000
+Plus the 11 would be 27, and then add on the 3, that gives us 30. So that's a nice number. So the total
+
+00:52:11.000 --> 00:52:18.000
+Of those five values is 30, but I need to divide by 5, which is how many there are
+
+00:52:18.000 --> 00:52:28.000
+So 30 divided by 5 gives me 6. So the mean should be 6
+
+00:52:28.000 --> 00:52:36.000
+But what about the median? Well, one nice thing is there's an odd number here, so there is a median value
+
+00:52:36.000 --> 00:52:40.000
+And it's the middle value, right? So there's five values
+
+00:52:40.000 --> 00:52:48.000
+And the middle is three, right? There's two numbers lower than the third value
+
+00:52:48.000 --> 00:52:51.000
+And two numbers higher than
+
+00:52:51.000 --> 00:52:58.000
+Third by threes in the middle. It has the same number to the left as it does to the right.
+
+00:52:58.000 --> 00:52:59.000
+Same number of items
+
+00:52:59.000 --> 00:53:04.000
+So it seems clear then that the median here would be 4
+
+00:53:04.000 --> 00:53:08.000
+It's the middle value of the set of five numbers.
+
+00:53:08.000 --> 00:53:22.000
+And then finally, the mode, well, that's pretty easy. In this case, there's only one number that has any frequency of one, that's four. So four has a frequency of two
+
+00:53:22.000 --> 00:53:25.000
+And it's the largest frequency value
+
+00:53:25.000 --> 00:53:32.000
+Our value is the largest frequency. So therefore, the mode of this data set would be 4
+
+00:53:32.000 --> 00:53:40.000
+So we get the mean is 6, the median is 4, and the mode is 4.
+
+00:53:40.000 --> 00:53:43.000
+Get to the next slide
+
+00:53:43.000 --> 00:53:49.000
+So again, the answers are, I think we already know
+
+00:53:49.000 --> 00:53:53.000
+Get my cursor
+
+00:53:53.000 --> 00:53:58.000
+The mean is 6, the median is 4, and the mode is 4.
+
+00:53:58.000 --> 00:54:02.000
+Just as we discussed
+
+00:54:02.000 --> 00:54:08.000
+By the way, that's a great question for an exam.
+
+00:54:08.000 --> 00:54:13.000
+So now let's see how these things help us a little bit
+
+00:54:13.000 --> 00:54:17.000
+So we've got sample data sets
+
+00:54:17.000 --> 00:54:24.000
+A data set X and data set Y and just looking at them
+
+00:54:24.000 --> 00:54:31.000
+They seem, you know, fairly homogenous. There's a lot of 300 values, some 200 values in there.
+
+00:54:31.000 --> 00:54:36.000
+So, and so again, this is where it's very important to try to summarize
+
+00:54:36.000 --> 00:54:40.000
+And look for some of these statistics that we can calculate
+
+00:54:40.000 --> 00:54:46.000
+So, we've got X and Y data sets. I'm not sure what they represent, doesn't matter.
+
+00:54:46.000 --> 00:54:51.000
+And it looks like they're similar values, but it's really hard to tell.
+
+00:54:51.000 --> 00:54:54.000
+So one of the things that can really help us here is
+
+00:54:54.000 --> 00:54:59.000
+How wide, how spread are these numbers, the spread of distributions
+
+00:54:59.000 --> 00:55:06.000
+And if we look, we see it's pretty dramatic or I shouldn't say dramatic, but it's pronounced
+
+00:55:06.000 --> 00:55:11.000
+So, if I do a histogram of the value frequencies
+
+00:55:11.000 --> 00:55:22.000
+In other words, the number of values from 260 to 269, the number
+
+00:55:22.000 --> 00:55:26.000
+270 to
+
+00:55:26.000 --> 00:55:30.000
+to 99 and so forth and so on
+
+00:55:30.000 --> 00:55:33.000
+I put them in these intervals, these groups
+
+00:55:33.000 --> 00:55:38.000
+Then I can see that the X group of values
+
+00:55:38.000 --> 00:55:44.000
+is fairly well distributed across this span from 260 to 300.
+
+00:55:44.000 --> 00:55:45.000
+I'm sorry to
+
+00:55:45.000 --> 00:55:47.000
+To
+
+00:55:47.000 --> 00:55:50.000
+400
+
+00:55:50.000 --> 00:55:58.000
+However, if I do the same thing with Y, it looks quite a bit different, right? So I can see that there's a tendency
+
+00:55:58.000 --> 00:56:08.000
+For the value in the Y group to be grouped around between 300 and 340. So I'm not getting down into these lower values like the 260s
+
+00:56:08.000 --> 00:56:11.000
+Even the 300
+
+00:56:11.000 --> 00:56:23.000
+So again, this can be very helpful, is to do a frequency distribution or spread of frequencies
+
+00:56:23.000 --> 00:56:28.000
+And again, here we're going to be calling them dispersion
+
+00:56:28.000 --> 00:56:31.000
+How dispersed are the values?
+
+00:56:31.000 --> 00:56:40.000
+And in X, it's from 289 to 395. But in Y,
+
+00:56:40.000 --> 00:56:52.000
+It's from 317 to 337, so it's a narrower range
+
+00:56:52.000 --> 00:56:54.000
+So
+
+00:56:54.000 --> 00:57:06.000
+So that brings us into how do we measure the spread. We've already talked about how we measure the middle
+
+00:57:06.000 --> 00:57:11.000
+And through either the mean or the median
+
+00:57:11.000 --> 00:57:14.000
+or the mode
+
+00:57:14.000 --> 00:57:21.000
+the main and the media tend to really represent what we mean by the center
+
+00:57:21.000 --> 00:57:30.000
+But now we're interested, well, like we saw in this example, what we didn't pick up on by just looking at the mean or the median of
+
+00:57:30.000 --> 00:57:32.000
+two data sets
+
+00:57:32.000 --> 00:57:34.000
+is
+
+00:57:34.000 --> 00:57:37.000
+How widely dispersed are they
+
+00:57:37.000 --> 00:57:40.000
+So again, we've got three typical measures
+
+00:57:40.000 --> 00:57:48.000
+And so one way we do it, or what we're really after is we're trying to calculate these distances
+
+00:57:48.000 --> 00:57:53.000
+Between the points in a distribution
+
+00:57:53.000 --> 00:57:57.000
+And we can go about it in several different ways
+
+00:57:57.000 --> 00:58:03.000
+And it sort of measured the degree of variability
+
+00:58:03.000 --> 00:58:10.000
+So three common measures of spread include range, standard deviation, and variance
+
+00:58:10.000 --> 00:58:15.000
+And so let's talk about each one of these briefly
+
+00:58:15.000 --> 00:58:28.000
+Range is by far the easiest and it tells us quite a bit. Range is simply the distance between the highest and lowest value in the set, the data set
+
+00:58:28.000 --> 00:58:35.000
+We just take the largest value and subtract the smallest value, and that's the range
+
+00:58:35.000 --> 00:58:37.000
+So
+
+00:58:37.000 --> 00:58:45.000
+If we look at the salary sample that we talked about before, what's the range of the salary sample
+
+00:58:45.000 --> 00:58:51.000
+Well, it's not quite so obvious because this hasn't been ordered, but we need to somehow pick up the lowest number
+
+00:58:51.000 --> 00:58:54.000
+And the highest number that's in here
+
+00:58:54.000 --> 00:58:56.000
+And
+
+00:58:56.000 --> 00:59:01.000
+Let me look. It looks like
+
+00:59:01.000 --> 00:59:03.000
+The highest number
+
+00:59:03.000 --> 00:59:06.000
+is maybe here
+
+00:59:06.000 --> 00:59:08.000
+In the third row
+
+00:59:08.000 --> 00:59:10.000
+95.
+
+00:59:10.000 --> 00:59:14.000
+I don't see anything bigger than 95.
+
+00:59:14.000 --> 00:59:22.000
+And then the lowest value that I see
+
+00:59:22.000 --> 00:59:27.000
+have a 65 or something. Oh yeah, 52 is much lower
+
+00:59:27.000 --> 00:59:29.000
+I've got 5
+
+00:59:29.000 --> 00:59:35.000
+And
+
+00:59:35.000 --> 00:59:38.000
+That's the lowest one that I see.
+
+00:59:38.000 --> 00:59:41.000
+So the answer is
+
+00:59:41.000 --> 00:59:45.000
+Yeah, so I was right. So 52 is the smallest one
+
+00:59:45.000 --> 00:59:56.000
+And 95 is the largest one. So the range is very easy to calculate. I just take 95 minus 52. The range of this data set is 4
+
+00:59:56.000 --> 00:59:58.000
+Now
+
+00:59:58.000 --> 01:00:00.000
+Standard deviation
+
+01:00:00.000 --> 01:00:05.000
+The reason we like that and want to use that for most things is that
+
+01:00:05.000 --> 01:00:12.000
+In the range, we're only looking at the very smallest and the very highest value
+
+01:00:12.000 --> 01:00:16.000
+And that could be very misleading
+
+01:00:16.000 --> 01:00:22.000
+It's the same reason that we need mean and median, right?
+
+01:00:22.000 --> 01:00:24.000
+Those two values
+
+01:00:24.000 --> 01:00:29.000
+the median is highly influenced by outlier values. In other words
+
+01:00:29.000 --> 01:00:33.000
+Suppose we were looking at median value
+
+01:00:33.000 --> 01:00:38.000
+trying to find the median value of homes in a neighborhood, right?
+
+01:00:38.000 --> 01:00:41.000
+So, suppose there's a neighborhood of 50 homes
+
+01:00:41.000 --> 01:00:46.000
+And even though the majority of these homes are in
+
+01:00:46.000 --> 01:00:49.000
+Two or $300,000 range
+
+01:00:49.000 --> 01:00:57.000
+Out near the edge of the neighborhood, there are a couple of houses that are worth more than a million dollars
+
+01:00:57.000 --> 01:01:00.000
+So
+
+01:01:00.000 --> 01:01:06.000
+Then this can become a big influence on both the media and in some degrees
+
+01:01:06.000 --> 01:01:08.000
+the mean
+
+01:01:08.000 --> 01:01:15.000
+But the difference is that, again, the median only takes into account
+
+01:01:15.000 --> 01:01:21.000
+The number of values, and so it would actually be a better measure here because
+
+01:01:21.000 --> 01:01:24.000
+Even though the two highest values
+
+01:01:24.000 --> 01:01:34.000
+Are very high, they don't have a big influence on the medium because in the median, I'm just counting through how many values they are and picking the middle value
+
+01:01:34.000 --> 01:01:39.000
+So the influence of the $2 million homes is very limited
+
+01:01:39.000 --> 01:01:47.000
+Sure, they're at the top, but they don't influence, they don't move the median that much
+
+01:01:47.000 --> 01:02:02.000
+They're just the two highest values. Whereas with the mean, the average, it's going to make a huge difference, right? If all the other values are relatively smaller, two or three hundred thousand
+
+01:02:02.000 --> 01:02:09.000
+And then we add in like $2 million and then divide, then that really pulls up the average quite a bit
+
+01:02:09.000 --> 01:02:15.000
+But it doesn't represent, sort of, the overall distribution of values in that
+
+01:02:15.000 --> 01:02:18.000
+So we see the same thing with
+
+01:02:18.000 --> 01:02:34.000
+With range and standard deviation. So range is sort of like the median in the sense that it's only interested in the end, so to speak.
+
+01:02:34.000 --> 01:02:44.000
+The range, we just take the very largest value and subtract the smallest value, but in standard deviation, we're interested in how each number, or each value
+
+01:02:44.000 --> 01:02:48.000
+contributes to the dispersion
+
+01:02:48.000 --> 01:02:56.000
+And so what we're going to do is we're going to take a middle value, but in this case, the middle value is going to be the average or the mean
+
+01:02:56.000 --> 01:03:01.000
+And then we're going to measure how far every one of the values
+
+01:03:01.000 --> 01:03:03.000
+is from that mean
+
+01:03:03.000 --> 01:03:08.000
+To get the dispersion. But now, here's the… here's the mathematical problem with that
+
+01:03:08.000 --> 01:03:10.000
+If I
+
+01:03:10.000 --> 01:03:15.000
+A set of values and I calculate the mean of those values
+
+01:03:15.000 --> 01:03:20.000
+And I subtract the difference from… I take
+
+01:03:20.000 --> 01:03:23.000
+each value minus the mean
+
+01:03:23.000 --> 01:03:25.000
+And add all those up
+
+01:03:25.000 --> 01:03:31.000
+Mathematically, I will always get zero
+
+01:03:31.000 --> 01:03:33.000
+So
+
+01:03:33.000 --> 01:03:39.000
+The way that I overcome that and still get a reasonable measurement of each value toward the mean
+
+01:03:39.000 --> 01:03:46.000
+is to take that difference between the mean and the value and square it, because when I square it
+
+01:03:46.000 --> 01:03:54.000
+It will always be positive, right? So negative times a negative is positive. It's a positive time positive is positive
+
+01:03:54.000 --> 01:03:56.000
+So
+
+01:03:56.000 --> 01:04:03.000
+So by squaring those differences, I'll always get a positive number, and then I can add them up to something
+
+01:04:03.000 --> 01:04:06.000
+Otherwise, everything is going to add to zero all the time.
+
+01:04:06.000 --> 01:04:13.000
+So, and we can see that back in our little data set that we looked at. Remember
+
+01:04:13.000 --> 01:04:17.000
+The values were
+
+01:04:17.000 --> 01:04:20.000
+How were the values? 3, 4, 4
+
+01:04:20.000 --> 01:04:31.000
+8 and 11, I believe. Let's go back there real quick.
+
+01:04:31.000 --> 01:04:36.000
+Yeah, 3, 4, 4, 8, and 11. So here's my point
+
+01:04:36.000 --> 01:04:40.000
+I take each of those values and subtract
+
+01:04:40.000 --> 01:04:42.000
+six from it
+
+01:04:42.000 --> 01:04:48.000
+Okay, so 3 minus six is going to be minus three
+
+01:04:48.000 --> 01:04:53.000
+4 minus six is going to be minus
+
+01:04:53.000 --> 01:04:55.000
+And again, minus
+
+01:04:55.000 --> 01:04:56.000
+But then
+
+01:04:56.000 --> 01:04:59.000
+8 minus 6 is going to be plus two
+
+01:04:59.000 --> 01:05:06.000
+And 11 minus 6 is going to be plus five. If I add up all those differences, it adds to zero
+
+01:05:06.000 --> 01:05:17.000
+But instead, what I want to do is I want to say, okay, I want to take 3 minus six, which is minus 3, but I want to square it, which would be plus nine
+
+01:05:17.000 --> 01:05:24.000
+So by squaring the differences between the mean and each value, I get a whole set
+
+01:05:24.000 --> 01:05:31.000
+a positive age, but the problem is, those are bigger values, right? And so, I'm
+
+01:05:31.000 --> 01:05:40.000
+Squaring a number of times itself gives me a larger number. So I need to compensate by taking the square root of it.
+
+01:05:40.000 --> 01:05:50.000
+So let's go back to the definition
+
+01:05:50.000 --> 01:06:02.000
+So whereas the range only considers two values, the standard deviation measures the distance of every data element with respect to the middle or the mean value
+
+01:06:02.000 --> 01:06:10.000
+And so we can see if the data are tightly grouped together, there's low dispersion, the standard deviation will be smaller
+
+01:06:10.000 --> 01:06:13.000
+Whereas if it's highly dispersed
+
+01:06:13.000 --> 01:06:24.000
+widely dispersed, the standard deviation would be large. So, in some ways, it's a better measure of the dispersion than the range
+
+01:06:24.000 --> 01:06:34.000
+Now, here's where it really makes a big difference of whether we're talking about a population parameter or we're talking about a sample statistic
+
+01:06:34.000 --> 01:06:39.000
+So listen carefully. So the standard deviation of a population
+
+01:06:39.000 --> 01:06:43.000
+Indicated by the Greek letter sigma
+
+01:06:43.000 --> 01:06:46.000
+Lowercase Greek letter sigma
+
+01:06:46.000 --> 01:06:54.000
+We have this formula. So we say that sigma is calculated by summing
+
+01:06:54.000 --> 01:06:57.000
+The squares of the difference, so we're not
+
+01:06:57.000 --> 01:07:04.000
+We're not just adding the differences because we just added all the differences of each value minus mu
+
+01:07:04.000 --> 01:07:10.000
+Again, that sum would be zero, but by squaring it, we get a… we get a positive number
+
+01:07:10.000 --> 01:07:24.000
+But we take that number and divide by the number of the size of the population. And we take the square root because we've been taking the squares in here all along. So in the end, we take the square root. So that's the formula
+
+01:07:24.000 --> 01:07:29.000
+We're calculating the standard deviation
+
+01:07:29.000 --> 01:07:37.000
+Of a population. We take every member of the population, subtract the mean of the population from it
+
+01:07:37.000 --> 01:07:47.000
+Square that, add those together, divide that by the number of items in the population, and then take the square root of that
+
+01:07:47.000 --> 01:07:51.000
+So we're squaring and then taking the square root
+
+01:07:51.000 --> 01:07:53.000
+Now
+
+01:07:53.000 --> 01:07:59.000
+Here's… this may be surprising, but it's important, and it's a fact
+
+01:07:59.000 --> 01:08:04.000
+It was a sample of a standard deviation is sort of the same
+
+01:08:04.000 --> 01:08:07.000
+Except there's a big difference
+
+01:08:07.000 --> 01:08:18.000
+Again, first of all, we're using a letter S instead of signal. We're not using a Greek letter because this is a sample statistic.
+
+01:08:18.000 --> 01:08:24.000
+And again, we're using the mean of the sample statistic, which remember was X bar
+
+01:08:24.000 --> 01:08:29.000
+That's the mean of the sample. So we take each sample member
+
+01:08:29.000 --> 01:08:37.000
+And we subtract the mean from it, and then square it, just like we did. Add all those together, but here's the big difference
+
+01:08:37.000 --> 01:08:44.000
+Instead of dividing by the size of the sample, which is n, we divide by n minus
+
+01:08:44.000 --> 01:08:50.000
+Go figure. You have to ask a statistician why they do that
+
+01:08:50.000 --> 01:08:58.000
+I mean, what they tell me is it sort of compensates by dividing by a slightly smaller number than n, n minus 1.
+
+01:08:58.000 --> 01:09:04.000
+It sort of makes this number bigger, the overall fraction bigger.
+
+01:09:04.000 --> 01:09:09.000
+Can be compensating for the fact that we're using a sample of the population
+
+01:09:09.000 --> 01:09:23.000
+But we don't do it on other things, but anyway, we always do it on standard deviation. So again, standard deviation of a sample is calculated differently than the standard deviation
+
+01:09:23.000 --> 01:09:25.000
+the population
+
+01:09:25.000 --> 01:09:30.000
+In the case of the sample, we divide by the sample size minus one
+
+01:09:30.000 --> 01:09:40.000
+Whereas for the population, we divide by the entire population size
+
+01:09:40.000 --> 01:09:45.000
+So this one's a little harder to do in our head, so
+
+01:09:45.000 --> 01:09:50.000
+What is the standard deviation of that member that this is similar, but it's not the same
+
+01:09:50.000 --> 01:09:52.000
+This is a different set
+
+01:09:52.000 --> 01:09:58.000
+The other one started with 3, but anyway, we'll take these… this set of values
+
+01:09:58.000 --> 01:10:00.000
+And again, there's 5 of them
+
+01:10:00.000 --> 01:10:05.000
+So the first job we have to do is calculate the
+
+01:10:05.000 --> 01:10:08.000
+the mean value
+
+01:10:08.000 --> 01:10:12.000
+So you can see the first 3 values add up to 10
+
+01:10:12.000 --> 01:10:17.000
+And the second values
+
+01:10:17.000 --> 01:10:28.000
+Add up to 20. So again, this all adds up to 30. So again, this means that the mean of this sample is six.
+
+01:10:28.000 --> 01:10:36.000
+But here's the issue. If we consider this the entire population, we're going to do one calculation
+
+01:10:36.000 --> 01:10:41.000
+But if we consider this only a sample of the population, we would do another calculation
+
+01:10:41.000 --> 01:10:51.000
+So it's important to know the context. Are the set of values we're looking at, are they the whole population or are they just the sample of the population?
+
+01:10:51.000 --> 01:10:58.000
+So here's the answer. It's true, these all add up to 30, which means their mean or their average is 6
+
+01:10:58.000 --> 01:11:03.000
+So again, what I do is I go and take each member of the
+
+01:11:03.000 --> 01:11:17.000
+In this case, the population, we're considering this, the whole population, the five values. We take each value and subtract six from it, so 2 minus 6, and then we multiply it times itself to get the square
+
+01:11:17.000 --> 01:11:30.000
+So 4 minus 6 times 4 minus six, so forth and so on. And when we do that, we'll get 64, but then remember, we divide by the total size of the population
+
+01:11:30.000 --> 01:11:31.000
+Which is
+
+01:11:31.000 --> 01:11:35.000
+So we take 64 and divide it by 5
+
+01:11:35.000 --> 01:11:42.000
+And then we normalize that fraction is 8 times the square root of 5 divided by 5.
+
+01:11:42.000 --> 01:11:54.000
+Which, if we calculated out, is about 3.57A. So that means we know the answer. This is the entire population. It's average value is 3.578
+
+01:11:54.000 --> 01:12:00.000
+On the other hand, if the five numbers are only a sample, what's the difference?
+
+01:12:00.000 --> 01:12:09.000
+The difference is, we still go through the top calculation of… the mean is not changed. The mean is still six
+
+01:12:09.000 --> 01:12:17.000
+And we still take each value and subtract 6 from it, so we still get the 64 in the numerator, but the difference is now
+
+01:12:17.000 --> 01:12:23.000
+The denominator of that fraction is not 5, it's 5 minus 1, or 4
+
+01:12:23.000 --> 01:12:29.000
+And so 64 divided by 4 is 16, and we can take the square root of that, we know that that's 4.
+
+01:12:29.000 --> 01:12:36.000
+So we see then that the standard deviation of that set of values as a sample
+
+01:12:36.000 --> 01:12:41.000
+is higher than it would be if that was the entire population
+
+01:12:41.000 --> 01:12:45.000
+So anyway, it's an important point to remember
+
+01:12:45.000 --> 01:12:51.000
+And this is only as far as I got in the lecture yesterday
+
+01:12:51.000 --> 01:12:53.000
+to the variance of a data set
+
+01:12:53.000 --> 01:13:04.000
+So I think then I'm going to conclude the recording here and then we'll be all on the equal footing when we resume. But I don't think we'll have time to resume this discussion
+
+01:13:04.000 --> 01:13:07.000
+On Thursday
+
+01:13:07.000 --> 01:13:09.000
+Because we're going to have a guest speaker
+
+01:13:09.000 --> 01:13:11.000
+And so
+
+01:13:11.000 --> 01:13:19.000
+So we'll pick this up probably next Tuesday
+
+01:13:19.000 --> 01:13:23.000
+So with that, I'm going to
+
+01:13:23.000 --> 01:13:28.000
+Stop the recording
+

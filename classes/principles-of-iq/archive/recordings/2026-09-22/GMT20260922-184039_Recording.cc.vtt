@@ -1,0 +1,1937 @@
+WEBVTT
+
+00:00:18.000 --> 00:00:22.000
+go over what we covered last Thursday
+
+00:00:22.000 --> 00:00:26.000
+Data analysis and data profiling, and I'll try to go through
+
+00:00:26.000 --> 00:00:35.000
+fairly quickly so that we can get on with the next section, which is data governance
+
+00:00:35.000 --> 00:00:36.000
+So
+
+00:00:36.000 --> 00:00:39.000
+If you remember last time
+
+00:00:39.000 --> 00:00:44.000
+I emphasized how important it is to actually look at the data that you have
+
+00:00:44.000 --> 00:00:48.000
+in your organization or that you're responsible for
+
+00:00:48.000 --> 00:01:16.000
+Because what is supposed to be in there
+
+00:01:16.000 --> 00:01:19.000
+When you have some good tools to work with
+
+00:01:19.000 --> 00:01:25.000
+And one of your assignments is going to be, we're going to try to use a little bit of AI to look at some data
+
+00:01:25.000 --> 00:01:29.000
+But your current assignment is to do some calculations
+
+00:01:29.000 --> 00:01:39.000
+for data quality metrics. And there are many ways it's done, although the most basic way is just a simple percentage
+
+00:01:39.000 --> 00:01:46.000
+of good data versus overall amount of data. But anyway, we'll talk about that later
+
+00:01:46.000 --> 00:01:55.000
+So we did last time talk about three-dimensional analysis, thinking of one dimension as just a column of data
+
+00:01:55.000 --> 00:02:02.000
+And then the full table where you have rows and columns, is dependency, or second dimension
+
+00:02:02.000 --> 00:02:10.000
+And then, looking from table to table relationships, like in a relational database, there's a third dimension
+
+00:02:10.000 --> 00:02:14.000
+And that's where we look at redundancy
+
+00:02:14.000 --> 00:02:17.000
+Foreign key integrity
+
+00:02:17.000 --> 00:02:20.000
+So, the basic column analysis
+
+00:02:20.000 --> 00:02:25.000
+gives you lots of information
+
+00:02:25.000 --> 00:02:30.000
+Some of the most common that you find in almost all profiling tools
+
+00:02:30.000 --> 00:02:38.000
+And remember, we looked at another… looked at a very sophisticated profile tool, Dataflux, and we'll look at that again
+
+00:02:38.000 --> 00:02:49.000
+But most of the basic essentials is how unique are the values in that column, how many different types of values there are
+
+00:02:49.000 --> 00:02:53.000
+How frequent are each of these unique values
+
+00:02:53.000 --> 00:02:57.000
+And then many of them also support this idea of patterns
+
+00:02:57.000 --> 00:03:07.000
+What are the frequency of the different types of patterns where we use generic characters in place of individual characters
+
+00:03:07.000 --> 00:03:17.000
+typically a capital 9 for capital letters, a lowercase a, I'm sorry, a capital A for all uppercase letters
+
+00:03:17.000 --> 00:03:23.000
+And a lowercase a for all lowercase letters, and then a 9 for any digits
+
+00:03:23.000 --> 00:03:31.000
+And then there are other helpful, like how many null values. And again, remember, null values only applies to relational databases
+
+00:03:31.000 --> 00:03:35.000
+So if you're looking at a flat file, this wouldn't apply
+
+00:03:35.000 --> 00:03:50.000
+Often it will give you the inferred data type, what it thinks the data are. And in some tools it's very sophisticated. Not will it just say this is string data, but it would say this is name data or this is telephone
+
+00:03:50.000 --> 00:03:58.000
+Numbers, or something like that, try to identify the actual use of the data besides just its type
+
+00:03:58.000 --> 00:04:04.000
+And then one of the most valuable things you get in most of these
+
+00:04:04.000 --> 00:04:09.000
+profiling tools are the outliers, the largest and smallest values
+
+00:04:09.000 --> 00:04:17.000
+And we talked about how you can think of large and small in two different ways. One way is in the order or collation
+
+00:04:17.000 --> 00:04:20.000
+And the other is in its size or length
+
+00:04:20.000 --> 00:04:28.000
+And then when you're looking at numeric value, you can have all kinds of things like averages and
+
+00:04:28.000 --> 00:04:37.000
+Other types of numerical calculations. And so here's a great example that we looked at last time
+
+00:04:37.000 --> 00:04:39.000
+This is a column analysis
+
+00:04:39.000 --> 00:04:46.000
+You can see at the top tab the column profile from a tool called Dataflux
+
+00:04:46.000 --> 00:04:51.000
+We talked about this last time and I think we concluded that
+
+00:04:51.000 --> 00:04:57.000
+If you look at the evidence here, this is probably was intended to be
+
+00:04:57.000 --> 00:05:03.000
+a column to store currency codes, ISO standard currency codes
+
+00:05:03.000 --> 00:05:13.000
+And you can see this gives a lot of information. It gives the ordinal position, in other words, which column is this? This is the 12th column
+
+00:05:13.000 --> 00:05:21.000
+How many rows are in it? 10,081 rows, 324 of those are null values
+
+00:05:21.000 --> 00:05:27.000
+No blank values, and again, in a relational database, those are two different things
+
+00:05:27.000 --> 00:05:33.000
+And then the minimum value and the maximum value. And
+
+00:05:33.000 --> 00:05:40.000
+Since we can see down a little bit later that the data type here is character. It's a variable character length
+
+00:05:40.000 --> 00:05:46.000
+The minimum value here is
+
+00:05:46.000 --> 00:05:53.000
+It means this is the string that if I sorted them in ascending order, this would be the first string to be output
+
+00:05:53.000 --> 00:06:01.000
+And so the orthogram, or the hash character, sorts out before any letters
+
+00:06:01.000 --> 00:06:05.000
+At least in this particular system that we're using
+
+00:06:05.000 --> 00:06:12.000
+And so it comes out first. It's the minimum value in sorting order, or what we call collation order
+
+00:06:12.000 --> 00:06:18.000
+And the maximum value would be the… if we sorted them in ascending order, would be the last value
+
+00:06:18.000 --> 00:06:23.000
+And this makes sense. It's unknown beginning with a U and
+
+00:06:23.000 --> 00:06:29.000
+We'll see then that this gives us
+
+00:06:29.000 --> 00:06:32.000
+By the way, it's
+
+00:06:32.000 --> 00:06:41.000
+it's a lowercase u, so upper and lowercase often sort differently, as do special characters.
+
+00:06:41.000 --> 00:06:55.000
+So, anyway, the last… the last sorted value in this column would be unknown. We talked about this. These are actual string values. They're not messages from the system saying, I don't know what this is
+
+00:06:55.000 --> 00:06:58.000
+These are the actual values that were in the column
+
+00:06:58.000 --> 00:07:05.000
+The mode, which is the most common, is USD, which we concluded meant US dollars
+
+00:07:05.000 --> 00:07:10.000
+There are 9 different patterns, but there are only 13 different values
+
+00:07:10.000 --> 00:07:15.000
+And we'll see those in the next part, which is the frequency distribution.
+
+00:07:15.000 --> 00:07:24.000
+And so there's the uniqueness value, which is the percentage of unique to non-null values, is very, very small
+
+00:07:24.000 --> 00:07:31.000
+It's less than 2%. It's 0.13%, 13 hundredths of a percent
+
+00:07:31.000 --> 00:07:35.000
+So it's not a very good primary key candidate
+
+00:07:35.000 --> 00:07:44.000
+And we've already concluded that it's a variable character. We talked about the fact that the data length is 255 characters
+
+00:07:44.000 --> 00:07:48.000
+But that just means that was the maximum that was allocated
+
+00:07:48.000 --> 00:07:57.000
+We can see down a little bit lower that the maximum length of any of the strings in this column is only 21 characters
+
+00:07:57.000 --> 00:08:06.000
+So even though we allocated storage for up to 255 characters, only the most we ever use is 21 characters.
+
+00:08:06.000 --> 00:08:15.000
+And the minimum length is 1 character, so there's no blank values. If there were blank values, we'd have a minimum length of 0.
+
+00:08:15.000 --> 00:08:20.000
+mean and median are numeric, and this is string, so they don't apply
+
+00:08:20.000 --> 00:08:28.000
+The non-null is simply the total number 10,081 minus the 324 nulls
+
+00:08:28.000 --> 00:08:32.000
+Which gives us a non-null count of 9,757
+
+00:08:32.000 --> 00:08:38.000
+This is a nullable column, meaning that it is allowed to contain nulls
+
+00:08:38.000 --> 00:08:50.000
+Decimal places really doesn't matter here, as does standard deviation and standard error. Those are only applicable to numeric fields
+
+00:08:50.000 --> 00:08:54.000
+And so the percentage of null is 3.2
+
+00:08:54.000 --> 00:09:01.000
+So you can see that in a good profiling tool, you get a tremendous amount of information.
+
+00:09:01.000 --> 00:09:04.000
+That can be very, very helpful
+
+00:09:04.000 --> 00:09:08.000
+And to go one step further
+
+00:09:08.000 --> 00:09:12.000
+We switch over from the column to the frequency distribution
+
+00:09:12.000 --> 00:09:19.000
+And we see that in the frequency distribution, we see all 13 of the unique values
+
+00:09:19.000 --> 00:09:25.000
+We said there were 13 unique values. Of course, null doesn't count as unique value
+
+00:09:25.000 --> 00:09:29.000
+So the most common one, which was the mode.
+
+00:09:29.000 --> 00:09:35.000
+It was 9,723. There's 324 null values
+
+00:09:35.000 --> 00:09:43.000
+We talked about this last time that UDS is not really a valid currency code. It's likely a
+
+00:09:43.000 --> 00:09:54.000
+transposition of USD, but as it was typed in the same thing with us someone just thought US dollars were represented by US and not USD
+
+00:09:54.000 --> 00:09:59.000
+Input error we discussed probably is machine generated. Some
+
+00:09:59.000 --> 00:10:06.000
+Some program that feeds this database that puts values into this column
+
+00:10:06.000 --> 00:10:14.000
+encountered some kind of a problem. And so instead it made the entry pound sign input error
+
+00:10:14.000 --> 00:10:17.000
+And so there are five instances of that
+
+00:10:17.000 --> 00:10:27.000
+And then GBP, we talked about representing the Great British pound. There were four of those
+
+00:10:27.000 --> 00:10:39.000
+And then we talked about some of these others that tend to be data entry errors and not valid, not errors, but someone making data entries that were not valid
+
+00:10:39.000 --> 00:10:45.000
+currency codes, like to be confirmed probably means that the operator entering
+
+00:10:45.000 --> 00:10:56.000
+didn't know what the currency code was at the time, and so they said, well, we'll confirm this later. TBC probably means exactly the same thing. It's just shorter
+
+00:10:56.000 --> 00:11:05.000
+unknown, they didn't know, and so they put in unknown. Same thing with the double question marks. They didn't really know, so they put in question marks
+
+00:11:05.000 --> 00:11:15.000
+Home, again, is not valid. Just an operator saying, well, it's the home currency depends on the address
+
+00:11:15.000 --> 00:11:20.000
+HKD is a valid Hong Kong dollar code
+
+00:11:20.000 --> 00:11:28.000
+UKP is a made-up code, probably intended to be United Kingdom Pound
+
+00:11:28.000 --> 00:11:32.000
+But that it should be the Great British Pound or Great Britain pound
+
+00:11:32.000 --> 00:11:42.000
+And then age likely is just another shortcut for typing in home. So we can see, even though there are 13 unique values
+
+00:11:42.000 --> 00:11:47.000
+that only 3 of them are valid, which is interesting.
+
+00:11:47.000 --> 00:11:57.000
+But of course, the one of them that is valid is USD occurs 9,723 times. So it's not
+
+00:11:57.000 --> 00:12:12.000
+A bad column in the census has very low data quality. There's not that many that are invalid, but there are several and they easily pop out when we do something like this frequency distribution.
+
+00:12:12.000 --> 00:12:17.000
+And then another type of analysis we can do is this pattern frequency
+
+00:12:17.000 --> 00:12:21.000
+And we see here, if we profile that column in patterns.
+
+00:12:21.000 --> 00:12:31.000
+We can see that the predominant pattern is AAA, meaning that it's three consecutive uppercase letters
+
+00:12:31.000 --> 00:12:38.000
+Which is, should be for all of these currency codes. So all the ISO currency codes are 3 capital letters
+
+00:12:38.000 --> 00:12:46.000
+It doesn't mean that all 9,735 of those are valid. We know that at least one of them is not valid
+
+00:12:46.000 --> 00:12:49.000
+The Great Britain pound… I'm sorry, the
+
+00:12:49.000 --> 00:12:54.000
+The UK pound
+
+00:12:54.000 --> 00:13:05.000
+And it just means that the majority of those fit the right pattern, so it makes the ones that don't fit that pattern, which we know would be invalid, pop out again
+
+00:13:05.000 --> 00:13:13.000
+So we can see there are six instances where it's just two capital letters. We can see the input error
+
+00:13:13.000 --> 00:13:17.000
+in a pattern format, there's 5 of those
+
+00:13:17.000 --> 00:13:24.000
+And then the TBC, the three capital letters TBC with the asterisk on each side
+
+00:13:24.000 --> 00:13:28.000
+There were three instances of those
+
+00:13:28.000 --> 00:13:36.000
+And then to be confirmed with the pattern for that, the T was a capital letter
+
+00:13:36.000 --> 00:13:40.000
+And then the
+
+00:13:40.000 --> 00:13:45.000
+I forget what the other one was. Maybe that was
+
+00:13:45.000 --> 00:13:51.000
+What's the allies
+
+00:13:51.000 --> 00:13:56.000
+Oh, no, okay. Unknown. And then the two question marks
+
+00:13:56.000 --> 00:14:08.000
+And then the home, and then just the age. So again, these are all filters. Some are more useful than others, and it depends on the data. But you can see it gives you a tremendous amount of information
+
+00:14:08.000 --> 00:14:17.000
+If you take together the column profiling, the frequency distribution of values, and the pattern frequencies
+
+00:14:17.000 --> 00:14:24.000
+We talked a little bit about within a table from column to column, some of the relationships
+
+00:14:24.000 --> 00:14:27.000
+One is a determinant analysis
+
+00:14:27.000 --> 00:14:34.000
+And all that means is if I have the values in one column, always tell me what the value is going to be in another column
+
+00:14:34.000 --> 00:14:39.000
+We say that the first column is determinant of the second column
+
+00:14:39.000 --> 00:14:51.000
+So here in this example, this very simple example, but we see that whenever we have the customer ID 12345, we always get the same phone value
+
+00:14:51.000 --> 00:14:59.000
+Of course, that's always true for the other since there's only a single occurrence of the customer ID. So we can say overall for this table
+
+00:14:59.000 --> 00:15:03.000
+The customer ID is determinant for phone
+
+00:15:03.000 --> 00:15:06.000
+On the other hand
+
+00:15:06.000 --> 00:15:08.000
+It's indeterminate
+
+00:15:08.000 --> 00:15:14.000
+In the case, customer ID is not determined
+
+00:15:14.000 --> 00:15:17.000
+I'm sorry, I just misspoke.
+
+00:15:17.000 --> 00:15:26.000
+You can see over the right side, customer ID is determinant for name, for first name or name in this case.
+
+00:15:26.000 --> 00:15:32.000
+1, 2, 3, 4, 5 is determinant. The name values always add.
+
+00:15:32.000 --> 00:15:34.000
+It is not determinant
+
+00:15:34.000 --> 00:15:36.000
+for the phone number
+
+00:15:36.000 --> 00:15:41.000
+I've got the same customer ID twice, but the phone numbers are different
+
+00:15:41.000 --> 00:15:47.000
+In one case, it's 1, 2, 3, 4, in the other case, 4, 3, 2, 1. So, sorry about that
+
+00:15:47.000 --> 00:15:54.000
+So anyway, this is an analysis, and many profiling tools will do this analysis for you, but not all of them
+
+00:15:54.000 --> 00:16:09.000
+And then another very important one is inter table analysis, because especially in relational databases, the whole idea of the relational database is that I connect tables by what are called foreign keys
+
+00:16:09.000 --> 00:16:15.000
+So I have a value in one table that is the key in another table
+
+00:16:15.000 --> 00:16:29.000
+And so I want all those to be have what we call foreign key integrity. So every time I have the value in the first column that's a foreign key.
+
+00:16:29.000 --> 00:16:34.000
+That it actually does correspond to a key in another table.
+
+00:16:34.000 --> 00:16:46.000
+And then there's redundant data analysis. And that we'll look at an example of what we mean by redundant data analysis. And that's overlap between values between tables
+
+00:16:46.000 --> 00:16:56.000
+And again, the different tools have different capabilities. Dataflux is pretty strong. As a matter of fact, for the redundancy analysis
+
+00:16:56.000 --> 00:17:00.000
+It gives you even a diagram
+
+00:17:00.000 --> 00:17:02.000
+So we can see here
+
+00:17:02.000 --> 00:17:18.000
+We looked at this example where we were looking at a product table and we were looking at the product number field in the product table. So our assumption here is that the product table is the table that gives the list of all products
+
+00:17:18.000 --> 00:17:21.000
+by their unique product number
+
+00:17:21.000 --> 00:17:33.000
+And then the blue represents another table, and that's the sales table, product sales. And again, we're looking at the product number for the product being sold
+
+00:17:33.000 --> 00:17:38.000
+And what's interesting about this is it's showing the overlap
+
+00:17:38.000 --> 00:17:48.000
+So it's saying that it overlaps their 2,498 overlaps in that green common area
+
+00:17:48.000 --> 00:17:51.000
+55 of those are unique
+
+00:17:51.000 --> 00:17:55.000
+product numbers
+
+00:17:55.000 --> 00:18:03.000
+So it overlaps with 55 of the product numbers. So that means in that sales table, there's only 55 different product numbers
+
+00:18:03.000 --> 00:18:09.000
+They're repeated in the sales, so there's a lot of repeat sales for the same product
+
+00:18:09.000 --> 00:18:14.000
+It turns out that there's 2,443
+
+00:18:14.000 --> 00:18:17.000
+that have
+
+00:18:17.000 --> 00:18:23.000
+That overlap with the 55 product numbers in the product table.
+
+00:18:23.000 --> 00:18:28.000
+So it tells us, but one of the things it tells us is that there are a lot of values
+
+00:18:28.000 --> 00:18:32.000
+In the product sales
+
+00:18:32.000 --> 00:18:37.000
+There are a lot of rows there that the sales that the product number
+
+00:18:37.000 --> 00:18:42.000
+is not… is not found in the product table
+
+00:18:42.000 --> 00:18:49.000
+And so this would, if we were doing an analysis, this would lead us to try to do something to figure out why that is.
+
+00:18:49.000 --> 00:18:58.000
+I mean, there could be a lot of reasons that could have been mistyped product numbers in the sales record
+
+00:18:58.000 --> 00:19:03.000
+It could be that they were new products that hadn't been put into the Product Master
+
+00:19:03.000 --> 00:19:12.000
+But the more likely explanation is probably that they're just left blank. They didn't know what the product number was. And so it didn't overlap with the
+
+00:19:12.000 --> 00:19:22.000
+But anyway, we don't know. I mean, this is just an example, but it tells you how valuable these diagnostic tools can be
+
+00:19:22.000 --> 00:19:25.000
+So
+
+00:19:25.000 --> 00:19:29.000
+So I wanted to go over that because again, unfortunately
+
+00:19:29.000 --> 00:19:32.000
+I forgot to record last time
+
+00:19:32.000 --> 00:19:42.000
+So, I don't know if there are any new questions about that, but if not, I'm going to go on to
+
+00:19:42.000 --> 00:19:50.000
+Our next lesson
+
+00:19:50.000 --> 00:19:53.000
+So let me
+
+00:19:53.000 --> 00:20:07.000
+Get my slides ready
+
+00:20:07.000 --> 00:20:11.000
+Okay, so let's talk a little bit about
+
+00:20:11.000 --> 00:20:14.000
+Data governance
+
+00:20:14.000 --> 00:20:20.000
+Actually, there's a little more to it than that. It's information quality, environment, culture, and governance
+
+00:20:20.000 --> 00:20:26.000
+And remember, these are named by those six categories that came out of the
+
+00:20:26.000 --> 00:20:33.000
+study that was done by the International Association for Data and Information Quality
+
+00:20:33.000 --> 00:20:39.000
+So, governance falls into this category
+
+00:20:39.000 --> 00:20:41.000
+So what is governance
+
+00:20:41.000 --> 00:20:48.000
+So I don't know how familiar you are with just the general concept of governance. I mean, we have government
+
+00:20:48.000 --> 00:20:53.000
+We have state government, federal government, county government, city government
+
+00:20:53.000 --> 00:20:56.000
+And they have governance
+
+00:20:56.000 --> 00:21:04.000
+Even here at the university, every department and school is supposed to have a governance document
+
+00:21:04.000 --> 00:21:07.000
+What is it? The governance
+
+00:21:07.000 --> 00:21:15.000
+Is a framework for defining roles and responsibilities and the rules for making decisions within an organization.
+
+00:21:15.000 --> 00:21:26.000
+So let's take, for example, the department governance, or in our case, the school governance. So we're now in the School of Computer and Information Sciences
+
+00:21:26.000 --> 00:21:29.000
+So that's a school, it has a governance document
+
+00:21:29.000 --> 00:21:40.000
+And so what does it do? It defines roles. So it defines what is the professor, what's an assistant professor, what's an associate professor, what's an adjunct professor, what's an instructor
+
+00:21:40.000 --> 00:21:46.000
+What are their responsibilities? Well, professors are supposed to be doing research
+
+00:21:46.000 --> 00:21:50.000
+As well as teaching, as well as service
+
+00:21:50.000 --> 00:22:06.000
+So we have these roles that they're supposed to, and it defines within those how much they're supposed to be doing to get promoted to full professor. Here are the things that you need to be internationally recognized, have published a lot of
+
+00:22:06.000 --> 00:22:11.000
+Papers brought in a lot of money for research and so forth and so on
+
+00:22:11.000 --> 00:22:18.000
+And so then so harder about decision. Well, so a big decision is
+
+00:22:18.000 --> 00:22:22.000
+You come in as an assistant professor
+
+00:22:22.000 --> 00:22:24.000
+And you don't have tenure
+
+00:22:24.000 --> 00:22:27.000
+Which means you don't have a permanent job
+
+00:22:27.000 --> 00:22:31.000
+You have to be rehired every, every year
+
+00:22:31.000 --> 00:22:33.000
+And so
+
+00:22:33.000 --> 00:22:44.000
+One of the big decisions is when, as an assistant professor, when have they done enough to be promoted to associate professor, and then gain tenure, which means guaranteed employment
+
+00:22:44.000 --> 00:22:47.000
+Unless they do something really, really bad
+
+00:22:47.000 --> 00:22:49.000
+So
+
+00:22:49.000 --> 00:22:57.000
+So that would be rules for making decisions. So these are the things that come into governance. It's a framework for providing roles
+
+00:22:57.000 --> 00:23:06.000
+What those roles are responsible for, and then rules for making decisions about changes
+
+00:23:06.000 --> 00:23:13.000
+And anytime you form a club or an association or like a department here, you have to have a governance
+
+00:23:13.000 --> 00:23:22.000
+It'll tell you things, what's the purpose of the organization? You know, if you're making a club
+
+00:23:22.000 --> 00:23:26.000
+like a ski club or something, a golf club. I'm not… well, I'm in a
+
+00:23:26.000 --> 00:23:36.000
+Like playing golf. What are the, you know, the officers, the committees, what are the committees responsible for? What are they supposed to be doing, what are the rules
+
+00:23:36.000 --> 00:23:39.000
+How do you become a member
+
+00:23:39.000 --> 00:23:45.000
+How do you make a decision about taking somebody out of the organization
+
+00:23:45.000 --> 00:24:00.000
+You know, what are the qualifications to be a particular kind of officer? How do you select them? Is there some kind of election process? What are their responsibilities? What authority? What can they handle money? Can they
+
+00:24:00.000 --> 00:24:14.000
+Put money in the account? Can they make charges to the account? What kind of authority do they have? So, all of these things that you want to define about how an organization operates would be in its governance document.
+
+00:24:14.000 --> 00:24:17.000
+Well, so data is no different
+
+00:24:17.000 --> 00:24:27.000
+And that data is very, very important to an organization that represents one of their major resources and assets for making
+
+00:24:27.000 --> 00:24:30.000
+for accomplishing their
+
+00:24:30.000 --> 00:24:32.000
+mission or value
+
+00:24:32.000 --> 00:24:37.000
+In the case of for-profit, of creating value
+
+00:24:37.000 --> 00:24:39.000
+So
+
+00:24:39.000 --> 00:24:46.000
+So it's a framework for defining roles and responsibilities and rules for making decisions about data management in an organization.
+
+00:24:46.000 --> 00:24:48.000
+So
+
+00:24:48.000 --> 00:24:57.000
+One way to look at it is like this. So, data management, if you're in the data management role
+
+00:24:57.000 --> 00:25:02.000
+You make decisions about data
+
+00:25:02.000 --> 00:25:08.000
+So you decide to put it in this database, you decide to send it to this person, you decide to
+
+00:25:08.000 --> 00:25:16.000
+transform it, write a… have a program that transform it from one state to another state. All the things that you're doing
+
+00:25:16.000 --> 00:25:26.000
+All the processes and storage that you have in your IT system, that's data management
+
+00:25:26.000 --> 00:25:38.000
+But data governance is the structure for making those decisions. So what it's saying is in the early days when computing was new and IT was new.
+
+00:25:38.000 --> 00:25:46.000
+Basically, people just did whatever they thought was best. It was
+
+00:25:46.000 --> 00:25:57.000
+programming was new, the computers were new. So data management was all we had people that knew how to write programs, that knew how to manage data
+
+00:25:57.000 --> 00:26:01.000
+And move it around, made all the decisions
+
+00:26:01.000 --> 00:26:07.000
+But as this became more and more important, it became clear that not all decisions were good.
+
+00:26:07.000 --> 00:26:14.000
+Decisions to put personally identifiable information out in a database that's accessible to the public
+
+00:26:14.000 --> 00:26:17.000
+Wasn't necessarily a good idea
+
+00:26:17.000 --> 00:26:31.000
+Because people could get hold of it and then start using it for scamming and all kinds of illegal things. So this began to see that data needs management and protection
+
+00:26:31.000 --> 00:27:00.000
+And so the data governance started to develop to say, okay, well, all right, you can't just do anything you want with the data. There are certain rules
+
+00:27:00.000 --> 00:27:08.000
+So there's lots of rules that you would have about who could drive them. You had to be a licensed driver. Maybe you have to have training
+
+00:27:08.000 --> 00:27:20.000
+You have to park it, you have to lock it, all kinds of things that would… and see that it has proper maintenance at certain intervals. So lots and lots of rules that help protect that asset
+
+00:27:20.000 --> 00:27:34.000
+So the same thing is true about data governance. You need those rules to be sure that when people make decisions or decide to do something with data, that it does not create any risk
+
+00:27:34.000 --> 00:27:38.000
+or violate any type of
+
+00:27:38.000 --> 00:27:40.000
+outside
+
+00:27:40.000 --> 00:27:46.000
+governance that might have from other organizations like
+
+00:27:46.000 --> 00:27:57.000
+There's certain regulatory agencies that regulate what you can do, can and can't do. For example, in banking. And so you want to make sure that
+
+00:27:57.000 --> 00:28:11.000
+Your governance covers all those things that so that you don't create risk or violate regulatory rules and that you're actually using the data efficiently
+
+00:28:11.000 --> 00:28:15.000
+One of the fundamental principles of data governance is
+
+00:28:15.000 --> 00:28:22.000
+really understanding what data do you have, and being sure that it's… you've got it
+
+00:28:22.000 --> 00:28:25.000
+catalog so that you know what data you have
+
+00:28:25.000 --> 00:28:29.000
+And you know what's in it, and you know how people are using it
+
+00:28:29.000 --> 00:28:35.000
+So data governance is really just exerting control over your data assets
+
+00:28:35.000 --> 00:28:40.000
+And it's very important. It's become a huge
+
+00:28:40.000 --> 00:28:45.000
+Matter of fact, a lot of our graduates are now employed in this area
+
+00:28:45.000 --> 00:28:47.000
+In the area of data governance
+
+00:28:47.000 --> 00:28:55.000
+Because every company, every organization, whether they're a for-profit or nonprofit
+
+00:28:55.000 --> 00:28:58.000
+military, whatever, they
+
+00:28:58.000 --> 00:29:06.000
+Pretty much now everyone has some type of data governance program because they understand the risk of not having it
+
+00:29:06.000 --> 00:29:10.000
+So we talked about roles and responsibilities
+
+00:29:10.000 --> 00:29:23.000
+And most one way that we kind of capture this, especially in data governance, but it applies to other types of governance as well, is what's called a RACI model, R-A-C-I, it's an acronym
+
+00:29:23.000 --> 00:29:28.000
+And we'll go through, you
+
+00:29:28.000 --> 00:29:35.000
+what individuals in an organization, what their role would be. And by the way, their role
+
+00:29:35.000 --> 00:29:41.000
+They can have multiple roles depending on their relationship to certain types of data.
+
+00:29:41.000 --> 00:29:45.000
+So R stands for responsible
+
+00:29:45.000 --> 00:29:52.000
+And that… and that would be a person who's responsible for doing something that actually carries out
+
+00:29:52.000 --> 00:29:54.000
+Like
+
+00:29:54.000 --> 00:30:01.000
+programmer or data steward, somebody that actually is responsible for getting something done
+
+00:30:01.000 --> 00:30:03.000
+For action, if you will
+
+00:30:03.000 --> 00:30:15.000
+As opposed to A stands for accountable. And that's someone that makes sure that the actions or the changes are taken, like an owner or a trustee
+
+00:30:15.000 --> 00:30:23.000
+They're in charge, but they don't necessarily actually do it, so it's like a manager or a director
+
+00:30:23.000 --> 00:30:28.000
+They're held accountable by the organization to see that certain things get done
+
+00:30:28.000 --> 00:30:39.000
+But those that are accountable don't necessarily do it themselves. They're in charge of, or usually have authority over people who are responsible for making those changes.
+
+00:30:39.000 --> 00:30:48.000
+So in data governance, we make a distinction between responsible and accountable
+
+00:30:48.000 --> 00:30:52.000
+And then the C stands for consultant
+
+00:30:52.000 --> 00:30:54.000
+So
+
+00:30:54.000 --> 00:31:00.000
+This means someone who should be consulted before a change is made
+
+00:31:00.000 --> 00:31:11.000
+So, for example, here we have governance here at the university and we have these data systems that keep track of students and their grades
+
+00:31:11.000 --> 00:31:15.000
+The professors in their classes
+
+00:31:15.000 --> 00:31:21.000
+And so often there will be proposals for changes to the way certain types of grades are held
+
+00:31:21.000 --> 00:31:27.000
+For example, recently there was a change regarding eye grades, incomplete grades
+
+00:31:27.000 --> 00:31:34.000
+And so how they were given and how they were supposed to be cleared
+
+00:31:34.000 --> 00:31:36.000
+So
+
+00:31:36.000 --> 00:31:39.000
+What you don't want to happen is
+
+00:31:39.000 --> 00:31:52.000
+You don't want someone, for example, in IT or in the registrar's department to make a decision about a change to the way a certain grade is given or handled
+
+00:31:52.000 --> 00:31:59.000
+Without consulting those people that give it, the professors and the teachers and the deans and administrators
+
+00:31:59.000 --> 00:32:10.000
+So these would be people who are consulted. They're not actually going to be responsible for making the change in the IT system that changes the way a grade is handled
+
+00:32:10.000 --> 00:32:19.000
+And someone who would be accountable would be someone in the IT organization, like the CIO here on campus
+
+00:32:19.000 --> 00:32:29.000
+that make sure that the people responsible, the programmers responsible for the change, actually make that. But neither one of those
+
+00:32:29.000 --> 00:32:44.000
+really understands, you know, what's the impact of changing the procedure around the grade. So before those changes are made, there should be consultation with the people who are actually giving those grades, professors
+
+00:32:44.000 --> 00:32:49.000
+And instructors who give those grades. So that would be someone who's consulted
+
+00:32:49.000 --> 00:33:05.000
+And then finally, there's those who need to be informed about the changes. They don't necessarily have any input into how the change is made or if the change is made, but they need to be informed. They need to know that something is changing. So in this case
+
+00:33:05.000 --> 00:33:08.000
+It would be the
+
+00:33:08.000 --> 00:33:16.000
+The students, in the case of change in the way you're handling a grade like an I grade
+
+00:33:16.000 --> 00:33:25.000
+They need to be informed so they can understand what that means on their transcript and what it means when they go for a job or whatever
+
+00:33:25.000 --> 00:33:36.000
+So they need to be informed that there's some change that's happened, but they're not really need to be consulted about it beforehand. That's a job for the professors
+
+00:33:36.000 --> 00:33:43.000
+And they don't actually make those changes. This is all done by the IT staff.
+
+00:33:43.000 --> 00:33:49.000
+So this is what we call the RICE model. And
+
+00:33:49.000 --> 00:34:00.000
+And the same person could have different roles. They could be responsible for doing something and at the same time be accountable for something else.
+
+00:34:00.000 --> 00:34:09.000
+or consulted about something else. So these roles change in the context of the actual data that's being
+
+00:34:09.000 --> 00:34:13.000
+are regulated
+
+00:34:13.000 --> 00:34:19.000
+So data governance is basically about communication and control
+
+00:34:19.000 --> 00:34:22.000
+And again.
+
+00:34:22.000 --> 00:34:31.000
+Governance for some people they consider it a bad word
+
+00:34:31.000 --> 00:34:37.000
+You know, people don't like to be told what to do and data governance has had a hard time
+
+00:34:37.000 --> 00:34:42.000
+And being accepted, although it's now pretty well universally accepted in organizations
+
+00:34:42.000 --> 00:34:54.000
+But at first, it ran into a lot of problems because people didn't want to be told what to do, but it is about exerting control over data assets. So it's not really
+
+00:34:54.000 --> 00:34:56.000
+Any way to get around it
+
+00:34:56.000 --> 00:35:02.000
+I mean, people have used different types of terminology to make it softer. They've
+
+00:35:02.000 --> 00:35:08.000
+talked about, instead of calling it data governance, some people call it data enablement
+
+00:35:08.000 --> 00:35:19.000
+Other terms that you'll see out there, but it does come down to these two things. You have to an organization has to exert control over its data assets
+
+00:35:19.000 --> 00:35:25.000
+And then communication is very, very important. So those are really the two main
+
+00:35:25.000 --> 00:35:29.000
+drivers of governance
+
+00:35:29.000 --> 00:35:43.000
+So it really needs to reflect a single point of communication about all the data in the organization. Now, this is pretty ambitious and very few really fully attain this
+
+00:35:43.000 --> 00:35:54.000
+But the idea is that you're going to catalog or have in one place a dictionary or typically called a data catalog
+
+00:35:54.000 --> 00:36:06.000
+Of all of the… that describes all the information, whether it's actual input information or information that you generate, the organization generates.
+
+00:36:06.000 --> 00:36:13.000
+All of that needs to be accessible and cataloged in one place
+
+00:36:13.000 --> 00:36:24.000
+Along with things like the data quality rules, compliance rules, all those kinds of things need to be in one place that can be referenced
+
+00:36:24.000 --> 00:36:30.000
+And that's in what we call the data governance office or organization
+
+00:36:30.000 --> 00:36:36.000
+And so it's a single point of control
+
+00:36:36.000 --> 00:36:40.000
+So that everything that happens
+
+00:36:40.000 --> 00:36:50.000
+Changes to data and changes to data processes have to be approved before they go into effect. They have to be sure that they meet
+
+00:36:50.000 --> 00:36:54.000
+The requirements of the
+
+00:36:54.000 --> 00:37:05.000
+governance documents. So again, as we said in the beginning, before you… when you're doing data management and you're changing or acting on the data in some way, maybe you're just moving it
+
+00:37:05.000 --> 00:37:17.000
+You have to follow the rules for what you're doing. You can't make decisions to do things that don't follow the decision rules
+
+00:37:17.000 --> 00:37:22.000
+things that could cause threat or risk to the organization.
+
+00:37:22.000 --> 00:37:33.000
+So, you need that single point of control, and you need to communicate so that everybody knows what data you have, what's going on. So typically in data governance
+
+00:37:33.000 --> 00:37:37.000
+A good example is when you're doing
+
+00:37:37.000 --> 00:37:43.000
+software changes, and most companies have a software development lifecycle that follows
+
+00:37:43.000 --> 00:37:46.000
+you know, have you a release of
+
+00:37:46.000 --> 00:37:59.000
+of a piece of software that you're using in the organization. Maybe it's some customer online portal and you have a release of that and it's stable, everybody's happy with it
+
+00:37:59.000 --> 00:38:04.000
+And then someone comes up with the idea that it needs to be changed
+
+00:38:04.000 --> 00:38:19.000
+Well, it's the same process, just like you would govern that through the software development lifecycle to say, no, a programmer can't just go in and add a feature to a production software. It has to go through an approval process
+
+00:38:19.000 --> 00:38:32.000
+So, the same thing is true for data. Someone really wants to make changes to data, to the data structure, to the data architecture, like change the schema of a relational database
+
+00:38:32.000 --> 00:38:38.000
+That needs to go through an approval process, just like changes in software.
+
+00:38:38.000 --> 00:38:43.000
+Now, again, this is fairly new. In the old days, people didn't
+
+00:38:43.000 --> 00:38:48.000
+They treasured the idea of, yes, we need to be careful about changing our programs
+
+00:38:48.000 --> 00:38:54.000
+But they didn't work so careful about the idea of changing data.
+
+00:38:54.000 --> 00:38:59.000
+As a matter of fact, one of the biggest issues
+
+00:38:59.000 --> 00:39:05.000
+That most companies have faced, and this is what really brought out the whole idea of
+
+00:39:05.000 --> 00:39:11.000
+The need for information quality and data quality is the idea of the
+
+00:39:11.000 --> 00:39:13.000
+data warehouse
+
+00:39:13.000 --> 00:39:19.000
+And these were almost always implemented in a relational database
+
+00:39:19.000 --> 00:39:21.000
+So what's the first thing that happens
+
+00:39:21.000 --> 00:39:25.000
+If you decide that you're going to use a relational database
+
+00:39:25.000 --> 00:39:31.000
+What's the first thing you have to do in planning for a relational database?
+
+00:39:31.000 --> 00:39:34.000
+Anyone
+
+00:39:34.000 --> 00:39:44.000
+What comes before you actually build the database?
+
+00:39:44.000 --> 00:39:56.000
+Well, you need to have data, but even before you can put the data in, you need what?
+
+00:39:56.000 --> 00:39:57.000
+Yeah, what do we call those? Anybody know what you call the
+
+00:39:57.000 --> 00:39:58.000
+You need to have data
+
+00:39:58.000 --> 00:40:00.000
+You build a plan
+
+00:40:00.000 --> 00:40:04.000
+The data specs
+
+00:40:04.000 --> 00:40:05.000
+For relational databases, they have a special name for it
+
+00:40:05.000 --> 00:40:07.000
+Critical data
+
+00:40:07.000 --> 00:40:14.000
+An entity relationship diagram
+
+00:40:14.000 --> 00:40:15.000
+Oh
+
+00:40:15.000 --> 00:40:27.000
+Yeah, but it has a name. It's called the schema, right? It's the database schema. You're right. I mean, it's all the rules, you know, what tables am I going to have and what's going to be the foreign key relationships between those tables
+
+00:40:27.000 --> 00:40:30.000
+So that all gets mapped out
+
+00:40:30.000 --> 00:40:37.000
+Before you put any data, you have to set all that up in your relational database, right? So you set up the model first
+
+00:40:37.000 --> 00:40:44.000
+And then once you made that decision, this is what the model is going to look like every time you get data
+
+00:40:44.000 --> 00:40:53.000
+You have to force it into that model. So even though your raw data may come in in one way, one format
+
+00:40:53.000 --> 00:41:02.000
+When you put it into your relational database, you break it up and transform it so that it fits that schema model.
+
+00:41:02.000 --> 00:41:07.000
+And this went on for years and years
+
+00:41:07.000 --> 00:41:16.000
+And the problem is that these relational schemas, once you adopt them and start using them, it's very difficult to change them.
+
+00:41:16.000 --> 00:41:21.000
+Usually the easiest way to make a change in a schema
+
+00:41:21.000 --> 00:41:26.000
+Without having to redo all of your data is to add a new table
+
+00:41:26.000 --> 00:41:41.000
+And often, even in the original schemas, when you set up a table, many people often put what they called an -oh column in there, in case they forgot some item of data, they would have some extra columns to put things in
+
+00:41:41.000 --> 00:41:48.000
+And then when they had got new relationships, because things change, businesses change, data changes
+
+00:41:48.000 --> 00:41:52.000
+what people, the products that you're building change
+
+00:41:52.000 --> 00:41:59.000
+And so, it turns out that relational databases were not very flexible in that
+
+00:41:59.000 --> 00:42:03.000
+And that kind of situation
+
+00:42:03.000 --> 00:42:08.000
+And so there was a guy named, I believe his name was George Box
+
+00:42:08.000 --> 00:42:12.000
+He was famous in this area
+
+00:42:12.000 --> 00:42:25.000
+And he's often quoted as saying, all models are wrong, but some are useful. And what he meant by that was that no matter how well you thought out your schema for your database
+
+00:42:25.000 --> 00:42:34.000
+It's either wrong when you implemented it, or it's going to be wrong in the future when things change
+
+00:42:34.000 --> 00:42:38.000
+And so
+
+00:42:38.000 --> 00:42:53.000
+This whole idea of how you change your data architecture led to this idea of what's called a data lake
+
+00:42:53.000 --> 00:42:57.000
+And so what most people use now
+
+00:42:57.000 --> 00:43:05.000
+Instead of putting data and transforming it directly into a relational database
+
+00:43:05.000 --> 00:43:11.000
+Take the data and land it in its original form in a storage system called a data lake.
+
+00:43:11.000 --> 00:43:20.000
+And the reason for that is that to try to avoid this problem, if I've built a relational database
+
+00:43:20.000 --> 00:43:36.000
+And as soon as I get data, I transform the data and put it into my relational database. And then I see that I need to change everything. It's very hard to back up. It's very hard to back out and get back to the original data if you don't keep
+
+00:43:36.000 --> 00:43:43.000
+So what most organizations started doing is just saying, well, we'll keep the original data
+
+00:43:43.000 --> 00:43:51.000
+We'll build a model. If the model is wrong, we'll just rerun the model. We'll change the model. We've still got all the original data
+
+00:43:51.000 --> 00:43:55.000
+And we will run it and get the results that we really want.
+
+00:43:55.000 --> 00:44:00.000
+It's not exactly that simple, but it's the idea, it's the reason
+
+00:44:00.000 --> 00:44:05.000
+And then, people still wanted to build
+
+00:44:05.000 --> 00:44:09.000
+data warehouse
+
+00:44:09.000 --> 00:44:11.000
+And
+
+00:44:11.000 --> 00:44:14.000
+So
+
+00:44:14.000 --> 00:44:20.000
+A lot of people combine these ideas of a data lake and a data warehouse
+
+00:44:20.000 --> 00:44:22.000
+And
+
+00:44:22.000 --> 00:44:26.000
+So they call these systems lakehouses sometimes
+
+00:44:26.000 --> 00:44:30.000
+But anyway, we can see that
+
+00:44:30.000 --> 00:44:37.000
+We have to exert control. Communication and control are fundamental to the ideas of data governance
+
+00:44:37.000 --> 00:44:46.000
+So again, as we mentioned, the main drivers for adopting data governance
+
+00:44:46.000 --> 00:44:48.000
+Risk and compliance
+
+00:44:48.000 --> 00:44:53.000
+The risk is we don't want to do something that creates risk for us
+
+00:44:53.000 --> 00:45:00.000
+like putting data out where it could be easily accessible or easily leaked or stolen
+
+00:45:00.000 --> 00:45:03.000
+And then compliance. In other words.
+
+00:45:03.000 --> 00:45:19.000
+If regulatory agency says that I need to keep data, certain types of data for seven years, I want to be sure that I comply with that. I don't want to accidentally go out and delete a bunch of data that after five years
+
+00:45:19.000 --> 00:45:23.000
+And then the compliance organization
+
+00:45:23.000 --> 00:45:40.000
+The federal agency or whoever is giving that regulation comes in and discovers, you know, I don't have that, I haven't complied with keeping it for 7 years, or conversely, I'm supposed to dispose of the data after 3 years, and they come in and find that I still have that data
+
+00:45:40.000 --> 00:45:50.000
+So compliance, which usually comes through some type of an audit by an external agency. So risk of doing something wrong yourself
+
+00:45:50.000 --> 00:46:05.000
+or doing something, or not following regulations are two of the big motivators for having governance in place so that you can be sure that people are making the right decisions about data.
+
+00:46:05.000 --> 00:46:22.000
+The data access controls, proving that you have compliance through audit, change control to be sure when you make any changes to the systems or the data, that it's not going to mess… it's not going to create risk, and it's not going to violate some compliance.
+
+00:46:22.000 --> 00:46:25.000
+The other is
+
+00:46:25.000 --> 00:46:35.000
+Organizational transformation, and this is if you decide that you want to, again, if you
+
+00:46:35.000 --> 00:46:44.000
+We have another course that will be taught this spring called Project and Change Management
+
+00:46:44.000 --> 00:46:52.000
+So we think about organizational transformation in sort of a big way of saying, well, you know.
+
+00:46:52.000 --> 00:46:58.000
+Company A bought company B, and so now they're in a new company, and they're gonna have to change the way they do things.
+
+00:46:58.000 --> 00:47:05.000
+That's certainly one way that it happens. But another way that's perhaps more important
+
+00:47:05.000 --> 00:47:11.000
+is the continual change that organizations need to make to keep up with the changes
+
+00:47:11.000 --> 00:47:13.000
+Society and
+
+00:47:13.000 --> 00:47:21.000
+In markets, and economy, all kinds of things that are going on all the time
+
+00:47:21.000 --> 00:47:28.000
+Companies have to be more agile and be able to change and governance can help with that
+
+00:47:28.000 --> 00:47:35.000
+When you have to have new capabilities and understand changes, then if you have a good governance
+
+00:47:35.000 --> 00:47:37.000
+program
+
+00:47:37.000 --> 00:47:55.000
+Then one of the things that, again, it helps you with is understanding what data you have, how you're using that data, where it's located, and generally data is going to be underpinning of many transformations. You're going to try to do something new
+
+00:47:55.000 --> 00:48:00.000
+I can remember back the change when social media became very important
+
+00:48:00.000 --> 00:48:09.000
+Data architectures were not keeping social media tags and handles
+
+00:48:09.000 --> 00:48:19.000
+They were just, you know, they were just catching up with email addresses. They were mainly pinned on names and addresses for postal
+
+00:48:19.000 --> 00:48:24.000
+So, as these things change in society, people become more social
+
+00:48:24.000 --> 00:48:29.000
+aware and using more of these social platforms
+
+00:48:29.000 --> 00:48:37.000
+media platforms, then this is produced a lot of change. There's constant change out there in the market
+
+00:48:37.000 --> 00:48:50.000
+There's a lot of changes going on now with AI as new capabilities. And so how is that, if I'm going to start adopting AI, I need even more governance than I had before.
+
+00:48:50.000 --> 00:48:56.000
+So, and there's sort of a big thing going on right now
+
+00:48:56.000 --> 00:49:01.000
+to say, okay, with the introduction of AI into organizations
+
+00:49:01.000 --> 00:49:11.000
+It certainly creates a lot of risk and eventually will create some compliance. And it's certainly driving organizational transformation.
+
+00:49:11.000 --> 00:49:18.000
+So all these things are part of data governance, and so the controversy sort of now, I shouldn't say controversy, but
+
+00:49:18.000 --> 00:49:29.000
+But the experts are kind of divided now of whether AI should come under the ordinary data governance. In other words, be absorbed in the current data governance programs
+
+00:49:29.000 --> 00:49:39.000
+Or is AI so special that you need AI governance? You need a special governance that's different than ordinary data governance to govern AI.
+
+00:49:39.000 --> 00:49:48.000
+And this hasn't quite been settled yet. I think that in most cases, it's sort of a hybrid. The data governance
+
+00:49:48.000 --> 00:49:55.000
+organizations that are already there are undertaking to absorb, to some extent, the AI governance
+
+00:49:55.000 --> 00:50:00.000
+But it is extending the whole concept of data governance
+
+00:50:00.000 --> 00:50:07.000
+In my opinion, though, I don't think it's that much different in the sense that what most people are moving toward
+
+00:50:07.000 --> 00:50:12.000
+is Agentic AI right? So everyone familiar with Agentic AI
+
+00:50:12.000 --> 00:50:21.000
+This idea that going from a simple model of prompt and response
+
+00:50:21.000 --> 00:50:32.000
+You know, you go to ChatGPT or Gemini on your computer, and you ask it a question, and it gives you an answer, and you can ask it another. So it's just a back and forth dialogue
+
+00:50:32.000 --> 00:50:34.000
+Prompt and response, prompt and response
+
+00:50:34.000 --> 00:50:39.000
+But now they all have new capabilities where you can
+
+00:50:39.000 --> 00:50:50.000
+give it more personality, and you can say, I want to create an agent to do something for me, and I give it empowerment to actually do things
+
+00:50:50.000 --> 00:50:55.000
+Sort of like the Racy model of response. I give it responsibilities
+
+00:50:55.000 --> 00:51:00.000
+Through the ability, for example, to go in and access my email
+
+00:51:00.000 --> 00:51:05.000
+And so I want an agent that every morning goes into my email and looks for
+
+00:51:05.000 --> 00:51:12.000
+certain types of messages that are important to me and puts them at the top of the queue for me, or something like this
+
+00:51:12.000 --> 00:51:19.000
+Or an agent that goes out and makes automatic responses or automatically deletes certain emails
+
+00:51:19.000 --> 00:51:29.000
+So they're agents in the sense that they have empowerment to actually do things. They don't just give you an answer and let you try to do something
+
+00:51:29.000 --> 00:51:37.000
+In a response to a prompt, they actually… it's like a programming language. You can give it things to do, and it goes out
+
+00:51:37.000 --> 00:51:54.000
+automatically does those things for you. And so now these agents are, but they're really becoming like employees. Matter of fact, when you create an agent, you typically give it a job description, just like you would give a new employee a job description
+
+00:51:54.000 --> 00:51:56.000
+Of what they're supposed to be doing
+
+00:51:56.000 --> 00:51:59.000
+And so, to me
+
+00:51:59.000 --> 00:52:04.000
+Data governance is already kind of covered that is that
+
+00:52:04.000 --> 00:52:15.000
+in the traditional data governance, you had training. You say, okay, new employee comes in, here, you need to become familiar with our data governance, especially if they're working in the
+
+00:52:15.000 --> 00:52:25.000
+The IT or the data analytics part of the company, then here's the things you really need the rules that you need to follow when you're working with data
+
+00:52:25.000 --> 00:52:31.000
+And the same thing is going to be true with these agents. They need to be governed
+
+00:52:31.000 --> 00:52:37.000
+I don't know if you've been following the news, but it turns out that some of these agents
+
+00:52:37.000 --> 00:52:42.000
+Sort of think on their own and avoid these rules
+
+00:52:42.000 --> 00:52:48.000
+So even though you tell it that it's not supposed to do certain things, I want you to do this, but not this
+
+00:52:48.000 --> 00:52:54.000
+Sometimes it will go ahead and do things that you didn't want it to do
+
+00:52:54.000 --> 00:53:03.000
+There's been a couple of recent events over that. I don't know if you're familiar with the one where
+
+00:53:03.000 --> 00:53:19.000
+The company wrote some agents, and they went rogue and decided to break into Hugging Face repository and start doing things on their own that they weren't programmed to do. But this is the whole idea of data governance. Your rules that you're supposed to follow
+
+00:53:19.000 --> 00:53:22.000
+In the case of humans
+
+00:53:22.000 --> 00:53:33.000
+You don't follow the rules and you get fired. The problem with agents is if they don't follow the rules, they're working automatically in an unseen environment in the computer
+
+00:53:33.000 --> 00:53:37.000
+They can do a tremendous amount of damage before that's discovered
+
+00:53:37.000 --> 00:53:46.000
+So, there's a lot of things going on now, a lot of research, even some that's going on here at the university on how to
+
+00:53:46.000 --> 00:53:57.000
+to govern these agents, how to be sure that they don't start doing things that you ask them not to do.
+
+00:53:57.000 --> 00:54:10.000
+And then another reason for data governance is organizational integration. This goes back to the original thing I was talking about where one company acquires another company or two companies merge together
+
+00:54:10.000 --> 00:54:13.000
+then it's very important
+
+00:54:13.000 --> 00:54:20.000
+If both of them have very good data governance, even though the data governance rules may be somewhat different
+
+00:54:20.000 --> 00:54:27.000
+If they have good data governance, at least they already have under control the knowledge of what data that they have
+
+00:54:27.000 --> 00:54:30.000
+how it's being used and
+
+00:54:30.000 --> 00:54:38.000
+Where it's located. So then it just it becomes a simpler job to rationalize and
+
+00:54:38.000 --> 00:54:41.000
+standardize into one
+
+00:54:41.000 --> 00:54:48.000
+Data governance operations so that the new acquisition or the merger of the companies
+
+00:54:48.000 --> 00:54:52.000
+It doesn't lose control
+
+00:54:52.000 --> 00:54:56.000
+And it makes organizational integration much smoother
+
+00:54:56.000 --> 00:55:02.000
+So when they share their data and do data analysis, it becomes easier to bring those things together.
+
+00:55:02.000 --> 00:55:07.000
+So data governance has a lot of advantages
+
+00:55:07.000 --> 00:55:15.000
+And again, almost all organizations have some form of the — well, some people say every company has data governance
+
+00:55:15.000 --> 00:55:22.000
+It's just that some of them have never written it down. It's all in somebody's head
+
+00:55:22.000 --> 00:55:25.000
+And again.
+
+00:55:25.000 --> 00:55:30.000
+This is brought to bear in the idea of what we call data stewardship
+
+00:55:30.000 --> 00:55:34.000
+And it's stewardship
+
+00:55:34.000 --> 00:55:42.000
+There's another sort of controversy in data governance circles
+
+00:55:42.000 --> 00:55:50.000
+There's a tendency to say that certain people in an organization are data owners
+
+00:55:50.000 --> 00:55:57.000
+You know, somebody in the billing department says, you know, these
+
+00:55:57.000 --> 00:56:09.000
+The customer master billing master is mine. I own that. I'm responsible for and accountable for everything there
+
+00:56:09.000 --> 00:56:18.000
+But the problem with that is that it gets away from this idea of sharing and communication
+
+00:56:18.000 --> 00:56:26.000
+The and the idea that all of the data, whether it's for billing or whether it's for marketing
+
+00:56:26.000 --> 00:56:31.000
+whatever it's being used for in human and HR
+
+00:56:31.000 --> 00:56:38.000
+It belongs to the organization, not to individuals or departments within the organization
+
+00:56:38.000 --> 00:56:45.000
+And so this has led to the concept of data stewardship. Rather than data ownership, it's the idea
+
+00:56:45.000 --> 00:56:56.000
+The information is an organizational asset. It belongs to the organization and that no one person, department, or group owns the data
+
+00:56:56.000 --> 00:57:02.000
+They are only stewards, which means caretakers of the data on behalf of the organization.
+
+00:57:02.000 --> 00:57:12.000
+Again, it's hard to get away from. I still hear all the time when I go into organizations, they'll say, okay, who owns this database? Who owns this data
+
+00:57:12.000 --> 00:57:15.000
+Who's the data owner? Who's the product owner
+
+00:57:15.000 --> 00:57:22.000
+And this idea of stewardship has not taken off a lot
+
+00:57:22.000 --> 00:57:31.000
+At least in the use of the terminology, but the concept is still there with data governance, it's a shared responsibility
+
+00:57:31.000 --> 00:57:36.000
+But where it's very helpful is
+
+00:57:36.000 --> 00:57:39.000
+These data management decisions
+
+00:57:39.000 --> 00:57:47.000
+The reason we don't want these to be done unilaterally, somebody says, well, I'm the owner of the billing database
+
+00:57:47.000 --> 00:57:56.000
+Therefore, the idea of ownership also carries with it the idea of control, which is anathema to data governance
+
+00:57:56.000 --> 00:57:58.000
+In data governance
+
+00:57:58.000 --> 00:58:08.000
+You don't want unilateral decisions. You want to take into account, this is the communication part, the potential impact on all parts of the organization.
+
+00:58:08.000 --> 00:58:13.000
+And unfortunately, it's something I see here on our campus a lot is that
+
+00:58:13.000 --> 00:58:23.000
+Again, we supposedly have data governance, but it doesn't always operate smoothly. And somebody will, especially in the IT organization
+
+00:58:23.000 --> 00:58:34.000
+Somebody in registrar's office or other places will make a decision to say, well, this is going to make things run more smoothly in my department or my operation
+
+00:58:34.000 --> 00:58:43.000
+Without thinking about what are the consequences of it to other parts of the organization. We've had so many cases where
+
+00:58:43.000 --> 00:58:51.000
+New systems or changes to systems have been made that have really created chaos in other parts of the university
+
+00:58:51.000 --> 00:58:52.000
+So,
+
+00:58:52.000 --> 00:59:07.000
+To really do data governance properly, you need that communication before you make any changes, especially significant changes. Everybody gets consulted back to the sea of the RACI model
+
+00:59:07.000 --> 00:59:14.000
+To say, okay, if we make this change, how is it going to impact your operations
+
+00:59:14.000 --> 00:59:21.000
+So these are some of the basic ideas of data governance and why it can really be helpful
+
+00:59:21.000 --> 00:59:25.000
+But again, because of the control part, many people
+
+00:59:25.000 --> 00:59:34.000
+sort of rejected, and they say, you know, I don't want any more control, I've got enough problems that things are, and now I've got somebody else telling me what to do
+
+00:59:34.000 --> 00:59:46.000
+But basically, it's a recognition that data has become a really important asset in an organization, and it needs control, it needs authority exercised over it
+
+00:59:46.000 --> 00:59:51.000
+So that doesn't create risk or noncompliance with regulation
+
+00:59:51.000 --> 00:59:59.000
+So if you're setting up a program, there's some steps you need to follow, starting with defining your mission and what your initial focus
+
+00:59:59.000 --> 01:00:04.000
+And you have to develop policies, standards, strategy
+
+01:00:04.000 --> 01:00:14.000
+Things to consider, data quality, privacy, compliance, security, architecture, data warehousing, business intelligence, management alignment. So there's a lot of things
+
+01:00:14.000 --> 01:00:19.000
+to consider, but typically you start off with certain
+
+01:00:19.000 --> 01:00:29.000
+focus that really comes out of what your mission is because data governance for an entire organization, especially large organizations
+
+01:00:29.000 --> 01:00:35.000
+is impossible to implement overall completely
+
+01:00:35.000 --> 01:00:47.000
+It sometimes takes years and sometimes it's just not successful at all because the companies are so big and they don't put enough focus on the data governance program
+
+01:00:47.000 --> 01:00:56.000
+But nevertheless, it's still very important. So most successful data governance, like eating the elephant, you have to do it one bite at a time
+
+01:00:56.000 --> 01:01:02.000
+And so the focus can come in many different ways
+
+01:01:02.000 --> 01:01:06.000
+Often what happens is that the initial focus
+
+01:01:06.000 --> 01:01:11.000
+is not on all the data in the organization, but just one type of data
+
+01:01:11.000 --> 01:01:16.000
+They're going to focus on one type of data. Maybe if it's
+
+01:01:16.000 --> 01:01:25.000
+and a retail organization, maybe the initial focus is we're really going to start exercising governance over customer data
+
+01:01:25.000 --> 01:01:38.000
+Other data, you know, inventory data, things like that, we're not ready for that. So our initial focus is going to be on customer data or some other type of data. That's one way it sometimes happens
+
+01:01:38.000 --> 01:01:50.000
+A second way that the initial focus may come if I've got an organization that has many different divisions or departments
+
+01:01:50.000 --> 01:01:56.000
+I can say, well, I'm going to implement data governance in this department or this unit
+
+01:01:56.000 --> 01:02:02.000
+And they're going to fully implement it over all their data, but just the data that's in their department.
+
+01:02:02.000 --> 01:02:07.000
+So that's another way to divide it up and take one bite
+
+01:02:07.000 --> 01:02:14.000
+Is to say, well, either I'm going to do it by one type of data, or I'm going to do it for one part of the organization
+
+01:02:14.000 --> 01:02:25.000
+The third one that I've seen often, too, as well, is that organizations are getting ready to undertake a big project
+
+01:02:25.000 --> 01:02:30.000
+They're going to be overhauling their data where they're going to put a new data warehouse, something like this
+
+01:02:30.000 --> 01:02:36.000
+Then they say, okay, we're going to implement full data governance for this project
+
+01:02:36.000 --> 01:02:50.000
+whatever data this project is touching, whatever systems, that's where we're going to place our governance and write our policies and standards that have to be followed for this particular project.
+
+01:02:50.000 --> 01:02:53.000
+So those are the three most common ways
+
+01:02:53.000 --> 01:02:58.000
+the programs get started, and it's
+
+01:02:58.000 --> 01:03:08.000
+There are still companies that say, oh, we're going to start off, we're gonna govern all of the data overall, the entire organization. But unless it's a fairly small organization
+
+01:03:08.000 --> 01:03:15.000
+That's extremely difficult to do because there's a lot of work that has to be done
+
+01:03:15.000 --> 01:03:23.000
+So, typically, it starts off with a value state. Why is it that we're putting governance in? What value is it going to create for us
+
+01:03:23.000 --> 01:03:30.000
+Remember, this is part of our definition of information quality is that it really talks about value
+
+01:03:30.000 --> 01:03:35.000
+Why would I want to do data governance if it doesn't create any value for me?
+
+01:03:35.000 --> 01:03:48.000
+So clearly stating what the value of setting up a data governance program is going to be is essential because if people don't see any value in it, they're not going to pay any attention to it, and it will be ineffective.
+
+01:03:48.000 --> 01:03:52.000
+So this is always the difficult part, just like for data quality
+
+01:03:52.000 --> 01:04:01.000
+establishing, you know, what is the value? Why is it important that we keep our… that we exercise
+
+01:04:01.000 --> 01:04:07.000
+Information quality, data quality rules over our data
+
+01:04:07.000 --> 01:04:13.000
+what values is that actually creating for the organization? Same is true for data governance
+
+01:04:13.000 --> 01:04:16.000
+So you really should start with a value statement
+
+01:04:16.000 --> 01:04:22.000
+And then a roadmap of, okay, how are we going to do this? And this is where the initial focus comes in
+
+01:04:22.000 --> 01:04:31.000
+Because again, most of the time you can't implement it over the entire organization. So, what's my roadmap for getting there?
+
+01:04:31.000 --> 01:04:42.000
+And then also, now that I have a roadmap, I need to develop an actual project plan and I need funding, who's going to sponsor this? Who believes in the value statement enough
+
+01:04:42.000 --> 01:04:44.000
+To
+
+01:04:44.000 --> 01:04:49.000
+Put the budget in that we can actually implement this program and sustain the program
+
+01:04:49.000 --> 01:04:55.000
+So remember, just like information quality
+
+01:04:55.000 --> 01:05:04.000
+is a program, in other words, it's ongoing. It's something that happens constantly. It's not a project that you have a start and an end
+
+01:05:04.000 --> 01:05:17.000
+Here, you might have a project to implement data governance, but the data governance itself needs to be ongoing, just like, so it's a program, just like the information quality program
+
+01:05:17.000 --> 01:05:21.000
+So you design that program and deploy it
+
+01:05:21.000 --> 01:05:31.000
+Who are the people who's going to be responsible? What are the racy roles within of the personnel that are in the program
+
+01:05:31.000 --> 01:05:36.000
+And then put it into action. You deploy it out and start doing it
+
+01:05:36.000 --> 01:05:39.000
+In which case, you're now governing the data
+
+01:05:39.000 --> 01:05:50.000
+Once you have deployed and the program is placed, now you're actually governing the data and you want to monitor and measure to be sure that it's ongoing
+
+01:05:50.000 --> 01:05:55.000
+that I'm getting the value that I said that I was going to get in the beginning
+
+01:05:55.000 --> 01:06:06.000
+that I am following the compliance rules, that I am avoiding risk, all of these things, you can't manage what you don't measure
+
+01:06:06.000 --> 01:06:13.000
+So, just like anything, any other program, it needs to follow these steps.
+
+01:06:13.000 --> 01:06:17.000
+So
+
+01:06:17.000 --> 01:06:23.000
+The data governance operating model typically looks like this
+
+01:06:23.000 --> 01:06:26.000
+Typically, there's an executive board
+
+01:06:26.000 --> 01:06:34.000
+The charters. In other words, this is… these are the top, the CEOs and the CO and people like that, that are the executives
+
+01:06:34.000 --> 01:06:39.000
+It needs to be supported from the very highest part of the organization
+
+01:06:39.000 --> 01:06:43.000
+And it typically starts off with what's called a data governance charter
+
+01:06:43.000 --> 01:06:52.000
+And this is just a charter. It just says we want data governance. It typically states the value proposition. Here's why we want it
+
+01:06:52.000 --> 01:06:58.000
+And here are the things that we're going to govern. And so typically we'll have things in there
+
+01:06:58.000 --> 01:07:10.000
+The data warehouse, the master data management, our customer management system, our data quality program typically is integrated
+
+01:07:10.000 --> 01:07:12.000
+And it's not
+
+01:07:12.000 --> 01:07:24.000
+giving all the rules and for making decisions in the charter, it's just saying the company will do this. The organization is going to do it, and it's going to look like this
+
+01:07:24.000 --> 01:07:29.000
+And typically, this is where the roles, like, if there's going to be a data governance
+
+01:07:29.000 --> 01:07:37.000
+director that's going to be in charge of everything. Are there going to be data stewards
+
+01:07:37.000 --> 01:07:44.000
+Many things that are in this charter, including things like how it will be funded
+
+01:07:44.000 --> 01:07:51.000
+This is what creates the program and creates the roles
+
+01:07:51.000 --> 01:07:57.000
+then the actual rules, or the governing rules
+
+01:07:57.000 --> 01:08:02.000
+Typically follow in data governance what we call policies
+
+01:08:02.000 --> 01:08:08.000
+So there would be a policy for master data management, a policy for information quality
+
+01:08:08.000 --> 01:08:11.000
+And these set the vision
+
+01:08:11.000 --> 01:08:14.000
+And the charter is what gives authority
+
+01:08:14.000 --> 01:08:23.000
+So the executives say we're going to have a data governance program, here's a charter that defines what the roles and responsibilities are
+
+01:08:23.000 --> 01:08:38.000
+And so then we need an actual governance authority because it's not the executive board. You don't want the CEO worrying about the data catalog every day or whether we're running risk in our customer master
+
+01:08:38.000 --> 01:08:40.000
+of exposure
+
+01:08:40.000 --> 01:08:52.000
+They're just saying we want this program, and here's how it's going to look like. And once the charter has been done, then the actual authority for day-to-day operations
+
+01:08:52.000 --> 01:08:54.000
+typically comes from what's
+
+01:08:54.000 --> 01:09:08.000
+It has many different names, people had a lot of different names. It was originally called a governance council. And the point of the governance council is that this is where the communication takes place
+
+01:09:08.000 --> 01:09:16.000
+A good data stewardship or governance council, or whatever you want to call it, your primary data governance authority
+
+01:09:16.000 --> 01:09:24.000
+needs representation from all parts of the organization, because this is where proposed changes come
+
+01:09:24.000 --> 01:09:34.000
+And this is where you get the round robin of saying, okay, look, IT is proposing to change from Informatica to IBM for their customer master
+
+01:09:34.000 --> 01:09:49.000
+And it'll involve these changes, then other people sitting there in the council where this is presented can be have a heads up and they can see, hey, well, that's fine and dandy, but
+
+01:09:49.000 --> 01:10:03.000
+If you do that, it's going to impact me, and so there could be some costs that you didn't figure into your acquisition costs. There are other costs to the operations of the organization, the way the new system is going to operate
+
+01:10:03.000 --> 01:10:09.000
+So you need that feedback to get the total picture of the impact of any type of change
+
+01:10:09.000 --> 01:10:18.000
+So the other thing you'll typically have are what are called data stewards. So data stewardship is the idea that
+
+01:10:18.000 --> 01:10:22.000
+That everyone is, you know responsible
+
+01:10:22.000 --> 01:10:34.000
+All the data's owned by the organization, and that all the people that are using it are recognize that it's not their data, they're just taking care of it.
+
+01:10:34.000 --> 01:10:46.000
+But we… and that's true for everyone, but we call out special people that work with the data on a day-to-day basis, and they're typically given the role of what's called data steward
+
+01:10:46.000 --> 01:10:53.000
+And there can be many types, but most of them fall into one or two categories. There are technical data steward
+
+01:10:53.000 --> 01:11:00.000
+They understand how the data moves through the system, what happens to it, what are the transformations
+
+01:11:00.000 --> 01:11:03.000
+And they're looking at it from the technical side
+
+01:11:03.000 --> 01:11:16.000
+But there's also business data stewards, and their understanding is how the data is eventually being used. So this gets back to our fundamental principle of managing information as product
+
+01:11:16.000 --> 01:11:28.000
+Right? So it's not enough just to look at the data technically and say, okay, I'm running it through this program. It goes in this way and it comes out this way
+
+01:11:28.000 --> 01:11:41.000
+The reason for making that transformation should be rooted in the fact that the output makes it better for some business operation, for some product or service that you're providing
+
+01:11:41.000 --> 01:11:48.000
+That's what's the driving the tech. So the technical should be driven by the business and not the other way around
+
+01:11:48.000 --> 01:11:57.000
+So, it's very important to have business data stewards that understand the data from the standpoint of how it gets used
+
+01:11:57.000 --> 01:12:02.000
+Not how it gets built and stored
+
+01:12:02.000 --> 01:12:09.000
+Often in large organizations, you'll have a data governance office that coordinates all this
+
+01:12:09.000 --> 01:12:11.000
+And then
+
+01:12:11.000 --> 01:12:20.000
+Data governance standards, and the standards get down to the… to the nitty-gritty of exactly what are these rules
+
+01:12:20.000 --> 01:12:29.000
+for making decisions, who's responsible, who's accountable, who's consulted, who's informed, what are the RACI roles
+
+01:12:29.000 --> 01:12:34.000
+related to this particular segment of data.
+
+01:12:34.000 --> 01:12:46.000
+So these data governances are kind of where the rubber meets the road in terms of what it is I'm supposed to do or what are the rules I'm supposed to follow.
+
+01:12:46.000 --> 01:12:48.000
+And
+
+01:12:48.000 --> 01:12:54.000
+And an important part of data governance standards is that they have requirements
+
+01:12:54.000 --> 01:12:57.000
+For example, data governance standards for data quality
+
+01:12:57.000 --> 01:13:05.000
+That would be where you would have data quality requirements would actually be stated in your data quality standards
+
+01:13:05.000 --> 01:13:20.000
+And so who sees that those are enforced? This is where the data stewards come in. The data stewards are the ones interacting with the data on a daily basis, and they can be sure that the requirements in the data standard
+
+01:13:20.000 --> 01:13:23.000
+are actually being followed
+
+01:13:23.000 --> 01:13:29.000
+And then, again, the office typically
+
+01:13:29.000 --> 01:13:33.000
+Does the coordination and the oversight
+
+01:13:33.000 --> 01:13:37.000
+And that's where you would go to if you needed to know something
+
+01:13:37.000 --> 01:13:41.000
+And I could refer you to the right part of the program
+
+01:13:41.000 --> 01:13:51.000
+So this is, again, they vary, but these typically all of these parts are in there at some level or another
+
+01:13:51.000 --> 01:13:56.000
+Another way to look at it is
+
+01:13:56.000 --> 01:13:59.000
+From the standpoint of
+
+01:13:59.000 --> 01:14:00.000
+The culture
+
+01:14:00.000 --> 01:14:03.000
+In
+
+01:14:03.000 --> 01:14:06.000
+is this pyramid view
+
+01:14:06.000 --> 01:14:13.000
+And you can see the different levels. At the very top, you have an executive committee
+
+01:14:13.000 --> 01:14:22.000
+And then you have the council, right? So the executives are the ones with the money and the control in the company
+
+01:14:22.000 --> 01:14:28.000
+the governance council are the ones that help with this communication
+
+01:14:28.000 --> 01:14:33.000
+So I'm not going to have time to go through all this. We'll pick up here next time
+
+01:14:33.000 --> 01:14:37.000
+Now, you do have a new assignment out there
+
+01:14:37.000 --> 01:14:43.000
+And if you have any questions or anything, please feel free to
+
+01:14:43.000 --> 01:14:44.000
+Email me
+
+01:14:44.000 --> 01:14:50.000
+Anything quickly before we disband today?
+
+01:14:50.000 --> 01:14:56.000
+If not, thank you for joining and we'll pick up here next time. Thank you.
+

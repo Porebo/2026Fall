@@ -1,0 +1,1649 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Alright, let me start the recording.
+
+00:00:04.000 --> 00:00:07.000
+Okay, so
+
+00:00:07.000 --> 00:00:12.000
+Well, I guess the big thing coming up is the midterm exam
+
+00:00:12.000 --> 00:00:17.000
+I did finish writing your homework, so you should be up to date on that
+
+00:00:17.000 --> 00:00:27.000
+So let me go before we get started with any review, talk about the details of the exam.
+
+00:00:27.000 --> 00:00:35.000
+So everyone will take the online exam regardless of your section. So we won't do any in-person proctoring.
+
+00:00:35.000 --> 00:00:39.000
+The proctoring is all going to be
+
+00:00:39.000 --> 00:00:44.000
+Done online with the lockdown browser
+
+00:00:44.000 --> 00:00:54.000
+And I assume all of you, I should have checked, I guess all of you have completed the practice exam, so you should be set up
+
+00:00:54.000 --> 00:00:57.000
+for the online examination
+
+00:00:57.000 --> 00:01:05.000
+So what I will do is the exam will be on Blackboard and I will release it
+
+00:01:05.000 --> 00:01:16.000
+Thursday morning, the day of the exam, but you'll have three days to complete it. I know some of you online have already talked about you have a lot of conflicts
+
+00:01:16.000 --> 00:01:19.000
+So it'll be open through Saturday night
+
+00:01:19.000 --> 00:01:24.000
+It's comprised of 60
+
+00:01:24.000 --> 00:01:29.000
+Multiple choice questions
+
+00:01:29.000 --> 00:01:33.000
+There's only one question that I can think of that has any
+
+00:01:33.000 --> 00:01:42.000
+Computation, you won't need a calculator or anything. I think you can just do it in your head mostly
+
+00:01:42.000 --> 00:01:49.000
+All the rest of them will be questions about the principles that we've talked about
+
+00:01:49.000 --> 00:01:56.000
+The material that we've gone over are the lectures on Principles
+
+00:01:56.000 --> 00:01:59.000
+The domains of information quality
+
+00:01:59.000 --> 00:02:05.000
+The value and business impact of information quality
+
+00:02:05.000 --> 00:02:10.000
+We talked about information quality history, some of the main
+
+00:02:10.000 --> 00:02:14.000
+Pioneers of information quality
+
+00:02:14.000 --> 00:02:18.000
+And then we talked about the process
+
+00:02:18.000 --> 00:02:26.000
+of data quality management and we use the ISO 8000 Part 61 as the model for that
+
+00:02:26.000 --> 00:02:28.000
+We went over
+
+00:02:28.000 --> 00:02:32.000
+And then the last thing we covered was data governance
+
+00:02:32.000 --> 00:02:43.000
+We also, you also had some reading to do in the journey to data quality that was in your homework. That was chapters one, three, and four
+
+00:02:43.000 --> 00:02:47.000
+So all the questions will be taken from that material
+
+00:02:47.000 --> 00:02:53.000
+Your best bet would be to study the slides and maybe listen to the
+
+00:02:53.000 --> 00:02:56.000
+lectures again, the recordings
+
+00:02:56.000 --> 00:02:59.000
+So with that, any
+
+00:02:59.000 --> 00:03:10.000
+Questions about the exam, something I might have missed
+
+00:03:10.000 --> 00:03:19.000
+I just jumped on apologies, I was slightly late. Did you say anything at all that I missed?
+
+00:03:19.000 --> 00:03:21.000
+Well, maybe
+
+00:03:21.000 --> 00:03:24.000
+I said
+
+00:03:24.000 --> 00:03:25.000
+Yeah.
+
+00:03:25.000 --> 00:03:26.000
+Yeah, apologies, I'm really sorry, I just managed to get on because I was in another meeting, so
+
+00:03:26.000 --> 00:03:40.000
+Well, I should have waited a while. Okay, so let me go over it again. So the exam is all online for everybody. It will be on Blackboard. It'll be open and viewable by you, and you can start it
+
+00:03:40.000 --> 00:03:45.000
+Anytime starting Thursday morning through Saturday night
+
+00:03:45.000 --> 00:03:50.000
+You'll only have one shot at it, though. It won't… you can't take it more than once
+
+00:03:50.000 --> 00:04:00.000
+And you'll have two hours to take the exam, but you'll have to do it all in one sitting. You won't be able to stop the exam and then pick it back up later
+
+00:04:00.000 --> 00:04:04.000
+So you need to find a time slot that you'll
+
+00:04:04.000 --> 00:04:09.000
+I'm not sure it'll take you two hours, but I'm allowing 2 hours for it
+
+00:04:09.000 --> 00:04:21.000
+There's 60 questions on there, so that would be 2 minutes per question. And again, most of them are pretty straightforward
+
+00:04:21.000 --> 00:04:27.000
+And that's how we will do it. And I went over the material that we cover. Let me do that again.
+
+00:04:27.000 --> 00:04:33.000
+We did Principles and domains, we did value and business impact
+
+00:04:33.000 --> 00:04:35.000
+We did history
+
+00:04:35.000 --> 00:04:40.000
+We did data quality management focused on ISO 8000
+
+00:04:40.000 --> 00:04:51.000
+We did data governance, and then you had homework over a journey to data quality chapters one, three, and four
+
+00:04:51.000 --> 00:04:54.000
+Does that cover what you wanted
+
+00:04:54.000 --> 00:05:01.000
+Thank you very much. Appreciate that
+
+00:05:01.000 --> 00:05:05.000
+So if there are not any questions about the overall
+
+00:05:05.000 --> 00:05:26.000
+Presentation of the exam or how would the logistics of it, I guess, then I'm open for any particular questions about material or things you have any question about that we've covered
+
+00:05:26.000 --> 00:05:40.000
+Anything you want me to go back over, anything you had a question about
+
+00:05:40.000 --> 00:05:43.000
+Everybody ready for the exam
+
+00:05:43.000 --> 00:05:51.000
+Not yet. It's got a bit more revision on this.
+
+00:05:51.000 --> 00:06:04.000
+Well, it is a lot of material, and that's the reason I stopped my lectures. We're going to hold off and after the exam next week, we'll start on the statistics and then some of the new developments
+
+00:06:04.000 --> 00:06:09.000
+And in particular, more depth of IQ measurement and improvement
+
+00:06:09.000 --> 00:06:14.000
+And the impacts of AI on data quality
+
+00:06:14.000 --> 00:06:19.000
+And more lab exercise.
+
+00:06:19.000 --> 00:06:25.000
+But we've covered, I think, most of the basic ideas, the basic principles
+
+00:06:25.000 --> 00:06:37.000
+Up to now
+
+00:06:37.000 --> 00:06:41.000
+Anybody want me to go over anything in particular?
+
+00:06:41.000 --> 00:06:46.000
+Are there any particular questions?
+
+00:06:46.000 --> 00:06:51.000
+Yes, can you, can you explain the
+
+00:06:51.000 --> 00:06:57.000
+Data… data assurance and data control thing once
+
+00:06:57.000 --> 00:06:59.000
+Sure.
+
+00:06:59.000 --> 00:07:07.000
+Yeah, so we… so these are two terms that are used a lot when we talk about quality. We talk about quality assurance and quality control
+
+00:07:07.000 --> 00:07:14.000
+And it fits in… again, these come from manufacturing, total quality management that was developed
+
+00:07:14.000 --> 00:07:16.000
+In the 1980s
+
+00:07:16.000 --> 00:07:21.000
+The sort of revolutionized manufacturing, the reason we have such quality
+
+00:07:21.000 --> 00:07:28.000
+automobiles now, especially the from Asia, although now almost all manufacturers use it
+
+00:07:28.000 --> 00:07:36.000
+And so, and the idea is that you manage your manufacturing by starting with the product
+
+00:07:36.000 --> 00:07:47.000
+And so the same thing is true for information quality. We need to think about we're building some kind of an information quality product or service
+
+00:07:47.000 --> 00:07:53.000
+Just like we would be building a car. So the idea, then, is that quality control
+
+00:07:53.000 --> 00:08:06.000
+relates to the product. What are the requirements for the product that you're building? What is it you're trying to satisfy your consumers or your customers? What is it that they're looking for
+
+00:08:06.000 --> 00:08:15.000
+And how do you check to be sure you've accomplished that? So that's quality control. Those are the requirements for the final product
+
+00:08:15.000 --> 00:08:20.000
+And so, again, historically
+
+00:08:20.000 --> 00:08:28.000
+That was the only thing that we had in early days of manufacturing, because most manufacturing was done
+
+00:08:28.000 --> 00:08:30.000
+By
+
+00:08:30.000 --> 00:08:32.000
+skilled people
+
+00:08:32.000 --> 00:08:36.000
+Like, I think I told you the story of Eli Whitney and
+
+00:08:36.000 --> 00:08:45.000
+gun manufacturing. So you had gunsmiths that were experts, but they built the guns the way they wanted to, and the only
+
+00:08:45.000 --> 00:08:52.000
+test that they had was when they got finished with it, was it a weapon or a rifle that
+
+00:08:52.000 --> 00:09:10.000
+people wanted to use that have the right caliber, did it have appeal to it? Did it function properly? They would take it to the firing range and fire it to be sure it was good. So that's quality control, the requirements that you've built something that people
+
+00:09:10.000 --> 00:09:14.000
+That meets the requirements of the people that are using it
+
+00:09:14.000 --> 00:09:19.000
+But the problem is with that is that
+
+00:09:19.000 --> 00:09:30.000
+since they were custom-built, each one was custom-built, there was no interchangeability of the parts. The hammer on one wouldn't fit on the hammer built by a different gunsmith
+
+00:09:30.000 --> 00:09:33.000
+And so the idea was that
+
+00:09:33.000 --> 00:09:40.000
+to avoid problems in the end, in other words, avoid problems that you would have at the very end of the production process
+
+00:09:40.000 --> 00:09:46.000
+If you built it incorrectly, things didn't fit together, then
+
+00:09:46.000 --> 00:09:53.000
+You would have to either re-go back and redo the manufacturing of that gun, or discard it and start over again.
+
+00:09:53.000 --> 00:09:55.000
+what we call
+
+00:09:55.000 --> 00:09:59.000
+Scrap or rebuild
+
+00:09:59.000 --> 00:10:05.000
+And so they introduced the idea of quality assurance. So quality assurance
+
+00:10:05.000 --> 00:10:09.000
+is checking things during the building process
+
+00:10:09.000 --> 00:10:15.000
+And we kind of went through that exercise in your assignment where we talked about this idea
+
+00:10:15.000 --> 00:10:23.000
+of your lab work where I gave you that the specifications for product, the final
+
+00:10:23.000 --> 00:10:30.000
+grade report and ask you to evaluate a particular file
+
+00:10:30.000 --> 00:10:45.000
+as how suitable it was to go in there, so it's the idea of quality assurance is you examine the parts before you put them into the manufacturing process to be sure that they meet tolerances, that they
+
+00:10:45.000 --> 00:10:59.000
+They, for example, in the one you were doing, one of the big factors was that in the final report, they wanted to know the major of the student, but that wasn't even in the input file at all. So that was a major defect
+
+00:10:59.000 --> 00:11:03.000
+You're going to have to obtain that from somewhere else
+
+00:11:03.000 --> 00:11:14.000
+The other defects that you found were things like it was supposed to be these grades were supposed to be for two courses, IQ 101 and IQ 102.
+
+00:11:14.000 --> 00:11:22.000
+But there were many of those records that were labeled differently. And so they weren't suitable
+
+00:11:22.000 --> 00:11:31.000
+And that they didn't have one of those codes, and so they would have to do an investigation to find out which course that they were actually in, or maybe they were from
+
+00:11:31.000 --> 00:11:34.000
+some other course and shouldn't be in there
+
+00:11:34.000 --> 00:11:41.000
+So that's looking at the parts before you just throw it in and start using that file to build that output.
+
+00:11:41.000 --> 00:11:56.000
+So that's quality assurance. So quality assurance are all the things that you do during the building process to help assure that the final product that you build will meet the quality control requirements
+
+00:11:56.000 --> 00:12:02.000
+It's a long explanation, but that's an important concept.
+
+00:12:02.000 --> 00:12:04.000
+Did that answer your question, Sabiya
+
+00:12:04.000 --> 00:12:13.000
+Yes, thank you.
+
+00:12:13.000 --> 00:12:20.000
+And again, that applies to one of the major principles that you manage information quality
+
+00:12:20.000 --> 00:12:36.000
+You need to manage information as a product. In other words, start thinking about what it is you're using the data for, what you're trying to take data and combine it and manipulate it and curate it in a way that you come out with
+
+00:12:36.000 --> 00:12:39.000
+information that people can use
+
+00:12:39.000 --> 00:12:47.000
+So again, another important thing to remember is the difference between data quality and information quality
+
+00:12:47.000 --> 00:12:51.000
+So data quality really is that quality assurance part
+
+00:12:51.000 --> 00:13:04.000
+You're looking at data and you're measuring, like in this assignment you had in chapter four of measuring quality issues or requirements about that data
+
+00:13:04.000 --> 00:13:11.000
+And you're just looking at what the data has in it and what are its
+
+00:13:11.000 --> 00:13:16.000
+characteristics, and how do the dimensions of that data measure up
+
+00:13:16.000 --> 00:13:19.000
+And
+
+00:13:19.000 --> 00:13:28.000
+You're trying to build something that goes into, so you're only looking at the parts. And so data
+
+00:13:28.000 --> 00:13:40.000
+Data quality is, are the parts, are the files, are the data meeting certain requirements that are expressed in terms of these data quality dimensions, like completeness and
+
+00:13:40.000 --> 00:13:43.000
+Timeliness
+
+00:13:43.000 --> 00:13:54.000
+representation, consistent representation. So you're looking at it at the quality assurance kind of level
+
+00:13:54.000 --> 00:14:03.000
+And then… but then when you put it all together into a product, now you're… you're creating information. You've got an information product or service
+
+00:14:03.000 --> 00:14:12.000
+And there, the measurements could be similar, but probably they're going to be more
+
+00:14:12.000 --> 00:14:27.000
+toward the consumers of that product, right? You can still talk about the timeliness of the product that you're building and the completeness of it, but also, it would be thinking about things like the trustworthiness of it, people, the acceptance of it
+
+00:14:27.000 --> 00:14:33.000
+How well did it solve the problems that the users of that information
+
+00:14:33.000 --> 00:14:35.000
+are trying to solve
+
+00:14:35.000 --> 00:14:37.000
+So
+
+00:14:37.000 --> 00:14:42.000
+Again, we think of information quality at the product level
+
+00:14:42.000 --> 00:14:49.000
+And we think of data quality at the input level.
+
+00:14:49.000 --> 00:14:54.000
+And again, I think we went over in one of the lectures
+
+00:14:54.000 --> 00:15:01.000
+The data that has the same intrinsic data quality requirement, in other words, completeness of a file
+
+00:15:01.000 --> 00:15:10.000
+It's either complete or it's not, or you can measure. It's 80% complete, 85, whatever your requirement is
+
+00:15:10.000 --> 00:15:15.000
+In particular factors, right? So data has different features to it
+
+00:15:15.000 --> 00:15:21.000
+So we looked at the example of where we had names and addresses and I think phone numbers
+
+00:15:21.000 --> 00:15:30.000
+And you can measure how complete those were and how we did talk about accuracy, but you could try to measure the accuracy and other things
+
+00:15:30.000 --> 00:15:35.000
+But the suitability or the fitness of that data
+
+00:15:35.000 --> 00:15:46.000
+will its information quality varies by how you're going to use it. And we looked at the example where in one use, they were using the data to mail out coupons to people
+
+00:15:46.000 --> 00:16:01.000
+And in that case, the only thing that really was important was the completeness and accuracy of the addresses. Were they deliverable addresses? If you put a coupon in the mail with that address on it, regardless of what you put as the recipient
+
+00:16:01.000 --> 00:16:07.000
+Would it get there? And since you weren't calling them, it didn't matter about the telephone number.
+
+00:16:07.000 --> 00:16:22.000
+But if you were trying to take that same data and use it as an input to a product where you want people to go online and look up somebody, look up the address of somebody by their name or vice versa, look up who's living in a particular address
+
+00:16:22.000 --> 00:16:28.000
+or look up who has a certain telephone number, where you're using all three of those fields
+
+00:16:28.000 --> 00:16:39.000
+It doesn't work very well at all. It doesn't has a very low quality information product because so many of the phone numbers are missing and so many of
+
+00:16:39.000 --> 00:16:44.000
+The names were missing, sometimes just as placeholders, right?
+
+00:16:44.000 --> 00:16:52.000
+Placeholders are still missing values like recipient or household, or whatever within the name field.
+
+00:16:52.000 --> 00:17:01.000
+So again, the data had the same data quality if you measured the completeness of those things, you would get the same answers either way
+
+00:17:01.000 --> 00:17:12.000
+But it would get an altogether different quality when you built it into a product, depending on what that product features were, what the requirements for the product
+
+00:17:12.000 --> 00:17:18.000
+So again, data quality is looking at sort of the intrinsic
+
+00:17:18.000 --> 00:17:27.000
+dimensions of the data that don't really change. In other words, the data or the data, you would have to go in and enhance it some way to change it
+
+00:17:27.000 --> 00:17:38.000
+But the information quality for the same data could change depending on how you're trying to use it
+
+00:17:38.000 --> 00:17:43.000
+And again, we saw that in the exercise that you did about the
+
+00:17:43.000 --> 00:17:45.000
+final grade report
+
+00:17:45.000 --> 00:17:56.000
+Right, and I gave you that student grades file to look at, and so the question was, I wasn't asking people to build the product, so a lot of you
+
+00:17:56.000 --> 00:18:12.000
+kind of went to a lot of trouble and went in and sort of designed the report and so forth. That was not the point of the exercise. The exercise was knowing what you needed, the requirements of that report, how suitable was that particular file
+
+00:18:12.000 --> 00:18:16.000
+As a contributor to that product
+
+00:18:16.000 --> 00:18:20.000
+And it had a lot of problems, right? But some it didn't
+
+00:18:20.000 --> 00:18:22.000
+For example.
+
+00:18:22.000 --> 00:18:28.000
+The final product, that final grade report didn't need anything about
+
+00:18:28.000 --> 00:18:31.000
+emails, which was in that file
+
+00:18:31.000 --> 00:18:41.000
+So really, it didn't matter. The data quality of the email really didn't have any impact on the information quality of the final grade report
+
+00:18:41.000 --> 00:18:43.000
+Because it was something that wasn't called for
+
+00:18:43.000 --> 00:18:56.000
+But just the opposite was true with the major code, right? Was it the program or major of the student? It was completely absent. It was completely incomplete because it wasn't in that file
+
+00:18:56.000 --> 00:19:01.000
+And then the others had varying degrees of issues, like we talked about
+
+00:19:01.000 --> 00:19:03.000
+What course are they in
+
+00:19:03.000 --> 00:19:19.000
+You know, some of the other characteristics, the problems that with the grades, right? So you're trying to compute. And again, I wasn't asking you to compute the final grade. It was just saying that if the grade was computed in a certain way
+
+00:19:19.000 --> 00:19:29.000
+Were those values suitable? And we found that, yeah, it's not, because in the final report, all the grades had to be between 0 and 100, right? Because
+
+00:19:29.000 --> 00:19:44.000
+The final grade was assigned on a 10-point scale, right? 90 to 100 was an A, 80. And if you looked at the grades, many of the grades were not within the range of 0 to 100. So the calculation that was given
+
+00:19:44.000 --> 00:19:50.000
+wouldn't yield you the right grades if they were out of that range.
+
+00:19:50.000 --> 00:19:55.000
+So, there were certain problems with the grades, and there are many other problems
+
+00:19:55.000 --> 00:20:02.000
+with the student IDs, there were problems there. That was probably the biggest problem was with the student IDs
+
+00:20:02.000 --> 00:20:05.000
+Because many of them were duplicated
+
+00:20:05.000 --> 00:20:12.000
+It would have been okay to have students if they could have been in both of those courses at the same time
+
+00:20:12.000 --> 00:20:18.000
+But the duplicates that were in that particular file, the duplicate IDs
+
+00:20:18.000 --> 00:20:21.000
+had different names, and so that was very problematic
+
+00:20:21.000 --> 00:20:36.000
+You wouldn't have two records for the same students that had entirely different first and last names. So there would have to be reconciliation on that part. And again, you didn't have any way to know how to fix those problems
+
+00:20:36.000 --> 00:20:49.000
+But the point was to recognize that there were issues in the fitness of that data to produce that final grade report that people were looking at
+
+00:20:49.000 --> 00:21:01.000
+So again, I'm just sort of lecturing again, but these are important principles and points that some of these will be covered on the exam
+
+00:21:01.000 --> 00:21:14.000
+Any other questions?
+
+00:21:14.000 --> 00:21:15.000
+No, no
+
+00:21:15.000 --> 00:21:16.000
+Will it be formula-based questions that would require us to calculate and answer?
+
+00:21:16.000 --> 00:21:26.000
+The only calculation I can remember that was on there was a very simple return on investment
+
+00:21:26.000 --> 00:21:27.000
+All right.
+
+00:21:27.000 --> 00:21:29.000
+Okay, so not to worry about the calculations we did in the
+
+00:21:29.000 --> 00:21:32.000
+No, no, no, you won't need a calculator for this exam
+
+00:21:32.000 --> 00:21:43.000
+Okay, that's right. Okay, thank you.
+
+00:21:43.000 --> 00:21:48.000
+You know what I wanted to comment is that I reread
+
+00:21:48.000 --> 00:21:51.000
+Chapter one
+
+00:21:51.000 --> 00:21:58.000
+And I read it with the perspective of what if I am the professor and I'm trying to communicate
+
+00:21:58.000 --> 00:22:02.000
+a message on how am I going to frame it and
+
+00:22:02.000 --> 00:22:07.000
+Because it's kind of like a story plot in every single one of the actors
+
+00:22:07.000 --> 00:22:08.000
+In there
+
+00:22:08.000 --> 00:22:11.000
+Well, life is all about stories
+
+00:22:11.000 --> 00:22:13.000
+Yes, yes.
+
+00:22:13.000 --> 00:22:18.000
+But then I figured that one of the central topics
+
+00:22:18.000 --> 00:22:22.000
+is number one
+
+00:22:22.000 --> 00:22:24.000
+Information
+
+00:22:24.000 --> 00:22:26.000
+is we depend on it
+
+00:22:26.000 --> 00:22:29.000
+Okay, so that's a giveaway. Everybody
+
+00:22:29.000 --> 00:22:33.000
+Is connected to information one way or the other.
+
+00:22:33.000 --> 00:22:37.000
+Information quality problems
+
+00:22:37.000 --> 00:22:42.000
+They do or they may exist
+
+00:22:42.000 --> 00:22:44.000
+Inside
+
+00:22:44.000 --> 00:22:48.000
+The information elements
+
+00:22:48.000 --> 00:22:49.000
+Yeah.
+
+00:22:49.000 --> 00:22:52.000
+Information quality errors. But they are dormant
+
+00:22:52.000 --> 00:23:00.000
+And so they are in a stage of you really don't know until the trigger comes on
+
+00:23:00.000 --> 00:23:08.000
+And once there is a trigger, like a reaction from a government agency
+
+00:23:08.000 --> 00:23:16.000
+Some reported that didn't go correct. So that's the trigger. And that is the moment that you realize the importance of it.
+
+00:23:16.000 --> 00:23:23.000
+Well, that goes back to the principle that information only creates value when it's applied
+
+00:23:23.000 --> 00:23:26.000
+When you use it for something
+
+00:23:26.000 --> 00:23:27.000
+Yep.
+
+00:23:27.000 --> 00:23:31.000
+You can build a perfectly beautiful, correct, accurate, complete report
+
+00:23:31.000 --> 00:23:43.000
+But if no one ever uses that report that you haven't created any value. So information quality is more about the value and the use of information products
+
+00:23:43.000 --> 00:23:48.000
+And whereas data quality, I just went over this earlier, is
+
+00:23:48.000 --> 00:23:56.000
+is about the components, and it's more intrinsic. And you're right, it doesn't show up. You can have bad data going in
+
+00:23:56.000 --> 00:24:05.000
+to building some information product, but it might never be detected if no one ever uses that
+
+00:24:05.000 --> 00:24:06.000
+Prada
+
+00:24:06.000 --> 00:24:15.000
+If it's a report that no one really cares about, or reads or applies in some way for financial purposes
+
+00:24:15.000 --> 00:24:23.000
+Only when they discovered, yeah, it was really defective, this product, and so what's causing it to be that? Then you trace it back to some issue
+
+00:24:23.000 --> 00:24:28.000
+And the input that's gone into it
+
+00:24:28.000 --> 00:24:37.000
+Very good. You know, and the other aspect I was saying, so the professor, he's presenting an idea
+
+00:24:37.000 --> 00:24:41.000
+And he's going to use the opportunity
+
+00:24:41.000 --> 00:24:42.000
+to sell
+
+00:24:42.000 --> 00:24:44.000
+She's lean
+
+00:24:44.000 --> 00:24:48.000
+So I'm working in reading with
+
+00:24:48.000 --> 00:24:56.000
+in mind, right? And I'm like, which one is the one that he is going for? And I didn't found the dominant one
+
+00:24:56.000 --> 00:25:00.000
+So there were three different treatments
+
+00:25:00.000 --> 00:25:03.000
+In response to the trigger
+
+00:25:03.000 --> 00:25:07.000
+And every single one of them went in different ways
+
+00:25:07.000 --> 00:25:08.000
+But
+
+00:25:08.000 --> 00:25:14.000
+I didn't found a researcher's lean in
+
+00:25:14.000 --> 00:25:16.000
+on what is the right path
+
+00:25:16.000 --> 00:25:19.000
+There is really not
+
+00:25:19.000 --> 00:25:20.000
+And through one solution does it all
+
+00:25:20.000 --> 00:25:29.000
+I think that was the whole point, talking about journey, everyone has a bit of a different journey
+
+00:25:29.000 --> 00:25:39.000
+Yep. So that was another one of the aspects that I discovered that is not a single recipe. We know how to bake French bread
+
+00:25:39.000 --> 00:25:42.000
+But this is not French bread. It's something much broader
+
+00:25:42.000 --> 00:25:48.000
+The French bread, you must follow the recipe to make French bread
+
+00:25:48.000 --> 00:25:49.000
+But this is not like that
+
+00:25:49.000 --> 00:25:54.000
+Well, if that's what you want, but if nobody's eating your French bread, then you've got a problem
+
+00:25:54.000 --> 00:25:58.000
+No matter how well you follow the recipe
+
+00:25:58.000 --> 00:26:05.000
+But then the other aspect that I found that is repeated, it was the support
+
+00:26:05.000 --> 00:26:12.000
+Of the organization, you know, it is inscribed in the book about the executives and stuff like that
+
+00:26:12.000 --> 00:26:13.000
+So it can be
+
+00:26:13.000 --> 00:26:17.000
+Well, that gets to an important point that's going to be on the exam
+
+00:26:17.000 --> 00:26:23.000
+And that's called the Information Quality Gap. I don't know if anybody remembers that lecture or not.
+
+00:26:23.000 --> 00:26:25.000
+Anybody remember what the information quality gap was
+
+00:26:25.000 --> 00:26:30.000
+Is it, to deliver
+
+00:26:30.000 --> 00:26:31.000
+I'm sorry
+
+00:26:31.000 --> 00:26:35.000
+Is it the delivering
+
+00:26:35.000 --> 00:26:38.000
+To deliver is the gap
+
+00:26:38.000 --> 00:26:44.000
+I'm not understanding what you're saying
+
+00:26:44.000 --> 00:26:45.000
+Well.
+
+00:26:45.000 --> 00:26:47.000
+What do you mean by the gap
+
+00:26:47.000 --> 00:26:55.000
+Well, we talked about an information quality gap, right? And you mentioned it, Lester, and this idea of
+
+00:26:55.000 --> 00:27:02.000
+Whether you're looking at things internally or externally, it keeps going back to that same principle
+
+00:27:02.000 --> 00:27:04.000
+So you're building
+
+00:27:04.000 --> 00:27:14.000
+an information product or service. The gap is that you've got people using that product, say it's a report that they're using
+
+00:27:14.000 --> 00:27:25.000
+And if they find things that are wrong with it, if that's not communicated back to the people that are building that, closing that loop
+
+00:27:25.000 --> 00:27:29.000
+Then
+
+00:27:29.000 --> 00:27:35.000
+You can be measuring a lot of things during inside of the organization when you're producing that report
+
+00:27:35.000 --> 00:27:41.000
+But if you don't know that there are these defects in it from the use of it.
+
+00:27:41.000 --> 00:27:52.000
+that get communicated back, then they don't get fixed, right? So this gets back to the data quality management and the whole idea of continual improvement. You have to have feedback
+
+00:27:52.000 --> 00:27:55.000
+from the users of the products and services
+
+00:27:55.000 --> 00:28:13.000
+The product manager, if you will, to communicate that back so that you can make those corrections, to use your French bread, I mean, if you're putting too much salt in it, and people are rejecting it because, oh, I'm not gonna buy that French bread because I'd rather buy it from somebody else, because it's
+
+00:28:13.000 --> 00:28:18.000
+too salty. If nobody ever tells the cooks that or the bakers
+
+00:28:18.000 --> 00:28:22.000
+Then, to adjust the salt content
+
+00:28:22.000 --> 00:28:33.000
+There's too much completeness in the salt, if you will. So there's a gap there if you don't have that communication, that's what the information quality gap was about.
+
+00:28:33.000 --> 00:28:37.000
+The communication between the users of the products
+
+00:28:37.000 --> 00:28:39.000
+And the builders of the products
+
+00:28:39.000 --> 00:28:50.000
+The builders are really mainly using data quality, right? They're measuring each con… they're measuring how much flower, how much salt, and they're carefully putting it in the oven at certain temperature
+
+00:28:50.000 --> 00:28:57.000
+But if they just keep doing that without any feedback from the people who are really using that, or eating that bread
+
+00:28:57.000 --> 00:29:02.000
+then you still have a defective product
+
+00:29:02.000 --> 00:29:09.000
+So the gap is, do you have that communication back
+
+00:29:09.000 --> 00:29:10.000
+Very important
+
+00:29:10.000 --> 00:29:13.000
+From the user's product to the builders
+
+00:29:13.000 --> 00:29:20.000
+Yeah, very important. That's something that has to be built in inside the culture
+
+00:29:20.000 --> 00:29:21.000
+Of the organization
+
+00:29:21.000 --> 00:29:29.000
+And again, it goes back to the principle you need to manage at the product level
+
+00:29:29.000 --> 00:29:30.000
+Wow, Betty
+
+00:29:30.000 --> 00:29:43.000
+Information needs to be managed. So if you don't know how it's being used, what it's being used for, what people are really wanting or looking for, then your data quality on the front end or the back end, I guess I should say
+
+00:29:43.000 --> 00:29:55.000
+is immaterial. You just keep building something the same way with the same level of quality, data quality or component quality. Again, it goes back to the quality control
+
+00:29:55.000 --> 00:30:02.000
+That should be around things that give you a high quality product, which is your quality control
+
+00:30:02.000 --> 00:30:10.000
+So again, it just keeps coming around back around to the same principles all over and over again.
+
+00:30:10.000 --> 00:30:13.000
+Yeah, but the quality control
+
+00:30:13.000 --> 00:30:15.000
+is that that we built
+
+00:30:15.000 --> 00:30:18.000
+When we, specify
+
+00:30:18.000 --> 00:30:22.000
+What are the limit? What are the acceptable? What is the range
+
+00:30:22.000 --> 00:30:32.000
+Not really, no. Again, the quality control is about am I creating a product or service that's valuable to the user
+
+00:30:32.000 --> 00:30:34.000
+It's more about the value
+
+00:30:34.000 --> 00:30:44.000
+And if that value will depend on the components that go into it, and that's where your quality assurance comes in
+
+00:30:44.000 --> 00:30:52.000
+So if you're just looking at the raw data and trying to clean it up and then throw it in your product
+
+00:30:52.000 --> 00:30:58.000
+If you don't have any feedback about how that's affecting the use of that product
+
+00:30:58.000 --> 00:31:01.000
+then you've got a gap there
+
+00:31:01.000 --> 00:31:19.000
+And unfortunately, that's true in most organizations that I've looked at. They subscribe to this idea that if I take my input data and scrub it and clean it and get it as polished as I can and throw it into my manufacturing process, my programs
+
+00:31:19.000 --> 00:31:22.000
+Everything's going to turn out okay
+
+00:31:22.000 --> 00:31:25.000
+There's nothing to worry about
+
+00:31:25.000 --> 00:31:37.000
+But you can put perfectly good data into a system and come out with a product that nobody really likes or uses.
+
+00:31:37.000 --> 00:31:38.000
+That is true
+
+00:31:38.000 --> 00:31:44.000
+In which case you had an information quality failure, not a data quality failure, but information quality failure
+
+00:31:44.000 --> 00:31:48.000
+Oh, wow, those are two different aspects as you're pointing it
+
+00:31:48.000 --> 00:31:49.000
+Absolutely
+
+00:31:49.000 --> 00:31:57.000
+Yeah, I guess you will have excellent data quality, but your information product is not successful
+
+00:31:57.000 --> 00:31:58.000
+is not being used.
+
+00:31:58.000 --> 00:32:04.000
+Exactly. Well, I mean, that's the reason they don't build station wagons anymore.
+
+00:32:04.000 --> 00:32:05.000
+Hmm.
+
+00:32:05.000 --> 00:32:16.000
+They were very popular. I used to own a couple of them, but now it's all SUV
+
+00:32:16.000 --> 00:32:21.000
+You know what you what I'm trying to pick up on this one
+
+00:32:21.000 --> 00:32:22.000
+Is that
+
+00:32:22.000 --> 00:32:29.000
+I am in the manufacturer business, so I am into the data, I'm building beautiful reports
+
+00:32:29.000 --> 00:32:37.000
+And I have misses the part of counting how many times is my report being used
+
+00:32:37.000 --> 00:32:40.000
+And that's what you're telling me right now
+
+00:32:40.000 --> 00:32:42.000
+Yep. Has it been consumed
+
+00:32:42.000 --> 00:32:51.000
+And even if they're using it, but they're finding problems with it, if you don't know what those problems are, you're still going to keep building it the same way
+
+00:32:51.000 --> 00:32:53.000
+That's the gap
+
+00:32:53.000 --> 00:32:55.000
+Yeah, that's the gap.
+
+00:32:55.000 --> 00:32:58.000
+That's like, oh, now I can see it
+
+00:32:58.000 --> 00:33:00.000
+That is the gap, the communication channel
+
+00:33:00.000 --> 00:33:02.000
+Yeah
+
+00:33:02.000 --> 00:33:06.000
+Oh, man
+
+00:33:06.000 --> 00:33:13.000
+And I see it in multiple websites and stuff that they insist
+
+00:33:13.000 --> 00:33:18.000
+Customer feedback, or, like, when you visit Bank of America, they send you a survey
+
+00:33:18.000 --> 00:33:20.000
+They want to know
+
+00:33:20.000 --> 00:33:27.000
+How you qualify this service, this information product that they built for you
+
+00:33:27.000 --> 00:33:33.000
+How you are accepting it, how it's fitting your needs
+
+00:33:33.000 --> 00:33:38.000
+That's the gap. I got it
+
+00:33:38.000 --> 00:33:41.000
+Yeah, and
+
+00:33:41.000 --> 00:33:46.000
+Let me quickly share a screen. This is the lecture
+
+00:33:46.000 --> 00:33:54.000
+That I had on that
+
+00:33:54.000 --> 00:33:57.000
+I can get it to work
+
+00:33:57.000 --> 00:34:04.000
+I'm sorry, this is the wrong… Well, sort of like that. This is the one about
+
+00:34:04.000 --> 00:34:14.000
+Having the file that was used for two different reasons, and it had a high value, but that's not the gap what I was looking for. Hold on.
+
+00:34:14.000 --> 00:34:18.000
+We'll talk about the gap
+
+00:34:18.000 --> 00:34:24.000
+Well, this was the one about the data is there and depending on how you use it
+
+00:34:24.000 --> 00:34:25.000
+Yeah
+
+00:34:25.000 --> 00:34:28.000
+Exactly. You can have the same data quality, but different information quality.
+
+00:34:28.000 --> 00:34:29.000
+Yep.
+
+00:34:29.000 --> 00:34:31.000
+Because your products are not as good
+
+00:34:31.000 --> 00:34:37.000
+Let me
+
+00:34:37.000 --> 00:34:43.000
+Let me give you a little bit of feedback. You see that blue screen when you were sharing
+
+00:34:43.000 --> 00:34:44.000
+Yeah.
+
+00:34:44.000 --> 00:34:52.000
+That you could hide the blue button if you just click on hide
+
+00:34:52.000 --> 00:34:54.000
+We get it in all the recordings
+
+00:34:54.000 --> 00:34:55.000
+Really?
+
+00:34:55.000 --> 00:34:56.000
+And
+
+00:34:56.000 --> 00:34:57.000
+Yeah.
+
+00:34:57.000 --> 00:34:59.000
+There is one, the blue one says like a stop
+
+00:34:59.000 --> 00:35:12.000
+And right next to it, it says hide, and if you click hide, then it takes the blue one away
+
+00:35:12.000 --> 00:35:20.000
+Well, I'm sure we talked about the gap. I'm just not sure where I saw it.
+
+00:35:20.000 --> 00:35:29.000
+Well, anyway, I think we've kind of drilled that down. So everybody should be ready for that question.
+
+00:35:29.000 --> 00:35:31.000
+Anything else?
+
+00:35:31.000 --> 00:35:35.000
+Maybe I want to talk about
+
+00:35:35.000 --> 00:35:39.000
+Chapter two we didn't visit at all, right? We just skip it
+
+00:35:39.000 --> 00:35:43.000
+Yeah, we didn't cover that. We might go back to it later
+
+00:35:43.000 --> 00:35:46.000
+Yep. And
+
+00:35:46.000 --> 00:35:49.000
+Chapter 3
+
+00:35:49.000 --> 00:35:53.000
+Is when we do the surveys to the customers
+
+00:35:53.000 --> 00:36:01.000
+And that one brings out certain revelations in there, right?
+
+00:36:01.000 --> 00:36:04.000
+I'm trying to remember
+
+00:36:04.000 --> 00:36:07.000
+Which ones are those?
+
+00:36:07.000 --> 00:36:12.000
+I felt distracted by the surveys and all the questions
+
+00:36:12.000 --> 00:36:22.000
+And I really went, I read like too fast at it, I just go, wow, another survey, another survey.
+
+00:36:22.000 --> 00:36:28.000
+And I may need to go back to say, what is it that the survey is extracting
+
+00:36:28.000 --> 00:36:36.000
+Well, the survey is to get qualitative information, qualitative metrics. So not all data quality metrics
+
+00:36:36.000 --> 00:36:38.000
+or deterministic or rule-based
+
+00:36:38.000 --> 00:36:41.000
+metric-based
+
+00:36:41.000 --> 00:36:49.000
+A lot of it is people's opinion, right? And so a lot of these measurement processes
+
+00:36:49.000 --> 00:36:55.000
+that we talked about are like comparing, like a gap analysis, right?
+
+00:36:55.000 --> 00:37:02.000
+What do people think about the data versus what do the metrics say about the data? It's one way to look for data quality issues
+
+00:37:02.000 --> 00:37:07.000
+And that was in Chapter 3. So I found that what I was looking for here
+
+00:37:07.000 --> 00:37:11.000
+So, the Information Quality Gap
+
+00:37:11.000 --> 00:37:16.000
+So you're building an information product internally in your organization
+
+00:37:16.000 --> 00:37:24.000
+And you're trying to improve it, right? You're saying, well, I'm finding problems in the information product.
+
+00:37:24.000 --> 00:37:30.000
+If it's all internal and you don't get any feedback from the users of that
+
+00:37:30.000 --> 00:37:37.000
+Then how they're applying it, you can be making your product pretty
+
+00:37:37.000 --> 00:37:49.000
+And think you're improving it when you're really not, if you don't get that feedback here. So that's the gap. If you're not getting feedback from the users, whether they're internal or external
+
+00:37:49.000 --> 00:37:51.000
+then you're… you can't really
+
+00:37:51.000 --> 00:37:54.000
+tune your product
+
+00:37:54.000 --> 00:37:59.000
+Until you know exactly what are the problems and the use of it
+
+00:37:59.000 --> 00:38:08.000
+So the idea is to try to bridge that gap by getting information from the use of the product or service
+
+00:38:08.000 --> 00:38:18.000
+And not just internally trying to fix problems that you find with your input data
+
+00:38:18.000 --> 00:38:23.000
+That was part of the principles, I think
+
+00:38:23.000 --> 00:38:28.000
+Yep, I'm looking at that continuous improvement. That's the Kaizen that we always talk about, right?
+
+00:38:28.000 --> 00:38:30.000
+Yeah.
+
+00:38:30.000 --> 00:38:31.000
+That's inside
+
+00:38:31.000 --> 00:38:37.000
+But it's not truly an improvement if it doesn't take into account the application of it
+
+00:38:37.000 --> 00:38:41.000
+By the users
+
+00:38:41.000 --> 00:38:42.000
+Absolutely.
+
+00:38:42.000 --> 00:38:51.000
+And I find that to be true again in many organizations. They hear at the internal where they're building that product
+
+00:38:51.000 --> 00:38:54.000
+And I find, you know, somebody says
+
+00:38:54.000 --> 00:39:02.000
+You know, something's incomplete, we need to go back and fix that in the data that, you know, we need more completeness
+
+00:39:02.000 --> 00:39:08.000
+But again, if you think the example that you worked on with the final grade report
+
+00:39:08.000 --> 00:39:10.000
+And
+
+00:39:10.000 --> 00:39:13.000
+And one of the inputs was
+
+00:39:13.000 --> 00:39:27.000
+The email address, right? But the email address was not used in the final grade report at all. So you can spend a lot of time trying to fix in this continuous improvement on the left side
+
+00:39:27.000 --> 00:39:30.000
+You can try to fix those
+
+00:39:30.000 --> 00:39:38.000
+You know, there were a lot of badly constructed emails that obviously wouldn't
+
+00:39:38.000 --> 00:39:50.000
+fitting the format of a true email, and you can spend a lot of time testing to see, you know, did it… do I have good emails? Are they deliverable? Can I ping them
+
+00:39:50.000 --> 00:39:55.000
+But that's really not improving your product, because you're
+
+00:39:55.000 --> 00:40:02.000
+That's not part of the application. That's not what the professor is using it for.
+
+00:40:02.000 --> 00:40:16.000
+So, maybe that's not a super good example, but again, it's the whole idea you need to get really good continuous improvement of your product, you have to understand how it's being used and what are the issues with it
+
+00:40:16.000 --> 00:40:20.000
+Why is nobody buying? Why isn't anybody eating your French bread?
+
+00:40:20.000 --> 00:40:25.000
+It's too salty
+
+00:40:25.000 --> 00:40:27.000
+So again
+
+00:40:27.000 --> 00:40:33.000
+I think we've pretty much hammered that, but it's an extremely important
+
+00:40:33.000 --> 00:40:36.000
+A principle
+
+00:40:36.000 --> 00:40:43.000
+Information quality. You need to manage information as product
+
+00:40:43.000 --> 00:40:50.000
+then you can understand the difference between data quality and information quality.
+
+00:40:50.000 --> 00:41:00.000
+And build better information products that are useful and create value for people
+
+00:41:00.000 --> 00:41:04.000
+Yeah, no, very good. I like these concepts
+
+00:41:04.000 --> 00:41:09.000
+They're very important. Every time I see those graphs
+
+00:41:09.000 --> 00:41:12.000
+I try to translate
+
+00:41:12.000 --> 00:41:17.000
+On the things that I'm involved in, so I grab an anchor
+
+00:41:17.000 --> 00:41:21.000
+A relationship
+
+00:41:21.000 --> 00:41:27.000
+I like to do that kind of like that's my personal technique
+
+00:41:27.000 --> 00:41:30.000
+Oh, remembering
+
+00:41:30.000 --> 00:41:36.000
+How does it associate to me
+
+00:41:36.000 --> 00:41:40.000
+And I see clearly, you know, I produce
+
+00:41:40.000 --> 00:41:42.000
+My department, all of us produce
+
+00:41:42.000 --> 00:41:45.000
+Information projects
+
+00:41:45.000 --> 00:41:49.000
+And it's very important, as you mentioned right now
+
+00:41:49.000 --> 00:41:53.000
+That will get that feedback
+
+00:41:53.000 --> 00:41:58.000
+Yeah, there's a big trend right now in industry
+
+00:41:58.000 --> 00:42:03.000
+To have product managers for information products, not just for physical products
+
+00:42:03.000 --> 00:42:07.000
+We've had product managers for
+
+00:42:07.000 --> 00:42:12.000
+Physical products and even for software products for a long time
+
+00:42:12.000 --> 00:42:15.000
+but haven't really thought about having
+
+00:42:15.000 --> 00:42:18.000
+product managers for information products
+
+00:42:18.000 --> 00:42:22.000
+But that's becoming more of a thing now.
+
+00:42:22.000 --> 00:42:28.000
+I just worked… of course, it's been a couple of years ago when there's a company
+
+00:42:28.000 --> 00:42:32.000
+that does a lot of business with the federal government
+
+00:42:32.000 --> 00:42:42.000
+a lot of contracting that just launched that. They launched a whole product management for their information products that they were building.
+
+00:42:42.000 --> 00:42:48.000
+To try to close that gap
+
+00:42:48.000 --> 00:42:54.000
+Not through, it's very important.
+
+00:42:54.000 --> 00:43:01.000
+You know who missed the ball in that. They printed newspaper
+
+00:43:01.000 --> 00:43:07.000
+That's disappearing information product
+
+00:43:07.000 --> 00:43:08.000
+That is
+
+00:43:08.000 --> 00:43:12.000
+That gets more back to environment and culture about change management
+
+00:43:12.000 --> 00:43:16.000
+I'll be teaching that course this spring
+
+00:43:16.000 --> 00:43:17.000
+Oh, there we go.
+
+00:43:17.000 --> 00:43:23.000
+But I did have some slides on that, but I didn't put them into… I should put them back into this course
+
+00:43:23.000 --> 00:43:25.000
+This was the whole idea
+
+00:43:25.000 --> 00:43:29.000
+Again, goes back to the same idea. If
+
+00:43:29.000 --> 00:43:37.000
+If the focus and the mission of your organization, regardless of whether you're building information products or physical products or both
+
+00:43:37.000 --> 00:43:41.000
+You have to be aware of changes
+
+00:43:41.000 --> 00:43:47.000
+that are going on, right? Like, right now, we're in this huge change about AI
+
+00:43:47.000 --> 00:43:54.000
+But we talk about things like Kodak, you know, they completely missed the boat on digital photography
+
+00:43:54.000 --> 00:43:58.000
+They were so anchored in film
+
+00:43:58.000 --> 00:44:00.000
+That I just
+
+00:44:00.000 --> 00:44:03.000
+You know, I didn't change with the times.
+
+00:44:03.000 --> 00:44:11.000
+So the change management we're talking about there is changing about how you direct the mission of your organization.
+
+00:44:11.000 --> 00:44:15.000
+And how you get people to absorb that change
+
+00:44:15.000 --> 00:44:19.000
+Or accommodate to the change
+
+00:44:19.000 --> 00:44:20.000
+And there's a lot
+
+00:44:20.000 --> 00:44:21.000
+Is there
+
+00:44:21.000 --> 00:44:22.000
+Go ahead.
+
+00:44:22.000 --> 00:44:24.000
+Is the IQ program
+
+00:44:24.000 --> 00:44:28.000
+Absorbing the AI momentum with associated
+
+00:44:28.000 --> 00:44:31.000
+Yeah, definitely, yeah.
+
+00:44:31.000 --> 00:44:41.000
+Yeah, and of course we're at a kind of a crossroads now because there's a lot of development and we'll talk some about it in the second part of the course
+
+00:44:41.000 --> 00:44:47.000
+what's called agentic data quality, where agents are the big thing now, right?
+
+00:44:47.000 --> 00:44:50.000
+But
+
+00:44:50.000 --> 00:44:53.000
+If you keep up with what's going on
+
+00:44:53.000 --> 00:44:55.000
+There's issues there, right?
+
+00:44:55.000 --> 00:44:59.000
+So the agents in some ways are too smart
+
+00:44:59.000 --> 00:45:02.000
+And they're hard to control
+
+00:45:02.000 --> 00:45:10.000
+So people are kind of putting the brakes a little bit now on using agents, especially
+
+00:45:10.000 --> 00:45:16.000
+And Agentic data quality. And I think my opinion is that
+
+00:45:16.000 --> 00:45:25.000
+The agents, AI agents can be used, very useful in information quality, but
+
+00:45:25.000 --> 00:45:27.000
+in the right roles
+
+00:45:27.000 --> 00:45:30.000
+And really
+
+00:45:30.000 --> 00:45:37.000
+We shouldn't abandon our rule-based deterministic data quality improvement
+
+00:45:37.000 --> 00:45:42.000
+Especially for large data sets. So people get a little bit deceived
+
+00:45:42.000 --> 00:45:48.000
+When they build agents that work at a small scale
+
+00:45:48.000 --> 00:45:52.000
+But when you try to use them at large scale
+
+00:45:52.000 --> 00:45:57.000
+That's… things can kind of go wrong. One thing is performance issues
+
+00:45:57.000 --> 00:46:00.000
+Because the inferencing time is much longer than
+
+00:46:00.000 --> 00:46:02.000
+computational time
+
+00:46:02.000 --> 00:46:09.000
+But what they're discovering now is that the governance of these agencies is a problem as well
+
+00:46:09.000 --> 00:46:10.000
+So
+
+00:46:10.000 --> 00:46:12.000
+The governance of the agents? What do you mean by that?
+
+00:46:12.000 --> 00:46:17.000
+Well, if you don't properly govern the agents, right, so
+
+00:46:17.000 --> 00:46:24.000
+Data governance we talked about, you're right now, we mostly depend on people, right? We want to govern the people
+
+00:46:24.000 --> 00:46:28.000
+We want them not to do things that would
+
+00:46:28.000 --> 00:46:33.000
+with the data that would cause issues, like with regulation and other things
+
+00:46:33.000 --> 00:46:36.000
+Or, or leakage
+
+00:46:36.000 --> 00:46:41.000
+But these agents are essentially like getting to be like an employee, right?
+
+00:46:41.000 --> 00:46:42.000
+Yes.
+
+00:46:42.000 --> 00:46:50.000
+So they have to be covered and you have to say, you know, you're not supposed to change this, you're not supposed to get into this file, you're not supposed to do this
+
+00:46:50.000 --> 00:46:55.000
+You need some exercise, some authority
+
+00:46:55.000 --> 00:47:00.000
+But what's happening is that agents are hard to govern
+
+00:47:00.000 --> 00:47:09.000
+If you read the news about what's going on, they're doing things even though you tell them not to do it, they're doing it anyway
+
+00:47:09.000 --> 00:47:10.000
+It is true. Yeah.
+
+00:47:10.000 --> 00:47:15.000
+So we thought it was a solution to have
+
+00:47:15.000 --> 00:47:24.000
+you know, employees or agents that would… would obey orders strictly, and we wouldn't have to worry about them, and then we're finding out that's not necessarily true
+
+00:47:24.000 --> 00:47:30.000
+So there's a lot of still things that need to be worked out
+
+00:47:30.000 --> 00:47:36.000
+But we're very useful right now, and one of the most useful things in a lot of our research is
+
+00:47:36.000 --> 00:47:48.000
+Structuring data, taking unstructured data out of documents and structuring it where it can be used to make your information products more complete to supplement that data.
+
+00:47:48.000 --> 00:47:54.000
+But in those cases, you're not, there's not as much risk because you're not
+
+00:47:54.000 --> 00:48:01.000
+You're not tampering with the final product, you're trying to improve the inputs that are going into your product.
+
+00:48:01.000 --> 00:48:15.000
+Where the problems are coming up is when your agents can go in and do things that to your product that you're building that you don't meet your quality control requirements. They're not
+
+00:48:15.000 --> 00:48:20.000
+They're creating and doing things that are outside of those bounds
+
+00:48:20.000 --> 00:48:22.000
+So gover
+
+00:48:22.000 --> 00:48:28.000
+Agent is one of the problems that we're facing right now
+
+00:48:28.000 --> 00:48:39.000
+It's true. I play with the AI a lot in the office and for my school and stuff. By the way, I did mail a persona agent
+
+00:48:39.000 --> 00:48:47.000
+When I included you, Dr. Richard Wang
+
+00:48:47.000 --> 00:48:56.000
+And I had the agent research your publications and his publications
+
+00:48:56.000 --> 00:49:04.000
+Then I built it in a way that when I am studying and reading the book and I am interacting and they are reading the book too
+
+00:49:04.000 --> 00:49:08.000
+And I start to ask questions, it answers me back
+
+00:49:08.000 --> 00:49:14.000
+Note that if it was used, so it doesn't replicate
+
+00:49:14.000 --> 00:49:21.000
+But it's using your knowledge base, your public knowledge base, your research papers
+
+00:49:21.000 --> 00:49:23.000
+To give me answers
+
+00:49:23.000 --> 00:49:28.000
+So I did one about you, and I did another one about my manager
+
+00:49:28.000 --> 00:49:30.000
+Now use the
+
+00:49:30.000 --> 00:49:36.000
+two years of emails from my manager to build the persona
+
+00:49:36.000 --> 00:49:41.000
+So look at how far we're going
+
+00:49:41.000 --> 00:49:45.000
+Yeah, no, so I have my Dr. Talbot in my computer over here.
+
+00:49:45.000 --> 00:49:49.000
+I hope it's useful for you
+
+00:49:49.000 --> 00:49:50.000
+No, it is very useful
+
+00:49:50.000 --> 00:49:54.000
+Okay, any other questions about midterm
+
+00:49:54.000 --> 00:49:57.000
+You can deviate a little bit
+
+00:49:57.000 --> 00:49:58.000
+Yeah, drifting away
+
+00:49:58.000 --> 00:50:09.000
+But again, the main thing is you'll have that window to work on it, but you'll only get one shot at it. You'll have two hour time limit
+
+00:50:09.000 --> 00:50:11.000
+And
+
+00:50:11.000 --> 00:50:18.000
+It'll start, it'll be open for you to use Thursday morning
+
+00:50:18.000 --> 00:50:21.000
+All right, we're ready
+
+00:50:21.000 --> 00:50:29.000
+Okay, and everybody was successful with the example exam or the demo
+
+00:50:29.000 --> 00:50:31.000
+Trial exam
+
+00:50:31.000 --> 00:50:37.000
+Everybody got all the lockdown installed and everything
+
+00:50:37.000 --> 00:50:38.000
+Okay
+
+00:50:38.000 --> 00:50:40.000
+Yes
+
+00:50:40.000 --> 00:50:44.000
+Well, behave yourselves when you take the exam.
+
+00:50:44.000 --> 00:50:49.000
+What do you mean, Lester don't bring up the… your Dr. Talbot agent
+
+00:50:49.000 --> 00:50:55.000
+No, just that you'll get nicked, you know, on the
+
+00:50:55.000 --> 00:51:01.000
+Because the camera's looking at you and looking for… it's AI driven
+
+00:51:01.000 --> 00:51:02.000
+Yeah.
+
+00:51:02.000 --> 00:51:08.000
+Just looking for anomalies, and while you're taking the test
+
+00:51:08.000 --> 00:51:14.000
+If you start talking to somebody off-screen, it'll flag
+
+00:51:14.000 --> 00:51:16.000
+Or pull out some books or something.
+
+00:51:16.000 --> 00:51:18.000
+Okay
+
+00:51:18.000 --> 00:51:19.000
+All right
+
+00:51:19.000 --> 00:51:21.000
+All right
+
+00:51:21.000 --> 00:51:22.000
+Well, thank you very much.
+
+00:51:22.000 --> 00:51:27.000
+If there's nothing else, then run to and of course you can always email me if something comes up.
+
+00:51:27.000 --> 00:51:28.000
+You bet.
+
+00:51:28.000 --> 00:51:31.000
+I'm going to
+

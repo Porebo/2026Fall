@@ -1,0 +1,1073 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+Maybe more people will join
+
+00:00:03.000 --> 00:00:05.000
+Thank you.
+
+00:00:05.000 --> 00:00:13.000
+All right, so we had been talking about measuring and controlling information quality
+
+00:00:13.000 --> 00:00:22.000
+And covered quite a few things about some of the processes, the standardization, some of the things, the dimensions
+
+00:00:22.000 --> 00:00:29.000
+I want to finish that up today, try to, talking about metrics and monitoring
+
+00:00:29.000 --> 00:00:32.000
+So
+
+00:00:32.000 --> 00:00:41.000
+I think we mentioned last time that if you look at the TDQM methodology where you define, measure
+
+00:00:41.000 --> 00:00:45.000
+assess and improve that
+
+00:00:45.000 --> 00:00:50.000
+The Six Sigma added one more thing. They added a C, they call it DMAC
+
+00:00:50.000 --> 00:01:00.000
+And that is controlling, in other words, being sure that when you've made improvements to quality that you sustain those, it continues.
+
+00:01:00.000 --> 00:01:03.000
+So
+
+00:01:03.000 --> 00:01:14.000
+And another thing that's often overlooked and we sort of started this last time is subjective and objective measures. As a matter of fact, I just had an interesting conversation with
+
+00:01:14.000 --> 00:01:18.000
+One of the leaders of the ISO Data Quality
+
+00:01:18.000 --> 00:01:31.000
+And we had a little bit of a disagreement about not all the dimensions of data quality can be measured objectively, that is, by a program automatically
+
+00:01:31.000 --> 00:01:42.000
+Because there are subjective measures, and one of my students that wrote a dissertation about this made the distinction of saying that these are more semantic measures
+
+00:01:42.000 --> 00:01:54.000
+than the syntactic, like validity, you measure that all of the state's codes and your addresses meet the ISO standard so that all the Arkansas
+
+00:01:54.000 --> 00:01:57.000
+references to Arkansas are capital A, capital R.
+
+00:01:57.000 --> 00:02:01.000
+And so that's something that's quite
+
+00:02:01.000 --> 00:02:18.000
+objective, and you can write a program to go through and do all of that. But there are some suggestive subjective measures that you can't measure that way with programs. You have to use things like surveys and interviews and anecdotes or stories
+
+00:02:18.000 --> 00:02:31.000
+The objective measures, you can create metrics for those in scorecards. So we're going to talk about that. So always keep in mind that don't be too narrow in your thinking about data quality.
+
+00:02:31.000 --> 00:02:39.000
+Think more in information quality of all of those dimensions that include those that users would have
+
+00:02:39.000 --> 00:02:53.000
+So one of the things that you might find very useful is this information quality assessment survey that was developed by the MIT TDQM program
+
+00:02:53.000 --> 00:03:07.000
+Back many years ago, and it's been made public. And actually, all of this is in the textbook that I provided to you, Journey to Data Quality. Matter of fact, I'll probably give you an assignment on that
+
+00:03:07.000 --> 00:03:15.000
+So this whole idea of the survey is, and it's based on, of course, Dr. Wong and Diane Strong
+
+00:03:15.000 --> 00:03:27.000
+developed this when Dr. Richard Wong was at MIT, and it's based on some real research. So many of the dimensional
+
+00:03:27.000 --> 00:03:36.000
+frameworks that you see are just sort of consultants have developed those, or companies have developed them. But the 16-dimensional Wongstrong
+
+00:03:36.000 --> 00:03:40.000
+is based on some really rigorous research
+
+00:03:40.000 --> 00:03:55.000
+And so the assessment is measure stakeholder perception of information quality. And again, I think we went a little bit over this. There are eight sections to it. So the eight sections of the Information Quality Assessment are
+
+00:03:55.000 --> 00:04:07.000
+characteristics of the information. We'll talk about each of these, the information quality, the dimensional assessment, that's the 16 dimensions. The context assessment
+
+00:04:07.000 --> 00:04:15.000
+Background, information collection, information storage, and information use. And these are more logistical parts of it.
+
+00:04:15.000 --> 00:04:25.000
+And then finally, there's an importance writing, how people write the importance of dimensions for their particular application of the information
+
+00:04:25.000 --> 00:04:32.000
+So let's focus mainly on the assessment part, the Section 2 Information Quality Assessment
+
+00:04:32.000 --> 00:04:49.000
+And again, this is to try to determine stakeholders' assessment of the… of how they perceive the 16 dimensions of data quality. And so you may say, well, what perception is not always necessarily fact, but it is for the people that are using the data
+
+00:04:49.000 --> 00:05:00.000
+It can be just as important if people perceive the data as being very accurate, when in fact it's not very accurate, can lead to a lot of issues.
+
+00:05:00.000 --> 00:05:14.000
+The idea of the survey is that it collects all of that and gives you a more global view of the information quality in particular system or organization.
+
+00:05:14.000 --> 00:05:22.000
+And so it's a survey and in a good survey, then you ask the same question more than once
+
+00:05:22.000 --> 00:05:26.000
+And also ask questions in opposition to each other.
+
+00:05:26.000 --> 00:05:32.000
+You know, I mean, in one part of the survey, you could say, do you believe that
+
+00:05:32.000 --> 00:05:36.000
+The, you know, the data is timely enough
+
+00:05:36.000 --> 00:05:43.000
+And another part you could say, you know, I think that the data is not delivered in time
+
+00:05:43.000 --> 00:05:46.000
+So that you can confirm
+
+00:05:46.000 --> 00:05:58.000
+The validity of your survey by saying, you know, do I get the correct… are those questions answered consistently? If they answered one yes, the other should be no.
+
+00:05:58.000 --> 00:06:06.000
+And then asking the same question over again in a slightly different form gives you redundant. And those are all good survey techniques
+
+00:06:06.000 --> 00:06:21.000
+For example, the information is not sufficiently timely. This information is sufficiently up to date for our work. So that's really asking the same thing, one in a negative way and one in a positive way. And you should
+
+00:06:21.000 --> 00:06:23.000
+comparable answers
+
+00:06:23.000 --> 00:06:25.000
+So
+
+00:06:25.000 --> 00:06:36.000
+The importance of these dimensions is another really important part of the survey, so the eighth section is, again, we're focusing on these dimensions
+
+00:06:36.000 --> 00:06:41.000
+In an organization, and I mean by organization.
+
+00:06:41.000 --> 00:06:58.000
+The larger, broader context where you've got suppliers that may not be in your organization, they're supplying data, you've got people that are using the data in the organization and managing it, and then you're giving that data out as information, information products and services
+
+00:06:58.000 --> 00:07:02.000
+the users that may or may not be in your organization
+
+00:07:02.000 --> 00:07:18.000
+So again, when we talk about the audience for this, we're talking about a broad spectrum of people that both the suppliers, the managers, and the users of the information.
+
+00:07:18.000 --> 00:07:26.000
+And so what we want them to do is rate the importance of each dimension. And we may get different answers for different cohorts
+
+00:07:26.000 --> 00:07:41.000
+Right, so the people that are using the information, as I said, they may think, wow, this is really accurate data. We're really happy with it, whereas the people that are actually producing the data realize that, you know, I think, you know, our sources are really not that good
+
+00:07:41.000 --> 00:07:51.000
+And so you can get differences in the way people write the importance or the
+
+00:07:51.000 --> 00:08:01.000
+The validity of the information, depending on which group you're talking to, and that can be important information input we'll see as a way
+
+00:08:01.000 --> 00:08:06.000
+as a technique for measuring information quality
+
+00:08:06.000 --> 00:08:18.000
+So again, here's the 16, this is in the Journey to Data Quality. And again, this is the one we use in our program because this is based on some pretty rigorous research that was done at MIT
+
+00:08:18.000 --> 00:08:21.000
+So there's 16 dimensions
+
+00:08:21.000 --> 00:08:30.000
+That are into four categories. So there's the intrinsic dimensions of accuracy, believability, objectivity, and reputation
+
+00:08:30.000 --> 00:08:41.000
+And those are the one, remember we said that accuracy is one of the hardest to measure and the one that's usually not really measured, even though people claim it
+
+00:08:41.000 --> 00:08:49.000
+So people always claim they're measuring the accuracy when what really what they're doing, they're just measuring the validity of the data.
+
+00:08:49.000 --> 00:08:51.000
+And
+
+00:08:51.000 --> 00:08:59.000
+Also, these ideas of believability and objectivity and reputation are not ones that you can program
+
+00:08:59.000 --> 00:09:13.000
+This is where you really need the survey to get people's opinion. Are you really believing the data? Do you think it was objectively obtained? Has it always been a respected source of information?
+
+00:09:13.000 --> 00:09:17.000
+Then there are contextual dimensions
+
+00:09:17.000 --> 00:09:30.000
+Is this adding value to what I'm trying to build, the product or service? Is it really relevant? And these are extremely important dimensions when we're talking about AI models.
+
+00:09:30.000 --> 00:09:39.000
+But if we're training an AI model, then we want to put information in that's really relevant to what we're going to use the model for and add value to it
+
+00:09:39.000 --> 00:09:52.000
+and timely, right? So a member of the frontier models initially were trained on old data, and if you ask it questions that predated the cutoff time, it couldn't give you a good answer.
+
+00:09:52.000 --> 00:09:54.000
+They mostly overcome that now
+
+00:09:54.000 --> 00:10:00.000
+And then the completeness of the data, you know, and the amount of information. These are different. Completeness
+
+00:10:00.000 --> 00:10:17.000
+It measures against some population of information, how much of it, what percentage of it do I have? The amount of information is more, is this enough information to do what I want, or is it so much information I can't even process all of it
+
+00:10:17.000 --> 00:10:33.000
+And then there are representational dimensions. Is it interpretable? When I see the data and somebody… if I look at it, can I tell what it's about? Is it easy to understand what the data are trying to tell me
+
+00:10:33.000 --> 00:10:47.000
+And is it representationally consistent? Am I always, when I see a value of the data, is it always representing what I think it does? And if I want it to represent something, am I always using that value?
+
+00:10:47.000 --> 00:10:52.000
+In other words, in my semantics, in my syntax aligned with each other
+
+00:10:52.000 --> 00:10:56.000
+Excuse me. And then
+
+00:10:56.000 --> 00:11:08.000
+Conciseness of representation that's not so complicated that I can't comprehend it. And then I can use it. And once I get it, I can manipulate it, I can put it in a spreadsheet, I can do what I want to with it
+
+00:11:08.000 --> 00:11:20.000
+And then accessibility. Do I have access to the right people have access to it? And do the wrong people not have access? Do I have security so that I don't have data leakage
+
+00:11:20.000 --> 00:11:29.000
+That I… that I don't want to have. So these are the 16 dimensions in the Wongstrong framework, and these are all covered in this
+
+00:11:29.000 --> 00:11:43.000
+Information Quality Assessment Survey. So here's the kind of things that you can do. So for example, here you can compare if you're looking to see if information quality has improved over time
+
+00:11:43.000 --> 00:11:51.000
+So here's an example that, you know, they did the survey in 2002, now they're going to do it again in 2004
+
+00:11:51.000 --> 00:11:53.000
+and compare the results
+
+00:11:53.000 --> 00:12:06.000
+So it looks like accuracy, the red is the older one and the blue is the newer one. Looks like people's opinion about accuracy has dropped, but not so significantly
+
+00:12:06.000 --> 00:12:10.000
+So often what you're looking for are significant changes. So, for example.
+
+00:12:10.000 --> 00:12:13.000
+Over here, we see that
+
+00:12:13.000 --> 00:12:17.000
+Consistency has, I'm sorry, the conciseness
+
+00:12:17.000 --> 00:12:29.000
+has dropped significantly. And so, you know, that may be something that you want to look into. There's also a big difference in consistency of the information. So
+
+00:12:29.000 --> 00:12:31.000
+Again.
+
+00:12:31.000 --> 00:12:40.000
+help you get more of a global view, and where to focus, right? So the ones where things have not changed much and remain high
+
+00:12:40.000 --> 00:12:48.000
+Like, here, the believability and the reputation are high, and they remain high. They may have dropped a little bit
+
+00:12:48.000 --> 00:12:58.000
+But we're really interested in places where it remains low and where there's some big gap that there's been a change. We want to know if it was not a change for the good
+
+00:12:58.000 --> 00:13:08.000
+Then we want to know why it changed from the bad. So, for example, the conciseness and consistency and the access have dropped considerably
+
+00:13:08.000 --> 00:13:19.000
+between the two time periods. And so, again, this is how it can help us understand where to focus our attention in assessing the information quality
+
+00:13:19.000 --> 00:13:22.000
+And here's another one
+
+00:13:22.000 --> 00:13:30.000
+Rather than doing it over time, time difference, we can do it in the role difference that we talked about
+
+00:13:30.000 --> 00:13:32.000
+So here
+
+00:13:32.000 --> 00:13:35.000
+We've got three
+
+00:13:35.000 --> 00:13:45.000
+Groups of the organization that we're looking at. Blue represents the consumers, the people that are actually using the information product or service
+
+00:13:45.000 --> 00:13:53.000
+the green represents custodian. That's within the company. The people, like the data stewards who are managing the data
+
+00:13:53.000 --> 00:13:57.000
+And then the red represents the collectors of the information
+
+00:13:57.000 --> 00:14:12.000
+The people that are providing the information who may or may not be in the organization, doesn't matter, but we can group them by their role. What are they producing information and are collecting it? Are they managing it? Are they custodians of it
+
+00:14:12.000 --> 00:14:23.000
+Or are they actually using it? Are they the consumers of it? And you can see then you get quite a bit different results from your survey when you ask them about these different dimensions
+
+00:14:23.000 --> 00:14:27.000
+So, for example, we see here
+
+00:14:27.000 --> 00:14:36.000
+That for objectivity, the consumer, the users, have a very high opinion of the objectivity of the data. They think it's unbiased
+
+00:14:36.000 --> 00:14:52.000
+Whereas, the custodians and the collectors of the information don't have quite as… they're closer to it, and maybe they understand that there's some issues that might cause bias in the data, and it's not as objective as the users might think
+
+00:14:52.000 --> 00:15:02.000
+And so we see other places where the custodians have a lower, again, they kind of go along with each other. The objectivity, believability, and reputation
+
+00:15:02.000 --> 00:15:10.000
+have a fairly low rating, relatively low rating from the custodians, the people that are managing the data
+
+00:15:10.000 --> 00:15:19.000
+Whereas the collectors, you know, have a much higher, for example, they're on believability, the collectors think this is really believable data
+
+00:15:19.000 --> 00:15:30.000
+Whereas the managers, not so sure about that. So again, what we're looking for are where we need to concentrate, where there are gaps, where there are big differences
+
+00:15:30.000 --> 00:15:40.000
+So the whole idea here is that this survey, which is you can use, it's directly in the Journey to Data Quality. There's compiled a set of questions
+
+00:15:40.000 --> 00:15:45.000
+are made available, publicly available in that book, so there's no copyright
+
+00:15:45.000 --> 00:15:51.000
+Protection of that survey and you're welcome to use it in your organization.
+
+00:15:51.000 --> 00:16:03.000
+And of course, you can add to it, or you can make your own as well. So these are a couple of ways then that you can use the survey, and it's very important. I mean, some of these you can measure directly
+
+00:16:03.000 --> 00:16:11.000
+objectivity. Like, the completeness you can measure your missing values, and like the exercise that we did earlier.
+
+00:16:11.000 --> 00:16:18.000
+But the others, like the objectivity, the believability, reputation, things like that, value added
+
+00:16:18.000 --> 00:16:27.000
+or something that you really need a survey or an interview to try to understand
+
+00:16:27.000 --> 00:16:36.000
+So that gets us to writing metrics. So metrics, there's a lot of ways to measure things and scales that you want to use
+
+00:16:36.000 --> 00:16:41.000
+But what we like to use in information and data quality is what we call a rating
+
+00:16:41.000 --> 00:16:51.000
+And it's a metric where the writing always produces a value between 0 and 1 that we can think of as a ratio, or think of it as a percentage.
+
+00:16:51.000 --> 00:16:59.000
+We oriented in a way that one represents the highest quality and zero represents the lowest quality
+
+00:16:59.000 --> 00:17:09.000
+And so the most basic measure, the one you're going to use 90% of the time is a basic linear rating that looks like this
+
+00:17:09.000 --> 00:17:14.000
+My rating is 1 minus x over t, where
+
+00:17:14.000 --> 00:17:24.000
+The R is the rating value. X is the number of defective items, and this doesn't matter what you're talking about if you're talking about a missing value, an inconsistent value
+
+00:17:24.000 --> 00:17:31.000
+an untimely value. It's defective in some way. It doesn't meet requirements
+
+00:17:31.000 --> 00:17:36.000
+But you need to understand your population. What's the total number of items?
+
+00:17:36.000 --> 00:17:41.000
+Now, this can be a little problematic sometime. For example.
+
+00:17:41.000 --> 00:17:48.000
+When… if you're looking at records, say you're looking at customer records, maybe customer sales records
+
+00:17:48.000 --> 00:17:52.000
+If you find more than one defect in a record
+
+00:17:52.000 --> 00:17:58.000
+then it's a little harder if you're trying to count every defect individually
+
+00:17:58.000 --> 00:18:07.000
+to know what's the total possibilities of things that could be defective. That could be defective in many ways. So, often the way this is applied is
+
+00:18:07.000 --> 00:18:14.000
+That if I'm, say, looking at a customer record, and I find two feet defects in it, I just say that's a defective record
+
+00:18:14.000 --> 00:18:25.000
+Because I know easily what the total number of records are, so that I can make this work. It's not quite so easy to know the total number of possible defects that I could have
+
+00:18:25.000 --> 00:18:30.000
+Because there are many waste records and information can be defective.
+
+00:18:30.000 --> 00:18:36.000
+But in any case, let's just say that we're looking at our total number of items as total records
+
+00:18:36.000 --> 00:18:41.000
+And then the way we make this calculation is we take the
+
+00:18:41.000 --> 00:18:48.000
+The defects divided by the total number of records and X represents not total defects
+
+00:18:48.000 --> 00:18:52.000
+But total defective records
+
+00:18:52.000 --> 00:19:01.000
+Because if I let X get larger than T, in other words, my total number of records, and I start counting two, three defects in each record
+
+00:19:01.000 --> 00:19:17.000
+Then this formula's not going to work because now X could be greater than t, which means then that that ratio is greater than one and I subtract it from one, I get a negative value. And I want my rating to always be between 0 and 1.
+
+00:19:17.000 --> 00:19:24.000
+So I need to be careful that T really represents the total possibilities of defects that I'm measuring
+
+00:19:24.000 --> 00:19:26.000
+So
+
+00:19:26.000 --> 00:19:34.000
+For example, if defects are missing bays, then R is the completeness rating, so I could apply it to many different types of dimensions.
+
+00:19:34.000 --> 00:19:44.000
+And this is the most basic one, and the one that we probably use the most. Now, in the book, they go over some of the others. Here's an example, I guess
+
+00:19:44.000 --> 00:19:52.000
+If I have 1,200… I'm sorry, 12,500 records and 325 were defective
+
+00:19:52.000 --> 00:20:02.000
+Then I take the ratio of 325 to 12500, which is 2.6% or .026
+
+00:20:02.000 --> 00:20:11.000
+Subtract it from 1, because I want, in other words, if everything was defective, I want it to be zero. That's the lowest rating. And
+
+00:20:11.000 --> 00:20:20.000
+And that's the reason I subtract my ratio from 1 to make it go on a scale from 0 to 1, where 0 represents worst case
+
+00:20:20.000 --> 00:20:31.000
+And of course, if I found no defects, then that fraction x over t would be 0, but I'll subtract 0 from 1 gives me 1, and that would be the highest rating.
+
+00:20:31.000 --> 00:20:40.000
+So that's the reason for subtracting from 1. So in this case, we would have 97.4% or 0.974 rating
+
+00:20:40.000 --> 00:20:45.000
+for completeness
+
+00:20:45.000 --> 00:21:02.000
+Now, that's linear, right? Each time I get a defect, it counts the same each time until if the defects are the total amount, then that ratio becomes one and my rating becomes
+
+00:21:02.000 --> 00:21:09.000
+But it can have nonlinear. So here's an example here. We've got
+
+00:21:09.000 --> 00:21:12.000
+Sorry
+
+00:21:12.000 --> 00:21:19.000
+The amount of data, so this is one of the dimensions. Do we have the right amount of data?
+
+00:21:19.000 --> 00:21:30.000
+So for example, we might say, well, you know, we've got data units that were provided and data units that are needed to accomplish some particular
+
+00:21:30.000 --> 00:21:33.000
+Task
+
+00:21:33.000 --> 00:21:35.000
+And so
+
+00:21:35.000 --> 00:21:45.000
+In this case, it could go either way, right? So the number of units provided could be larger than the number of units that I really need. I've got an excess
+
+00:21:45.000 --> 00:21:52.000
+But on the other hand, I look at the other fraction, and I can say, well, I've got the number of data units that I need
+
+00:21:52.000 --> 00:22:07.000
+And I'm dividing that by the number that were provided. So, if these are unbalanced, which typically they would be, then I'll get two fractions, but one of them will be greater than one, and the other will be less than 1. So to make it into a rating
+
+00:22:07.000 --> 00:22:13.000
+I would say, well, I'm going to take the smaller number of those, the smaller of those ratios
+
+00:22:13.000 --> 00:22:19.000
+So, for example, if the units provided is less than what I need
+
+00:22:19.000 --> 00:22:28.000
+Then that first fraction would be less than 1, and that's the one that I want. That's telling me the rating, that's where things are out of whack.
+
+00:22:28.000 --> 00:22:35.000
+So if I'm only getting half the units provided that I really need, then that first fraction would be .
+
+00:22:35.000 --> 00:22:45.000
+But on the other hand, if I'm getting more than I need, then what was… I mean, the ones I needed are more than what was provided
+
+00:22:45.000 --> 00:22:53.000
+Then that would be… that fraction would be greater than 1, and so I take the minimum rating to get that
+
+00:22:53.000 --> 00:22:56.000
+To become a rating from 0 to 1.
+
+00:22:56.000 --> 00:22:58.000
+So here's an example
+
+00:22:58.000 --> 00:23:04.000
+And again, this could apply to many of those dimensions
+
+00:23:04.000 --> 00:23:08.000
+I've been provided 12 data units
+
+00:23:08.000 --> 00:23:13.000
+Maybe these are stock quotes or something. And but I only needed three
+
+00:23:13.000 --> 00:23:25.000
+then my rating is the minimum of either 12 divided by 3 or 3 divided by 12, and you can see where
+
+00:23:25.000 --> 00:23:32.000
+One fraction gives me 4 and the other gives me 0.25. It's the 0.25 that I want, because that's where the
+
+00:23:32.000 --> 00:23:35.000
+the misalignment is
+
+00:23:35.000 --> 00:23:46.000
+It's in that I needed three, but I'm only getting 12. And so that's the lack of qualities 0.25 as my rating.
+
+00:23:46.000 --> 00:23:51.000
+So that's one type of a nonlinear that doesn't follow that original scheme.
+
+00:23:51.000 --> 00:24:03.000
+And they can get more complicated than that. Here's one where, again, taking the minimum, where I have other ratings. So I've got a believability rating
+
+00:24:03.000 --> 00:24:06.000
+I've got
+
+00:24:06.000 --> 00:24:09.000
+Believability of the source
+
+00:24:09.000 --> 00:24:14.000
+The believability compared to an internal standard that I have
+
+00:24:14.000 --> 00:24:27.000
+believability based on the age of the data. And each of those is itself a rating. I've developed a rating for the believability of the source somehow. I've developed a rating for believability
+
+00:24:27.000 --> 00:24:39.000
+compared to an internal benchmark, and I've got a rating already that I've based on the age of the data, so one way to combine or aggregate these is to say, well.
+
+00:24:39.000 --> 00:24:53.000
+you know, the weakest link is or change only as strong as the weakest link. I can say, I want the minimum one. Overall, I believe my believability rating overall is the least of those other ratings.
+
+00:24:53.000 --> 00:24:59.000
+So this is a way of combining ratings or aggregating ratings
+
+00:24:59.000 --> 00:25:05.000
+Now, it gets even more complicated than that in another nonlinear example
+
+00:25:05.000 --> 00:25:10.000
+is, queer timeliness. So, timeliness
+
+00:25:10.000 --> 00:25:23.000
+You can see that internally it looks a lot like the initial one. You can see in the middle of that formula, I've got 1 minus c divided by V, where C is the current age of the data
+
+00:25:23.000 --> 00:25:30.000
+And thee is the volatility, meaning that's… the data is only good that… for that amount of time.
+
+00:25:30.000 --> 00:25:33.000
+So say that V is 10 days
+
+00:25:33.000 --> 00:25:46.000
+Then my… what I'm measuring is how old is it within that range of 10 days? In other words, current day, it's only 1 day old, or it's 2 days old. Now, here's the problem that we run into and the reason for this formula
+
+00:25:46.000 --> 00:25:53.000
+If the data is only good for 10 days, and now I'm already 12 days
+
+00:25:53.000 --> 00:25:57.000
+Then, you can see what happens here is that
+
+00:25:57.000 --> 00:26:00.000
+I've got
+
+00:26:00.000 --> 00:26:09.000
+it's allowing C, the current age of zeta, to exceed the useful age or the volatility of the data
+
+00:26:09.000 --> 00:26:24.000
+So if the volatility or the usefulness of the data is only 10 days, and now it's already 12 days old, then 12 divided by 10 will be 1.2. I subtract it from 1, and now I get a negative number, which I don't want to have
+
+00:26:24.000 --> 00:26:37.000
+So I'd say, well, it's going to be the maximum of the 1 minus c divided by v or 0. And what that does is it keeps it from going below
+
+00:26:37.000 --> 00:26:45.000
+0, because if C gets very large, and that 1 minus c divided by V becomes negative
+
+00:26:45.000 --> 00:26:52.000
+then it's going to fall below zero, and that's as far as I want it to go, and so I just say it's the maximum of that calculated value, or zero.
+
+00:26:52.000 --> 00:26:58.000
+Now, there's one other factor. You can see there's also
+
+00:26:58.000 --> 00:27:03.000
+The sensitivity factor, and so this, I add to that to say.
+
+00:27:03.000 --> 00:27:06.000
+If I leave the S off
+
+00:27:06.000 --> 00:27:15.000
+Then what I really have is just the scale that goes from 1 to 0 over V, the distance V
+
+00:27:15.000 --> 00:27:20.000
+But I can add scalability. So let's look at an example here
+
+00:27:20.000 --> 00:27:26.000
+So, suppose the data is only good for 4 hours
+
+00:27:26.000 --> 00:27:32.000
+And I'm already three hours in, so what's the timeliness of the data if I receive it 3 hours after
+
+00:27:32.000 --> 00:27:35.000
+If it's lifetime is 4 hours
+
+00:27:35.000 --> 00:27:47.000
+And let's ignore the S for a minute. So I do the calculations internally, so 1 minus C over V is going to be 1 minus 0.75, which is 3 divided by 4
+
+00:27:47.000 --> 00:27:52.000
+So that gives me that internal value of 0.2
+
+00:27:52.000 --> 00:28:03.000
+But now I can say, well, okay, but I want to apply a factor to it. I'm going to take the exponent as 0.5, and of course, I don't know if you remember from your mathematics
+
+00:28:03.000 --> 00:28:08.000
+A fractional exponent like this, 0.5 would actually represent the square root
+
+00:28:08.000 --> 00:28:19.000
+So the square root of 0.25 is larger than 0.25. It's 0.5 because if I would multiply 0.5 times itself, I get 0.25.
+
+00:28:19.000 --> 00:28:22.000
+So how does this work?
+
+00:28:22.000 --> 00:28:26.000
+So here is the way it's working. If I only look
+
+00:28:26.000 --> 00:28:42.000
+at that middle part, the maximum of 1 minus C over V and 0, then that red line represents what I get. And so again, it cuts off at V. In other words, if time goes on, the current value C at the bottom
+
+00:28:42.000 --> 00:28:45.000
+As it moves from 0 to V
+
+00:28:45.000 --> 00:28:56.000
+then the value is that red line, the value keeps dropping from 1 to 0, which is what I want, and then it cuts off at V, because
+
+00:28:56.000 --> 00:29:02.000
+Remember, I'm taking the max of 1 over 1 minus c over v
+
+00:29:02.000 --> 00:29:20.000
+I'm taking the maximum of that with 0, which means then when I reach V, when C reaches the value Z, V, it doesn't drop anymore. That dotted means that's where it would have gone, but it doesn't go there, because now it's just following flat zero from the rest of the time. I've run out of time
+
+00:29:20.000 --> 00:29:30.000
+The data was only good for four days, and then once I get past 4 days, then it's always zero, five days, 6 days, whatever the value of the
+
+00:29:30.000 --> 00:29:32.000
+Quality value is zero
+
+00:29:32.000 --> 00:29:38.000
+So that would give me a straight line. So it is linear on that interval from 0 to V
+
+00:29:38.000 --> 00:29:46.000
+However, if I add the S factor, if you will, not the X factor, but the s factor
+
+00:29:46.000 --> 00:29:52.000
+Then it will change, it won't be linear, it'll be a curve
+
+00:29:52.000 --> 00:29:55.000
+And so, for example, here, if I use
+
+00:29:55.000 --> 00:30:03.000
+A sensitivity factor that's smaller than zero, like in the previous example where it was 0.5, or the square root
+
+00:30:03.000 --> 00:30:09.000
+Then this becomes non-linear on that interval from 0 to
+
+00:30:09.000 --> 00:30:22.000
+Because what happens now is that it doesn't drop as fast. In other words, as the data gets older, the seas gets larger and larger, the blue arrow moving to the right
+
+00:30:22.000 --> 00:30:24.000
+Then, because
+
+00:30:24.000 --> 00:30:35.000
+the value internally is on that black line, but now I'm taking the square root of the value, which raises it up, or I'm taking
+
+00:30:35.000 --> 00:30:43.000
+I'm taking the exponent which is less than 1. It doesn't necessarily have to be the square root, it could be 0.3 or 0.5, or whatever
+
+00:30:43.000 --> 00:30:49.000
+But that raises the value. So you can see, for example, when I get halfway through
+
+00:30:49.000 --> 00:31:00.000
+The time of the effective time of the data, in other words, V represents how long the data is relevant or good
+
+00:31:00.000 --> 00:31:08.000
+When I get halfway there, when C gets to V over 2, in the linear model, my
+
+00:31:08.000 --> 00:31:16.000
+My data, my rating is 0.5. In other words, I'm halfway through the life of the data, V over two
+
+00:31:16.000 --> 00:31:22.000
+And so I'm halfway through the rating. The rating has dropped to 0.5.
+
+00:31:22.000 --> 00:31:38.000
+So, but now, if I add the sensitivity factor, in other words, the sensitivity is less than one, when I get halfway through the life of the data, I'm not halfway through my rating hasn't dropped to 0.5. It's some value in between. It's
+
+00:31:38.000 --> 00:31:41.000
+But it's greater than 0.5.
+
+00:31:41.000 --> 00:31:44.000
+In other words, it's not falling as quickly
+
+00:31:44.000 --> 00:31:53.000
+And I can adjust how quickly it falls or how much it falls by adjusting that value of S.
+
+00:31:53.000 --> 00:31:57.000
+And the opposite is true. If S is greater than
+
+00:31:57.000 --> 00:32:07.000
+Then that means then that the quality falls faster over time. So now here, when I use an exponent that's greater than one
+
+00:32:07.000 --> 00:32:14.000
+then that value that between 0 and 1, which is 1 minus c over v becomes smaller
+
+00:32:14.000 --> 00:32:19.000
+And so on that interval from
+
+00:32:19.000 --> 00:32:25.000
+the… when I reach half of the life of the data, V over 2
+
+00:32:25.000 --> 00:32:32.000
+The quality of it now has dropped below 0.5. In other words, I'm having it drop faster
+
+00:32:32.000 --> 00:32:38.000
+So again, there's a lot of things that you can do in these metrics
+
+00:32:38.000 --> 00:32:49.000
+And this is just illustrating some of the metrics that are possible for measuring quality as a writing from 0 to 1.
+
+00:32:49.000 --> 00:33:01.000
+Then you run into what we've already seen earlier, this idea of, okay, there are many, many ways that I can measure quality, and maybe I've got, you know, 25 ratings of
+
+00:33:01.000 --> 00:33:07.000
+And so that's hard to digest. I've got a whole bunch of ratings here, M1, M2, up to MN
+
+00:33:07.000 --> 00:33:16.000
+And I could say, well, I want to look at each one of those, but if you're an executive, you probably want it boiled down to something that's
+
+00:33:16.000 --> 00:33:29.000
+that more digestible, fewer things than 20 or 25 ratings that somebody's giving to you becomes too complicated.
+
+00:33:29.000 --> 00:33:41.000
+So how do we boil it down? So one way we've seen already is you can just say, well, again, this idea of change only as strong as its weakest link. I could say, well, I'm only interested
+
+00:33:41.000 --> 00:33:48.000
+My overall rating is the minimum of all these other ratings, these 25 or 30 ratings that I have
+
+00:33:48.000 --> 00:33:52.000
+One that's a little more sophisticated is a weighted rating
+
+00:33:52.000 --> 00:33:58.000
+And that would be where I have all of these ratings, M1 through MN
+
+00:33:58.000 --> 00:34:04.000
+But I assign a weight, so I think some of these metrics are more important than others
+
+00:34:04.000 --> 00:34:10.000
+And so, I come up with a weighting scheme. I say, well, you know.
+
+00:34:10.000 --> 00:34:17.000
+Metric 2 is rating number 2, is really one of the most important. I'm going to give it a 40
+
+00:34:17.000 --> 00:34:24.000
+Whereas metric one, I don't think it's quite as important. I'm only going to give it a 10%
+
+00:34:24.000 --> 00:34:30.000
+And so I can use these weights. However, I have to be sure
+
+00:34:30.000 --> 00:34:36.000
+First of all, if I want the overall M to be a rating from 0 to 1,
+
+00:34:36.000 --> 00:34:46.000
+And I know that each one of the M1, M2, and so forth is a writing from 0 to 1. In order to keep M to be a writing from 0 to 1, I have to be sure
+
+00:34:46.000 --> 00:34:51.000
+of two things. One, that all of those weights are between 0 and
+
+00:34:51.000 --> 00:34:55.000
+And they all add up to one
+
+00:34:55.000 --> 00:35:02.000
+If that's true, then mathematically, this formula will always give me another rating from 0 to 1.
+
+00:35:02.000 --> 00:35:08.000
+So I can take multiple ratings that go from 0 to 1, like M1, M2, M3.
+
+00:35:08.000 --> 00:35:21.000
+And I can apply weight and add the product of the weight times each of those ratings. The end result will also be a rating from 0 to 1, provided those two conditions are met
+
+00:35:21.000 --> 00:35:28.000
+Each weight is a value between 0 and 1, and all the weights add up to 1.
+
+00:35:28.000 --> 00:35:33.000
+So here's an example. Suppose that I've got three metrics
+
+00:35:33.000 --> 00:35:38.000
+And the first rating is 0.974
+
+00:35:38.000 --> 00:35:48.000
+The second rating is 0.5, and the third rating is .25. But I've assigned weights. I think that the
+
+00:35:48.000 --> 00:35:51.000
+Third rating
+
+00:35:51.000 --> 00:36:03.000
+I'm sorry, I didn't say that right. The first rating M1 is 0.974, but its weight is 50%. In other words.
+
+00:36:03.000 --> 00:36:16.000
+One of the more important metrics. The second metric, which has a value of 0.25, is not quite as important. So I only give it a weight of 20%.
+
+00:36:16.000 --> 00:36:21.000
+And then the third metric, which has a value of 0.5,
+
+00:36:21.000 --> 00:36:25.000
+is sort of in between, and I give it away to 30
+
+00:36:25.000 --> 00:36:35.000
+So if I look at my weights, they're all between 0 and 1, and they add up to one, right? 0.5 plus 0.2 plus 0.3. That adds up to 1.
+
+00:36:35.000 --> 00:36:47.000
+So when I apply those weights, multiply them times the actual metric value, then the overall metric that I get, the aggregate value is 0.687
+
+00:36:47.000 --> 00:37:01.000
+So this is another way that you can aggregate ratings to boil down several ratings into one rating depending on what you're trying to measure. So the minimum or a weighted rating
+
+00:37:01.000 --> 00:37:05.000
+So these are weighting calculations
+
+00:37:05.000 --> 00:37:13.000
+How do you get to those, right? So again, that's another question. We'll talk about that here in the rest of it.
+
+00:37:13.000 --> 00:37:21.000
+Any questions about the writing calculations, metric calculations
+
+00:37:21.000 --> 00:37:23.000
+Okay
+
+00:37:23.000 --> 00:37:32.000
+So, now, once you have those, again, numbers, people, you know, I don't know, maybe all of you have already taken your information visualization course
+
+00:37:32.000 --> 00:37:38.000
+But one of the reasons we offer that course is that most people are visual in their understanding, right?
+
+00:37:38.000 --> 00:37:42.000
+So, it's harder to understand a set of numbers
+
+00:37:42.000 --> 00:37:48.000
+As we saw at the very beginning when we were talking about plotting these values
+
+00:37:48.000 --> 00:37:53.000
+than it is to see some visual representation, some kind of a chart, right?
+
+00:37:53.000 --> 00:37:59.000
+So, again, very simple way to do it would just be that
+
+00:37:59.000 --> 00:38:03.000
+We do a line chart or a bar chart
+
+00:38:03.000 --> 00:38:08.000
+And so, for example, here over time, we're tracking
+
+00:38:08.000 --> 00:38:12.000
+The unique state codes that we have in a database
+
+00:38:12.000 --> 00:38:20.000
+And we can see, well, yeah, the 50 codes, well, there are 50 states, that sounds right. And 52 codes, well, that could be right because
+
+00:38:20.000 --> 00:38:34.000
+You know, not only is it the 50 states, there's the protectorates like Puerto Rico and Guam and things like that, the Washington, D.C. But then we do something has happened, right? We shouldn't have 8
+
+00:38:34.000 --> 00:38:39.000
+85 signals that there's some anomaly that we need to look at
+
+00:38:39.000 --> 00:38:46.000
+49, maybe that's believable, 60, I'm not sure about that one. That's a lot of extra codes.
+
+00:38:46.000 --> 00:38:52.000
+So again, it gives us an easier way to visualize these things.
+
+00:38:52.000 --> 00:39:00.000
+Now there are a lot of clever things that people are working on, and you can use AI to generate all these, by the way
+
+00:39:00.000 --> 00:39:07.000
+And so, you know, there's things like dials that you can use, like speedometers
+
+00:39:07.000 --> 00:39:13.000
+And then you can put all these together in a scoreboard
+
+00:39:13.000 --> 00:39:21.000
+And… and then oftentimes, you want to translate these using colors, although you have to be careful about using colors
+
+00:39:21.000 --> 00:39:29.000
+Thomas, many times people like myself are a little bit colorblind, have trouble distinguishing certain colors
+
+00:39:29.000 --> 00:39:31.000
+So,
+
+00:39:31.000 --> 00:39:39.000
+So, but you run into all young people can come, these were just one I picked off the internet, and they use different things, like there's
+
+00:39:39.000 --> 00:39:45.000
+A 3D bar chart, and then there's a dial, and then there's a pie chart, two pie charts
+
+00:39:45.000 --> 00:39:49.000
+And then another kind of horizontal bar.
+
+00:39:49.000 --> 00:39:54.000
+This is one of my favorites, though, and the reason for this
+
+00:39:54.000 --> 00:40:01.000
+And these are sometimes called radar charts or spider web charts. There's lots of names for these
+
+00:40:01.000 --> 00:40:17.000
+But the nice thing about it is you can represent a lot more information, and it's still very digestible because you can put many of these around on the perimeter of the circle represent different dimensions, so you could put, for example, all kind
+
+00:40:17.000 --> 00:40:21.000
+And this one is some kind of clinical measurement
+
+00:40:21.000 --> 00:40:29.000
+But thinking about the way we're doing it, you can have 16 rays here, 16 of these. They're each representing a dimension
+
+00:40:29.000 --> 00:40:36.000
+And then, internally, you put the rating along the radius of that dimension
+
+00:40:36.000 --> 00:40:52.000
+And if it goes all the way out to the edge, it's 1, and if it's in the middle, it's 0, and so then you have… the rating is showing somewhere between 0 and 1, but you can have multiple measurements represented in the same chart
+
+00:40:52.000 --> 00:41:06.000
+You can have, you know, what it was at one time, and then the time period, too, you can show what it is. And that way, it easily shows you where the differences are, where the highs and lows, and where the big differences between the two.
+
+00:41:06.000 --> 00:41:13.000
+So that's one reason I really like these kind of charts, I think especially for data quality
+
+00:41:13.000 --> 00:41:21.000
+So we talked about metrics and measuring, but then we need to think about monitoring over the long term
+
+00:41:21.000 --> 00:41:29.000
+And so again, periodic measurement is monitoring where we keep measuring over time like we did with
+
+00:41:29.000 --> 00:41:32.000
+the statistical process control
+
+00:41:32.000 --> 00:41:38.000
+And it's a key component of strategic data quality management versus just tactical
+
+00:41:38.000 --> 00:41:49.000
+Data quality is improvement, it's not saying you want to do one time. It's something you want to raise the level of quality, but then you want to be assured that it continues
+
+00:41:49.000 --> 00:42:05.000
+to remain at that level. So the failure to continue to monitor after you've done improvement projects, things can fall back down. Again, you need to monitor and always be looking for signals that something has maybe gone wrong.
+
+00:42:05.000 --> 00:42:07.000
+So
+
+00:42:07.000 --> 00:42:22.000
+So data auditing is the practice of periodically reviewing data to identify and correct bad data as quickly as possible. And again, this goes back to the saw that I said at the very beginning is we want to always look at the data
+
+00:42:22.000 --> 00:42:34.000
+And not just look at what we think the data should be. Not look at the requirements and say, you know, we require this field to always be complete. That's a nice thing to do, but is it complete
+
+00:42:34.000 --> 00:42:40.000
+So we can't know until we actually measure and look at it
+
+00:42:40.000 --> 00:42:47.000
+So, auditing versus monitoring. So auditing is where a person reviews the data, try to discover new problems
+
+00:42:47.000 --> 00:42:53.000
+This is a big thing. I don't know if you're familiar, but Tom Redmond
+
+00:42:53.000 --> 00:42:59.000
+who's one of the leading figures that we talked about him in the history of data quality
+
+00:42:59.000 --> 00:43:04.000
+Is very well respected data quality
+
+00:43:04.000 --> 00:43:06.000
+consultant and analyst
+
+00:43:06.000 --> 00:43:11.000
+And he has what he calls the Friday afternoon audit
+
+00:43:11.000 --> 00:43:14.000
+or the fam
+
+00:43:14.000 --> 00:43:16.000
+Friday afternoon measurement
+
+00:43:16.000 --> 00:43:23.000
+And where he takes a group of people in a company that are familiar with the data
+
+00:43:23.000 --> 00:43:28.000
+And has them print out about 100 records out of their database for whatever
+
+00:43:28.000 --> 00:43:32.000
+Thing they might be interested in
+
+00:43:32.000 --> 00:43:47.000
+And has each one of them look at it and take a red pencil and go through, and any time they find a defect, they measure… I mean, they circle it, and then they use that basic formula that we just saw, and they take, well, there's 100 records, and they found 20 that had defects
+
+00:43:47.000 --> 00:43:56.000
+Then the quality is 80, you know, the rating is 0.8 or 80%
+
+00:43:56.000 --> 00:44:08.000
+And it can be very revealing. And so that's an example of auditing, where you take some of the data, you review it, and what you're trying to do is discover new problems that haven't been detected before.
+
+00:44:08.000 --> 00:44:15.000
+Because again, you want to continuously improve your process
+
+00:44:15.000 --> 00:44:19.000
+It leads to new ways of checking and measurement that weren't used before.
+
+00:44:19.000 --> 00:44:25.000
+Monitoring is once you've established some kind of a check, an automated check
+
+00:44:25.000 --> 00:44:30.000
+It's an automated process that monitors these previously discovered problems
+
+00:44:30.000 --> 00:44:37.000
+And signals when you have an out-of-control process. So this is part of the statistical process control
+
+00:44:37.000 --> 00:44:40.000
+That we talked about earlier
+
+00:44:40.000 --> 00:44:44.000
+Just give me just a second here
+
+00:44:44.000 --> 00:44:46.000
+Okay. All right
+
+00:44:46.000 --> 00:44:54.000
+So, with that, any questions or comments about the
+
+00:44:54.000 --> 00:45:01.000
+Monitoring and control
+
+00:45:01.000 --> 00:45:08.000
+Alright, well, that's really all that I wanted to try to cover today. I know we're not quite through to the end
+
+00:45:08.000 --> 00:45:17.000
+So I'm going to be traveling next week, so probably what we will do next week is I'll probably leave recordings for you to listen to
+
+00:45:17.000 --> 00:45:21.000
+As I probably will not be able to present live
+
+00:45:21.000 --> 00:45:27.000
+And I'll also be giving you some homework to be working on next week as well
+
+00:45:27.000 --> 00:45:35.000
+So, any questions or comments before we close today?
+
+00:45:35.000 --> 00:45:36.000
+Nope
+
+00:45:36.000 --> 00:45:40.000
+If not, I thank you for attending and appreciate
+
+00:45:40.000 --> 00:45:42.000
+the work you're doing
+
+00:45:42.000 --> 00:45:50.000
+I'm going to turn off the recording
+

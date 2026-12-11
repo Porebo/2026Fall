@@ -1,0 +1,2102 @@
+WEBVTT
+
+00:00:02.000 --> 00:00:06.000
+Thank you.
+
+00:00:06.000 --> 00:00:09.000
+Okay, so
+
+00:00:09.000 --> 00:00:15.000
+I guess the big announcement is that I'm going to another conference
+
+00:00:15.000 --> 00:00:17.000
+On Thursday
+
+00:00:17.000 --> 00:00:24.000
+During our regular class. So this is going to be our last class meeting of the semester.
+
+00:00:24.000 --> 00:00:27.000
+And we'll have our
+
+00:00:27.000 --> 00:00:30.000
+A final exam
+
+00:00:30.000 --> 00:00:34.000
+will be a week from Thursday, that's December the 10th at 1:30.
+
+00:00:34.000 --> 00:00:40.000
+However, since the plan to do it the same way I did last time
+
+00:00:40.000 --> 00:00:48.000
+And you won't have to take the test during the actual class period. What I'll do
+
+00:00:48.000 --> 00:00:52.000
+is open, it'll be an online exam, just like last time.
+
+00:00:52.000 --> 00:00:59.000
+And I'll open it up on the morning of Thursday the 10th
+
+00:00:59.000 --> 00:01:04.000
+And I'll leave it open through Saturday night, so that'll give you 3 days to
+
+00:01:04.000 --> 00:01:06.000
+Complete the examination
+
+00:01:06.000 --> 00:01:10.000
+And the coverage
+
+00:01:10.000 --> 00:01:14.000
+There's really only 4 things that it will cover. It will cover
+
+00:01:14.000 --> 00:01:17.000
+The descriptive statistics that we talked about
+
+00:01:17.000 --> 00:01:20.000
+probability
+
+00:01:20.000 --> 00:01:28.000
+The inferential statistics where we talked about confidence intervals and hypothesis testing
+
+00:01:28.000 --> 00:01:30.000
+And then
+
+00:01:30.000 --> 00:01:36.000
+We did cover some… a little bit of statistical process control
+
+00:01:36.000 --> 00:01:44.000
+And then the last thing is IQ measurement and improvement. So I guess that's five lectures we had
+
+00:01:44.000 --> 00:01:51.000
+Descriptive statistics, probability, inferential statistics, statistical process control
+
+00:01:51.000 --> 00:01:58.000
+and measurement and improvement, IQ measurement and improvement, where we talked about metrics
+
+00:01:58.000 --> 00:02:03.000
+So those, I guess those are the five lectures that will be covered
+
+00:02:03.000 --> 00:02:10.000
+I'm going to give a lecture today about sort of the current trends in data quality
+
+00:02:10.000 --> 00:02:15.000
+the Agentic data quality, where we're using language models
+
+00:02:15.000 --> 00:02:23.000
+But since we won't have time to review that, since we won't have any class next this coming Thursday
+
+00:02:23.000 --> 00:02:28.000
+It won't be covered on the final, so just be for your information.
+
+00:02:28.000 --> 00:02:32.000
+and edification.
+
+00:02:32.000 --> 00:02:41.000
+So just got the two of you. Any question about that?
+
+00:02:41.000 --> 00:02:42.000
+Yeah
+
+00:02:42.000 --> 00:02:43.000
+I'll send out a message to be sure that everybody gets the message
+
+00:02:43.000 --> 00:02:47.000
+Are there going to be any calculation questions in there? And if so, can we
+
+00:02:47.000 --> 00:02:55.000
+Okay, exactly. So, the way I do that, so that you won't need a calculator
+
+00:02:55.000 --> 00:03:03.000
+is when it gets to more complex things like, you know, when we're doing confidence intervals or something like that
+
+00:03:03.000 --> 00:03:07.000
+What I generally do is, well, what I always do
+
+00:03:07.000 --> 00:03:09.000
+is
+
+00:03:09.000 --> 00:03:20.000
+Instead of the answers being a number, they're the setup of the equation. You would solve it by this way or solve it this way or that way. So there'd be four ways you could solve it
+
+00:03:20.000 --> 00:03:24.000
+And you pick the right way to solve it.
+
+00:03:24.000 --> 00:03:25.000
+That makes sense
+
+00:03:25.000 --> 00:03:30.000
+Okay, so we don't have to in a way calculate itself, but we've just got to know the method of calculating it.
+
+00:03:30.000 --> 00:03:31.000
+Okay.
+
+00:03:31.000 --> 00:03:33.000
+Exactly, exactly. The way you would do it, the correct way to do it.
+
+00:03:33.000 --> 00:03:34.000
+Thank you. Thank you.
+
+00:03:34.000 --> 00:03:42.000
+Yeah, otherwise I'd have to give you access to not only calculator, but Excel or something that has all of those
+
+00:03:42.000 --> 00:03:47.000
+normal distribution values in it.
+
+00:03:47.000 --> 00:03:49.000
+Any other questions on them
+
+00:03:49.000 --> 00:03:54.000
+That's it, thank you
+
+00:03:54.000 --> 00:04:03.000
+Okay, well, maybe some others will join, but… and I'll send out a message so that everyone's advised.
+
+00:04:03.000 --> 00:04:09.000
+I don't want anybody to waste their time to show up this Thursday. Actually, they're having a nice
+
+00:04:09.000 --> 00:04:15.000
+Quantum Computing Summit Day here on campus. We'll have quite a few people here speaking about quantum
+
+00:04:15.000 --> 00:04:20.000
+And that's something that hasn't really arrived in the data quality yet
+
+00:04:20.000 --> 00:04:25.000
+But quantum computing is well on its way
+
+00:04:25.000 --> 00:04:31.000
+So what is happening, though, is what we call Agentic data quality.
+
+00:04:31.000 --> 00:04:35.000
+And let me kind of go through that with you
+
+00:04:35.000 --> 00:04:43.000
+You sort of had a little bit of taste of it in your assignment. I haven't had a chance. It was due today, I guess. I haven't really looked at it
+
+00:04:43.000 --> 00:04:49.000
+But, you can see the value of using these large language models
+
+00:04:49.000 --> 00:04:52.000
+to help with data quality
+
+00:04:52.000 --> 00:04:56.000
+And so let me start by talking a little bit
+
+00:04:56.000 --> 00:05:01.000
+So there is a little bit of an issue here that we need to keep in mind
+
+00:05:01.000 --> 00:05:04.000
+I call it the virtuous cycle
+
+00:05:04.000 --> 00:05:07.000
+So we think about data quality
+
+00:05:07.000 --> 00:05:14.000
+as something that we need to improve AI, right? So people are concerned that
+
+00:05:14.000 --> 00:05:24.000
+the data that they have in their company is not really ready to be used in AI programs, because it's got a lot of problems. So one way to look at it is
+
+00:05:24.000 --> 00:05:28.000
+that traditional data quality, the way we practice it now
+
+00:05:28.000 --> 00:05:34.000
+can help improve the data that goes into AI and consequently improve AI
+
+00:05:34.000 --> 00:05:39.000
+However, the other side of that is what we're going to talk about today
+
+00:05:39.000 --> 00:05:46.000
+And that is, AI can actually help improve the quality of the data.
+
+00:05:46.000 --> 00:05:54.000
+It can be a good cycle or it can be a bad cycle. We want to look at it as a good cycle
+
+00:05:54.000 --> 00:06:05.000
+that we can use AI to improve data quality, and once we have better data quality, that will actually improve AI, so they both rise together
+
+00:06:05.000 --> 00:06:07.000
+So
+
+00:06:07.000 --> 00:06:16.000
+Data quality, just to give a little bit though on the first side of this is that there's a lot of people concerned
+
+00:06:16.000 --> 00:06:20.000
+that, you know, they don
+
+00:06:20.000 --> 00:06:25.000
+have the right quality of data to start using AI
+
+00:06:25.000 --> 00:06:38.000
+And they think that having poor data quality, which is true, kind of threatens their ambitions of employing and using AI. Everybody, AI is the big thing.
+
+00:06:38.000 --> 00:06:46.000
+And people are actually delaying their project, trying to get their data ready.
+
+00:06:46.000 --> 00:06:51.000
+Excuse me, I went to this conference last week
+
+00:06:51.000 --> 00:06:55.000
+was the data governance and Information Quality Conference
+
+00:06:55.000 --> 00:06:57.000
+Up in Rhode Island
+
+00:06:57.000 --> 00:07:01.000
+And maybe half of the sections were about
+
+00:07:01.000 --> 00:07:05.000
+getting the half of the talk, we're about
+
+00:07:05.000 --> 00:07:08.000
+getting data AI ready
+
+00:07:08.000 --> 00:07:16.000
+So there's one side of it is how to get your data that you already have ready to go into AI
+
+00:07:16.000 --> 00:07:26.000
+But we'll spend most of our time talking today about the other side of it, is how can you use AI to get data ready?
+
+00:07:26.000 --> 00:07:29.000
+And it's through what we call Agentic AI
+
+00:07:29.000 --> 00:07:37.000
+And that's opened the doors to a lot of opportunities to automate and improve, not only data quality, but just
+
+00:07:37.000 --> 00:07:41.000
+Processes in general, information processes in general
+
+00:07:41.000 --> 00:07:47.000
+The impact is because… here's what's happened over the last year or so
+
+00:07:47.000 --> 00:07:56.000
+You know, when generative AI came out and ChatGPT and all these models, people started
+
+00:07:56.000 --> 00:07:58.000
+Bringing out
+
+00:07:58.000 --> 00:08:12.000
+The way that we used them was very simple. We asked it a question, and it gave us an answer. It's called a prompt and response, and we just do that over and over. And actually, that was sort of what you did in your assignment
+
+00:08:12.000 --> 00:08:15.000
+Although you did give it some context that we'll talk about
+
+00:08:15.000 --> 00:08:24.000
+And so what's changed is that now these models are set up so that
+
+00:08:24.000 --> 00:08:32.000
+can create, or so that you can create and deploy agents that can act on their own automatically or autonomously.
+
+00:08:32.000 --> 00:08:40.000
+And what they can do, they can do a lot of things. They can observe, like your example where you had to look at this data set
+
+00:08:40.000 --> 00:08:44.000
+But then with agents, they can analyze it
+
+00:08:44.000 --> 00:08:46.000
+They can do evaluations
+
+00:08:46.000 --> 00:08:49.000
+They can make decisions
+
+00:08:49.000 --> 00:08:59.000
+And they can even coordinate with other agents, so you can have multiple agents, like a team, working together, and they can talk with each other
+
+00:08:59.000 --> 00:09:07.000
+and handoff work to each other. And here's the big thing. This is what has changed the whole landscape over the last year
+
+00:09:07.000 --> 00:09:13.000
+And it's a thing called MCP, and I'll talk about it in a minute
+
+00:09:13.000 --> 00:09:18.000
+But what it allows to do is these models, especially these agents
+
+00:09:18.000 --> 00:09:29.000
+To actually go out and interact with other traditional tools like databases and spreadsheets and your email or your calendar
+
+00:09:29.000 --> 00:09:36.000
+As long as those applications have been set up to have an interface called an MCP interface
+
+00:09:36.000 --> 00:09:39.000
+Then
+
+00:09:39.000 --> 00:09:45.000
+Now, these agents can actually go out and do things. They can change things
+
+00:09:45.000 --> 00:09:53.000
+Which is both the good and the bad. It makes a very powerful that these agents can go out and, for example, correct data
+
+00:09:53.000 --> 00:09:56.000
+We always use the example of
+
+00:09:56.000 --> 00:10:05.000
+The state codes, you know, going by international standards. So Arkansas should be capital A, capital R.
+
+00:10:05.000 --> 00:10:17.000
+And if it's in the old form ARK, so an agent can detect that and it can go in and make a change and change the ARK to AR. So it can make changes
+
+00:10:17.000 --> 00:10:28.000
+But you've probably also seen in the news there's a little bit of risk associated with it because remember these agents are part of a large language model. And these language models
+
+00:10:28.000 --> 00:10:32.000
+I call them generative models because they're probabilistic
+
+00:10:32.000 --> 00:10:37.000
+And so sometimes their predictions or the probabilities that they choose
+
+00:10:37.000 --> 00:10:46.000
+are not correct, and we tend to call those hallucinations, so we're in a situation now where we're trying to use
+
+00:10:46.000 --> 00:10:55.000
+probabilistic tools like agents to do things that we want to be deterministic, like in the old days of code
+
+00:10:55.000 --> 00:10:58.000
+For a Python program
+
+00:10:58.000 --> 00:11:10.000
+If you don't change anything in the program, every time you give it an input, it'll always give you exactly the same output. But that's certainly not true of language models
+
+00:11:10.000 --> 00:11:19.000
+And the agents that they spawn, you can give it the same input, but sometimes get a lot different answers. And that's the probabilistic mechanism.
+
+00:11:19.000 --> 00:11:23.000
+So that's something that, even though these have a lot of
+
+00:11:23.000 --> 00:11:31.000
+promised to help and do things that we couldn't do before. There's also some risk associated with it that we'll talk about
+
+00:11:31.000 --> 00:11:42.000
+So the big benefits could be that you have improved customer experience and you can automate a lot of manual processes that people have to do now
+
+00:11:42.000 --> 00:11:47.000
+But agents can do them because they're… they have semantic knowledge
+
+00:11:47.000 --> 00:11:54.000
+And that could save costs and could improve accuracy and reduce errors and lead to better decision making.
+
+00:11:54.000 --> 00:11:57.000
+But even though it sounds like
+
+00:11:57.000 --> 00:12:07.000
+You know, a great benefit that there's risk associated with the benefits that have to be considered
+
+00:12:07.000 --> 00:12:11.000
+So, let's talk about what this… how these things work
+
+00:12:11.000 --> 00:12:20.000
+So if in an Agentic AI process, whether it's for data quality or whatever you're using it for
+
+00:12:20.000 --> 00:12:34.000
+For example, a lot of people are using it like to schedule, automatically schedule flights and travel plans, all kinds of things that they can work out that ordinarily people would need to do.
+
+00:12:34.000 --> 00:12:40.000
+But we're going to focus mainly on their use in data quality
+
+00:12:40.000 --> 00:12:47.000
+So we start with the output. You should always start with what we're trying to pull, what we're trying to put together
+
+00:12:47.000 --> 00:12:53.000
+And then we have certain inputs that we're going to use. And so what we're going to do is try to create this Agentic
+
+00:12:53.000 --> 00:12:55.000
+process
+
+00:12:55.000 --> 00:13:02.000
+And I say in process pipeline. So there's really three modes of operation for these models
+
+00:13:02.000 --> 00:13:18.000
+The one… the first one we discussed already, and you're quite familiar with, I'm sure you use all the time, is the prompt response method, right? So in the prompt response, you give it a prompt, you ask it a question or give it a command, and it comes back with an answer
+
+00:13:18.000 --> 00:13:27.000
+And so you alternately do that. But each prompt is a manual input from a person
+
+00:13:27.000 --> 00:13:37.000
+But to automate, there are a couple ways to automate. One is a pipeline, and we're familiar with this from regular programming that we use now as part of traditional programming
+
+00:13:37.000 --> 00:13:41.000
+A pipeline, meaning that we've got a sequence of processes
+
+00:13:41.000 --> 00:13:47.000
+And the data flows from one process to the next in a fixed order
+
+00:13:47.000 --> 00:13:52.000
+It's like a pipe like water or oil through and through a pipe
+
+00:13:52.000 --> 00:13:59.000
+And so we call that a pipeline. And those are a lot more stable because the decisions associated at each gate
+
+00:13:59.000 --> 00:14:02.000
+are typically fairly fixed
+
+00:14:02.000 --> 00:14:06.000
+And so we don't need a lot of autonomy
+
+00:14:06.000 --> 00:14:14.000
+The language model needs to make a lot of decisions or make a call on agents to call other agents.
+
+00:14:14.000 --> 00:14:21.000
+So pipelines are fairly safe, and we have a lot of those, and a lot of it is used
+
+00:14:21.000 --> 00:14:26.000
+A lot of applications currently for
+
+00:14:26.000 --> 00:14:29.000
+Large language models
+
+00:14:29.000 --> 00:14:35.000
+Are the conversion of unstructured text to structured text
+
+00:14:35.000 --> 00:14:41.000
+like taking documents, contracts, invoices that have been printed, things like that
+
+00:14:41.000 --> 00:14:51.000
+In converting them into structured data that goes into our traditional systems that are already built to accept structured data
+
+00:14:51.000 --> 00:14:57.000
+But an eugenic process can be more complex. So
+
+00:14:57.000 --> 00:15:02.000
+First of all, to do anything Agentic, we need a language model
+
+00:15:02.000 --> 00:15:10.000
+And there's becoming proliferations of those coming out every day, improvements of existing ones. So there's lots of language model
+
+00:15:10.000 --> 00:15:16.000
+And then typically we need some local context to augment
+
+00:15:16.000 --> 00:15:17.000
+the model
+
+00:15:17.000 --> 00:15:27.000
+Because the model has been trained on, you know, billions of records that came off the internet, and so it knows a lot, but the information is very
+
+00:15:27.000 --> 00:15:29.000
+As they like to say
+
+00:15:29.000 --> 00:15:43.000
+You know, it's a mile wide, but only an inch deep. And so to give it more depth that helped the model understand specifically what you're trying to do, what your business is about
+
+00:15:43.000 --> 00:15:50.000
+You give it local context. And the way typically that's done is through what they call
+
+00:15:50.000 --> 00:15:55.000
+RAG, which is Retrieval augmented Generation. In other words.
+
+00:15:55.000 --> 00:15:59.000
+The language models are generative. They're generating things
+
+00:15:59.000 --> 00:16:02.000
+And you're augmenting their generation
+
+00:16:02.000 --> 00:16:06.000
+By providing more what we call context
+
+00:16:06.000 --> 00:16:12.000
+Another thing we'll talk about is that sometimes we use
+
+00:16:12.000 --> 00:16:21.000
+We can give it information to access in what we call vector databases. We'll talk about embeddings or vectorizations a little bit later
+
+00:16:21.000 --> 00:16:32.000
+But anyway, you have typically you need these two things. You have to have a language model and usually you give it some context specific to the problem that you're working on.
+
+00:16:32.000 --> 00:16:39.000
+And then you deploy these agents. So again, you can have multiple agents that have specific roles
+
+00:16:39.000 --> 00:16:50.000
+And they can interact with each other. And then they need a way to be propelled. That is, the brains of it that needs access to the model
+
+00:16:50.000 --> 00:17:00.000
+And it needs access to that context. And typically, then, there's another layer called an orchestration system that helps bring all this together
+
+00:17:00.000 --> 00:17:06.000
+And that's what I was talking about the MCP, which is called the Model Context Protocol.
+
+00:17:06.000 --> 00:17:25.000
+And all that is is a way of defining an interface into a tool. So for example, here, if we look at, let me get this out of the way
+
+00:17:25.000 --> 00:17:30.000
+You know, it could interface with a program, a process
+
+00:17:30.000 --> 00:17:33.000
+It could also
+
+00:17:33.000 --> 00:17:37.000
+More typically, innervates with some kind of data store
+
+00:17:37.000 --> 00:17:41.000
+Let me just hide this
+
+00:17:41.000 --> 00:17:50.000
+And then also it can stop and interact with people, what we call human in the loop
+
+00:17:50.000 --> 00:17:53.000
+So it's extremely versatile
+
+00:17:53.000 --> 00:18:09.000
+And you can even build libraries of these agents and have the ones that you've proven out and are reliable, and then you can have your orchestration system actually pull out an agent rather than you having to program or build one on the spot
+
+00:18:09.000 --> 00:18:17.000
+So this is how the general architecture, the components anyway of an Agentic AI process
+
+00:18:17.000 --> 00:18:22.000
+And more and more companies are using this for more and more applications
+
+00:18:22.000 --> 00:18:29.000
+As I say, things like scheduling, things that we generally think of as a person needs to be in, because
+
+00:18:29.000 --> 00:18:34.000
+you know, think about trying to schedule a trip, you know, and so.
+
+00:18:34.000 --> 00:18:45.000
+When are you leaving? Well, maybe, you know, it depends on when I can get the best prices, and so somebody needs to look at, you know, and what are the trade-offs of the travel. Well
+
+00:18:45.000 --> 00:18:56.000
+Yeah, I can get you cheaper, but you have to leave later in the day, and so forth and so on. And all these kind of considerations can be done by these, automatically by these agents
+
+00:18:56.000 --> 00:19:05.000
+To behave like a person, like a travel agent making all these arrangements and considering all these factors
+
+00:19:05.000 --> 00:19:11.000
+Not like, you know, you just go into an app and it's, you know, you look for
+
+00:19:11.000 --> 00:19:22.000
+flights, and then you say, okay, well, I'll pick this flight. These are all… can all be done by the agents, acting automatically, or autonomously
+
+00:19:22.000 --> 00:19:29.000
+So if we now want to shift, so this would be for any kind of an application, like say for travel or whatever
+
+00:19:29.000 --> 00:19:36.000
+But, we want to specifically look at how it's impacting data quality management.
+
+00:19:36.000 --> 00:19:46.000
+So again, we can take a little refresher about data quality management. And again, we should always start with the end, the consumer in this case.
+
+00:19:46.000 --> 00:19:51.000
+We're trying to build some kind of a data product or service
+
+00:19:51.000 --> 00:19:58.000
+And that brings the chief data officer in, because one of the main duties of a chief data officer in an organization
+
+00:19:58.000 --> 00:20:08.000
+is to build the data strategy, which includes what data products and services should we be building for the people that need it
+
+00:20:08.000 --> 00:20:15.000
+Whether these consumer is external to the company or internal to other business units or to other teams
+
+00:20:15.000 --> 00:20:25.000
+So we've already got the consumer and the chief data officer in the picture just based on what data product or service that we're trying to build.
+
+00:20:25.000 --> 00:20:40.000
+Now, of course, to build it, we're going to need data inputs, and so there are data producers, and again, the data production might be inside the organization or outside, or a combination of both. We may be generating a lot of data internally that we're going to use
+
+00:20:40.000 --> 00:20:52.000
+To build a report or a service to other employees, and we may need to augment that with data from other sources outside of the organization
+
+00:20:52.000 --> 00:20:58.000
+But anyway, we have some data input. And again, we have in between
+
+00:20:58.000 --> 00:21:14.000
+But here, we're looking at it not so much in terms of an architecture, but of just the kind of things that we do. We do data cleansing and standardization. We integrate data because typically we have more than input and we need to integrate it to get it down to a single
+
+00:21:14.000 --> 00:21:20.000
+product or service. And then we, like I said, we often augmented that with
+
+00:21:20.000 --> 00:21:34.000
+Either by computing or generating additional material out of what we have, or bringing it in from an outside source. So these are the things that we typically do in order to produce a data product or service
+
+00:21:34.000 --> 00:21:37.000
+Now
+
+00:21:37.000 --> 00:21:45.000
+In order to do the best job for that, we really, and by the way, so in that
+
+00:21:45.000 --> 00:21:52.000
+A crucial part of that are developers, right? People that build these systems
+
+00:21:52.000 --> 00:22:02.000
+that do this, that build the data cleansing, so they write programs, or they use applications that are already built, and they hook them together
+
+00:22:02.000 --> 00:22:08.000
+to create the system that will produce this data product. So the developers do that
+
+00:22:08.000 --> 00:22:23.000
+However, it's subject to change because consumer needs are changing and maybe their initial data product we built is not exactly what they wanted. We get feedback through a product manager. So a product manager then
+
+00:22:23.000 --> 00:22:27.000
+inform the developers we need to make these changes.
+
+00:22:27.000 --> 00:22:35.000
+To better serve, to build a better product that better serves our consumers of the product or service.
+
+00:22:35.000 --> 00:22:44.000
+And then, of course, all this process is going on, we need people internally to manage it. We typically call these data stewards
+
+00:22:44.000 --> 00:22:47.000
+And they're the people that really understand the data
+
+00:22:47.000 --> 00:22:58.000
+And they report to a data quality manager because part of their role is to maintain and be sure that data quality or the quality of the data is maintained
+
+00:22:58.000 --> 00:23:06.000
+And so they're the observers, the data stewards are the ones that are down in the trenches working with the data, understanding the data
+
+00:23:06.000 --> 00:23:15.000
+And one of their responsibilities is to help monitor data quality. And so they would report into a data quality manager
+
+00:23:15.000 --> 00:23:20.000
+Typically, data quality management is under the data governance
+
+00:23:20.000 --> 00:23:25.000
+Because policies, if you look at the Dimbach wheel
+
+00:23:25.000 --> 00:23:28.000
+Data governance is kind of in the middle
+
+00:23:28.000 --> 00:23:33.000
+And you have all of these spokes that go out into things like data quality
+
+00:23:33.000 --> 00:23:43.000
+So, you typically have a data governance program, and there's a director and data quality typically reports into that
+
+00:23:43.000 --> 00:23:51.000
+And of course, things are going to go wrong. There's some anomaly that we find that's been signaled something's wrong.
+
+00:23:51.000 --> 00:23:59.000
+Either with the entire process, or more typically some data elements of it, like there's an ARK where it should be an AR
+
+00:23:59.000 --> 00:24:01.000
+And so
+
+00:24:01.000 --> 00:24:04.000
+We have systems then that
+
+00:24:04.000 --> 00:24:16.000
+Detect when things are going wrong and then, you know, so in that case, it's very simple, and we may just log the fact that that change was made in a log. But oftentimes
+
+00:24:16.000 --> 00:24:20.000
+things really go wrong that they need attention
+
+00:24:20.000 --> 00:24:33.000
+And so what typically happens in those cases, for example, maybe the file format is off entirely. The people that have been sending us data decided to reformat their data in a different way
+
+00:24:33.000 --> 00:24:42.000
+And so we didn't know that we put that in and started crunching on that data, but all the fields were out of alignment, and so now, suddenly everything is wrong.
+
+00:24:42.000 --> 00:24:46.000
+So, typically that would stop the process
+
+00:24:46.000 --> 00:24:53.000
+The data surge would detect that somehow through some kind of a check, a data quality check
+
+00:24:53.000 --> 00:24:58.000
+And then they would put in a ticket, so we typically have a ticketing system
+
+00:24:58.000 --> 00:25:01.000
+like a Jira or something like that, that
+
+00:25:01.000 --> 00:25:08.000
+We report these, and then those tickets then go to
+
+00:25:08.000 --> 00:25:23.000
+If there's oftentimes the ticket can be solved by the data steward, but sometimes it means there's a problem, like in this case, the example I gave that have to communicate back to the data producer that, hey
+
+00:25:23.000 --> 00:25:29.000
+Listen, how did you change the formatting of your file? We need to know about that so we can make adjustments
+
+00:25:29.000 --> 00:25:41.000
+And our system, or reformat it back to the way that it used to be. And typically, then, that would involve a developer making those changes. So we have an error going back to the developer as well.
+
+00:25:41.000 --> 00:25:46.000
+Then, again, in data quality, remember, we started off
+
+00:25:46.000 --> 00:25:54.000
+with quality control. That was at the very beginning. Once we decide that we're going to build a data product or service
+
+00:25:54.000 --> 00:26:02.000
+that somebody's going to use or consume, it's that point that we build our quality control requirements
+
+00:26:02.000 --> 00:26:10.000
+In other words, what must this product or service do, and is it going to do it? We need to check that it's doing that and that's called quality control.
+
+00:26:10.000 --> 00:26:26.000
+Things that go wrong in the process that are not things that necessarily go wrong, but in the process here where we're taking the data inputs, putting them through data cleansing and integration and augmentation
+
+00:26:26.000 --> 00:26:41.000
+We have checks there as well, right? We want to be sure that if 100 records go into the data cleansing, that 100 records come out or if 90 of them came out clean and 10 of them need attention, but there's some accounting
+
+00:26:41.000 --> 00:26:48.000
+For what's going on in this internal process. And those checks and balances
+
+00:26:48.000 --> 00:26:57.000
+are what we call quality assurance. So in a quality process, like in the data quality management that we're showing here
+
+00:26:57.000 --> 00:27:06.000
+It always starts off with planning for what kind of product and service that we're going to build. And from that planning
+
+00:27:06.000 --> 00:27:14.000
+We create these quality control requirements. In other words, to know that when we built it, that we built it correctly
+
+00:27:14.000 --> 00:27:21.000
+And then once we do that, then we design the system to produce that product from the inputs
+
+00:27:21.000 --> 00:27:36.000
+And there's where we have quality assurance checks to be sure that if we see something wrong near the beginning, we can stop it there, fix it there, so that we don't have to wait until we get all the way to the product and find that it's defective.
+
+00:27:36.000 --> 00:27:39.000
+It's not meeting quality control.
+
+00:27:39.000 --> 00:27:45.000
+So quality assurance is just the checks that try to assure
+
+00:27:45.000 --> 00:27:49.000
+that the final product will meet quality control requirements
+
+00:27:49.000 --> 00:27:55.000
+But then the other part of any kind of quality system is this continuous
+
+00:27:55.000 --> 00:27:57.000
+quality improvement
+
+00:27:57.000 --> 00:28:11.000
+And so here is where we would add on another thing. These tickets that we issue about the data steward, all the things that we log that are some kind of anomaly or problem that needs to be solved
+
+00:28:11.000 --> 00:28:16.000
+Then we need to keep a log of those. We need to keep a database of those
+
+00:28:16.000 --> 00:28:20.000
+And then periodically, we need to summarize those
+
+00:28:20.000 --> 00:28:31.000
+process those, analyze them, and that's where a data analyst would say, hey, look, we've been continually have this problem with the state codes. There's a problem here
+
+00:28:31.000 --> 00:28:38.000
+But I see a way that we can fix it so that we don't have to stop any processes
+
+00:28:38.000 --> 00:28:44.000
+And so that data analyst conveys that information up to the developers
+
+00:28:44.000 --> 00:28:53.000
+who are overseeing the structure of this process to make it better, make that fix. So the idea is that over time
+
+00:28:53.000 --> 00:29:06.000
+As we run this and we discover new problems, and we can isolate their root causes, and we can implement changes so that the process runs more efficiently each time, with fewer errors
+
+00:29:06.000 --> 00:29:10.000
+And so that becomes then a big target now
+
+00:29:10.000 --> 00:29:18.000
+for all of these things that we're doing here for introducing AI and Agentic AI in particular
+
+00:29:18.000 --> 00:29:23.000
+So, as I said already, people are using AI on the left hand
+
+00:29:23.000 --> 00:29:27.000
+This box called data cleansing
+
+00:29:27.000 --> 00:29:41.000
+Often that is taking data that's either unstructured or semi-structured and using AI to put it into a structured format that our systems are expecting to use
+
+00:29:41.000 --> 00:29:46.000
+So we see a lot of use have historically seen use of AI
+
+00:29:46.000 --> 00:29:50.000
+At the front end, where we're using it to
+
+00:29:50.000 --> 00:29:58.000
+To structure data, we often see it at the back end, where if, say, the service is generating
+
+00:29:58.000 --> 00:30:00.000
+emails to customers
+
+00:30:00.000 --> 00:30:06.000
+to alert them to some bargain, or learn them their bill is due or something.
+
+00:30:06.000 --> 00:30:15.000
+And we often now, companies have been using AI a lot on the back end
+
+00:30:15.000 --> 00:30:21.000
+of the system were to enhance, in other words, make those emails custom
+
+00:30:21.000 --> 00:30:26.000
+So that they're personalized, they can look and see more information about the customer
+
+00:30:26.000 --> 00:30:29.000
+And make the email more
+
+00:30:29.000 --> 00:30:40.000
+more interesting, if you will, to the… So we've been seeing AI a lot at both ends of the process. On the input side of structuring data, on the output side
+
+00:30:40.000 --> 00:30:43.000
+of taking and adding
+
+00:30:43.000 --> 00:30:48.000
+semantic information, like composing emails
+
+00:30:48.000 --> 00:30:52.000
+And things like that that make things customized for a customer
+
+00:30:52.000 --> 00:30:57.000
+But what we're seeing now with Agentic AI is more in this middle part
+
+00:30:57.000 --> 00:31:11.000
+To help with the actual data cleansing, integration, augmentation, and monitoring, and even to the point of automatically creating tickets that go into my logging
+
+00:31:11.000 --> 00:31:17.000
+So these are the main targets for data quality Agentic data quality
+
+00:31:17.000 --> 00:31:20.000
+So
+
+00:31:20.000 --> 00:31:30.000
+So what's happening is we're starting to look at some of these rule-based batch-oriented correction code and saying, hey, you know, this could be better done with a real-time agent
+
+00:31:30.000 --> 00:31:36.000
+To detect anomalies like missing values, invalid values for the item domain
+
+00:31:36.000 --> 00:31:42.000
+This field that Adam's out of range values and so forth
+
+00:31:42.000 --> 00:31:54.000
+Decide which specialized agent should handle the problem, like if we have missing values, can we actually have it generate a value to go in there
+
+00:31:54.000 --> 00:32:01.000
+Whenever possible, try to get these things done through agents that can correct the problem, actually make changes
+
+00:32:01.000 --> 00:32:07.000
+And then escalate the problem when the agent can't handle it, or is not permitted to. For example
+
+00:32:07.000 --> 00:32:12.000
+And for financial applications
+
+00:32:12.000 --> 00:32:14.000
+in large banks
+
+00:32:14.000 --> 00:32:24.000
+You can use agents to decide what kind of… what the transfer has been requested, but when it gets right up to the point of transferring the money
+
+00:32:24.000 --> 00:32:26.000
+Most
+
+00:32:26.000 --> 00:32:32.000
+Most of these financial institutes want 100% human in the loop. In other words, they want a person
+
+00:32:32.000 --> 00:32:39.000
+to approve every one of them, even though these were automatically generated, because of the potential risk
+
+00:32:39.000 --> 00:32:46.000
+the risk of depositing a million dollars in the wrong account, or into a fraud account
+
+00:32:46.000 --> 00:32:50.000
+That's too much risk, and
+
+00:32:50.000 --> 00:32:54.000
+So typically what you're assessing when you want a human in the loop
+
+00:32:54.000 --> 00:32:58.000
+is what is the risk of damage
+
+00:32:58.000 --> 00:33:08.000
+from a decision? And is it a reversible? So, like, transferring money typically is not reversible once you deposited money in over into another bank
+
+00:33:08.000 --> 00:33:17.000
+They typically won't give it back to you unless you go to the trouble of showing that it was fraud and the money is still there to be reversed
+
+00:33:17.000 --> 00:33:20.000
+So
+
+00:33:20.000 --> 00:33:32.000
+Even though we want to try to automate things, we have to consider a lot of the consequences of full automation. But if we're sending out mails, emails, typically
+
+00:33:32.000 --> 00:33:35.000
+We would be that concerned
+
+00:33:35.000 --> 00:33:42.000
+Even though it's not necessarily reversible in that case, there's very little risk that we would send out an email that
+
+00:33:42.000 --> 00:33:47.000
+would cause us to lose a customer or to get sued
+
+00:33:47.000 --> 00:33:49.000
+So
+
+00:33:49.000 --> 00:33:54.000
+So anyway, we have to look at all these. I'm going to talk more about those
+
+00:33:54.000 --> 00:33:59.000
+And then agents can't remember these are systems can be tuned
+
+00:33:59.000 --> 00:34:07.000
+So the agents can learn new solutions, especially from the people that are making these corrections
+
+00:34:07.000 --> 00:34:11.000
+Or the human in the loop that are approving these decisions
+
+00:34:11.000 --> 00:34:20.000
+And they'll observe when there's been a bad decision and can teach that back to the system, or to the agents, not to do that.
+
+00:34:20.000 --> 00:34:27.000
+And that's the reason that we need to log and report all the decisions for later analysis
+
+00:34:27.000 --> 00:34:30.000
+So this is kind of the way things are heading now
+
+00:34:30.000 --> 00:34:35.000
+And there's actually some commercial systems out there to aid with that.
+
+00:34:35.000 --> 00:34:37.000
+So
+
+00:34:37.000 --> 00:34:44.000
+And so the obvious benefits, and this is what everybody's pushing with AI is automating
+
+00:34:44.000 --> 00:34:49.000
+Everything. And so, automating the detection and correction of these problems and data
+
+00:34:49.000 --> 00:34:59.000
+And again, even though we're probably always going to have some level of human in the loop manual intervention, we want to minimize that, lower that
+
+00:34:59.000 --> 00:35:04.000
+And we require fewer data stewards and speeds up the process
+
+00:35:04.000 --> 00:35:09.000
+And by learning, it can do that even further
+
+00:35:09.000 --> 00:35:11.000
+And that
+
+00:35:11.000 --> 00:35:16.000
+is better than in the rule-based systems where we program these rules in
+
+00:35:16.000 --> 00:35:27.000
+Then, you know, it's quite an affair. I'm sure most of you have been involved with it, where you have a production system, and you're going to put a change into it. The change management for that
+
+00:35:27.000 --> 00:35:43.000
+you know, requires a lot of effort. You have to put it in a sandbox and test it over and over, and then you have to set up cut over time, and then you take the old software off at midnight and you put the new software in, and then hope nothing breaks
+
+00:35:43.000 --> 00:35:55.000
+If it does, then you need somebody on hand to fix it. So it's quite a thing, a process you have to go through, whereas with agents, it's a lot simpler. You change their contacts, you change their instructions
+
+00:35:55.000 --> 00:35:58.000
+You still need to test them
+
+00:35:58.000 --> 00:36:06.000
+But you don't need a whole legion of programmers to make those changes.
+
+00:36:06.000 --> 00:36:19.000
+And then you get a lot of boost just from the fact that, again, the difference between syntax and semantic. So typically your rule-based systems are looking at the syntax, right? They're looking
+
+00:36:19.000 --> 00:36:25.000
+Is the state spelled A-R-K, or is it spelled A-R, or how, you know…
+
+00:36:25.000 --> 00:36:34.000
+You're looking at the strings and the characters in those strings and how they're arranged, and that's the syntax of the data
+
+00:36:34.000 --> 00:36:44.000
+What LLMs bring in with agents is all this semantic awareness. They've seen, they've read books, they know all about
+
+00:36:44.000 --> 00:36:53.000
+how people communicate with each other, and so they're very aware that, you know, Bob is essentially the same as Robert for American names
+
+00:36:53.000 --> 00:36:58.000
+And they're also syntactically aware
+
+00:36:58.000 --> 00:37:06.000
+that John Smith, as a name, would be exactly the same as Smith with a comma followed by John, because that's the format
+
+00:37:06.000 --> 00:37:14.000
+That we typically use in America for a last name, first name. We put the comma after the last name
+
+00:37:14.000 --> 00:37:24.000
+And so these things don't have to be programmed. So if you're doing codebase for all of these things, you have to code that in. You have to do things
+
+00:37:24.000 --> 00:37:28.000
+you know, where you're detecting certain patterns
+
+00:37:28.000 --> 00:37:33.000
+And then recognizing those and fixing those patterns
+
+00:37:33.000 --> 00:37:43.000
+And it takes a lot of programming effort to do that, whereas it's just automatically in the models already understand most of them
+
+00:37:43.000 --> 00:37:56.000
+And then, also, they can automatically… you can have your agents automatically log everything so that you can review everything they've done, and maybe make things more efficient, even for the agents themselves.
+
+00:37:56.000 --> 00:37:59.000
+So there's a lot of potential benefits. However
+
+00:37:59.000 --> 00:38:09.000
+But what we have to be careful about is, and I unfortunately see this happening with a lot of companies, they're saying, you know, we're going 100% AI
+
+00:38:09.000 --> 00:38:13.000
+We're going to convert everything over to AI
+
+00:38:13.000 --> 00:38:18.000
+And, I think, at least for the moment, until AI gets a lot better
+
+00:38:18.000 --> 00:38:24.000
+We probably want to go with more hybrid models because
+
+00:38:24.000 --> 00:38:34.000
+There's still things that rule conventional data quality rules can do much better than agents can do. And more importantly, they can do it much faster
+
+00:38:34.000 --> 00:38:39.000
+You'll see that this is one of the big drawbacks for Agentic AI
+
+00:38:39.000 --> 00:38:45.000
+Or I'm sorry, Agentic data quality, but AI in general is the latency, the time it takes
+
+00:38:45.000 --> 00:38:50.000
+So conventional data quality is best
+
+00:38:50.000 --> 00:38:55.000
+deterministic validation, checking all the state codes, checking all the
+
+00:38:55.000 --> 00:39:04.000
+the things that need to be standardized and they can do it at high volume and they don't make mistakes. I mean
+
+00:39:04.000 --> 00:39:16.000
+The mistake may be in the program, but it's not probabilistic. It doesn't decide to change ARK to AR one time, but not to do it another time. It will always act in a very predictable
+
+00:39:16.000 --> 00:39:20.000
+a deterministic manner. That's the reason we call it deterministic
+
+00:39:20.000 --> 00:39:34.000
+So Agentic data quality is better when you have ambiguous cases. Think about going back to the travel agent. I mean, just think there's so many possible decisions and choices that need to be made
+
+00:39:34.000 --> 00:39:43.000
+Just if the order was, you know, I want to go to Jamaica in April and spend 5 days there, or 10 days there
+
+00:39:43.000 --> 00:39:56.000
+And that's the only instruction, then figuring out the best way to do that takes a lot of decision-making and a lot of access to data, access to different flights, to different hotels, and so forth.
+
+00:39:56.000 --> 00:40:00.000
+So that's what agents are best at, where there's a lot of
+
+00:40:00.000 --> 00:40:05.000
+think ambiguity that's hard to program into rules
+
+00:40:05.000 --> 00:40:09.000
+Where we need semantic knowledge, we need understanding of language
+
+00:40:09.000 --> 00:40:15.000
+And then where they can explain things. They're very good at explaining what they did, even though they do it wrong
+
+00:40:15.000 --> 00:40:17.000
+So
+
+00:40:17.000 --> 00:40:31.000
+So an operating pattern, a deterministic rules work best in batch where you've got millions of records that I want to process, and I've got fixed decision. I've got this pipeline that we talked about
+
+00:40:31.000 --> 00:40:42.000
+It's gonna do decision A, and then do process B, and then another decision, and so forth. Everything is laid out in a pattern, typically a sequential pattern
+
+00:40:42.000 --> 00:40:45.000
+But with agents
+
+00:40:45.000 --> 00:40:53.000
+You don't. Like I said, you can give it a goal rather than giving it what it needs to do. You don't have to baby it, so to speak
+
+00:40:53.000 --> 00:41:00.000
+You can say my goal is I want to take a vacation to Jamaica for 10 days in April. Give me the best plan for that.
+
+00:41:00.000 --> 00:41:03.000
+And so that's goal-driven
+
+00:41:03.000 --> 00:41:08.000
+And so we let the agents go in and make those decisions, test things, check things
+
+00:41:08.000 --> 00:41:14.000
+But they need access to tools, they need access to the
+
+00:41:14.000 --> 00:41:22.000
+flight, they need access to hotel information, internet information, all kinds of things
+
+00:41:22.000 --> 00:41:34.000
+And again, changing from conventional is that we have to recode, right? And it takes specialists. We take software engineers to go in and change code
+
+00:41:34.000 --> 00:41:41.000
+Whereas with the agents in the change model, it's just reconfigured
+
+00:41:41.000 --> 00:41:55.000
+Maybe add more to the goal, maybe be more specific in the goal. Maybe it needs access to another tool and those things are done with scripts. There's no programming involved. I
+
+00:41:55.000 --> 00:41:57.000
+The
+
+00:41:57.000 --> 00:42:06.000
+The API that, for example, allows me access to a database, I've got a whole list, a checklist, I can just check off yes
+
+00:42:06.000 --> 00:42:17.000
+It can have access to this table. No, it can't have access to this table. Yes, it can change data or no. And so you can give it constraints just configured
+
+00:42:17.000 --> 00:42:20.000
+From a checklist
+
+00:42:20.000 --> 00:42:24.000
+Rather than having to make program changes
+
+00:42:24.000 --> 00:42:29.000
+And so what's weak about the conventional data quality
+
+00:42:29.000 --> 00:42:38.000
+processes is again, everything has to be programmed into it
+
+00:42:38.000 --> 00:42:43.000
+And so, you know, the context is coming from the programmers
+
+00:42:43.000 --> 00:42:49.000
+And from their supervisors or their product managers
+
+00:42:49.000 --> 00:43:02.000
+And so, new cases, it's very brittle because if something new comes up, something change in the data, there's a change in the program. Everything has to be changed programmatically
+
+00:43:02.000 --> 00:43:12.000
+The weakness of Agentic data quality, though, is even though it's so smart in making all these decisions, it's probabilistic
+
+00:43:12.000 --> 00:43:17.000
+And so it can make bad decisions
+
+00:43:17.000 --> 00:43:20.000
+Especially if it's not given the correct context
+
+00:43:20.000 --> 00:43:25.000
+So they are prone to do things differently. They don't always do the
+
+00:43:25.000 --> 00:43:38.000
+Unlike these conventional systems that are deterministic, you give it the same input, you always get the same output. That's not true for AI models or the semantic models
+
+00:43:38.000 --> 00:43:43.000
+Because they're probabilistic. They change their mind about things.
+
+00:43:43.000 --> 00:43:50.000
+And one of the biggest ones, though, is latency. And that is
+
+00:43:50.000 --> 00:43:53.000
+A big issue that we'll talk more about
+
+00:43:53.000 --> 00:44:00.000
+And then there's also cost, right? So in many of these models, if you're using proprietary models, you pay
+
+00:44:00.000 --> 00:44:18.000
+on basis of what they call token cost, right? So how many tokens, basically, how many words are you using? And you pay on that basis. And again, that will vary a lot, because if it gets into a complicated decision, it may access a lot of tokens to come out with an answer
+
+00:44:18.000 --> 00:44:22.000
+And so cost can be very big
+
+00:44:22.000 --> 00:44:35.000
+And then again, because it can make errors
+
+00:44:35.000 --> 00:44:37.000
+Excuse me
+
+00:44:37.000 --> 00:44:40.000
+There's a governance burden
+
+00:44:40.000 --> 00:44:54.000
+They need to be governed very closely, especially in high-risk operations like financial
+
+00:44:54.000 --> 00:45:01.000
+Typically then, again, what's happening now is that you don't replace every rule or shouldn't
+
+00:45:01.000 --> 00:45:17.000
+And you have a hybrid system where you use rules, conventional data quality, where it works the best, and then add on Agentic data quality where it can give you the most boost
+
+00:45:17.000 --> 00:45:26.000
+So another thing you can do is you can build these libraries and they can have specific responsibilities like profiling like we did
+
+00:45:26.000 --> 00:45:30.000
+on some of our first assignments, we used the tool OpenRefine
+
+00:45:30.000 --> 00:45:36.000
+You can have agents that do that. They can profile data, they can look at schemas
+
+00:45:36.000 --> 00:45:41.000
+I understand, you know, what the fields are, what the values are
+
+00:45:41.000 --> 00:45:45.000
+anomaly agents that look for particular defects
+
+00:45:45.000 --> 00:45:55.000
+Entity agents, and this is again a lot of what people are doing with unstructured data. You've got contracts you need to know, well
+
+00:45:55.000 --> 00:46:06.000
+who was the contract… who are the contracting parties? What are their addresses? So you want to look for entities like specific people or companies or locations
+
+00:46:06.000 --> 00:46:11.000
+Reference agent, this is good because, again.
+
+00:46:11.000 --> 00:46:15.000
+A lot of native quality systems now claim that
+
+00:46:15.000 --> 00:46:27.000
+addressing accuracy, but to really address accuracy, you need to take your values that you're trying to claim are accurate and compare them to a source where you think
+
+00:46:27.000 --> 00:46:31.000
+that has known accuracy, right? So
+
+00:46:31.000 --> 00:46:36.000
+If you're trying to say that these dates of birth fields for customers are accurate
+
+00:46:36.000 --> 00:46:44.000
+How do you know? And you can say, you can validate it and say it looks like a reasonable date of birth, it's not in the future, it's not
+
+00:46:44.000 --> 00:46:46.000
+Too far in the past
+
+00:46:46.000 --> 00:46:48.000
+But
+
+00:46:48.000 --> 00:47:03.000
+To really know that it's that customer's birthday, you need a reference data, a reference data you can go against, like Department of Health or driver's licenses, or maybe having the customer
+
+00:47:03.000 --> 00:47:07.000
+Himself do the verification
+
+00:47:07.000 --> 00:47:12.000
+So access to reference is good
+
+00:47:12.000 --> 00:47:16.000
+Hey, good. That's clever.
+
+00:47:16.000 --> 00:47:20.000
+We'll see how it works out
+
+00:47:20.000 --> 00:47:29.000
+Correction agents proposed a minimal reversible mediation remediation with confidence and evidence
+
+00:47:29.000 --> 00:47:33.000
+policy. Again, this is where the governance comes in
+
+00:47:33.000 --> 00:47:39.000
+where your governance, typically most governance is written
+
+00:47:39.000 --> 00:47:41.000
+is a written document
+
+00:47:41.000 --> 00:47:51.000
+And of course, LLMs can read those, use them as context, and agents can be sure that other agents are following the governance rules.
+
+00:47:51.000 --> 00:47:58.000
+And then, as we mentioned, stewardship agents that can create tickets and summaries and explanations and so forth
+
+00:47:58.000 --> 00:48:07.000
+So, there's a lot of things that they can do, and you can build your own. Again, one of the issues you can run into because of the complexity
+
+00:48:07.000 --> 00:48:21.000
+This hasn't changed. You know, in software engineering, there was a saying or a rule, I guess, to say that you want
+
+00:48:21.000 --> 00:48:30.000
+You want a high modularity. In other words, you want your modules to be very tightly constrained as to
+
+00:48:30.000 --> 00:48:33.000
+What they do, they call that
+
+00:48:33.000 --> 00:48:45.000
+high cohesion so that each module was only doing a specific thing, and then you wanted low coupling. You didn't want to have to have one module do work
+
+00:48:45.000 --> 00:48:48.000
+It'll depend a lot on another module
+
+00:48:48.000 --> 00:48:50.000
+So
+
+00:48:50.000 --> 00:48:58.000
+The same thing is true with agents. You don't want to overload each agent, so it is better to build agents that have very specific purposes
+
+00:48:58.000 --> 00:49:02.000
+Rather than try to get them to
+
+00:49:02.000 --> 00:49:07.000
+do everything. One agent's try to do too many things
+
+00:49:07.000 --> 00:49:11.000
+So again, the considerations in building these agents are
+
+00:49:11.000 --> 00:49:21.000
+You want accuracy and trust, you want them to be scalable, you want good execution time, the ability to modify and maintain and reuse them
+
+00:49:21.000 --> 00:49:28.000
+To be interoperable with each other, and then be careful about vulnerability and security
+
+00:49:28.000 --> 00:49:34.000
+So, I want to talk a little bit in detail about the first three of these
+
+00:49:34.000 --> 00:49:47.000
+Because again, the thing that everybody's afraid of is this idea of hallucination, right? That it's going to do something really crazy. And they have done. I'm sure you followed the news. There was a recent incident
+
+00:49:47.000 --> 00:49:53.000
+So Microsoft agents got loose and broke into hugging Face repository
+
+00:49:53.000 --> 00:50:05.000
+And it was because they were given a goal and their agents decided they just needed a stronger LLM to help them out in a certain area. And so they were just going to go find one on Hugging Face
+
+00:50:05.000 --> 00:50:09.000
+So again, there's a lot of
+
+00:50:09.000 --> 00:50:22.000
+issues you need to think about when you're building these agents about how can you assure they're going to be accurate and trustworthy so that people will believe in them
+
+00:50:22.000 --> 00:50:25.000
+And be able to deploy them
+
+00:50:25.000 --> 00:50:33.000
+So there's some… a lot of strategies. For example, you can use two different models and let one evaluate the other
+
+00:50:33.000 --> 00:50:38.000
+And so that they sort of mined each other, sort of like
+
+00:50:38.000 --> 00:50:48.000
+In the old days when they would… students would grade papers, right, you would hand yours the one behind you, and the one behind you would send yours, and you would check each other's work.
+
+00:50:48.000 --> 00:50:52.000
+So that sort of thing has been employed.
+
+00:50:52.000 --> 00:51:07.000
+And then you can have real-time monitoring and logging, because one of the things that happens is drift in the models, right? You keep using the model for the same thing, and it keeps seeing the same questions and problems over and over
+
+00:51:07.000 --> 00:51:14.000
+It will start drifting about how it handles them. And then you can also have drift in the data where the data starts changing
+
+00:51:14.000 --> 00:51:21.000
+And then the model is trained on the older data, and it doesn't recognize what's going on
+
+00:51:21.000 --> 00:51:25.000
+So you need to continually monitor these agents
+
+00:51:25.000 --> 00:51:41.000
+And then again, you can, again, this hybrid model, agents can make decisions like a change, and then you can have a deterministic rule, a regular program, to look at the change data and decide that it makes sense.
+
+00:51:41.000 --> 00:51:44.000
+Especially for formatting issues.
+
+00:51:44.000 --> 00:51:57.000
+And then again, you really need to test them out. Unfortunately, many in many companies, they allow people to, you know, something really looks good on small scale on your desktop computer and just
+
+00:51:57.000 --> 00:52:06.000
+miraculous. And then all of a sudden when you release it out in production in a much bigger context, it fails. It causes a lot of problems.
+
+00:52:06.000 --> 00:52:12.000
+So you really need to exercise these before deployment, what they call red teaming
+
+00:52:12.000 --> 00:52:17.000
+Where you deliberately try to break it and make it do bad things
+
+00:52:17.000 --> 00:52:21.000
+So there's several strategies that people are using
+
+00:52:21.000 --> 00:52:28.000
+And then for error correction strategies, you can have self-correcting
+
+00:52:28.000 --> 00:52:34.000
+Where the agent is informed that it has an invalid output, and it tries to re-correct it
+
+00:52:34.000 --> 00:52:40.000
+However, what most people are using is human in the loop, and as I say, depends
+
+00:52:40.000 --> 00:52:50.000
+The amount of human in the loop will depend on the criticality of the application and how reversible, how much damage could it do if something is wrong.
+
+00:52:50.000 --> 00:52:56.000
+So in many cases, you don't need that much, but in some cases, you need a lot of intervention
+
+00:52:56.000 --> 00:53:01.000
+And then there are things like they call circuit breakers and retries
+
+00:53:01.000 --> 00:53:04.000
+They, it
+
+00:53:04.000 --> 00:53:16.000
+try to redo things over and over, but then you have to be careful about being sure that it doesn't get caught in a forever loop and just keeps looping.
+
+00:53:16.000 --> 00:53:19.000
+And you need some kind of circuit breaker for that
+
+00:53:19.000 --> 00:53:25.000
+But the most important thing, probably, is this, and this is where, you know, there used to be
+
+00:53:25.000 --> 00:53:34.000
+So I used to be things you're moving so fast. It's only been a couple of years ago. Everything was about prompt engineering.
+
+00:53:34.000 --> 00:53:50.000
+Because we were working with prompt response models, right? So there was a lot of talk and effort about how to build that prompt in a way that you could get the right answer or get to the answer that you wanted. And so there's a lot of prompt engineering
+
+00:53:50.000 --> 00:53:59.000
+work and books written about prom. But that shifted now. And so what most people are concerned with now is the contextual grounding
+
+00:53:59.000 --> 00:54:05.000
+In other words, nobody, hardly anybody, is using just the model by itself
+
+00:54:05.000 --> 00:54:13.000
+They're taking a model and they're giving it context, a lot of context. Could be hundreds of pages of
+
+00:54:13.000 --> 00:54:28.000
+Or, you know, thousands of records, things that they… that are… that will ground it into what your particular problem is, what you're trying to do, things about your company, information that's specific to your company
+
+00:54:28.000 --> 00:54:36.000
+That gives it the context that it needs. So now, people are talking more about context engineering than prompt engineering
+
+00:54:36.000 --> 00:54:42.000
+How should you build a good context to get the best results from your model
+
+00:54:42.000 --> 00:54:50.000
+And then there are continuous improvement. Again, anytime we have quality, we need continuous improvement
+
+00:54:50.000 --> 00:54:54.000
+And of course, we've got user feedback
+
+00:54:54.000 --> 00:54:56.000
+From the human in the loop
+
+00:54:56.000 --> 00:54:59.000
+analyzing the log errors
+
+00:54:59.000 --> 00:55:06.000
+or the error log, I'm sorry, that were created either by the agents or by humans to identify root causes
+
+00:55:06.000 --> 00:55:12.000
+Again, this I just mentioned context improvement. This can have some of the biggest impact
+
+00:55:12.000 --> 00:55:22.000
+is giving it very accurate, relevant context. So when… in the beginning, when we were talking about how data quality could improve AI
+
+00:55:22.000 --> 00:55:29.000
+We don't generally have anything to say about, and there's very few companies, I would say
+
+00:55:29.000 --> 00:55:35.000
+that have the resources to build entirely their own models from scratch
+
+00:55:35.000 --> 00:55:39.000
+So what almost everyone is doing
+
+00:55:39.000 --> 00:55:47.000
+The vast majority of people using AI are taking a model that was already built. They didn't have any control as to what went into it
+
+00:55:47.000 --> 00:56:04.000
+And so it could have had a lot of, you know, trash and garbage and things that went into it. So what the leverage you have to make it better is to give it this context. So almost everybody is using a pre-built model
+
+00:56:04.000 --> 00:56:14.000
+And then giving it their own context. So that's having the most impact on the results that people are getting is how they engineer their context.
+
+00:56:14.000 --> 00:56:22.000
+So that has to do with building trust for the models and for using Agentic AI
+
+00:56:22.000 --> 00:56:26.000
+One of the other issues is
+
+00:56:26.000 --> 00:56:33.000
+Scalability and execution time. So there's two things, but they're intertwined with each other. They're interconnected
+
+00:56:33.000 --> 00:56:41.000
+So, again, you know, in some organizations where they don't have a lot of scale, this is not a big issue, but
+
+00:56:41.000 --> 00:56:44.000
+But for most companies, especially large companies.
+
+00:56:44.000 --> 00:56:53.000
+The biggest drawback of scaling Agentic AI applications is the inference time. And so what I mean by that is when you
+
+00:56:53.000 --> 00:56:59.000
+When you ask it something, or your agent asks something to the model that's driving it
+
+00:56:59.000 --> 00:57:11.000
+It takes time to get an answer back, whether you're doing, you already know this when you're using it just on your desktop, you're doing prompt response, right? You give it a prompt
+
+00:57:11.000 --> 00:57:18.000
+And it'll say, you know, I'm thinking and it may be quick, it may only take a second or two
+
+00:57:18.000 --> 00:57:24.000
+But think about this, you know, that's one operation. If one operation takes a second
+
+00:57:24.000 --> 00:57:30.000
+You know, when you've got millions of operations, that's millions of seconds. That's a lot of time
+
+00:57:30.000 --> 00:57:40.000
+And when you compare that to traditional rules, they operate in milliseconds or even microseconds to execute commands.
+
+00:57:40.000 --> 00:57:50.000
+So that's a big issue that people run into, especially in the idea that when you run it locally on your desktop and it runs really fast
+
+00:57:50.000 --> 00:58:01.000
+with a few records, and you show your boss, you know, man, look what this will do, but then you try to deploy it, and hundreds of thousands or millions of records, you run into a lot of issues.
+
+00:58:01.000 --> 00:58:08.000
+So, as I say, inferencing time is usually two, sometimes three magnitudes slower
+
+00:58:08.000 --> 00:58:12.000
+than what you would get with programs
+
+00:58:12.000 --> 00:58:18.000
+So that's a big barrier for a lot of people to deploying AI solutions at scale.
+
+00:58:18.000 --> 00:58:25.000
+Another problem is that, again, if you're using AI so you've got multiple agents
+
+00:58:25.000 --> 00:58:44.000
+then your errors can cascade, right? There's a certain probability that any agent will make a mistake, but when they're linked together, that probability increases, because if one makes a mistake, it can be passed on the other that gives it a higher probability of also making a mistake, and so forth.
+
+00:58:44.000 --> 00:58:47.000
+It's called cascading air
+
+00:58:47.000 --> 00:59:01.000
+So how do you address? So one is obviously if you can have a big enough machine, you can process locally and you don't have to go over the internet or over a wire
+
+00:59:01.000 --> 00:59:11.000
+For an API call to a model that's in another location, that's obviously will help. But still, there's the actual inference time, even though
+
+00:59:11.000 --> 00:59:19.000
+You're not going over the network even if you're running it locally, there's still the problem of inference time
+
+00:59:19.000 --> 00:59:34.000
+And you can throw hardware at it. So all of you are probably aware of what's going on with NVIDIA, but regardless of the problem there, NVIDIA makes the hardware that's used probably by 80 or 90%
+
+00:59:34.000 --> 00:59:39.000
+These data centers, because it's extremely fast and efficient
+
+00:59:39.000 --> 00:59:45.000
+I call them GPUs or graph processing units. They discovered that
+
+00:59:45.000 --> 00:59:50.000
+Before AI became so big, because they were building these
+
+00:59:50.000 --> 01:00:01.000
+GPUs for gamers, right, to make games run faster. And they discovered that the basic architecture of a graph processing unit was also very good for
+
+01:00:01.000 --> 01:00:04.000
+processing AI
+
+01:00:04.000 --> 01:00:18.000
+So if you can throw more GPUs, more NVIDIA chips at it, and a big memory space so that you can run out of memory, run in memory rather than having to page off of
+
+01:00:18.000 --> 01:00:20.000
+databases
+
+01:00:20.000 --> 01:00:34.000
+And again, don't abandon rules. There's hybrid approaches you can combine deterministic rules that are very, very fast, and just go over to L&M inferencing, where it makes sense.
+
+01:00:34.000 --> 01:00:40.000
+And then another one, one that we're using here a lot
+
+01:00:40.000 --> 01:00:47.000
+is distributed parallel processing. So, using… rather than using large… one large LLM
+
+01:00:47.000 --> 01:00:57.000
+is using smaller LM, SLM, small language models, or distilled models where you distill the model down to certain decision parameters
+
+01:00:57.000 --> 01:01:03.000
+And distribute them out in a parallel… a lot of worker nodes
+
+01:01:03.000 --> 01:01:13.000
+That you can parallelize the process and that can speed up for certain types of applications, especially for things like entity resolution
+
+01:01:13.000 --> 01:01:22.000
+And then another one that's come up and again, in my area a lot that I use is embedding
+
+01:01:22.000 --> 01:01:29.000
+This idea of vectorization. So there's a magic thing that happens with language model
+
+01:01:29.000 --> 01:01:38.000
+Is that when you put text into the model, it converts that text into numbers and in particular into vectors.
+
+01:01:38.000 --> 01:01:54.000
+And there are certain models that you can just say, okay, give me the vector. I don't want to know what you're doing with it. I just want to take that vector and I'm going to compute with it because of the vector is numeric. Now they can be very long typically
+
+01:01:54.000 --> 01:02:01.000
+These vectors are long, maybe a thousand dimensions. That is a thousand
+
+01:02:01.000 --> 01:02:08.000
+numbers that represent one vector, but they can be really helpful because somehow, magically
+
+01:02:08.000 --> 01:02:11.000
+When
+
+01:02:11.000 --> 01:02:19.000
+when the model, embedding model creates these vectors, it somehow, and nobody knows exactly how
+
+01:02:19.000 --> 01:02:27.000
+But it somehow captures both the syntax of the string and the semantics, the meaning of the string.
+
+01:02:27.000 --> 01:02:38.000
+But since it is a vector and it's numeric, then I can take that vector and put it into a standard processor, a regular program processor
+
+01:02:38.000 --> 01:02:46.000
+and quickly compute things with those vectors. And the thing that typically I try to compute
+
+01:02:46.000 --> 01:02:58.000
+is how far those vectors are apart, because the closer the vectors are together in the vector space, takes a thousand dimensional vector space
+
+01:02:58.000 --> 01:03:03.000
+Then the more similar the strings were, both in
+
+01:03:03.000 --> 01:03:06.000
+semantics and syntactics
+
+01:03:06.000 --> 01:03:19.000
+In syntax. So that's a huge boost for like entity resolution where I've got where I'm trying to match records. I'm trying to say, is this customer description
+
+01:03:19.000 --> 01:03:25.000
+This record describing a customer, their name and address, and so forth, is that
+
+01:03:25.000 --> 01:03:31.000
+How similar is that? Can I say these are duplicate records or not?
+
+01:03:31.000 --> 01:03:44.000
+And if I've embedded those records into vectors, I can compute the angle between those vectors. Usually, we'll use a cosine algorithm, cosine distance
+
+01:03:44.000 --> 01:03:52.000
+that measures how much separation between those vectors. And if that cosine
+
+01:03:52.000 --> 01:04:07.000
+variation is very small, then I can say, I can set a threshold and say, well, that's small enough. Those are probably duplicate records. And so, the advantage of that is that it does it very, very fast, because I'm using traditional computer rules
+
+01:04:07.000 --> 01:04:13.000
+to go in and do that computation, I'm not, I've already used the
+
+01:04:13.000 --> 01:04:19.000
+the model to embed it into the vector, and now I'm taking over and using standard programming
+
+01:04:19.000 --> 01:04:36.000
+So it works very well for, like, matching and for semantic search, right? I'm searching, I'm going out in Google, and I put in a phrase to search for. It can convert that into a vector and go out and search all the other vectors that have been stored
+
+01:04:36.000 --> 01:04:40.000
+and get a match very quickly
+
+01:04:40.000 --> 01:04:49.000
+So in all these cases, though, the most critical thing probably is the governance
+
+01:04:49.000 --> 01:05:02.000
+Because, again, these agents can make decisions, take action, so they need to be subject to the same governance as employees, same way you'd want to control how employees are doing with your data.
+
+01:05:02.000 --> 01:05:06.000
+You want the agent to be controlled
+
+01:05:06.000 --> 01:05:12.000
+And with the new AI framework
+
+01:05:12.000 --> 01:05:15.000
+They come already equipped with these
+
+01:05:15.000 --> 01:05:22.000
+Orchestration modules that you can quickly go in, looks like
+
+01:05:22.000 --> 01:05:27.000
+Lester's already built a model, I mean, built an agent
+
+01:05:27.000 --> 01:05:35.000
+quickly. And so, you know, it's kind of a wild, wild west. Everybody's out there creating agents
+
+01:05:35.000 --> 01:05:45.000
+And you have to be really careful, because rogue agents can cause a tremendous amount of damage to an organization. It's security, it's regulation, compliance, and so forth
+
+01:05:45.000 --> 01:05:53.000
+So they need to be brought under governance. They should… every one of them should be registered and tested prior to any deployment
+
+01:05:53.000 --> 01:05:58.000
+And they're not exempt from the software development lifecycle process
+
+01:05:58.000 --> 01:06:06.000
+And so I don't know if you know how many agents are deployed in your systems or not.
+
+01:06:06.000 --> 01:06:21.000
+So again, human oversight is, you know, in the beginning we thought with AI we wouldn't need people anymore, but now it turns out that's not true. We need a lot of people to oversee, especially critical operations
+
+01:06:21.000 --> 01:06:31.000
+strict kind of know, you know, what is the zero trust kind of security
+
+01:06:31.000 --> 01:06:37.000
+where you get least privileged access to prevent unauthorized data exposure
+
+01:06:37.000 --> 01:06:47.000
+need a lot of auditability. You need logs so you can go back and look and see where things are going wrong, or being sure that things are going right
+
+01:06:47.000 --> 01:06:49.000
+And again.
+
+01:06:49.000 --> 01:06:57.000
+Should have… should be beige, I believe. Intent, the role-based intent
+
+01:06:57.000 --> 01:07:08.000
+Again, this is an advantage of making your agents very modular, making them only do certain things that you can restrict them to within a certain boundary
+
+01:07:08.000 --> 01:07:17.000
+And then, again, you need accountability. So somebody's created these, they can't be anonymous
+
+01:07:17.000 --> 01:07:24.000
+Somebody needs to be accountable for what they do and responsible for building them or adjusting them
+
+01:07:24.000 --> 01:07:30.000
+And then again, the continuous monitoring is really important
+
+01:07:30.000 --> 01:07:36.000
+So again, quickly, I mean, you know, the full life cycle.
+
+01:07:36.000 --> 01:07:40.000
+And by the way, it really is important to start with the fact that
+
+01:07:40.000 --> 01:07:43.000
+You don't just build one because it's
+
+01:07:43.000 --> 01:07:48.000
+clever, you really need a business case of why you want to have this agent
+
+01:07:48.000 --> 01:07:55.000
+And then, you know, how is it going to fit into your library of agents
+
+01:07:55.000 --> 01:07:59.000
+Then you design it, test it
+
+01:07:59.000 --> 01:08:16.000
+prove it is where it comes under governments, you deploy it, and you monitor it, and at some point you retire it. So you have a full life cycle of agents, just like you have a life cycle for data that we talked about the POSMAD lifecycle.
+
+01:08:16.000 --> 01:08:33.000
+So I think that covers everything I want to talk about with Agentic data quality and still a few minutes left if you have some questions
+
+01:08:33.000 --> 01:08:38.000
+You know, I've been wondering about how well businesses
+
+01:08:38.000 --> 01:08:40.000
+had accepted
+
+01:08:40.000 --> 01:08:44.000
+The injection of AI from the perspective that
+
+01:08:44.000 --> 01:08:48.000
+Consider a business that has run for decades
+
+01:08:48.000 --> 01:08:49.000
+Without needing AI
+
+01:08:49.000 --> 01:08:53.000
+Yeah.
+
+01:08:53.000 --> 01:08:54.000
+No
+
+01:08:54.000 --> 01:09:02.000
+And now this new thing is jumping in and jumping into changing the culture, changing the procedures, and adding a new expense, things that are not in the business model
+
+01:09:02.000 --> 01:09:04.000
+No.
+
+01:09:04.000 --> 01:09:05.000
+You see what I mean?
+
+01:09:05.000 --> 01:09:10.000
+Well, I think it's exactly what you would expect. There's a big spectrum here. Yeah, there are a lot of companies that are not
+
+01:09:10.000 --> 01:09:17.000
+doing anything, but there's a big cultural pressure, or I should say, maybe culture, but
+
+01:09:17.000 --> 01:09:23.000
+You know, a momentum that, yeah, you're this FOMO, you know, fear of being left behind
+
+01:09:23.000 --> 01:09:26.000
+being left out
+
+01:09:26.000 --> 01:09:27.000
+is
+
+01:09:27.000 --> 01:09:38.000
+is driving a lot of people, and so what's happening is that a lot of companies are in the middle of experimenting, just trying, you know, getting their feet wet
+
+01:09:38.000 --> 01:09:45.000
+At both ends, there are a lot of people that haven't done anything in particular other than maybe talk about it
+
+01:09:45.000 --> 01:09:51.000
+And then there are some companies that are really heavy into it or using a lot of AI
+
+01:09:51.000 --> 01:10:00.000
+So… but I think the ones that are really using it, a lot of it, there's not that many. But again, it's growing
+
+01:10:00.000 --> 01:10:07.000
+So just like, you know, when we started, you probably don't remember, with data warehousing was the same thing
+
+01:10:07.000 --> 01:10:12.000
+Cloud migration was the same thing. A lot of people know I'm never going to the cloud
+
+01:10:12.000 --> 01:10:17.000
+And there were the sort of the front runners that were out there doing it
+
+01:10:17.000 --> 01:10:20.000
+And now it's become quite an accepted thing
+
+01:10:20.000 --> 01:10:26.000
+And I think the same thing will happen with AI
+
+01:10:26.000 --> 01:10:34.000
+Curt is going in little by little. You know, there is another thing that I have noticed. You know how we have the tendency to polarize
+
+01:10:34.000 --> 01:10:36.000
+Yeah.
+
+01:10:36.000 --> 01:10:42.000
+Meaning Wikip East and others speak West, and nothing in the middle
+
+01:10:42.000 --> 01:10:50.000
+I have seen it in my company
+
+01:10:50.000 --> 01:10:51.000
+No.
+
+01:10:51.000 --> 01:10:54.000
+Where there is a group of sympathizers and another one totally opposite, non-sympathizers, how they compete with each other, you
+
+01:10:54.000 --> 01:10:57.000
+Yeah.
+
+01:10:57.000 --> 01:11:04.000
+over the implementation of AI in the business. So that's another dynamic that is growing in businesses, I believe
+
+01:11:04.000 --> 01:11:11.000
+Yeah, there's one thing that's unique about or different than like cloud migration and
+
+01:11:11.000 --> 01:11:16.000
+The data warehouse and things like that. There's a cultural aspect to AI
+
+01:11:16.000 --> 01:11:18.000
+There's
+
+01:11:18.000 --> 01:11:25.000
+You know, there's this idea that, you know, it's… there's something maybe potentially evil about it, or, you know
+
+01:11:25.000 --> 01:11:27.000
+Rather than
+
+01:11:27.000 --> 01:11:36.000
+Again, people have these, like you say, sort of polarized views that it can solve everything, and others, you know, it's going to be our downfall
+
+01:11:36.000 --> 01:11:38.000
+So it's more than just
+
+01:11:38.000 --> 01:11:48.000
+like programming or, you know, distributed processing or whatever, there is a human cultural aspect to it
+
+01:11:48.000 --> 01:11:54.000
+Yeah, absolutely. There is another aspect
+
+01:11:54.000 --> 01:11:57.000
+I say it in the company, let's get
+
+01:11:57.000 --> 01:12:01.000
+Two recent graduates
+
+01:12:01.000 --> 01:12:09.000
+And let's observe what are their behaviors on working. And sure, you
+
+01:12:09.000 --> 01:12:20.000
+They went into AI and they were extremely flexible and useful with AI. And what a big difference between
+
+01:12:20.000 --> 01:12:22.000
+the new worker
+
+01:12:22.000 --> 01:12:26.000
+who comes from an AI culture, the university
+
+01:12:26.000 --> 01:12:32.000
+And the old worker that has not been exposed that much to it
+
+01:12:32.000 --> 01:12:33.000
+Yeah, so that was another aspect
+
+01:12:33.000 --> 01:12:38.000
+Yeah, I agree with you. I see that a lot. My students are just gone crazy with it
+
+01:12:38.000 --> 01:12:45.000
+do everything. They quit programming, and they pretty much do everything, write papers
+
+01:12:45.000 --> 01:12:49.000
+And so they really use it as a tool
+
+01:12:49.000 --> 01:12:56.000
+But yeah, the slower adoption for other people
+
+01:12:56.000 --> 01:13:06.000
+Absolutely. So I think that we are living an age that we will be speaking of it for decades later
+
+01:13:06.000 --> 01:13:11.000
+You know, and how this thing came in, and I call it like a mirrorite
+
+01:13:11.000 --> 01:13:20.000
+that it landed, it exploded, and the cloud of influence is spreading around the globe
+
+01:13:20.000 --> 01:13:21.000
+Yep.
+
+01:13:21.000 --> 01:13:23.000
+It's amazing. I am so happy to be alive this day, you know
+
+01:13:23.000 --> 01:13:32.000
+Yeah, I totally agree that the thing, another thing that's really different about this change, I mean, I've seen a lot of changes in IT processing
+
+01:13:32.000 --> 01:13:40.000
+I remember when somebody told me that they were going to quit using cards and go to cardless computers
+
+01:13:40.000 --> 01:13:44.000
+I couldn't imagine how that would work
+
+01:13:44.000 --> 01:13:51.000
+But these changes are getting faster and faster, and this one is, I mean
+
+01:13:51.000 --> 01:13:59.000
+Every day there's some I get in my mailbox about here's a new model, here's a new technique, here's, you know
+
+01:13:59.000 --> 01:14:05.000
+Things are changing so quickly under the AI
+
+01:14:05.000 --> 01:14:06.000
+Yep.
+
+01:14:06.000 --> 01:14:12.000
+So that's another thing that's a little bit different about this change along with the cultural thing
+
+01:14:12.000 --> 01:14:26.000
+Okay, so a lot of you were not here when the class started and I want to repeat and I'll also send out a message. So we're not having any more class. This is the end of the semester. I've got another conference I'm going to on Thursday
+
+01:14:26.000 --> 01:14:30.000
+So today is my last lecture
+
+01:14:30.000 --> 01:14:39.000
+We will have the final exam will only cover since what we covered the last exam, it will cover
+
+01:14:39.000 --> 01:14:41.000
+The
+
+01:14:41.000 --> 01:14:52.000
+The descriptive statistics, probability, inferential statistics, statistical process control, and the metrics, IQ measurements and improvement.
+
+01:14:52.000 --> 01:14:56.000
+It won't include today's lecture since we don't have time to review it
+
+01:14:56.000 --> 01:14:58.000
+This is just for your benefit
+
+01:14:58.000 --> 01:15:09.000
+So it'll cover those five lectures, and it'll be… I'll open it up on the… it'll all be an online exam, just like the midterm
+
+01:15:09.000 --> 01:15:20.000
+And I'll open it up on the morning of December the 10th. That's a Thursday. It's the official time for our final, but I'll leave it open through Saturday night
+
+01:15:20.000 --> 01:15:27.000
+So you'll have three days to complete the midterm. I'm sorry, the final
+
+01:15:27.000 --> 01:15:34.000
+And it'll be similar, it'll be at multiple choice exam. It might be multiple guests, I don't know
+
+01:15:34.000 --> 01:15:37.000
+And so
+
+01:15:37.000 --> 01:15:46.000
+Any question about them
+
+01:15:46.000 --> 01:15:47.000
+Yeah.
+
+01:15:47.000 --> 01:15:53.000
+Alright, so let me see, next week, December the 10th in the morning, you want to open it. and it's going to stay open until Saturday
+
+01:15:53.000 --> 01:15:54.000
+Yep.
+
+01:15:54.000 --> 01:15:55.000
+Yeah, Saturday midnight Central time
+
+01:15:55.000 --> 01:15:59.000
+The contents is gonna be like from midterm up to now, excluding today's lecture
+
+01:15:59.000 --> 01:16:03.000
+Exactly.
+
+01:16:03.000 --> 01:16:04.000
+That's fair game
+
+01:16:04.000 --> 01:16:07.000
+Okay, good. I'm glad you agree. So
+
+01:16:07.000 --> 01:16:15.000
+So again, it's the descriptive statistics, the probability inferential statistics, statistical process control
+
+01:16:15.000 --> 01:16:20.000
+And IQ measurements and improvement about metrics
+
+01:16:20.000 --> 01:16:35.000
+And again, somebody asked earlier, you won't need a calculator if it's anything complicated like a confidence interval. The choices will be the setup for solution. It won't be a number. It'll just be how would you solve it?
+
+01:16:35.000 --> 01:16:40.000
+Would you use this formula or this formula or whatever
+
+01:16:40.000 --> 01:16:43.000
+So you won't need a calculator
+
+01:16:43.000 --> 01:16:46.000
+You won't have access to one of them.
+
+01:16:46.000 --> 01:16:50.000
+Responders
+
+01:16:50.000 --> 01:16:56.000
+Well, don't leave without me expressing the gratitude that you have
+
+01:16:56.000 --> 01:17:00.000
+Set the time to teach us this class
+
+01:17:00.000 --> 01:17:03.000
+You have passed a lot of knowledge to us
+
+01:17:03.000 --> 01:17:10.000
+And
+
+01:17:10.000 --> 01:17:11.000
+Yep.
+
+01:17:11.000 --> 01:17:15.000
+Truly, I am grateful because many years of experience that you have, you condense it and you pass it and you gave it to us voluntarily
+
+01:17:15.000 --> 01:17:25.000
+So that's very much an exercise of teaching that I appreciate and for sure, it's making an impact in my life, it's enhancing my career
+
+01:17:25.000 --> 01:17:27.000
+And I'm quite grateful to you, Professor Talburst.
+
+01:17:27.000 --> 01:17:31.000
+Well, I appreciate that, Lester. Yeah
+
+01:17:31.000 --> 01:17:33.000
+Thank you, Dr. Salve. Thank you.
+
+01:17:33.000 --> 01:17:34.000
+Appreciate your help.
+
+01:17:34.000 --> 01:17:35.000
+Yeah, you're welcome
+
+01:17:35.000 --> 01:17:45.000
+Okay, if you think of anything, you have any questions, feel free to email me and I'm going to send out a message of all the people that weren't here so they won't try to show up while they never show up
+
+01:17:45.000 --> 01:17:47.000
+on
+
+01:17:47.000 --> 01:17:53.000
+Let them know they can start studying for the final
+
+01:17:53.000 --> 01:17:54.000
+Sure.
+
+01:17:54.000 --> 01:17:55.000
+Okay, thanks, everyone.
+
+01:17:55.000 --> 01:17:56.000
+Thank you.
+
+01:17:56.000 --> 01:17:57.000
+Thank you, Dr. Talbra.
+
+01:17:57.000 --> 01:17:59.000
+Thank you.
+
+01:17:59.000 --> 01:18:00.000
+We'll stay in touch
+
+01:18:00.000 --> 01:18:01.000
+Let me stop
+
+01:18:01.000 --> 01:18:06.000
+Yeah
+

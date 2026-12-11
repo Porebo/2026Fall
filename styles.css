@@ -1537,3 +1537,260 @@ a.calendar-marker:focus-visible {
     gap: 0.1rem;
   }
 }
+
+/* topic-map */
+.topic-map__topic {
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 0.5rem 0;
+}
+
+.topic-map__topic summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.topic-map__topic[open] summary {
+  margin-bottom: 0.5rem;
+}
+
+.topic-map__badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0 0.45rem;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Site search (search.html, scripts/site-search.js, header box from scripts/site-nav.js) */
+.site-search {
+  float: right;
+  margin: -0.2rem 0 0 1rem;
+}
+
+.site-search__input {
+  width: 17rem;
+  max-width: 40vw;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #9aa5b1;
+  border-radius: 999px;
+  background: #fff;
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.site-search__input:focus-visible,
+.search-form__input:focus-visible {
+  outline: 2px solid #174ea6;
+  outline-offset: 1px;
+}
+
+.search-target,
+.has-activity-bar [id^="h-"],
+.has-activity-bar [id^="term-"] {
+  scroll-margin-top: calc(var(--site-header-offset, 6rem) + 1rem);
+}
+
+dt.search-target,
+.search-target:target {
+  background: #fff3bf;
+}
+
+.search-form__label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.search-form__input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #52606d;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 1.1rem;
+}
+
+.search-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  align-items: center;
+  margin-top: 0.85rem;
+  font-size: 0.9rem;
+}
+
+.search-filters__group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.search-filters__group legend {
+  float: left;
+  margin-right: 0.5rem;
+  font-weight: 700;
+}
+
+.search-status {
+  margin: 0.75rem 0 0;
+  color: #52606d;
+  font-size: 0.9rem;
+}
+
+.search-results {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+.search-result {
+  margin-bottom: 0.9rem;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid #9aa5b1;
+  border-radius: 10px;
+  background: #dfe3e6;
+}
+
+.search-result__meta {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #52606d;
+}
+
+.search-result__title {
+  margin: 0.2rem 0 0.3rem;
+  font-size: 1.05rem;
+}
+
+.search-result__page,
+.search-result__time {
+  font-weight: 400;
+  color: #52606d;
+}
+
+.search-result__snippet,
+.search-result__links {
+  margin: 0.2rem 0 0;
+  font-size: 0.92rem;
+}
+
+.search-result__links {
+  color: #52606d;
+  font-size: 0.85rem;
+}
+
+.search-result mark {
+  background: #ffe066;
+  padding: 0 0.05em;
+}
+
+.search-badge {
+  display: inline-block;
+  margin-right: 0.4rem;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.search-badge--note { background: #174ea6; }
+.search-badge--vocab { background: #2f7d32; }
+.search-badge--transcript { background: #8a4b08; }
+.search-badge--slides { background: #6b3fa0; }
+
+.search-more {
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .site-search {
+    float: none;
+    margin: 0 0 0.5rem;
+  }
+
+  .site-search__input {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+/* exam-sheet: final-exam-review.html answer sheet */
+.exam-sheet [id] {
+  scroll-margin-top: calc(var(--site-header-offset, 6rem) + 1rem);
+}
+
+.exam-sheet .card h3 {
+  margin: 1.25rem 0 0.5rem;
+}
+
+.exam-sheet .src {
+  white-space: nowrap;
+  font-size: 0.78rem;
+}
+
+.exam-toc {
+  columns: 2 16rem;
+}
+
+.exam-table td:first-child {
+  font-family: "Cambria Math", Cambria, "Times New Roman", serif;
+  font-size: 0.98rem;
+}
+
+@media print {
+  .exam-sheet .site-header {
+    position: static;
+    box-shadow: none;
+  }
+
+  body:has(.exam-sheet) .activity-bar {
+    display: none;
+  }
+
+  body.has-activity-bar:has(.exam-sheet) {
+    padding-left: 0;
+  }
+
+  .exam-sheet .hero,
+  .exam-sheet .card {
+    background: #fff;
+    box-shadow: none;
+  }
+
+  .exam-sheet .table-wrap {
+    overflow: visible;
+  }
+
+  .exam-sheet tr,
+  .exam-sheet li {
+    break-inside: avoid;
+  }
+
+  .exam-sheet h2,
+  .exam-sheet h3 {
+    break-after: avoid;
+  }
+}
+/* end exam-sheet */
+
+/* exam-sheet mobile: keep formulas with sub/superscripts on one line instead of splitting them into grid cells */
+@media (max-width: 700px) {
+  .exam-table td {
+    display: block;
+  }
+
+  .exam-table td::before {
+    display: block;
+    margin-bottom: 0.15rem;
+  }
+}

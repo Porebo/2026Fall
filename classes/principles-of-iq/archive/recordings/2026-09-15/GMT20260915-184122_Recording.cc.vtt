@@ -1,0 +1,1835 @@
+WEBVTT
+
+00:00:04.000 --> 00:00:10.000
+Okay, so again, I apologize for the failure to record last Thursday
+
+00:00:10.000 --> 00:00:15.000
+And I did re-record the best of my memory
+
+00:00:15.000 --> 00:00:18.000
+And that recording is out there
+
+00:00:18.000 --> 00:00:25.000
+I'm going to pick up pretty much where I left off on the recording I made the other day
+
+00:00:25.000 --> 00:00:29.000
+And I think it's quite relevant to your
+
+00:00:29.000 --> 00:00:35.000
+A homework assignment that you're working on now. How's that going? Anybody
+
+00:00:35.000 --> 00:00:42.000
+have any questions today about the assignment
+
+00:00:42.000 --> 00:00:48.000
+I wanted to ask if we could use Excel to do it
+
+00:00:48.000 --> 00:00:56.000
+Yeah, you can use Excel or you can use the OpenRefine or there are other tools if you want to download them
+
+00:00:56.000 --> 00:00:57.000
+Thank you.
+
+00:00:57.000 --> 00:00:59.000
+Yeah
+
+00:00:59.000 --> 00:01:05.000
+You know, use whatever's convenient for you
+
+00:01:05.000 --> 00:01:08.000
+Anything else
+
+00:01:08.000 --> 00:01:12.000
+Well, if you think of anything, let me know. So a couple of things
+
+00:01:12.000 --> 00:01:19.000
+In the resources in the course shell, in the regular course shell
+
+00:01:19.000 --> 00:01:22.000
+Let me
+
+00:01:22.000 --> 00:01:26.000
+Bring that up
+
+00:01:26.000 --> 00:01:32.000
+So here in your course shell, of course, I've been posting the slides and so
+
+00:01:32.000 --> 00:01:34.000
+There's the syllabus
+
+00:01:34.000 --> 00:01:39.000
+But you'll notice that there's also a resources folder
+
+00:01:39.000 --> 00:01:43.000
+And I've put a couple of beside your textbook
+
+00:01:43.000 --> 00:01:46.000
+And I
+
+00:01:46.000 --> 00:01:54.000
+a copy of the ISO 8061 standard. So we only talked about it in more or less general terms
+
+00:01:54.000 --> 00:02:02.000
+This standard that I put out there, the PDF, has all the details of the activities
+
+00:02:02.000 --> 00:02:05.000
+results that she should be getting
+
+00:02:05.000 --> 00:02:10.000
+But also I put out a couple of things that you might find interesting
+
+00:02:10.000 --> 00:02:19.000
+A couple of papers that were published, one very recently, this paper by Erlinger and others
+
+00:02:19.000 --> 00:02:27.000
+It is talking a little bit about how we're beginning to use AI in information quality
+
+00:02:27.000 --> 00:02:35.000
+And it's a paper about data quality rule generation using large language models.
+
+00:02:35.000 --> 00:02:40.000
+So if you read it or if you're interested in it, it's
+
+00:02:40.000 --> 00:02:48.000
+Talks about how you have a set of rules like you're doing right now. You're developing a set of rules to analyze a particular file
+
+00:02:48.000 --> 00:02:51.000
+For certain defects
+
+00:02:51.000 --> 00:02:56.000
+Or certain anomalies that are related to the product that you're building
+
+00:02:56.000 --> 00:02:59.000
+And
+
+00:02:59.000 --> 00:03:07.000
+So in this paper, it talks about starting with that, but having using AI to analyze the
+
+00:03:07.000 --> 00:03:13.000
+things that where you discover that there was another thing you needed to check for
+
+00:03:13.000 --> 00:03:26.000
+And have the LLM start looking for those and start adding to your rule set. So it's an interesting paper. It's not the only way that we're using AI now, but
+
+00:03:26.000 --> 00:03:31.000
+Thought it was interesting. Also, Lisa Erlinger, one of the authors
+
+00:03:31.000 --> 00:03:34.000
+I was on her committee. She's an Austrian woman
+
+00:03:34.000 --> 00:03:42.000
+But I met her at a conference and she asked me to be on her dissertation committee
+
+00:03:42.000 --> 00:03:45.000
+I see that I need to
+
+00:03:45.000 --> 00:03:50.000
+Change
+
+00:03:50.000 --> 00:03:54.000
+I said available
+
+00:03:54.000 --> 00:03:58.000
+All right, done
+
+00:03:58.000 --> 00:04:06.000
+The other is
+
+00:04:06.000 --> 00:04:14.000
+Another paper that I put out there is this paper, and this is an older paper. This is a paper by Dr. Wang
+
+00:04:14.000 --> 00:04:19.000
+who's one of the authors of the textbook
+
+00:04:19.000 --> 00:04:21.000
+The journey to data quality
+
+00:04:21.000 --> 00:04:26.000
+And I thought you might find this one because I've been talking about this a lot
+
+00:04:26.000 --> 00:04:36.000
+And this is a research paper that establishes the… this idea that an information quality, you really need to manage it as a product
+
+00:04:36.000 --> 00:04:40.000
+Again, it goes back to how we borrow so many of the
+
+00:04:40.000 --> 00:04:46.000
+quality concepts from manufacturing and total quality management
+
+00:04:46.000 --> 00:04:58.000
+And you'll see a lot of the concepts in this paper, we've talked about, or I've already talked about, in the principles. For example, the
+
+00:04:58.000 --> 00:05:07.000
+concepts, or the four principles that you need to manage products efficiently, and we're going to actually go over those again today.
+
+00:05:07.000 --> 00:05:17.000
+So anyway, that's out there. I'm not giving you an assignment on it yet, but if you're interested in pursuing that
+
+00:05:17.000 --> 00:05:23.000
+You're welcome to do that.
+
+00:05:23.000 --> 00:05:27.000
+Okay, so let's get back to
+
+00:05:27.000 --> 00:05:31.000
+Today, if I can find it. Now, here it is.
+
+00:05:31.000 --> 00:05:42.000
+Okay, so I covered a little bit already in the recording, but I'm going to go back over it just to be complete. The section on assessing data quality
+
+00:05:42.000 --> 00:05:46.000
+Which is kind of what you're doing right now with your
+
+00:05:46.000 --> 00:05:50.000
+the exercises that we've been working with
+
+00:05:50.000 --> 00:05:52.000
+So
+
+00:05:52.000 --> 00:05:55.000
+We talked about this
+
+00:05:55.000 --> 00:06:00.000
+gathering requirements. And so, again, I wanted to emphasize that
+
+00:06:00.000 --> 00:06:04.000
+You know, the first assignment you have where you were looking
+
+00:06:04.000 --> 00:06:08.000
+At the
+
+00:06:08.000 --> 00:06:12.000
+I believe you're looking at the movie file
+
+00:06:12.000 --> 00:06:14.000
+You couldn't really
+
+00:06:14.000 --> 00:06:16.000
+Mike
+
+00:06:16.000 --> 00:06:23.000
+data quality assessment. You could look at it, and you could look for the anomalies and things that didn't look right
+
+00:06:23.000 --> 00:06:39.000
+But without knowing exactly what product you're building and using that to build requirements, you can't really measure and improve data quality until you have metrics in order to have a metric, you have to have a requirement
+
+00:06:39.000 --> 00:06:48.000
+If you're requiring parts to be of a certain size or certain diameter or weight or configuration
+
+00:06:48.000 --> 00:06:57.000
+You need to know that before you can say this part is not fit to go into what I'm building. So the same thing's true for data
+
+00:06:57.000 --> 00:07:03.000
+Whether the data is fit to go in as a contribution to the product you're building
+
+00:07:03.000 --> 00:07:07.000
+You have to understand what are the requirements
+
+00:07:07.000 --> 00:07:11.000
+So think of them like tolerances for parts
+
+00:07:11.000 --> 00:07:19.000
+And unfortunately, you don't always know. So for the files I gave you, I just gave you the data I didn't give you the requirements
+
+00:07:19.000 --> 00:07:27.000
+And so sometimes we have to develop those requirements, and that's exactly what you're doing in the second assignment
+
+00:07:27.000 --> 00:07:36.000
+You're looking at what we're trying to build. I described the product that we're trying to build some of the requirements for it
+
+00:07:36.000 --> 00:07:40.000
+and ask, is this data that I'm giving you
+
+00:07:40.000 --> 00:07:43.000
+This file of grade data
+
+00:07:43.000 --> 00:07:53.000
+Is it adequate or is it fit for purpose of building this product? So here is a case where you're having to come up with your own requirements
+
+00:07:53.000 --> 00:07:58.000
+From the requirements for the product
+
+00:07:58.000 --> 00:08:11.000
+So this kind of gives us what we call a data assessment triangle. We really need data requirements and then the data, we look at the data, call that data profiling, where we
+
+00:08:11.000 --> 00:08:15.000
+We're looking at the data, so you did that in your first assignment
+
+00:08:15.000 --> 00:08:25.000
+where you were using OpenRefine or maybe some of you using other tools, but I wanted you to experiment with OpenRefine to look at the data
+
+00:08:25.000 --> 00:08:34.000
+And so, and the reason the errors go both ways is if you have documented requirements, then you can apply those to the data
+
+00:08:34.000 --> 00:08:48.000
+that you're looking at and say, do the data really satisfy these requirements? On the other hand, if you're just given the data and an overall, like in the second assignment
+
+00:08:48.000 --> 00:08:58.000
+This idea that you want to use that data to build a certain product, but you don't have data requirements, then what I'm asking you to do is
+
+00:08:58.000 --> 00:09:03.000
+start building those data requirements based on knowing what's in the product
+
+00:09:03.000 --> 00:09:09.000
+Or what you're trying to do with the product, and then what data that you have
+
+00:09:09.000 --> 00:09:18.000
+Now, the other part, and I'm not asking you to do this, is when you're building the product, how are you going to architect the data
+
+00:09:18.000 --> 00:09:33.000
+What file are you going to do transformations of the data? Are you going to store it? How do you get from the input data to the data product that you're trying to build? And that's really more your data architecture
+
+00:09:33.000 --> 00:09:39.000
+And again, that's missing, so all I'm asking you to do right now is just back here
+
+00:09:39.000 --> 00:09:45.000
+is given the data and the product that you're trying to build, what kind of requirements
+
+00:09:45.000 --> 00:09:54.000
+Do you need to impose on that data file so that it meets those requirements to be fit
+
+00:09:54.000 --> 00:09:56.000
+To build that product
+
+00:09:56.000 --> 00:09:59.000
+So
+
+00:09:59.000 --> 00:10:10.000
+So we're working with this triangle right now. Now, actually, we're actually doing we're going one step farther, which we would call information quality assessment
+
+00:10:10.000 --> 00:10:26.000
+Because one of the things that I've given you is the product that we're trying to build. I'm not asking you to understand the value of that product at this point. We're not to that stage yet, but if we want to go beyond data quality assessment
+
+00:10:26.000 --> 00:10:33.000
+into information quality assessment. Then information quality brings value into the picture
+
+00:10:33.000 --> 00:10:48.000
+So again, that goes back to our definition of information quality. It's maximizing and minimizing the value and minimizing the risk of the data that you have and also ensuring that
+
+00:10:48.000 --> 00:10:54.000
+The product that you're building is creating value for the user of that product.
+
+00:10:54.000 --> 00:11:09.000
+So it's a two-sided definition. Are you creating value for your organization? And also are you creating value for the consumers of the information product or service that you're building?
+
+00:11:09.000 --> 00:11:18.000
+So again, many people leave a gap here. And unfortunately, many organizations that I've had
+
+00:11:18.000 --> 00:11:22.000
+opportunity to assess or to look at
+
+00:11:22.000 --> 00:11:33.000
+They don't start that way. They don't really start with the product and understanding, you know, is this something that's creating value for the users
+
+00:11:33.000 --> 00:11:45.000
+And before they dig into looking at data specifications and data profiling and data architecture, they kind of get the cart before the horse
+
+00:11:45.000 --> 00:11:56.000
+And again, most companies that I look at are pretty good at the left side of it. They're pretty good at profiling the data, establishing data specifications
+
+00:11:56.000 --> 00:12:03.000
+What they're not so good about is really relating that to the product that they're building
+
+00:12:03.000 --> 00:12:09.000
+And the value of that product
+
+00:12:09.000 --> 00:12:20.000
+So this is sort of relevant, again, to your current assignment. How do we express these data requirements? And this is where we bring dimensions into the picture.
+
+00:12:20.000 --> 00:12:26.000
+Excuse me, sometimes they're also called karyotid characteristics
+
+00:12:26.000 --> 00:12:29.000
+Typically, we call them data quality dimensions
+
+00:12:29.000 --> 00:12:34.000
+And now, again, this is one of the cases where
+
+00:12:34.000 --> 00:12:40.000
+Remember, we made this analogy between the manufacturing process of manufacturing physical products
+
+00:12:40.000 --> 00:12:56.000
+And then make the analogy of what we're trying to do with building information product. And it's a great analogy. Again, you know we have the raw materials that come in, we process them through programs, and then we ultimately create some kind
+
+00:12:56.000 --> 00:12:59.000
+product for users
+
+00:12:59.000 --> 00:13:04.000
+However, there are a couple of places where it kind of falls down
+
+00:13:04.000 --> 00:13:12.000
+I'm saying necessarily falls down, but it's not quite as clear, and again, we go back to this idea that when we're building
+
+00:13:12.000 --> 00:13:16.000
+Physical products, and we're using physical materials
+
+00:13:16.000 --> 00:13:21.000
+Rather than digital material, we're using metal, we're using
+
+00:13:21.000 --> 00:13:32.000
+liquids, paints, all kinds of things that are physical, then the characteristics of those are pretty well known. We don't have a lot of argument about it
+
+00:13:32.000 --> 00:13:42.000
+However, that's not quite true for data, because data is a different… it's not a physical thing. It's something that's stored inside of a computer
+
+00:13:42.000 --> 00:13:51.000
+And so we can't pick it up, we can't put calipers, we can't measure it. But we still can establish what we call dimensions
+
+00:13:51.000 --> 00:13:56.000
+And because these are dimensions are a little subjective, a little soft
+
+00:13:56.000 --> 00:14:02.000
+different people come up with different ideas of what these dimensions should be
+
+00:14:02.000 --> 00:14:10.000
+So the one we like to use is the Wong Strong framework because this one has more academic backing to it.
+
+00:14:10.000 --> 00:14:20.000
+studies more rigorous and coming up, many of the frameworks are just ad hoc, come up, they were developed by consultants
+
+00:14:20.000 --> 00:14:25.000
+Which is another problem, in other words, consultants try to differentiate themselves
+
+00:14:25.000 --> 00:14:35.000
+Consultant A doesn't want to look like consultant B, they want to look original. So the consultants in the data quality world
+
+00:14:35.000 --> 00:14:46.000
+sort of intentionally made different data quality dimensional frameworks so that they would be distinctive for their particular practice.
+
+00:14:46.000 --> 00:14:52.000
+So some of these, for example, McGillrays, a dimensional framework is a little bit different
+
+00:14:52.000 --> 00:14:57.000
+And then there's actually some ISO standards for
+
+00:14:57.000 --> 00:14:59.000
+what I call characteristics
+
+00:14:59.000 --> 00:15:10.000
+And there are many others. So for example, the Wongstrong has 16 in it. Accuracy, believability, objectivity, reputation
+
+00:15:10.000 --> 00:15:15.000
+Value-added, relevancy, timeliness, completeness
+
+00:15:15.000 --> 00:15:28.000
+Amount of data, interpretability, ease of understanding, representational consistency, conciseeness of representation, manipulability, access, and security.
+
+00:15:28.000 --> 00:15:40.000
+quite comprehensive. And again, this was done from an academic study, a survey of people, data workers, and asking them, how did they describe the fitness or the
+
+00:15:40.000 --> 00:15:55.000
+The characteristics of data, and they did a lot of work to try to reconcile things that they felt like were synonyms, where people were using different terms to talk about the same thing. And there's a paper on that. Matter of fact, I think I'll get that paper
+
+00:15:55.000 --> 00:15:58.000
+And put it out in the resources. If you're interested
+
+00:15:58.000 --> 00:16:06.000
+So, this is the one that typically we like to use in our program, because it is academically sound
+
+00:16:06.000 --> 00:16:16.000
+Others have kind of borrowed from this and borrowed from other sources, and then from their own experience. McGilvery currently has 12
+
+00:16:16.000 --> 00:16:22.000
+Now, one thing I really like about hers is that she starts off with data specifications
+
+00:16:22.000 --> 00:16:29.000
+Which I just got through talking about, saying, well, you can't really understand the quality of
+
+00:16:29.000 --> 00:16:33.000
+of data, you're given a data set, like I gave you
+
+00:16:33.000 --> 00:16:41.000
+You can't really assess or understand the quality of it without having data requirements, or she calls data specifications.
+
+00:16:41.000 --> 00:16:43.000
+So
+
+00:16:43.000 --> 00:16:55.000
+In talking about, she calls this like a dimension of the data. It's not really part of the data, but it's something you really need to be able to assess the quality. So I thought that was interesting.
+
+00:16:55.000 --> 00:17:09.000
+And then she sort of lumps together a lot of things that are in the Wang Strong framework as different things, like timeliness, completeness, amount of data. She sort of groups those together as one thing she calls data integrity fundamentals
+
+00:17:09.000 --> 00:17:17.000
+So, again, she's taking a different approach. She's also concerned about duplication of data
+
+00:17:17.000 --> 00:17:28.000
+accuracy. This is something that you'll find in every framework, because, again, if you ask anybody about what you think constitutes quality data
+
+00:17:28.000 --> 00:17:32.000
+Typically, the first thing that comes to their mind would be accuracy.
+
+00:17:32.000 --> 00:17:36.000
+And even though it's interesting that almost every
+
+00:17:36.000 --> 00:17:41.000
+data quality process that I've ever looked at
+
+00:17:41.000 --> 00:17:47.000
+will immediately claim that one of the things that they're looking at is accuracy
+
+00:17:47.000 --> 00:17:54.000
+In many, many cases, maybe even the majority of cases, they are not really measuring accuracy
+
+00:17:54.000 --> 00:18:04.000
+Again, to measure accuracy, you have to compare your data against data that's known to be accurate or that you believe to be accurate
+
+00:18:04.000 --> 00:18:11.000
+So that you can compare and see, does your data match what really accurate data is
+
+00:18:11.000 --> 00:18:15.000
+And so this is often not the case
+
+00:18:15.000 --> 00:18:25.000
+Instead, we often substitute validation for accuracy
+
+00:18:25.000 --> 00:18:39.000
+In other words, validation is just, does it… does it look like it's accurate? In other words, does it… is it reasonable? It's not way out of line. It's not a birth date in the future. It's not a birth date that's 200 years old.
+
+00:18:39.000 --> 00:18:55.000
+It seems like it fits all of the checks all the boxes that a good birthday should have, but it still begs the question, is it really the birth date of that particular person that you're describing
+
+00:18:55.000 --> 00:19:08.000
+And to do that, you would really need to go to the Department of Health or checking against driver's license that you believe to be reliable because when they got the license, they had to present their date of birth
+
+00:19:08.000 --> 00:19:19.000
+or things like that. Or maybe you talk to… maybe you call them up and ask them, you know, is this really your date of birth, or have them authenticate in some way
+
+00:19:19.000 --> 00:19:30.000
+And that would be verifying, and you would have true accuracy, but just you can see, that's very difficult to do, extremely difficult, especially if you have a large amount of data
+
+00:19:30.000 --> 00:19:38.000
+It's really difficult to establish the true accuracy. So many people say they're doing accuracy, but they're really just
+
+00:19:38.000 --> 00:19:43.000
+Validating the data to see if it looks reasonable
+
+00:19:43.000 --> 00:19:56.000
+So another one she has is consistency and synchronization. The consistency is a big one. I'll talk more about that. Timeliness and availability is the data timely for what I'm trying to use it for
+
+00:19:56.000 --> 00:20:06.000
+It varies considerably, right? If I'm using it to provide stock quotes to people on a real-time system, the timeliness is super short, right?
+
+00:20:06.000 --> 00:20:15.000
+But again, if it's date of birth information, you know, I mean, it's going to remain the same if it's accurate
+
+00:20:15.000 --> 00:20:19.000
+So you don't need to update it and change it constantly.
+
+00:20:19.000 --> 00:20:31.000
+In between might be like a customer address, right? A customer, maybe they move typically people, we used to say that people moved every five years. Now it's more like every two years
+
+00:20:31.000 --> 00:20:34.000
+On average
+
+00:20:34.000 --> 00:20:43.000
+Ease of use and manipulability. This is a concept she introduced. Coverage. This is one that's very common. We see this
+
+00:20:43.000 --> 00:20:51.000
+Here in McGilvery, she's calling it data coverage over in Wongstrong, it's called completeness of the data
+
+00:20:51.000 --> 00:20:55.000
+But they're talking about the same concept of the coverage of the data
+
+00:20:55.000 --> 00:21:01.000
+This one's sort of unique to Danette as presentation quality, how well
+
+00:21:01.000 --> 00:21:07.000
+I think it really relates to over in the Wongstrong
+
+00:21:07.000 --> 00:21:19.000
+the understanding of the data, ease of understanding, how well can you look at the data and understand what it's about, and that's very similar to our presentation quality
+
+00:21:19.000 --> 00:21:26.000
+And then again, she lumps together several things that are separate in the long strong perception, relevance, and trust
+
+00:21:26.000 --> 00:21:28.000
+That goes back to
+
+00:21:28.000 --> 00:21:30.000
+amongst strong, believable
+
+00:21:30.000 --> 00:21:37.000
+A believability, objectivity, and reputation. Describing the same things. How does
+
+00:21:37.000 --> 00:21:43.000
+How do the users perceive the data to be, whether it's accurate, I mean
+
+00:21:43.000 --> 00:21:57.000
+For example, you can, a user could perceive the data that they're using to be accurate. They feel like it's accurate, when it's really not or vice versa. Maybe the data is really accurate, but for some reason
+
+00:21:57.000 --> 00:22:02.000
+The users have lost trust in it, and they perceive it to be not accurate
+
+00:22:02.000 --> 00:22:06.000
+So this is another thing when doing data quality assessment
+
+00:22:06.000 --> 00:22:09.000
+You can look at the actual data
+
+00:22:09.000 --> 00:22:17.000
+But for these other dimensions, like believability, like relevance, like trust, like objectivity
+
+00:22:17.000 --> 00:22:30.000
+Those have to be gained from the users of the data, or even, in some cases, the providers of the data. So not everything can be assessed by just looking at the data in the organization
+
+00:22:30.000 --> 00:22:37.000
+You sometimes have to reach out to the producers of the data, the consumers of the data
+
+00:22:37.000 --> 00:22:49.000
+and get their opinions, and so then this also means that there's sometimes a reconciliation is necessary, right? You do a survey, and you survey the, say, the producers of the data
+
+00:22:49.000 --> 00:23:06.000
+How accurate do they think the data is that they're producing? Then you survey the users of the data and ask them, how accurate do you think the data is that you're using? And there can often be a discrepancy that needs to be reconciled.
+
+00:23:06.000 --> 00:23:10.000
+Data decay, how fast does the data go bad?
+
+00:23:10.000 --> 00:23:21.000
+How well… how easy is it to use in your system? This kind of goes into the data architecture question of being able to use the data effectively
+
+00:23:21.000 --> 00:23:34.000
+ISO sort of has an in-between. Again, accuracy always shows up, even though we may not actually be measuring it, even though we may claim it. It always shows up that something
+
+00:23:34.000 --> 00:23:42.000
+And for some people, that's all information quality is. It's just accurate data. But we can see there are many, many other aspects to it.
+
+00:23:42.000 --> 00:23:53.000
+Completeness again this is one that's sort of universal. Consistency is universal. Credibility, again, that gets back into believability
+
+00:23:53.000 --> 00:23:59.000
+Currentness, they call it, currentness instead of timeliness, accessibility
+
+00:23:59.000 --> 00:24:05.000
+We have access in the Wong Strong
+
+00:24:05.000 --> 00:24:14.000
+Compliance, again, this is sort of like McGilvery's data specifications. Are you complying with the requirements
+
+00:24:14.000 --> 00:24:16.000
+Confidentiality
+
+00:24:16.000 --> 00:24:24.000
+You know, how do we classify the data in terms of confident? And that's relative to the organization
+
+00:24:24.000 --> 00:24:29.000
+Efficiency, again, this kind of gets back to transactability
+
+00:24:29.000 --> 00:24:32.000
+And ease of use
+
+00:24:32.000 --> 00:24:38.000
+Precision, this is an idea that is a very
+
+00:24:38.000 --> 00:24:49.000
+Important in many applications, but not a lot of applications and that is how if your data, especially if it's data, quantitative data about something
+
+00:24:49.000 --> 00:24:52.000
+How precise is it
+
+00:24:52.000 --> 00:24:53.000
+So
+
+00:24:53.000 --> 00:25:00.000
+Am I measuring things down to the to the millimeter or down to the kilometer
+
+00:25:00.000 --> 00:25:03.000
+How precise do my
+
+00:25:03.000 --> 00:25:05.000
+My data have to be
+
+00:25:05.000 --> 00:25:10.000
+Traceability, this is something that's very important these days. Can I
+
+00:25:10.000 --> 00:25:14.000
+trace the history of data as it moves through the process
+
+00:25:14.000 --> 00:25:16.000
+Some people call this lineage
+
+00:25:16.000 --> 00:25:24.000
+But it's the idea of can I follow how the data that comes in goes through my processes
+
+00:25:24.000 --> 00:25:27.000
+And how does it end up in the product that I'm building
+
+00:25:27.000 --> 00:25:31.000
+Understandability, again, this is sort of like
+
+00:25:31.000 --> 00:25:44.000
+Some of the ease of understanding that we see in Wongstraw. So you can see there's a lot of variation in the way people look at these ideas
+
+00:25:44.000 --> 00:25:57.000
+But again, it's not so important which one we use, necessarily, is that we're thinking in broad terms, not just about this idea of accuracy of data, but all of these other aspects
+
+00:25:57.000 --> 00:26:00.000
+Do we take them into consideration?
+
+00:26:00.000 --> 00:26:05.000
+And when we're doing an assessment, we may not use all of these. In fact, most of the time we don't
+
+00:26:05.000 --> 00:26:13.000
+But it's good to know in the big picture that the dimensions of data are quite broad
+
+00:26:13.000 --> 00:26:24.000
+They're not just, you know, how complete and how accurate is the data. There are many other things that need to be considered that are characteristics of the data
+
+00:26:24.000 --> 00:26:34.000
+Oh, I'm sorry, this is another one here portability that can be an important one too. How well can you move the data from one system to another
+
+00:26:34.000 --> 00:26:40.000
+And by the way, we'll talk a little bit about this when we talk about more about standards
+
+00:26:40.000 --> 00:26:47.000
+There's many standards now that are being produced. There's an ISO standard about the portability of data
+
+00:26:47.000 --> 00:26:50.000
+Even the ownership of data
+
+00:26:50.000 --> 00:26:57.000
+I buy a system and I put data in it, and I use the system, and I decide to buy another system, or use another system
+
+00:26:57.000 --> 00:27:06.000
+Do I actually have the rights to take the data out of the first system and put it in the other system? Sometimes this can be a legal issue
+
+00:27:06.000 --> 00:27:10.000
+And how easy is it to move from one system to the other
+
+00:27:10.000 --> 00:27:22.000
+And we see that this is becoming more and more people are more aware of this, even vendors of systems are aware that you want to save the, for example.
+
+00:27:22.000 --> 00:27:35.000
+In Word, if you're using Word, you can save the document that you're using that can be portable in the sense that you can certainly save it in the Word format
+
+00:27:35.000 --> 00:27:40.000
+But there particularly would probably only be used by
+
+00:27:40.000 --> 00:27:49.000
+Other word by word programs or word compatibility programs, but you have options, right? You can save it as just plain text
+
+00:27:49.000 --> 00:27:52.000
+Save it as a PDF document
+
+00:27:52.000 --> 00:27:53.000
+So
+
+00:27:53.000 --> 00:27:59.000
+Vendors are aware of this idea of portability now
+
+00:27:59.000 --> 00:28:03.000
+And another concept in the ISO is recoverability
+
+00:28:03.000 --> 00:28:07.000
+And that's really more on it from an operational standpoint
+
+00:28:07.000 --> 00:28:12.000
+you know, how can I recover if my system goes down
+
+00:28:12.000 --> 00:28:20.000
+I don't really consider that to be a characteristic of the data, but more characteristic of the systems you're using
+
+00:28:20.000 --> 00:28:28.000
+So again, the ones we're going to be concerned with at least initially are just we're going to start with the basic ones
+
+00:28:28.000 --> 00:28:33.000
+Ones that, you know, when you're looking at the data, many of you, when you did the
+
+00:28:33.000 --> 00:28:43.000
+movie, you all pretty much came up with these. It's a pretty obvious oftentimes that there's missing data. The data are not complete
+
+00:28:43.000 --> 00:28:52.000
+Are they consistently represented? That's something that everyone picked up on on the movie data. Yeah, sometimes
+
+00:28:52.000 --> 00:29:01.000
+They would say a movie with a lowercase m and sometimes they would say movie with an uppercase. They weren't consistent in how they were
+
+00:29:01.000 --> 00:29:12.000
+representing the idea is that if you see a certain value has a meaning and if you want to express that meaning, you use that same value. You're always consistent about that
+
+00:29:12.000 --> 00:29:24.000
+validity and this is again what we often substitute for accuracy. Sometimes out of necessity, right? Because if we really wanted to do accuracy
+
+00:29:24.000 --> 00:29:31.000
+We would need to compare our data to some standard that we know to already be accurate
+
+00:29:31.000 --> 00:29:33.000
+Right, so if you were trying to verify the
+
+00:29:33.000 --> 00:29:42.000
+The directors of this movie was the right director. You would go to some other what you felt was an authoritative source, right
+
+00:29:42.000 --> 00:29:58.000
+You would go to some film repository or maybe something online that you could look up and everyone agrees that, yes, for this particular movie that clearly was the director, and that's represented correctly in your data
+
+00:29:58.000 --> 00:30:06.000
+It could be quite tedious to do that if you have to do one off, but still that's what's required for accuracy
+
+00:30:06.000 --> 00:30:15.000
+You have to go to some authoritative source and verify that what the data you have is the correct data according to that authoritative source.
+
+00:30:15.000 --> 00:30:19.000
+So maybe that's the company that made the movie
+
+00:30:19.000 --> 00:30:24.000
+Or you get a copy of the movie, and you look at the trailer credits
+
+00:30:24.000 --> 00:30:30.000
+verify that, yeah, this is what they claim in the movie. That's who the director was
+
+00:30:30.000 --> 00:30:32.000
+So
+
+00:30:32.000 --> 00:30:44.000
+Validity, though, doesn't require that, and that's the reason people use it so much, is that validity is something you do on the data, that all you need to have is just the data itself.
+
+00:30:44.000 --> 00:30:57.000
+And so Validi is saying, I'm looking at the data and by applying certain rules, it falls within those categories of
+
+00:30:57.000 --> 00:31:00.000
+of what I think is reasonable, again.
+
+00:31:00.000 --> 00:31:10.000
+The example I like to use is date of birth, right? So you have validation rules. You could get very fine. You could say, well
+
+00:31:10.000 --> 00:31:26.000
+I can look at the month, and if the month is July, then I can have the day to be anything from 1 to 31. But if the month is February, then it can't be anything beyond 29, right
+
+00:31:26.000 --> 00:31:42.000
+And I could even go farther. I could say, well, it can only be 29 if the year part of the date is a leap year, right? Otherwise, the February day should be no more than 28. So I could do things like that
+
+00:31:42.000 --> 00:31:52.000
+Then I can do broader things, say, well, if this, semantically, if this is representing a date of birth, it can't be a future date, it can't be, oh, we know that people don
+
+00:31:52.000 --> 00:32:05.000
+live past a certain age, so it would be unreasonable if it was more than 100 years old. Could be true, but again, we're looking for reasonableness here
+
+00:32:05.000 --> 00:32:11.000
+Especially if this is customer data. And again, if this is customer data, and we're saying
+
+00:32:11.000 --> 00:32:22.000
+You know, maybe we expect the customers to actually be in a certain age range. Maybe, you know, for certain types of products that we're selling
+
+00:32:22.000 --> 00:32:31.000
+We require them to be 18 years or older, and so we can apply a rule to say, for today's date
+
+00:32:31.000 --> 00:32:44.000
+And I look at the date of birth, would that person now be 18 years or older? So these are just rules, these are validation rules that say that it looks reasonable, if it
+
+00:32:44.000 --> 00:32:53.000
+It's asymmetrical in the sense that we say, well, if it doesn't follow that rule, if it is a future date, then we know that it's not correct
+
+00:32:53.000 --> 00:33:00.000
+However, the converse is not true. Just because it satisfies all the rules that we talked about
+
+00:33:00.000 --> 00:33:13.000
+All the day configuration is correct. It's not a future date. It's not an unreasonably old date. It falls within. It's reasonable. Then we say it passes validation
+
+00:33:13.000 --> 00:33:18.000
+But it does not tell us that it's the actual date of birth for that person
+
+00:33:18.000 --> 00:33:29.000
+We don't know, it just reasonably could be, but we don't know that it really is. We'd have to go again, verify by some authoritative source
+
+00:33:29.000 --> 00:33:47.000
+Department of Health driver's license, interview. This is often done when we verify dates when you go into the hospital for admission, right? They want to know your date of birth and so it's a direct first person verification
+
+00:33:47.000 --> 00:33:54.000
+And again, we just talked about this. So, are the values correct, which is different from valid values?
+
+00:33:54.000 --> 00:34:05.000
+Redundancy, you know, are there unnecessary inconsistent duplication? Sometimes in certain files, we don't want duplication, and other times, it's fine
+
+00:34:05.000 --> 00:34:12.000
+And time is it needed timeliness does not mean that it's always
+
+00:34:12.000 --> 00:34:25.000
+available as soon as possible. It just needs to be are the values available in the time that they're required for what required for what? Well, again, this is taking the product view
+
+00:34:25.000 --> 00:34:31.000
+We're going to use this data for some product that we're building. Otherwise, why would we collect it?
+
+00:34:31.000 --> 00:34:37.000
+And we need to know. And so that tells us
+
+00:34:37.000 --> 00:34:51.000
+Again, like you're doing right now, if you know what kind of product you're building, then that tells you, for the source data that you're putting into it, what are the requirements for it
+
+00:34:51.000 --> 00:34:55.000
+And we can think of the coverage or the completeness
+
+00:34:55.000 --> 00:35:01.000
+In a couple of ways. One is the breadth, and this is what we often think about
+
+00:35:01.000 --> 00:35:10.000
+Breadth of coverage means if we have a certain population that we're trying to gather information for, like all of our customers
+
+00:35:10.000 --> 00:35:15.000
+Do we have an entry in our file or our product master
+
+00:35:15.000 --> 00:35:31.000
+for every product that we're selling, or in our customer master, for every customer that we have. In other words, is it complete in the sense of the breadth of coverage? If I have a certain target population, all of my products
+
+00:35:31.000 --> 00:35:39.000
+All of my customers, all of my vendors, are they all represented in the data? Am I covered
+
+00:35:39.000 --> 00:35:42.000
+That way
+
+00:35:42.000 --> 00:35:49.000
+and reference data, which are codes, do I have all the building codes for the buildings on my campus
+
+00:35:49.000 --> 00:35:50.000
+Etc
+
+00:35:50.000 --> 00:36:02.000
+Now, another way to look at completeness is the depth of completeness, or the depth of coverage. And so now we're talking about the amount of data that's in each record. So in the customer master
+
+00:36:02.000 --> 00:36:10.000
+Yeah, maybe we have the complete breadth of coverage. I've got a record in my master for every customer that I have
+
+00:36:10.000 --> 00:36:22.000
+But what about the depth of coverage for each one of those? Do I have, for example, both the current address and a previous address? Did I collect the phone number? Do I have the email, etc.
+
+00:36:22.000 --> 00:36:28.000
+That's the depth of coverage per item in my breadth of coverage
+
+00:36:28.000 --> 00:36:32.000
+How much information is in each record
+
+00:36:32.000 --> 00:36:42.000
+So again, we've talked about this before and we've already seen an example of it in the data that you've been looking at. That's the problem of missing values
+
+00:36:42.000 --> 00:36:48.000
+Now, missing values can take several forms. One is a null value. However
+
+00:36:48.000 --> 00:36:53.000
+Nobody, for those of you that are technical, you probably understand this
+
+00:36:53.000 --> 00:36:56.000
+But a no value
+
+00:36:56.000 --> 00:37:02.000
+exists in a database system, a relational database system. It's an artifact
+
+00:37:02.000 --> 00:37:04.000
+of a database system
+
+00:37:04.000 --> 00:37:11.000
+You don't see null values in other types of data stores, like a comma-separated values
+
+00:37:11.000 --> 00:37:13.000
+That I'm giving you
+
+00:37:13.000 --> 00:37:20.000
+then you really don't technically have a null value
+
+00:37:20.000 --> 00:37:26.000
+So, and it's important in the sense that, for example, if you're doing SQL queries
+
+00:37:26.000 --> 00:37:28.000
+And you asked for
+
+00:37:28.000 --> 00:37:35.000
+Tell me for a particular item, a particular column in my database
+
+00:37:35.000 --> 00:37:42.000
+There's a logical distinction between null values and blank values
+
+00:37:42.000 --> 00:37:50.000
+And if you look for one and not the other, you can sometimes get erroneous results, or at least inconsistent results.
+
+00:37:50.000 --> 00:37:57.000
+That's different than an empty value. An empty value is where I just don't have anything
+
+00:37:57.000 --> 00:38:06.000
+But that's absolutely different than a null bay because in a database system, a null value means that I haven't defined the value
+
+00:38:06.000 --> 00:38:11.000
+Whereas in empty values I've defined a value, I just don't have any characters for it
+
+00:38:11.000 --> 00:38:16.000
+So it's a defined fields that don't contain any data
+
+00:38:16.000 --> 00:38:21.000
+But a null value is, I haven't defined a value
+
+00:38:21.000 --> 00:38:25.000
+I haven't defined the field actually
+
+00:38:25.000 --> 00:38:27.000
+And they're different.
+
+00:38:27.000 --> 00:38:34.000
+But again, you only need to worry about null values if you're doing SQL queries in a relational database
+
+00:38:34.000 --> 00:38:39.000
+And the work data we're working with these files of data.
+
+00:38:39.000 --> 00:38:41.000
+Comma separated
+
+00:38:41.000 --> 00:38:47.000
+values files, you're not going to have null. You can have empty values
+
+00:38:47.000 --> 00:38:50.000
+An empty value
+
+00:38:50.000 --> 00:39:05.000
+would be where you have two commas, right? If you got a comma separated file and you've got a record and you're supposed to have a name in a field, but if you look at that field, it's just two commas next together
+
+00:39:05.000 --> 00:39:15.000
+then that's an empty value, right? There's nothing in between those two commas. There was supposed to be something, a name, a zip code, something was supposed to go in there
+
+00:39:15.000 --> 00:39:20.000
+You still put the commons so that you can keep the data straight
+
+00:39:20.000 --> 00:39:24.000
+But two commas next together are
+
+00:39:24.000 --> 00:39:31.000
+whatever your separator is, is telling you you have an empty value. There's nothing there. In Python, these are often read
+
+00:39:31.000 --> 00:39:36.000
+As a special character that they produce in Python
+
+00:39:36.000 --> 00:39:44.000
+Blank values are different still. Blank values are fields that only contain blank characters or white space.
+
+00:39:44.000 --> 00:39:48.000
+So the commas, if you think of a comma-separated file
+
+00:39:48.000 --> 00:39:53.000
+The two commas are spread apart, but you can't see anything in there, right?
+
+00:39:53.000 --> 00:40:01.000
+That just means that there's blanks that separate the two commas, or maybe some kind of white space you can't see
+
+00:40:01.000 --> 00:40:03.000
+Like a tab character
+
+00:40:03.000 --> 00:40:09.000
+Somebody hit the tab, and so the two commas are a tab space apart
+
+00:40:09.000 --> 00:40:20.000
+But there's nothing in there. It's blank. I say there's nothing. There's something in there. It's just that they're not very interesting. They're either blank characters or white space or both
+
+00:40:20.000 --> 00:40:23.000
+So that could be a missing value.
+
+00:40:23.000 --> 00:40:27.000
+And then the one that tricks people up are the placeholder bays
+
+00:40:27.000 --> 00:40:33.000
+So again, in the example you had of the movies, you said, you know, in the movie description.
+
+00:40:33.000 --> 00:40:43.000
+It just said, you know, movie description, movie description. And it really wasn't the description. It was just something that was put in there to hold that place
+
+00:40:43.000 --> 00:40:47.000
+And so those are then missing values because
+
+00:40:47.000 --> 00:40:52.000
+The description is missing, even though there's something that says
+
+00:40:52.000 --> 00:40:55.000
+Description
+
+00:40:55.000 --> 00:41:07.000
+It's not a description, and so it's… and this often happens when people are… we have data operators keying in values and you'll see this often, right? When you fill out a form
+
+00:41:07.000 --> 00:41:17.000
+There'll often be a little asterisk, and that asterisk indicates this is a required value. It's not going to let you hit enter and submit that form
+
+00:41:17.000 --> 00:41:21.000
+If one of those is empty or black
+
+00:41:21.000 --> 00:41:28.000
+So, but you want to get it in, and you don't know exactly what you're supposed to put in there, so you make up something
+
+00:41:28.000 --> 00:41:36.000
+And you put in there, right? You don't want to give your true email so you give John Doe x.com
+
+00:41:36.000 --> 00:41:45.000
+So you're forcing that in, and so this often is what creates the default values, and that can be very hard to detect.
+
+00:41:45.000 --> 00:42:01.000
+For example, you need to put in a date, so the operator they're entering data. They didn't get a date on the form that they was given to them that they're supposed to enter, and so they just make up a date. Usually, it's July the 1st of the
+
+00:42:01.000 --> 00:42:02.000
+current year
+
+00:42:02.000 --> 00:42:05.000
+Some other year
+
+00:42:05.000 --> 00:42:08.000
+So those are the tricky ones to find
+
+00:42:08.000 --> 00:42:20.000
+And they take a lot of different forms. You see often not applicable, none, question mark to be determined. One that fooled me a long time ago when I was working at a company
+
+00:42:20.000 --> 00:42:23.000
+is NMN
+
+00:42:23.000 --> 00:42:28.000
+And that turns out to be a typical abbreviation for no middle name
+
+00:42:28.000 --> 00:42:45.000
+or a default date like January 1st, 1900. But these are these placeholders are missing values because they're not the true value. It's not that they're incorrect. They weren't trying to guess what the real value was
+
+00:42:45.000 --> 00:42:52.000
+I just said, I need to get through this form entry, and so I'm putting a value in.
+
+00:42:52.000 --> 00:43:06.000
+So consistent representation or what we call data standardization is another thing that we run into. And again, you see this a lot and most of you pick this up on the movie file
+
+00:43:06.000 --> 00:43:08.000
+Is where
+
+00:43:08.000 --> 00:43:13.000
+It's not a matter of correctness, it's not a matter of accuracy
+
+00:43:13.000 --> 00:43:23.000
+And it's not a matter of missing values, it's just being consistent in the way that you represent things. Dates are a big one
+
+00:43:23.000 --> 00:43:31.000
+There's so many ways and we know, for example, that it can be very ambiguous, right? So 5787
+
+00:43:31.000 --> 00:43:40.000
+For the US would be May the 7th, but in Europe and other countries, it would be July the 5th
+
+00:43:40.000 --> 00:43:43.000
+Because they represent
+
+00:43:43.000 --> 00:43:45.000
+a different way of doing it
+
+00:43:45.000 --> 00:43:53.000
+Now, there is a standard, and something that I would like for all of you in this class whenever you're using a date to follow
+
+00:43:53.000 --> 00:43:58.000
+And that's the ISO standard for it and I try to do this when I'm doing things
+
+00:43:58.000 --> 00:44:11.000
+As much as possible, I'm signing documents and it asks for a date. I try to render the date in the ISO standard, which is much less ambiguous. And the idea of the ISO standard
+
+00:44:11.000 --> 00:44:15.000
+is that you're descending, you're taking the longest
+
+00:44:15.000 --> 00:44:21.000
+And the next longest and the next till you get down to the shortest
+
+00:44:21.000 --> 00:44:25.000
+So for days, the longest would be the year
+
+00:44:25.000 --> 00:44:31.000
+Right, so you put the year, and you put it as a four-digit year, so that we try to avoid, remember the problem we have in the
+
+00:44:31.000 --> 00:44:41.000
+Back in the year 2000, where people were just putting the last two digits of the year. And so when we came to the year 2000
+
+00:44:41.000 --> 00:44:53.000
+Then it started becoming ambiguous, what we mean because again, in this century we've got an 18, well, we're at 26 right now
+
+00:44:53.000 --> 00:45:00.000
+And so there was a 1926 and there's a 2026. So we need to put the full four digits to be clear
+
+00:45:00.000 --> 00:45:10.000
+So we start with the longest, which is 1997, then the next longest would be the month, and again we express it as a full 2 digits
+
+00:45:10.000 --> 00:45:12.000
+05.
+
+00:45:12.000 --> 00:45:16.000
+And that would be May. And then
+
+00:45:16.000 --> 00:45:30.000
+The last would be the day, which is the shortest if we're just using year, month, day. Now, the same thing applies, there's actually an ISO standard for time that does the same thing
+
+00:45:30.000 --> 00:45:39.000
+And it would say, okay, if we were going to follow this by a certain time on May the 12th, we would put the hour and a 24-hour format
+
+00:45:39.000 --> 00:45:42.000
+And with two digits
+
+00:45:42.000 --> 00:45:46.000
+So if it was noon would be 12
+
+00:45:46.000 --> 00:45:51.000
+And then the hour, again, is two digits. So
+
+00:45:51.000 --> 00:46:01.000
+I'm sorry, the minute. We put the hours two digits, then we would put the minute, then we put the second, and then we can even go on farther. We can
+
+00:46:01.000 --> 00:46:11.000
+milliseconds and so forth. So this is the idea of the standard representation. So again, I would like for all of you to begin using this
+
+00:46:11.000 --> 00:46:19.000
+Because this is part of information and data quality that we want to use standard representations
+
+00:46:19.000 --> 00:46:21.000
+And this one is the one that
+
+00:46:21.000 --> 00:46:28.000
+is the least ambiguous and the most useful is the ISO standard
+
+00:46:28.000 --> 00:46:34.000
+Phone numbers, again, we get all over the place here, and even for US numbers
+
+00:46:34.000 --> 00:46:39.000
+where we have an area code, a prefix, and a number
+
+00:46:39.000 --> 00:46:42.000
+There are many, many ways that people express them
+
+00:46:42.000 --> 00:46:52.000
+I put dashes, they put periods, I put nothing, so forth. And then it's even worse, we have countries we're looking at something international
+
+00:46:52.000 --> 00:46:57.000
+And we have a country prefect, right? And then
+
+00:46:57.000 --> 00:47:06.000
+Not only do we have a country prefix, but the numbers themselves may be shorter or longer than we have here in the US
+
+00:47:06.000 --> 00:47:12.000
+In the US where we use a 10-digit number, but other countries you have more digits or fewer digits
+
+00:47:12.000 --> 00:47:17.000
+And then you have a country prefix, so it's very
+
+00:47:17.000 --> 00:47:22.000
+getting all of these straight, is a big problem
+
+00:47:22.000 --> 00:47:34.000
+And then often then you'll see their extensions. In many cases, you dial a number, and then you have to also then enter an extension, which goes on to that. How do you express that?
+
+00:47:34.000 --> 00:47:38.000
+So this is all about the fact there's so many variations
+
+00:47:38.000 --> 00:47:48.000
+Again, for names, we often run into the fact that names are parsed or unparsed. Parsed meaning that we're separating out the components
+
+00:47:48.000 --> 00:48:00.000
+So a name like mine might be John R. Talbert, but in other files it might be captured as a first name John, a middle name or middle initial R, a last name Talbert
+
+00:48:00.000 --> 00:48:04.000
+Then you have punctuation. What do you do with punctuation?
+
+00:48:04.000 --> 00:48:10.000
+For example, Irish names would be
+
+00:48:10.000 --> 00:48:12.000
+Bailey O'Brien
+
+00:48:12.000 --> 00:48:18.000
+And often it's expressed with an apostrophe, but then you might
+
+00:48:18.000 --> 00:48:31.000
+capture it for standard might be, well, no, we don't want any special characters, so we concatenate the O with the last name Brian, or we treat it like a middle initial, Bailey O'Brien
+
+00:48:31.000 --> 00:48:42.000
+Probably not very useful. But again, these are all decisions about how do I standardize the data? And then again with names, we often have
+
+00:48:42.000 --> 00:48:49.000
+title and those can be prefix titles or they can be suffix titles. So for example, I have
+
+00:48:49.000 --> 00:49:02.000
+prefix title of doctor, but I also have an earned certification, IQ certified professional, which I can use as a suffix title
+
+00:49:02.000 --> 00:49:10.000
+And then there are other titles not related to that but are generational titles and generational suffixes.
+
+00:49:10.000 --> 00:49:17.000
+These are often things like junior, senior, second, third, so forth.
+
+00:49:17.000 --> 00:49:27.000
+So it gets very complicated, and so we need rules for those. And that's again, if we're assessing data quality and we have a name file
+
+00:49:27.000 --> 00:49:31.000
+How do we assess that this is
+
+00:49:31.000 --> 00:49:34.000
+done correctly
+
+00:49:34.000 --> 00:49:45.000
+Well, we have to have some standard that says… some requirement that says we're going to do it a certain way and we follow that requirement
+
+00:49:45.000 --> 00:49:53.000
+So we can't just look at data and say, well, it's good or it's bad without knowing what are the requirements for it
+
+00:49:53.000 --> 00:50:02.000
+And by the way, I just wanted to make a comment here. We talked about consistent representation, and previously we talked about completeness
+
+00:50:02.000 --> 00:50:04.000
+And in my experience
+
+00:50:04.000 --> 00:50:09.000
+And looking at organizations and looking at their data
+
+00:50:09.000 --> 00:50:15.000
+I think these are the two most common data quality issues that people have
+
+00:50:15.000 --> 00:50:20.000
+They have missing data, data that they need, but they don't have
+
+00:50:20.000 --> 00:50:26.000
+And then by far, they have inconsistent representation
+
+00:50:26.000 --> 00:50:30.000
+In other words, their data is not consistent represented
+
+00:50:30.000 --> 00:50:34.000
+And I like to use medical term here
+
+00:50:34.000 --> 00:50:35.000
+To me
+
+00:50:35.000 --> 00:50:43.000
+The missing data is an acute problem. It's acute in that it's serious
+
+00:50:43.000 --> 00:50:49.000
+But it's… but it's immediately solvable, right?
+
+00:50:49.000 --> 00:50:59.000
+Like, having a headache, you can take an aspirin for it and you can fix it and the headache goes away
+
+00:50:59.000 --> 00:51:05.000
+Same thing with mincing data. I've got mincing data, I really need it, but
+
+00:51:05.000 --> 00:51:13.000
+Once I obtain that data, then I've got it. I don't have to worry about it anymore. It stays there as long as I don't lose it somehow.
+
+00:51:13.000 --> 00:51:28.000
+So, missing data is an acute problem. However, what's worse is that the consistent representation is a chronic problem. Chronic being it's something I have to deal with constantly. I can't really, it's like diabetes
+
+00:51:28.000 --> 00:51:40.000
+Or other problems that I have to constantly deal with. It keeps coming back. I can't just give one insulin injection and everything is fine
+
+00:51:40.000 --> 00:51:45.000
+I have to keep monitoring, I have to keep watching and treat it continuously
+
+00:51:45.000 --> 00:51:57.000
+So it's a chronic problem. And the same thing is true with consistent representation, because I might get all of my data cleaned up and consistent and following all of my data requirements
+
+00:51:57.000 --> 00:52:09.000
+for the format, but then I get new data in, and it's got the same problems. I have to fix those. Every time I get new data, then I have to fix that problem
+
+00:52:09.000 --> 00:52:12.000
+So this is often
+
+00:52:12.000 --> 00:52:23.000
+What I see is that the two big problems for most people have in dealing with their data are missing data and inconsistent data
+
+00:52:23.000 --> 00:52:31.000
+And we talked about valid values. So this gets into the area of data validation
+
+00:52:31.000 --> 00:52:40.000
+And really, when valid values always asking is are the data rational? Are they reasonable? Are the values reasonable
+
+00:52:40.000 --> 00:52:43.000
+And so we often do, like, for example, dates
+
+00:52:43.000 --> 00:52:54.000
+ranges, right? So we have certain ranges that the dates have to fall in, or even when we're looking at
+
+00:52:54.000 --> 00:53:03.000
+Like the month, and then we say, well, are the month and the day reasonable? If the month, again, is February and
+
+00:53:03.000 --> 00:53:12.000
+And the day is 30, that's an unreasonable combination. It can't happen, so we can detect things like that
+
+00:53:12.000 --> 00:53:28.000
+Set membership is another, right? So, the account type is supposed to be either A, B, or C, so we can set a rule to check, and if it's something else, then we can say we can kick it out and say, this is invalid, because it doesn't follow the rule of
+
+00:53:28.000 --> 00:53:32.000
+of certain values that are allowable
+
+00:53:32.000 --> 00:53:34.000
+And so
+
+00:53:34.000 --> 00:53:44.000
+you know, this was very common in address values, where we say the standard is, or the requirement is, that we're using a U.S. postal
+
+00:53:44.000 --> 00:53:46.000
+standard for state names
+
+00:53:46.000 --> 00:53:51.000
+state codes like AR for Arkansas, CA for California
+
+00:53:51.000 --> 00:54:05.000
+So we have a table that we go to and we say, okay, here's the state code and here's the code in the state field. It's supposed to be a state code. Is it one of the allowable ones
+
+00:54:05.000 --> 00:54:12.000
+And then we have to look field to field as well, right? So reasonable things like, well
+
+00:54:12.000 --> 00:54:18.000
+Termination date and hire date, right? So the termination date should be after the hire date
+
+00:54:18.000 --> 00:54:33.000
+Right, to be reasonable. So is this a re… again, it's not accuracy because we don't know if that's the actual date the person was terminated on, or the actual date they were hired, but there's a reasonability check, or a rational check to say.
+
+00:54:33.000 --> 00:54:44.000
+Well, if this is not true, then there's something wrong. There's some error somewhere. So again, we can detect certain kinds of errors when things are in error
+
+00:54:44.000 --> 00:54:46.000
+that need to be fixed
+
+00:54:46.000 --> 00:54:54.000
+But if they follow the rules, if the termination date is after the hire date, we say, well, that's valid
+
+00:54:54.000 --> 00:55:01.000
+It's reasonable, but it doesn't say that it's accurate. So again, this is the asymmetry
+
+00:55:01.000 --> 00:55:13.000
+of the garbage in, garbage out, the idea that when we… we can detect when an error occurs, but if we apply a rule
+
+00:55:13.000 --> 00:55:21.000
+But if the rule is satisfied, it doesn't mean that there's not an error
+
+00:55:21.000 --> 00:55:32.000
+And so accuracy then, as we've talked several times, are the values actually correct? And it's the most difficult dimension to assess because I have to have
+
+00:55:32.000 --> 00:55:34.000
+Some other
+
+00:55:34.000 --> 00:55:41.000
+data to compare against, and it needs to be data that I believe to be accurate
+
+00:55:41.000 --> 00:55:44.000
+or is asserted to be accurate
+
+00:55:44.000 --> 00:55:51.000
+And again, where people are constantly confusing accuracy with validity of validity or validation
+
+00:55:51.000 --> 00:56:00.000
+And again, we've used this example. John Doe has a date of birth given as 197
+
+00:56:00.000 --> 00:56:05.000
+December the 3rd, which again we're using the ISO format here
+
+00:56:05.000 --> 00:56:13.000
+And so that's a reasonable date of birth. I don't know John Doe, but could be that's his age
+
+00:56:13.000 --> 00:56:21.000
+It meets the required format. It falls in acceptable range of dates of birth
+
+00:56:21.000 --> 00:56:27.000
+And therefore, we can say it's a valid value, but it doesn't say that it's an accurate value
+
+00:56:27.000 --> 00:56:35.000
+We have to go to some other source to verify that that actually is the date for this John Doe
+
+00:56:35.000 --> 00:56:43.000
+So they're asymmetrical, as I mentioned. Values that fail validation are likely incorrect or inaccurate
+
+00:56:43.000 --> 00:56:48.000
+But values that pass validation are not necessarily accurate
+
+00:56:48.000 --> 00:56:54.000
+In other words, some inaccurate values may pass validation, often do
+
+00:56:54.000 --> 00:57:02.000
+So you can have inaccurate dates of birth, and they're perfectly valid in the sense that they don't violate any of the rules
+
+00:57:02.000 --> 00:57:07.000
+But it's… they're not actually the true date of birth
+
+00:57:07.000 --> 00:57:13.000
+So data redundancy is another thing that often occurs in data. And again
+
+00:57:13.000 --> 00:57:19.000
+We really need requirements to know if it's a bad thing or not
+
+00:57:19.000 --> 00:57:34.000
+And for example, if we're looking at a customer master, we're expecting there to only be one record per customer, one and only one record per customer. So redundancy, having multiple
+
+00:57:34.000 --> 00:57:36.000
+copies of the same
+
+00:57:36.000 --> 00:57:50.000
+customer in our customer master would be a bad thing. And so, again, this would be a requirement that we would impose on that particular file. We would say the customer master, one of the requirements is there's no redundancy.
+
+00:57:50.000 --> 00:57:56.000
+Each customer's represented one and only one time would be our requirement
+
+00:57:56.000 --> 00:57:59.000
+However, if we're looking at sales data
+
+00:57:59.000 --> 00:58:05.000
+We want a lot of redundancy, right? So redundancy is not a big issue, it's a desirable
+
+00:58:05.000 --> 00:58:06.000
+We want
+
+00:58:06.000 --> 00:58:12.000
+The same customer to buy many times, or we want the same product to be sold many times
+
+00:58:12.000 --> 00:58:19.000
+Because that's a good thing, so redundancy again like all of these depend on the requirement
+
+00:58:19.000 --> 00:58:23.000
+But it is the root cause of many data quality issues
+
+00:58:23.000 --> 00:58:28.000
+Because… and it's easy to lose synchronization, so what often happens is
+
+00:58:28.000 --> 00:58:35.000
+You've got student name and address stored in two different places in the organization
+
+00:58:35.000 --> 00:58:36.000
+But
+
+00:58:36.000 --> 00:58:42.000
+But the student's change of address is only updated in one copy, and so it creates
+
+00:58:42.000 --> 00:58:50.000
+a conflict, I've got a redundancy. We've got two versions of the student record
+
+00:58:50.000 --> 00:58:56.000
+And this can lead to overcounting and undercounting, right? So, go back to our customer master
+
+00:58:56.000 --> 00:59:12.000
+You know, if we've got duplicate customer records in the masters, then those duplicates look like they're different customers from an assessment standpoint. When we were counting customers, we say, well, if there's supposed to be only one
+
+00:59:12.000 --> 00:59:22.000
+customer, one record per customer in my customer master. All I do is just count the records in the customer master, and I'll know how many customers I've got.
+
+00:59:22.000 --> 00:59:27.000
+But again, if I have redundancy, if the same customer has been put in there multiple times
+
+00:59:27.000 --> 00:59:35.000
+And they seem like different customers when in reality, they're the same, then I'm over-counting my customers.
+
+00:59:35.000 --> 00:59:42.000
+So the signed customer record and the customer has two or three times over counts customers
+
+00:59:42.000 --> 00:59:44.000
+But
+
+00:59:44.000 --> 00:59:54.000
+the same product recorded in a product master. In other words, again, in my product master, I would expect that there's only one record for each product that I'm selling.
+
+00:59:54.000 --> 01:00:08.000
+But if I have multiples in there, now I'm undercounting the total number of sales for the product. So product, so I've got an A record and a B record, but they represent the same product
+
+01:00:08.000 --> 01:00:15.000
+then I don't see that. I see I've got so many sales of the A product and so many sales of the B product
+
+01:00:15.000 --> 01:00:25.000
+But they're actually the same product. I don't have A plus… I don't have the counts for A plus B. And so now I'm undercounting that product
+
+01:00:25.000 --> 01:00:31.000
+Depending on which one of the records that I'm looking at
+
+01:00:31.000 --> 01:00:35.000
+So data profiling, which is what you've been doing is
+
+01:00:35.000 --> 01:00:46.000
+A process for examining a data set that collects statistics about it and also in many cases relationships between records
+
+01:00:46.000 --> 01:01:04.000
+And so what happens is that the data profiling statistics that you collect become the real data specification. If you're not given data specification and you need to try to develop them, then that's this way that it's often done is by going in and doing profiles of the data
+
+01:01:04.000 --> 01:01:09.000
+But what's really important and one of the things I really want to impress on you
+
+01:01:09.000 --> 01:01:14.000
+is… it may seem obvious
+
+01:01:14.000 --> 01:01:26.000
+But it's not is that you have to look at the data. And here's the problem that many organizations have. They have requirements for the data
+
+01:01:26.000 --> 01:01:29.000
+And they assume
+
+01:01:29.000 --> 01:01:44.000
+That the data follows those requirements. So in their in their mind the managers and people working with the data salespeople have in their mind that data looks a certain way because that's the way that it's supposed to look.
+
+01:01:44.000 --> 01:01:54.000
+But surprisingly, when you actually go in and look at the data, you find that it's not the way that it was supposed to be.
+
+01:01:54.000 --> 01:02:04.000
+Things happen. Like I say, you get new data in, it's not checked properly, the data requirements are not applied
+
+01:02:04.000 --> 01:02:21.000
+correctly, and so bad data starts creeping in and accumulates. And so again people imagine that the data looks a certain way when the data actually doesn't. So it really requires really going in and actually looking at the data
+
+01:02:21.000 --> 01:02:24.000
+That's one thing that profiling can help
+
+01:02:24.000 --> 01:02:30.000
+And it's actually it's a lot of fun. It brings out the detective in people, I think
+
+01:02:30.000 --> 01:02:44.000
+And, you know, for example, if you go into a company file, you're working there, and you look at… all of a sudden, for a certain amount of time anyway, you know things that other people really don't know, because they didn't look at it
+
+01:02:44.000 --> 01:03:00.000
+And it lets you be creative, and it's a lot of fun when you have good tools. So, for example, the OpenRefine gives you a nice way to go in and quickly look to see what are all the different values in a column, right? You go to that facet, and you click on it
+
+01:03:00.000 --> 01:03:11.000
+And you say, I'm looking at, for example, character string data, and I click on that and then immediately it pops up and says, you know, I've
+
+01:03:11.000 --> 01:03:22.000
+you know 10 values of A and 15 values of B and 16 values of C, and then I've got 20 empty values or blank values
+
+01:03:22.000 --> 01:03:27.000
+So, again, it's fun, it's easy to do
+
+01:03:27.000 --> 01:03:29.000
+So here's
+
+01:03:29.000 --> 01:03:35.000
+an analysis that when we're looking at data, we want to consider
+
+01:03:35.000 --> 01:03:38.000
+Three and maybe dimensions
+
+01:03:38.000 --> 01:03:47.000
+In this case, we're not talking about the data quality dimensions. We're really more or less talking about spatial type dimensions
+
+01:03:47.000 --> 01:03:52.000
+Thinking about like in geometry, where I have a single line
+
+01:03:52.000 --> 01:04:07.000
+And then I have a which is one-dimensional, and I have a plane, which is where I've got an X and a y-axis is two-dimensional. And then I've got three dimensional, I've got an X and a Y, and a Z, a vertical dimension
+
+01:04:07.000 --> 01:04:12.000
+So this is what I'm talking about here, not talking about data quality dimensions, but
+
+01:04:12.000 --> 01:04:19.000
+And this was developed by a guy named Ed Lindsey, who wrote a book called Three Dimensional Analysis
+
+01:04:19.000 --> 01:04:22.000
+data profiling techniques
+
+01:04:22.000 --> 01:04:33.000
+So again, our linear, our sort of line dimension, and this is mostly based around the idea of looking at tabular files like you've been looking at
+
+01:04:33.000 --> 01:04:37.000
+You've been looking at tables, right? They have rows and columns
+
+01:04:37.000 --> 01:04:48.000
+When you go into a relational database, we add another dimension, and that's relationships between tables, right? So in a database, you have multiple tables
+
+01:04:48.000 --> 01:04:55.000
+Then there's relationships, reason we call it a relational database. So we have relations between table
+
+01:04:55.000 --> 01:05:01.000
+So that's what he was talking about. This was mostly in the day when everybody was using relational databases
+
+01:05:01.000 --> 01:05:08.000
+We still use relational databases now, but now we're also adding
+
+01:05:08.000 --> 01:05:12.000
+what we call unnormalized data
+
+01:05:12.000 --> 01:05:15.000
+denormalized data
+
+01:05:15.000 --> 01:05:22.000
+that doesn't fit exactly the definition of relational database, but still, the same concept hold
+
+01:05:22.000 --> 01:05:28.000
+So, we want to look at all the values that are in a particular column
+
+01:05:28.000 --> 01:05:34.000
+And then we have dependency profiling, which is within
+
+01:05:34.000 --> 01:05:40.000
+a table that says, do the relationships between columns
+
+01:05:40.000 --> 01:05:42.000
+might follow certain rules
+
+01:05:42.000 --> 01:05:56.000
+They gave you one earlier, right? So if we were looking at an HR table about employees and we had a column for hire date and a column for termination or leaving date
+
+01:05:56.000 --> 01:06:11.000
+Then again, we would have a rule that says, well, the leaving date needs to be after the hire date, right? So that would be an example of within a table, we have certain rules or dependencies
+
+01:06:11.000 --> 01:06:13.000
+The requirements
+
+01:06:13.000 --> 01:06:17.000
+But then also, we have between tables
+
+01:06:17.000 --> 01:06:23.000
+And we have dependencies in these relationships between them
+
+01:06:23.000 --> 01:06:31.000
+So in column analysis, there's a lot of things we can look at. The degree of uniqueness of a value
+
+01:06:31.000 --> 01:06:35.000
+Frequency of the unique values
+
+01:06:35.000 --> 01:06:50.000
+You see this, the frequency of unique values is what you see when you use the OpenRefine, and you clicked on the facet. And again, it told you there were 5 unique values in there, each value, how often it occurred
+
+01:06:50.000 --> 01:07:03.000
+And then also, if you had null values or sorry, blank values, it would tell you that. So those are all unique values within that column, and you get the frequency of those
+
+01:07:03.000 --> 01:07:10.000
+Some, and this, I'm not sure that you can do this in OpenRefine, is the frequency of unique patterns
+
+01:07:10.000 --> 01:07:12.000
+So
+
+01:07:12.000 --> 01:07:14.000
+I'll give you an example
+
+01:07:14.000 --> 01:07:25.000
+Here would be, like, suppose you're looking at address rows, rows that contains addresses, and one of the columns is the state code, right? That we talked about
+
+01:07:25.000 --> 01:07:30.000
+And you're following the USPS standards for state codes
+
+01:07:30.000 --> 01:07:34.000
+for Arkansas and CA for California, et cetera
+
+01:07:34.000 --> 01:07:48.000
+Now, that would be here if you did the frequency of unique values, it would tell you how many ARs you have, how many CAs you have, and so forth, how many different unique values
+
+01:07:48.000 --> 01:07:55.000
+But patterns in patterns, we're looking at patterns, and this is mostly for string values
+
+01:07:55.000 --> 01:07:58.000
+So here, the pattern that we're expecting
+
+01:07:58.000 --> 01:08:07.000
+is that all of the values would be two capital letters, right? That would be the pattern we were looking for
+
+01:08:07.000 --> 01:08:11.000
+So if all of the state codes
+
+01:08:11.000 --> 01:08:15.000
+followed the rules and were too
+
+01:08:15.000 --> 01:08:24.000
+capital letters together, then that would be the you would only have one pattern. It would say everything follows the pattern of two capital letters
+
+01:08:24.000 --> 01:08:36.000
+Now, it wouldn't tell you that it wouldn't be a validation that all of them were followed the USPS standards. It would just say that they're all two capital letters
+
+01:08:36.000 --> 01:08:52.000
+If you had something else, for example, somebody put in ARK for Arkansas, then you would get another pattern. You would see, well, most of them follow the pattern of two capital letters, but there's another value that follows the pattern of three capital letters
+
+01:08:52.000 --> 01:08:59.000
+Or maybe they put it in as a ARK, where A was capital and R and K were lowercase
+
+01:08:59.000 --> 01:09:14.000
+The other way of doing it, then you would see, oh, but there's a pattern of a capital letter followed by two lowercase. And that would be a different pattern than the two capital letters. So patterns can be very helpful for looking for anomalies
+
+01:09:14.000 --> 01:09:26.000
+Rather than just looking for every unique value, especially if there are a lot of unique values, right? So potentially, there's 50, or maybe actually, if you consider the codes for
+
+01:09:26.000 --> 01:09:29.000
+Guam and some of the dependents
+
+01:09:29.000 --> 01:09:32.000
+I think there's like 54 or 56
+
+01:09:32.000 --> 01:09:35.000
+pattern for state codes
+
+01:09:35.000 --> 01:09:47.000
+And so rather than look at all of those and see if there's some outlying alumna, I might just look and see what patterns do they follow, because I know what patterns I want.
+
+01:09:47.000 --> 01:09:51.000
+And then how many novais I have, what's the percentage?
+
+01:09:51.000 --> 01:09:57.000
+what it believes the data type is these string values, these numeric values
+
+01:09:57.000 --> 01:10:08.000
+outlier values, in other words, what a… if you think about sorting all the values in order, what are the values that sort of come first and come last?
+
+01:10:08.000 --> 01:10:12.000
+Right, if I think of alphabetical
+
+01:10:12.000 --> 01:10:16.000
+Often this is where I find
+
+01:10:16.000 --> 01:10:24.000
+The problems are these outlier values that are very large or values that are very small
+
+01:10:24.000 --> 01:10:27.000
+The largest
+
+01:10:27.000 --> 01:10:35.000
+If I'm thinking about strings it's in coli. I might also be interested in outlier values
+
+01:10:35.000 --> 01:10:38.000
+strings that are very long, right?
+
+01:10:38.000 --> 01:10:41.000
+Or strains that are very short
+
+01:10:41.000 --> 01:10:44.000
+or come very early in the order
+
+01:10:44.000 --> 01:10:50.000
+Average values. Here's an actual
+
+01:10:50.000 --> 01:10:59.000
+An example that came out, and this didn't come out of OpenRefine, it came out of another tool, but it's an example of column profiling
+
+01:10:59.000 --> 01:11:02.000
+For a particular column. In this case
+
+01:11:02.000 --> 01:11:09.000
+The name of the column is just Field 12, and that was intentionally left ambiguous because
+
+01:11:09.000 --> 01:11:14.000
+And I was using it because I wanted people to kind of guess
+
+01:11:14.000 --> 01:11:19.000
+What the column was being used for
+
+01:11:19.000 --> 01:11:26.000
+And so it gives a lot of interesting things here. Ordinal position just says that the 12th field, it's 12th column
+
+01:11:26.000 --> 01:11:29.000
+In this table
+
+01:11:29.000 --> 01:11:37.000
+There's an account of Rose is 10,081.
+
+01:11:37.000 --> 01:11:39.000
+However.
+
+01:11:39.000 --> 01:11:43.000
+324 of those are null values
+
+01:11:43.000 --> 01:11:49.000
+And
+
+01:11:49.000 --> 01:11:57.000
+There's no blanks, but there's no. So this was a relational database. And so, again.
+
+01:11:57.000 --> 01:12:03.000
+You'll see here in this that there's actually a difference between
+
+01:12:03.000 --> 01:12:12.000
+In other words, it's reporting a difference between null values and blank values, because in a relational database, they're not the same
+
+01:12:12.000 --> 01:12:14.000
+So
+
+01:12:14.000 --> 01:12:22.000
+Anyway, it looks like we're running time. We can I'll pick up on this next time
+
+01:12:22.000 --> 01:12:28.000
+I think
+
+01:12:28.000 --> 01:12:34.000
+I'm trying to get my cursor associated
+
+01:12:34.000 --> 01:12:42.000
+Okay, so I'm going to stop here. Any quick question or comment before we leave today?
+
+01:12:42.000 --> 01:12:48.000
+Anyway, I'm looking forward to reviewing your assignments. We'll do that next time
+
+01:12:48.000 --> 01:12:54.000
+So with that, I'm going to close the recording
+

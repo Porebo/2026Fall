@@ -1,0 +1,2438 @@
+WEBVTT
+
+1
+00:00:02.070 --> 00:00:02.960
+John Talburt: Thank you.
+
+2
+00:00:05.030 --> 00:00:11.819
+John Talburt: All right, well, welcome everybody. I just posted the scores for the,
+
+3
+00:00:12.510 --> 00:00:15.629
+John Talburt: Midterm retake, and it looked like
+
+4
+00:00:15.770 --> 00:00:19.149
+John Talburt: Just about everybody did a little better on the second time around.
+
+5
+00:00:19.880 --> 00:00:21.750
+John Talburt: That's good.
+
+6
+00:00:22.760 --> 00:00:31.569
+John Talburt: What I wanted to do today, I wanted to back up just a little bit. There was another thing that I've done is I've posted a new homework assignment.
+
+7
+00:00:31.810 --> 00:00:40.990
+John Talburt: That has to do with what we've been lecture… or I've been lecturing about on… Descriptive statistics, probability…
+
+8
+00:00:41.270 --> 00:00:45.650
+John Talburt: And what we're going to get into today, which is inferential statistics.
+
+9
+00:00:46.020 --> 00:00:52.019
+John Talburt: But I wanted to drop back… one of the probabilities that we talked about was binomial distribution.
+
+10
+00:00:52.420 --> 00:00:58.009
+John Talburt: And you're gonna need this on your homework assignment that I put out there.
+
+11
+00:00:58.230 --> 00:01:02.400
+John Talburt: And I wanted to cover something that I didn't cover originally.
+
+12
+00:01:03.240 --> 00:01:11.000
+John Talburt: So, so before I begin, any questions about anything before I start?
+
+13
+00:01:14.780 --> 00:01:21.060
+John Talburt: Okay, I want to back up to the binomial distribution. This is, where we're,
+
+14
+00:01:21.480 --> 00:01:24.909
+John Talburt: One of those examples of a finite distribution.
+
+15
+00:01:25.320 --> 00:01:29.500
+John Talburt: Where you have a finite number of outcomes, and
+
+16
+00:01:29.840 --> 00:01:34.380
+John Talburt: And you can compute those for a particular outcome that you're looking for.
+
+17
+00:01:34.680 --> 00:01:47.509
+John Talburt: And the binomial is particularly interesting because what you're doing is you're trying to… to do something, and you have a certain probability of excess… of success on what you're trying to do.
+
+18
+00:01:47.720 --> 00:01:51.069
+John Talburt: And, then you're trying to predict what your…
+
+19
+00:01:51.210 --> 00:01:54.619
+John Talburt: Probability of multiple successes will be.
+
+20
+00:01:54.970 --> 00:02:01.180
+John Talburt: So it takes 3 parameters, There's the probability of success on a trial.
+
+21
+00:02:02.080 --> 00:02:08.829
+John Talburt: And the number of trials that you're going to do, and then the number of successes that you're trying to get.
+
+22
+00:02:09.270 --> 00:02:14.570
+John Talburt: Now, where this… the reason I wanted to go back over this, there's a problem in your homework.
+
+23
+00:02:14.990 --> 00:02:20.460
+John Talburt: Where this would be applying… how would this apply to information and data quality?
+
+24
+00:02:20.700 --> 00:02:28.309
+John Talburt: Well, I know in your research, oftentimes many people in their research Want to deploy a survey.
+
+25
+00:02:28.460 --> 00:02:33.039
+John Talburt: So, this really fits in, even though we use the example of a coin toss.
+
+26
+00:02:33.180 --> 00:02:38.180
+John Talburt: Maybe a more realistic example would be that you're going to send out a questionnaire.
+
+27
+00:02:38.660 --> 00:02:51.260
+John Talburt: a survey question, and you want to get responses back in order to do your research. You're investigating some question where you're surveying people about a certain
+
+28
+00:02:51.540 --> 00:02:52.540
+John Talburt: features.
+
+29
+00:02:54.250 --> 00:03:00.479
+John Talburt: So this would fit into this, right? So there's a certain probability that people will complete the survey.
+
+30
+00:03:01.030 --> 00:03:15.409
+John Talburt: And generally, there's a lot of rules of thumb about that, depending on the kind of survey, but you can look those up, and you can get a pretty good estimate of how often the people that will respond to a survey.
+
+31
+00:03:15.900 --> 00:03:20.539
+John Talburt: And by the way, just in having a lot of experience in helping students do this.
+
+32
+00:03:20.840 --> 00:03:27.710
+John Talburt: The biggest problem that I have, or that students have, in doing surveys, is that they ask too many questions.
+
+33
+00:03:28.110 --> 00:03:39.949
+John Talburt: And people, when they see that it's going to take a long time, or there's page after page that they have to answer questions, they'll often abandon the survey and not complete it.
+
+34
+00:03:40.180 --> 00:03:41.360
+John Talburt: But anyway…
+
+35
+00:03:41.630 --> 00:03:48.950
+John Talburt: For a particular size survey, there's pretty good estimates of what's the probability that someone would complete that.
+
+36
+00:03:49.520 --> 00:03:53.819
+John Talburt: Then the number of trials would be the number of surveys that you sent out.
+
+37
+00:03:54.150 --> 00:03:56.719
+John Talburt: And the number of successes would be…
+
+38
+00:03:56.900 --> 00:04:00.960
+John Talburt: you know, how many do you need to do your research? Do you need it…
+
+39
+00:04:01.180 --> 00:04:11.240
+John Talburt: at least 30 responses? Do you need at least 50 responses? You know, how many responses to your survey do you really need in order to have sound research?
+
+40
+00:04:11.640 --> 00:04:15.299
+John Talburt: So this fits into the idea of a survey.
+
+41
+00:04:16.220 --> 00:04:22.610
+John Talburt: where my trial is sending out a survey, and I send out a number of these surveys.
+
+42
+00:04:22.730 --> 00:04:28.740
+John Talburt: And then, I'm looking for a certain threshold, a certain minimum number of returns of those surveys.
+
+43
+00:04:29.900 --> 00:04:33.570
+John Talburt: And we talked about… so this fits the binomial distribution.
+
+44
+00:04:33.860 --> 00:04:45.849
+John Talburt: Except the difference here is that P, the probability of success, is not going to be 50%. The probability of success on a survey is usually, 10% or less.
+
+45
+00:04:46.350 --> 00:04:48.769
+John Talburt: And then the,
+
+46
+00:04:48.930 --> 00:04:55.239
+John Talburt: the number of successes, that's what you need to complete your research, like I said, so maybe you need 30.
+
+47
+00:04:55.730 --> 00:04:59.330
+John Talburt: So, we can still use the coin flip idea.
+
+48
+00:04:59.520 --> 00:05:10.229
+John Talburt: And what I wanted to cover was, okay, so if we look at the coin flip, and there's a 50% chance that… of a success, that is, that the coin lands with heads up.
+
+49
+00:05:10.770 --> 00:05:23.069
+John Talburt: And you're going to, say in this example, you're going to flip it 5 times, and you want to know what's the probability that in those 5 flips, heads will turn up exactly 4 times.
+
+50
+00:05:23.750 --> 00:05:28.319
+John Talburt: In other words, probability of exactly 4 heads and 4… and 5 flips.
+
+51
+00:05:28.440 --> 00:05:31.839
+John Talburt: And you apply the formula, and if we plug the numbers in.
+
+52
+00:05:31.980 --> 00:05:36.949
+John Talburt: We see the probability of, forehead, or success, 4 successes.
+
+53
+00:05:37.090 --> 00:05:44.809
+John Talburt: Given the P is 50%, and I'm doing, 5 trials, I substitute it into my formula.
+
+54
+00:05:45.130 --> 00:05:57.589
+John Talburt: And it turns out, then, that the probability of flipping the coin 5 times and getting exactly 4 heads is about a little over 15%, almost 16% probability.
+
+55
+00:05:57.920 --> 00:06:00.210
+John Talburt: Now, here's what I really wanted to cover.
+
+56
+00:06:00.450 --> 00:06:08.179
+John Talburt: is, of course, I can go to Excel, and I… there's a formula in Excel called binome.disk.
+
+57
+00:06:08.740 --> 00:06:20.590
+John Talburt: And I can plug those numbers in. In other words, 4 successes out of 5 flips with 5% probability of success on each flip. Now, here's what I wanted to point out, and what I didn't cover last time.
+
+58
+00:06:20.820 --> 00:06:27.140
+John Talburt: You'll notice that there's a fourth parameter in, in this… in the Excel formula.
+
+59
+00:06:27.260 --> 00:06:29.629
+John Talburt: And you'll notice it's here, it's false.
+
+60
+00:06:29.760 --> 00:06:47.670
+John Talburt: And what that fourth parameter is, is your… is whether you want this to be cumulative, or just for that exact number. So in this case, we want exact… we're… we're wanting the probability for exactly 4 heads coming up during the 5 clips.
+
+61
+00:06:48.000 --> 00:06:56.270
+John Talburt: So when I put false there, I mean I want it to be exactly, for 4 heads out of 5, and that turns out to be 16.
+
+62
+00:06:56.600 --> 00:06:58.559
+John Talburt: But let's look at another example.
+
+63
+00:06:58.980 --> 00:07:05.919
+John Talburt: Suppose that instead of 4, we're looking at 3. So, probability of 3 heads or less in 5 flips.
+
+64
+00:07:06.200 --> 00:07:14.599
+John Talburt: Now, the difference here is I'm not asking what… in 5 flips, what are the probabilities of getting exactly 3 heads.
+
+65
+00:07:14.750 --> 00:07:23.290
+John Talburt: I'm asking, what's the probability of getting no heads, one head, or two heads, or three heads? In other words, three or less.
+
+66
+00:07:23.400 --> 00:07:24.870
+John Talburt: In 5 flips.
+
+67
+00:07:25.530 --> 00:07:30.789
+John Talburt: Now, one way to do that would be, of course, to do this individual formula.
+
+68
+00:07:31.290 --> 00:07:46.069
+John Talburt: for each of those. Do the formula for 0, do the formula for 1, do the formula for 2, do the formula for 3, and then add those up, and that would give me the probability of 3 heads or less in 5 flips.
+
+69
+00:07:46.520 --> 00:07:50.960
+John Talburt: But there's an easier way, and again, you use the formula.
+
+70
+00:07:51.300 --> 00:07:56.940
+John Talburt: The only difference here is you'll notice that the fourth parameter is true.
+
+71
+00:07:57.170 --> 00:07:58.460
+John Talburt: That means…
+
+72
+00:07:58.560 --> 00:08:12.850
+John Talburt: It's cumulative. In other words, I want to know what's the probability of getting 3 heads or less. In other words, 0, 1, 2, or 3. I want to add all those up, up through 3. I want a cumulative probability.
+
+73
+00:08:12.970 --> 00:08:18.850
+John Talburt: And you can see here that in this case, it's, pretty high.
+
+74
+00:08:19.010 --> 00:08:23.229
+John Talburt: It's, 81%, approximately.
+
+75
+00:08:23.580 --> 00:08:31.060
+John Talburt: Now, the other side of that, suppose I wanted to know what's the probability of getting more than 3?
+
+76
+00:08:31.500 --> 00:08:39.560
+John Talburt: heads, getting 4 or 5 heads and 5 flips. Again, now I go back to my basic law. I already know
+
+77
+00:08:39.659 --> 00:08:42.919
+John Talburt: That the probability of getting,
+
+78
+00:08:43.030 --> 00:08:54.270
+John Talburt: 3 or less is 81%, so if I want to know the probability of getting 4 or more, and again, there's only 5 flips, so it's either 4 flips or 5 flips.
+
+79
+00:08:54.680 --> 00:09:02.500
+John Talburt: what I can do is simply, jet… Use my same formula.
+
+80
+00:09:04.160 --> 00:09:05.580
+John Talburt: Let me get rid of this.
+
+81
+00:09:06.780 --> 00:09:07.800
+John Talburt: I didn't hear.
+
+82
+00:09:08.740 --> 00:09:10.950
+John Talburt: I can use the same formula.
+
+83
+00:09:11.470 --> 00:09:15.650
+John Talburt: In other words, this is the probability of getting 3 or less
+
+84
+00:09:15.960 --> 00:09:31.840
+John Talburt: and subtract that from 1, and that will give me the probability of getting 4 or more. Again, because all of my probabilities, I'm only flipping 5 times, and the only outcomes are no heads, 2 heads, 3 heads, 4 heads, or 5 heads.
+
+85
+00:09:32.070 --> 00:09:43.030
+John Talburt: So I already know the cumulative probability of getting 3 or less. In other words, 0, 1, 2, or 3 heads. That was the 81%.
+
+86
+00:09:43.180 --> 00:09:58.029
+John Talburt: So to get the probability of getting the 4 and 5, which is the rest of the outcomes, all I need to do is subtract that from 1, and that would give me the, almost 19%, 18.7%.
+
+87
+00:09:58.820 --> 00:10:05.479
+John Talburt: So I wanted to go back over that, because you're going to need this kind of thinking in your homework, because there is a problem.
+
+88
+00:10:05.740 --> 00:10:10.619
+John Talburt: Where you're doing a survey, and so the survey fits the binomial
+
+89
+00:10:11.060 --> 00:10:15.980
+John Talburt: Probabilities, because again, you're… each trial is sending out a survey.
+
+90
+00:10:16.180 --> 00:10:20.900
+John Talburt: The probability of success is the probability that someone will fill out that survey.
+
+91
+00:10:21.280 --> 00:10:29.840
+John Talburt: And then the question is, and then you send out so many surveys, how many would you expect to get back? What's your probability of success?
+
+92
+00:10:30.800 --> 00:10:31.770
+John Talburt: Okay?
+
+93
+00:10:33.500 --> 00:10:35.839
+John Talburt: Alright, so I want,
+
+94
+00:10:36.050 --> 00:10:44.179
+John Talburt: go back over everything, but I wanted to go back and touch that one. And we talked about this, we talked about the density function, or the distribution function.
+
+95
+00:10:44.330 --> 00:10:48.510
+John Talburt: They're really the same thing. We call it a density function.
+
+96
+00:10:48.670 --> 00:10:58.300
+John Talburt: It's… it's… I have a distribution function that forms a curve, and the density function is just the area under segments of that curve.
+
+97
+00:10:59.080 --> 00:11:04.870
+John Talburt: And we talked about that because this is the problem that we have of continuous distribution.
+
+98
+00:11:05.300 --> 00:11:13.230
+John Talburt: along the x-axis there, we have infinitely many numbers, right? There are an infinite number of real numbers along the x-axis.
+
+99
+00:11:13.440 --> 00:11:19.099
+John Talburt: So I can't assign… A non-zero probability to each of those.
+
+100
+00:11:19.430 --> 00:11:30.609
+John Talburt: Because, If I did, then, remember, the sum of all my probabilities is 1,
+
+101
+00:11:31.180 --> 00:11:38.980
+John Talburt: And I can't do that. No matter how small I make, the probability of any one of those real numbers along the x-axis
+
+102
+00:11:39.390 --> 00:11:48.329
+John Talburt: When I add up infinitely many of them, the sum will grow larger and larger, way beyond one at some point.
+
+103
+00:11:48.590 --> 00:11:55.529
+John Talburt: So, I can't assign, but then if I assign a zero probability to any of those numbers along the x-axis.
+
+104
+00:11:55.700 --> 00:12:06.530
+John Talburt: they're always going to add up to zero. So the way I get around it is that I can say the probability of a value of an outcome between A and B
+
+105
+00:12:07.040 --> 00:12:09.200
+John Talburt: In other words, in that interval.
+
+106
+00:12:09.420 --> 00:12:22.499
+John Talburt: is by integrating that function over the interval A to B and getting the area under that curve, and that area represents the probability of an outcome between A and B.
+
+107
+00:12:23.410 --> 00:12:33.049
+John Talburt: And so, unfortunately, that's the way we have to do it. And then, we talked about the most important one, and this is where I'll pick up now with my lecture.
+
+108
+00:12:33.390 --> 00:12:37.200
+John Talburt: is the normal distribution. It's the one that we think about
+
+109
+00:12:37.510 --> 00:12:41.939
+John Talburt: And we call it normal because it's sort of intuitively what we expect.
+
+110
+00:12:42.540 --> 00:12:48.239
+John Talburt: We expect there's a certain target, which is this mean value, the vertical line.
+
+111
+00:12:48.510 --> 00:12:56.899
+John Talburt: And we say that it's very likely that we're going to get that value, or close to that value.
+
+112
+00:12:57.200 --> 00:13:01.780
+John Talburt: And so, the curve is high near when it's near the mean value.
+
+113
+00:13:01.930 --> 00:13:11.510
+John Talburt: But as we get farther and farther from the mean, what we're expecting, the probabilities get smaller and smaller because there's less area under the curve. Remember.
+
+114
+00:13:11.650 --> 00:13:30.270
+John Talburt: It's the area under the curve, so it… again, we don't want to interpret this as saying, okay, I've got a value X here, and I go up and find the Y value, and that's the probability of X. That's not true. The probability of X, any value X along the x-axis is going to be 0.
+
+115
+00:13:30.350 --> 00:13:36.270
+John Talburt: The only thing I can tell is what is going to be the area between two values.
+
+116
+00:13:39.180 --> 00:13:48.540
+John Talburt: So that's where we were. So the normal curve is symmetric around the mean value, and it's the spread, the fatness, or the narrowness of this curve.
+
+117
+00:13:48.780 --> 00:13:52.059
+John Talburt: How peaked it is will depend on
+
+118
+00:13:52.250 --> 00:14:01.490
+John Talburt: the, standard deviation. So again, those are the two factors that completely determine. If you look at this formula up here on the upper right.
+
+119
+00:14:01.700 --> 00:14:10.730
+John Talburt: The only variables that, that determine the shape of the curve are sigma, which is the standard deviation.
+
+120
+00:14:10.830 --> 00:14:14.340
+John Talburt: And mu, which is the, mean value.
+
+121
+00:14:14.580 --> 00:14:23.599
+John Talburt: So if I change those, I'll get a different shape curve. It'll look like this, it'll still be symmetric around the mean, but it'll either be fatter or slimmer.
+
+122
+00:14:23.710 --> 00:14:25.730
+John Talburt: And we'll look at some examples of that.
+
+123
+00:14:26.200 --> 00:14:27.629
+John Talburt: So,
+
+124
+00:14:28.150 --> 00:14:39.289
+John Talburt: But it's completely determined by those two values. The mean value, which is the center, and the spread of it, or the fatness, or the thinness of it, is determined by sigma, which is the standard deviation.
+
+125
+00:14:41.660 --> 00:14:48.189
+John Talburt: So, so what we can do is, again, we can,
+
+126
+00:14:48.520 --> 00:14:53.450
+John Talburt: use Excel, this is what you probably want to use, unless you have some special calculator.
+
+127
+00:14:54.080 --> 00:14:56.200
+John Talburt: And what it will do is this.
+
+128
+00:14:56.540 --> 00:15:00.960
+John Talburt: Given that I know the mean and the standard deviation.
+
+129
+00:15:02.770 --> 00:15:09.649
+John Talburt: And I want to know what is the probability of an outcome that's X or smaller. In other words, I have a certain value.
+
+130
+00:15:09.850 --> 00:15:13.910
+John Talburt: Again, the probability of that single value is zero.
+
+131
+00:15:14.070 --> 00:15:16.269
+John Talburt: But the probability of…
+
+132
+00:15:16.480 --> 00:15:30.390
+John Talburt: any value that's X or smaller, in other words, this arrow that shows going X all the way down to minus infinity, in other words, I want to know what is the area under the curve below X? All of this…
+
+133
+00:15:30.880 --> 00:15:33.600
+John Talburt: And so, I can calculate that.
+
+134
+00:15:36.770 --> 00:15:41.489
+John Talburt: by taking this, let's take an example.
+
+135
+00:15:41.700 --> 00:15:45.430
+John Talburt: Here's the example, is that mu, the mean, is 10,
+
+136
+00:15:45.640 --> 00:15:48.699
+John Talburt: And the standard deviation is 2.
+
+137
+00:15:49.220 --> 00:15:58.459
+John Talburt: And then I say, okay, I want to, calculate what's the probability of A value 13 or less.
+
+138
+00:15:58.700 --> 00:16:05.149
+John Talburt: And let me… let me put this in some realistic terms here. Again, we're talking about int… I'm sorry.
+
+139
+00:16:05.330 --> 00:16:11.620
+John Talburt: Information quality here in this… Suppose that you're doing…
+
+140
+00:16:11.950 --> 00:16:18.119
+John Talburt: a data quality project. You've decided that you can improve the
+
+141
+00:16:18.290 --> 00:16:21.710
+John Talburt: Data quality management process… excuse me one second.
+
+142
+00:16:30.690 --> 00:16:44.530
+John Talburt: Sorry, I forgot to close my door. So, say you're doing a project, and when you do a project planning, right, and you… the project is made up of these different tasks.
+
+143
+00:16:44.900 --> 00:16:56.770
+John Talburt: And you put these tasks into a sequence diagram, right? So certain tasks depend on each other, and so you get this network, you start at a certain time, you start completing these tasks.
+
+144
+00:16:56.880 --> 00:17:02.330
+John Talburt: That are related to your project, and then at some point, you're going to end the project.
+
+145
+00:17:02.920 --> 00:17:08.700
+John Talburt: Excuse me. And the way you can figure out
+
+146
+00:17:09.630 --> 00:17:16.470
+John Talburt: or calculate the length of the project, is you look for the critical path, right? You look for those tasks
+
+147
+00:17:16.640 --> 00:17:27.849
+John Talburt: where you don't have any leeway in starting or completing. In other words, they always have to start at a certain time, and they always have to end at a certain time.
+
+148
+00:17:27.990 --> 00:17:31.750
+John Talburt: And when you have a sequence of those, we call that a critical path.
+
+149
+00:17:32.860 --> 00:17:37.779
+John Talburt: And so that means the path where you don't have any leeway to shorten it or lengthen it.
+
+150
+00:17:38.080 --> 00:17:51.919
+John Talburt: If you go by the amount of time that each task you expect it to take. So, let's suppose that we have a project, and here, what this 10 means is that we expect it to complete in 10 days.
+
+151
+00:17:52.450 --> 00:17:58.260
+John Talburt: Okay, so that's our… and if we use that as the mean of the standard deviation.
+
+152
+00:17:58.650 --> 00:18:02.669
+John Talburt: I'm sorry, I would use it as the mean of this normal distribution.
+
+153
+00:18:03.620 --> 00:18:06.990
+John Talburt: Then, we can also calculate
+
+154
+00:18:07.300 --> 00:18:17.100
+John Talburt: a sigma, a standard deviation, and I won't go into all the details of it, but by looking at each of those tasks that are along the critical path.
+
+155
+00:18:17.240 --> 00:18:32.660
+John Talburt: you can estimate what is their flexibility. In other words, what's the… even though you expect each of those tasks to take a certain number of… a certain amount of time, you know from experience that it could be done in a shorter time.
+
+156
+00:18:32.760 --> 00:18:42.799
+John Talburt: Or, and sometimes it takes longer. So by using those numbers, those, what we call optimal time, or best time, and worst case.
+
+157
+00:18:42.950 --> 00:18:44.370
+John Talburt: The longer term.
+
+158
+00:18:44.470 --> 00:18:52.209
+John Talburt: you can come up, you can calculate a standard deviation. And so, by looking at this curve, what we're saying is.
+
+159
+00:18:52.440 --> 00:18:57.269
+John Talburt: Okay, I've got a project that I expect to take 10 days, that's my mean.
+
+160
+00:18:57.460 --> 00:19:03.379
+John Talburt: But there's a certain amount of deviation there, and then the standard deviation is 2.
+
+161
+00:19:04.060 --> 00:19:12.050
+John Talburt: So, so then, the way I could interpret this curve here, or interpret this picture that I'm showing you, is to say.
+
+162
+00:19:12.280 --> 00:19:18.520
+John Talburt: What's the probability that my project will be completed in 13 days or less?
+
+163
+00:19:18.800 --> 00:19:21.469
+John Talburt: In other words, X does 13,
+
+164
+00:19:21.950 --> 00:19:40.580
+John Talburt: the probability of completing it in exactly 13 days is zero, but I can calculate a probability of doing it over a range of values. In this case, it's all values 13 and less. In other words, what's the probability of completing this project in 13 days or less?
+
+165
+00:19:40.730 --> 00:19:49.749
+John Talburt: Given that the expected completion time is 10, but the standard deviation of the distribution of times is 2, 2 days.
+
+166
+00:19:50.240 --> 00:19:53.629
+John Talburt: So, that would allow me to then estimate
+
+167
+00:19:55.170 --> 00:20:01.690
+John Talburt: that there's a 93% probability that I would complete this project in 13 days or less.
+
+168
+00:20:02.340 --> 00:20:15.170
+John Talburt: So this would be how I would apply this. Now, we talked about… so this is using, the actual days, right? So 10 days for the mean.
+
+169
+00:20:15.320 --> 00:20:24.240
+John Talburt: 2 days for the standard deviation, I'm… what's my probability of completing in 13 days or less? So, I'm in units of days.
+
+170
+00:20:24.410 --> 00:20:31.809
+John Talburt: But remember, when we were talking about, descriptive statistics, we talked about this idea of a z-score.
+
+171
+00:20:32.040 --> 00:20:36.010
+John Talburt: Right? And when I say I have a set of numbers, like I've got here.
+
+172
+00:20:36.160 --> 00:20:41.309
+John Talburt: And I know the mean of those numbers, and I know the standard deviation of those numbers.
+
+173
+00:20:41.440 --> 00:20:48.940
+John Talburt: I can normalize my values into z-scores, right? And a z-score is… means that I'm measuring
+
+174
+00:20:49.100 --> 00:20:54.080
+John Talburt: the, any value, like X, that I want, by…
+
+175
+00:20:54.180 --> 00:21:01.560
+John Talburt: taking and measuring how far X is from the mean, By, in, in,
+
+176
+00:21:01.740 --> 00:21:13.040
+John Talburt: standard deviations, and so I can tell by just looking at this diagram that X is 1.5 standard deviations above the mean, right?
+
+177
+00:21:13.190 --> 00:21:17.670
+John Talburt: So the mean is 10, 13 is 3 units.
+
+178
+00:21:17.870 --> 00:21:24.120
+John Talburt: in this case, 3 days above 10. If my standard deviation is 2, how many…
+
+179
+00:21:24.240 --> 00:21:36.759
+John Talburt: How many standard deviations is 3? Well, I just take 3 and divide it by 2, and it's 1.5 standard deviations. So I can recast the same diagram
+
+180
+00:21:37.750 --> 00:21:43.279
+John Talburt: into, a z-score diagram.
+
+181
+00:21:44.630 --> 00:21:49.379
+John Talburt: And when I do that, you can see that it's unitless. In other words, I…
+
+182
+00:21:49.500 --> 00:21:52.479
+John Talburt: The… the mean is always in… is zero.
+
+183
+00:21:53.060 --> 00:22:02.639
+John Talburt: And the standard deviation will always be 1, because it is the standard deviation, it's always one standard deviation away from the mean.
+
+184
+00:22:02.760 --> 00:22:09.780
+John Talburt: And again, this value 13 now transforms into 1.5 z-score.
+
+185
+00:22:10.570 --> 00:22:17.410
+John Talburt: So this can be very useful, and one of the reasons that it's useful is that it simplifies the calculation.
+
+186
+00:22:18.520 --> 00:22:28.439
+John Talburt: So this is the same thing we saw before. In other words, this is the same diagram. Here, it's expressed in units. In my example, these units were days.
+
+187
+00:22:28.770 --> 00:22:34.219
+John Talburt: But if I go to z-score, it becomes un… without unit, unitless.
+
+188
+00:22:34.700 --> 00:22:52.189
+John Talburt: And it looks like this. In other words, the mean will always transform into 0, and the standard deviation will always have a value of 1 or minus 1, depending on which side it's on. In this case, it's on the right side above the mean, so the standard deviation would be plus 1.
+
+189
+00:22:52.330 --> 00:23:02.549
+John Talburt: In a z-score, no matter what the actual standard deviation and mean were, because I'm… I'm normalizing, I'm transforming into unitless numbers.
+
+190
+00:23:02.800 --> 00:23:11.290
+John Talburt: And so X, this value 13 that I was interested in as a z-score, is 1.5. I just followed that formula that's on the screen.
+
+191
+00:23:13.270 --> 00:23:30.999
+John Talburt: So now, I can say the normal distribution, I only need to know what is the z-score. I don't need to know the mean or the standard deviation, because those are all taken into account when I turn it into z-scores. So, you can see there's two formulas.
+
+192
+00:23:31.210 --> 00:23:39.440
+John Talburt: This Excel formula I'm showing here is normal, standardized distribution, where I only need to give it the
+
+193
+00:23:39.640 --> 00:23:48.719
+John Talburt: a z-score of the value that I'm interested in, and it will tell me the probability of all the z-scores that are less than or equal to 1.5.
+
+194
+00:23:49.050 --> 00:23:51.160
+John Talburt: Which is exactly the same.
+
+195
+00:23:51.670 --> 00:23:53.559
+John Talburt: As we had over here.
+
+196
+00:23:57.620 --> 00:24:05.359
+John Talburt: as we had here, where we were leaving the units on, right? So we had 10 as the mean, we had 12 as the…
+
+197
+00:24:05.560 --> 00:24:08.580
+John Talburt: I'm sorry, 2 is the standard deviation.
+
+198
+00:24:08.740 --> 00:24:26.699
+John Talburt: And, the value that I was looking for is 13, and you notice then that the Excel formula, I need to put all those in there. I need to put in that the value that I'm looking for is 13, the mean is 10, the standard deviation is 2.
+
+199
+00:24:26.780 --> 00:24:32.129
+John Talburt: And then, just like we saw in the binomial theory, binomial formula.
+
+200
+00:24:32.290 --> 00:24:43.609
+John Talburt: The true means that I want to… I want to add up… I want to know all the possible… I want to know the probability for all the values from 13 or less.
+
+201
+00:24:44.130 --> 00:24:53.059
+John Talburt: Okay? So, that… that area under the curve, all the way from the left-hand minus infinity all the way up to 13,
+
+202
+00:24:53.280 --> 00:24:55.199
+John Talburt: If I look at that area.
+
+203
+00:24:55.430 --> 00:25:14.290
+John Talburt: Here, I should shade it in, but if I look at this area of X, 13, and below, that area is 93% of all the area. Remember, the total area under this curve, all the way from minus infinity to plus infinity, is 1.
+
+204
+00:25:14.660 --> 00:25:20.870
+John Talburt: So you can see it gets down very, very close to X, but it never completely… Touches X.
+
+205
+00:25:23.250 --> 00:25:24.260
+John Talburt: Okay.
+
+206
+00:25:24.810 --> 00:25:35.150
+John Talburt: So, I can either do it as in units, full units, and use the other formula in Excel, or I can do it in z-scores.
+
+207
+00:25:35.330 --> 00:25:40.719
+John Talburt: And I can use this formula. And they both give me the same answer, 93%.
+
+208
+00:25:41.430 --> 00:25:44.630
+John Talburt: Okay, now generally, though, I don't want to know…
+
+209
+00:25:44.810 --> 00:25:52.330
+John Talburt: the probability of, from a certain value, everything less than that value. Usually, I want to know in an interval.
+
+210
+00:25:52.500 --> 00:25:57.679
+John Talburt: So again, I do the same sort of thing that I did with the survey or the coin flip.
+
+211
+00:25:58.030 --> 00:26:06.060
+John Talburt: And I can say, what's the probability of my values falling in the interval from 11 to 13?
+
+212
+00:26:06.790 --> 00:26:14.220
+John Talburt: So this one is easy, so I can just do it for, 11. Remember, 11 as a z-score would be .5.
+
+213
+00:26:14.680 --> 00:26:18.659
+John Talburt: Because it's a half a unit above the standard deviation.
+
+214
+00:26:19.130 --> 00:26:24.289
+John Talburt: I'm sorry, it's a… it's a half a standard deviation above the mean.
+
+215
+00:26:24.920 --> 00:26:32.120
+John Talburt: So, its z-score is 5, so I can calculate then the z-score for…
+
+216
+00:26:32.380 --> 00:26:37.969
+John Talburt: 13, and we already did that, so the C score for 13 is 1.5.
+
+217
+00:26:38.260 --> 00:26:51.919
+John Talburt: So then I can say, alright, the probability of falling between 0.5 and 1.5 z-score, which would be the same as falling between 11 and 13 in my original units.
+
+218
+00:26:52.300 --> 00:26:59.840
+John Talburt: All I do is I take all the area up to 1.5 standard deviations.
+
+219
+00:27:00.240 --> 00:27:05.030
+John Talburt: Which would be this, normal distribution of 1.5,
+
+220
+00:27:05.150 --> 00:27:14.559
+John Talburt: But then I subtract off the bottom part, which is all the values up to 11, or in standard, or in z-scores.5.
+
+221
+00:27:14.730 --> 00:27:17.390
+John Talburt: So the difference between those two
+
+222
+00:27:17.500 --> 00:27:24.370
+John Talburt: gives me the actual probability between the two values. So I just subtract off
+
+223
+00:27:24.480 --> 00:27:27.380
+John Talburt: The tail of this, this longer one.
+
+224
+00:27:27.530 --> 00:27:37.239
+John Talburt: And I get the probability between 11 and 13, or in the case of z-scores, the probability between .5 and 1.5.
+
+225
+00:27:39.980 --> 00:27:47.559
+John Talburt: So, this is really important. Any questions? Anything you want me to go back over for this?
+
+226
+00:27:49.580 --> 00:27:55.310
+John Talburt: Are you all familiar with the… Normal distribution and the z-scores?
+
+227
+00:27:56.480 --> 00:28:00.109
+Lester Carcamo: Yeah, it's bringing back memories of this thing.
+
+228
+00:28:00.520 --> 00:28:00.980
+John Talburt: Good memory?
+
+229
+00:28:00.980 --> 00:28:01.929
+Lester Carcamo: It does.
+
+230
+00:28:02.230 --> 00:28:04.090
+Lester Carcamo: Yeah, it does make sense.
+
+231
+00:28:04.090 --> 00:28:05.330
+John Talburt: Okay.
+
+232
+00:28:06.760 --> 00:28:07.970
+John Talburt: Anyone else?
+
+233
+00:28:10.240 --> 00:28:16.020
+John Talburt: Okay, we're gonna… so again, if we… let's look at this in terms of the…
+
+234
+00:28:16.660 --> 00:28:19.899
+John Talburt: My example of project management.
+
+235
+00:28:21.440 --> 00:28:26.370
+John Talburt: And I have this project that I expect to take 10 days
+
+236
+00:28:26.760 --> 00:28:35.439
+John Talburt: And it has a… a normal, has a standard deviation, Of, of 2 days.
+
+237
+00:28:36.060 --> 00:28:41.020
+John Talburt: Then, what this would represent here on this picture would say.
+
+238
+00:28:41.210 --> 00:28:47.440
+John Talburt: What's the probability that I will actually complete this project between 11 and 13 days?
+
+239
+00:28:48.350 --> 00:28:51.810
+John Talburt: Well, it's a… 24%.
+
+240
+00:28:52.500 --> 00:29:02.320
+John Talburt: I mean, I generally would want to know probably within the expected time, but just as an example, this is what… this is how I could calculate that.
+
+241
+00:29:02.370 --> 00:29:14.780
+John Talburt: Because these completion times for a project fall into a normal distribution, and I can calculate what the mean of that normal distribution is, and I can also calculate the standard deviation of that.
+
+242
+00:29:14.960 --> 00:29:17.189
+John Talburt: Distribution for that project.
+
+243
+00:29:17.640 --> 00:29:25.860
+John Talburt: Based on… and we'll go over that. If you take the project management course next semester, we'll go through how you make those calculations.
+
+244
+00:29:26.010 --> 00:29:38.600
+John Talburt: But anyway, it's possible, and so I can know for my data quality project the expected completion time, but I can also calculate the probabilities for completing at any particular interval of time.
+
+245
+00:29:39.060 --> 00:29:45.840
+John Talburt: In other words, the probability of completing it from between 10 and 12 days.
+
+246
+00:29:46.210 --> 00:29:47.670
+John Talburt: Or…
+
+247
+00:29:47.950 --> 00:30:04.760
+John Talburt: 10 and 13 days, or whatever I wanted to do, or what's the probability that it would take longer than 14 days? So I can calculate all these things, assuming that I have a normal distribution of those complete project completion times.
+
+248
+00:30:05.690 --> 00:30:09.290
+John Talburt: So this is how I can apply this, this type of formula.
+
+249
+00:30:09.670 --> 00:30:16.060
+John Talburt: Now, there's some interesting things about the normal distribution, especially when I look at it in terms of z-scores.
+
+250
+00:30:16.810 --> 00:30:22.169
+John Talburt: So, again, what I can say is.
+
+251
+00:30:22.560 --> 00:30:31.549
+John Talburt: Because this is standardized in terms of z-scores, all these… the shapes here are all the same. What's different is, I'm saying.
+
+252
+00:30:31.680 --> 00:30:37.969
+John Talburt: That, how much area is under the curve. In other words, what's the probabilities
+
+253
+00:30:38.160 --> 00:30:42.330
+John Talburt: Between plus 1 and minus 1 standard deviations.
+
+254
+00:30:43.100 --> 00:30:52.080
+John Talburt: And so, the answer to that question is always going to be 68.27%, so… The probability,
+
+255
+00:30:52.730 --> 00:30:56.979
+John Talburt: for standard deviation… I'm sorry, for a normal distribution.
+
+256
+00:30:57.300 --> 00:31:06.260
+John Talburt: In that range of minus 1 to plus 1 standard deviations is always going to be 68%, a little over 68%.
+
+257
+00:31:06.550 --> 00:31:12.310
+John Talburt: The one that's more interesting is, generally, I'm more… I want to have more certainty
+
+258
+00:31:12.420 --> 00:31:17.990
+John Talburt: I want a probability that's closer to 100%. I can never have 100%.
+
+259
+00:31:18.280 --> 00:31:23.010
+John Talburt: But again, the wider I make that, the more area that I get.
+
+260
+00:31:23.130 --> 00:31:31.910
+John Talburt: two standard deviations, is a little over 95%, so this is sort of a magic number,
+
+261
+00:31:32.220 --> 00:31:38.490
+John Talburt: two standard deviations above and two standard deviations below, and when I look at the area under that.
+
+262
+00:31:38.630 --> 00:31:43.370
+John Talburt: That encloses 95% of the area, 95.45.
+
+263
+00:31:43.740 --> 00:31:49.649
+John Talburt: And then, if I want to go 3 standard deviations, Then my probability increases.
+
+264
+00:31:49.930 --> 00:31:58.230
+John Talburt: To 99.73% when I go 3 standard deviations. And the other way of looking at that
+
+265
+00:31:58.460 --> 00:32:06.400
+John Talburt: Is that the probability of something falling outside of, three, standard deviations
+
+266
+00:32:06.630 --> 00:32:10.240
+John Talburt: Either way, it's going to be,
+
+267
+00:32:10.430 --> 00:32:19.260
+John Talburt: about, 2 tenths of a percent, right? 2.7%. If I… if I subtract 99.73,
+
+268
+00:32:19.440 --> 00:32:25.930
+John Talburt: from 1. In other words, that would be all the area that's outside of 3 standard deviations.
+
+269
+00:32:26.050 --> 00:32:31.920
+John Talburt: it gets pretty small, right? I can see it's going to be .27%.
+
+270
+00:32:33.980 --> 00:32:44.089
+John Talburt: So, so that… that would be saying that the probability of falling outside of 3 sigma, or 3 standard deviations, is,
+
+271
+00:32:44.210 --> 00:32:48.069
+John Talburt: 0.2%, approximately.
+
+272
+00:32:48.500 --> 00:32:55.280
+John Talburt: So where do we use this term sigma when we talk about errors in, Quality.
+
+273
+00:32:55.410 --> 00:32:56.730
+John Talburt: Anybody know?
+
+274
+00:32:59.480 --> 00:33:03.909
+John Talburt: There's a methodology that's named after Sigma. Does anybody know what it is?
+
+275
+00:33:07.000 --> 00:33:08.350
+Lester Carcamo: Six Sigma.
+
+276
+00:33:08.640 --> 00:33:09.310
+John Talburt: Yeah.
+
+277
+00:33:09.430 --> 00:33:20.949
+John Talburt: So this is exactly… but I don't have the picture here, but you can see what they mean is, if I take this same diagram, and I go out, instead of going 3 sigma.
+
+278
+00:33:21.470 --> 00:33:26.010
+John Talburt: right and left. If I go 6 sigma left, right and left.
+
+279
+00:33:26.120 --> 00:33:30.600
+John Talburt: Then the area under the curve is almost 100%, right?
+
+280
+00:33:30.730 --> 00:33:35.690
+John Talburt: I don't… I can't remember the exact, but it's 99.999 something.
+
+281
+00:33:35.820 --> 00:33:51.049
+John Talburt: that falls outside. And so the whole idea of Six Sigma is that I want a process that's so correct that the probability of error falls outside of Six Sigma, which means it's a very, very small probability of an error.
+
+282
+00:33:51.780 --> 00:34:05.869
+John Talburt: So a Six Sigma process is a very accurate process, meaning that I want it to be so accurate that the probability that there's something wrong, that there's some error, falls outside of Six Sigma in the normal distribution curve.
+
+283
+00:34:08.719 --> 00:34:11.020
+John Talburt: So…
+
+284
+00:34:13.980 --> 00:34:23.150
+John Talburt: All right, so now I think we're ready… well, any questions, anything you want me to go back over before we get into the next topic?
+
+285
+00:34:23.370 --> 00:34:27.839
+John Talburt: Which is inferential statistics. How can we draw conclusions from the data?
+
+286
+00:34:27.980 --> 00:34:29.929
+John Talburt: Not just describe the data.
+
+287
+00:34:31.770 --> 00:34:34.240
+John Talburt: Okay, well, we'll find out.
+
+288
+00:34:35.090 --> 00:34:40.600
+John Talburt: So let me, put up.
+
+289
+00:34:42.250 --> 00:34:44.119
+John Talburt: The next set of slides…
+
+290
+00:35:00.140 --> 00:35:01.130
+John Talburt: Okay.
+
+291
+00:35:02.340 --> 00:35:09.599
+John Talburt: So, we started off… we've covered two topics. So, the first topic was descriptive statistics. So, we wanted to describe data
+
+292
+00:35:09.750 --> 00:35:23.570
+John Talburt: We described it in terms of graphs, we described it in terms of its centrality, right? The mean, the median, and the mode. And then we want to describe it in terms of its dispersion, right? So we talked about range.
+
+293
+00:35:23.830 --> 00:35:26.900
+John Talburt: In standard deviation and variance.
+
+294
+00:35:27.070 --> 00:35:40.210
+John Talburt: It turns out variance is not very interesting, it's just the square of the standard deviation, or looking at it the other way, standard deviation is the square root of the variation. So they're basically just one's a transformer the other.
+
+295
+00:35:40.580 --> 00:35:57.039
+John Talburt: And then we talked about how we can use those two numbers, or two of those numbers, the mean representing a centrality, and a standard deviation to describe what we call a normal distribution. So that's what we just got through looking at.
+
+296
+00:35:57.410 --> 00:36:01.490
+John Talburt: And so this is going to become key to understanding this idea
+
+297
+00:36:01.620 --> 00:36:16.389
+John Talburt: of inferential statistics. So now we're looking at data, and based on these statistics, what can we infer? What can we tell something that we didn't know before? What can we extract out of the data? What can we infer from the data?
+
+298
+00:36:16.910 --> 00:36:19.430
+John Talburt: So let's look at some methodologies for that.
+
+299
+00:36:20.360 --> 00:36:30.100
+John Talburt: So, again, it's a set of methods that use to make generalizations, estimates, predictions, or decisions based on a population.
+
+300
+00:36:30.290 --> 00:36:31.699
+John Talburt: Of data.
+
+301
+00:36:35.110 --> 00:36:36.540
+John Talburt: And,
+
+302
+00:36:37.030 --> 00:36:48.319
+John Talburt: statistical inference is the relationship between population and samples drawn from the population. So again, what we're interested in, the whole reason for statistics in the first place.
+
+303
+00:36:48.470 --> 00:36:51.119
+John Talburt: Is that we're looking at… at…
+
+304
+00:36:52.800 --> 00:37:01.010
+John Talburt: Something that we can't directly calculate, because either the population is too large, or it's too inaccessible to us.
+
+305
+00:37:01.300 --> 00:37:05.859
+John Talburt: We take the example of the, you know, what's the average height of a
+
+306
+00:37:06.590 --> 00:37:09.510
+John Talburt: You know, a 30-year-old man in the United States.
+
+307
+00:37:09.820 --> 00:37:22.230
+John Talburt: Well, you know, it's kind of a moving target, and we couldn't possibly find all the 30-year-olds, we couldn't go in and get consent to measure them, and so there are certain populations of things we want to know about.
+
+308
+00:37:22.430 --> 00:37:33.739
+John Talburt: But it's just impractical, or even impossible, to directly measure it. And so that's… then we turn to sampling, right? So we can't get all the 30-year-old men in the United States.
+
+309
+00:37:33.870 --> 00:37:36.569
+John Talburt: So we figure out some way to draw a sample.
+
+310
+00:37:36.880 --> 00:37:43.019
+John Talburt: And then we take the average of that sample, we take the sample statistic.
+
+311
+00:37:43.570 --> 00:37:46.750
+John Talburt: Which is the average height that we get from a sample.
+
+312
+00:37:46.940 --> 00:37:57.229
+John Talburt: And then we try to infer from that what we think is the actual average or the mean of the population. What's the population parameter?
+
+313
+00:37:57.690 --> 00:38:03.440
+John Talburt: So this is the whole idea of statistics, and it occurs a lot when we're talking about data quality.
+
+314
+00:38:04.050 --> 00:38:08.799
+John Talburt: So, there are many methods. So, one method that we use a lot is what we call,
+
+315
+00:38:09.320 --> 00:38:16.550
+John Talburt: This correlation that's directly related to a concept we call regression, linear correlation and linear regression.
+
+316
+00:38:17.210 --> 00:38:19.740
+John Talburt: So, here's a very simple example.
+
+317
+00:38:19.950 --> 00:38:21.609
+John Talburt: We've got some data.
+
+318
+00:38:21.800 --> 00:38:23.460
+John Talburt: And in,
+
+319
+00:38:24.000 --> 00:38:29.760
+John Talburt: from employees in a company, and we know how long they've been working there. That's their seniority, so…
+
+320
+00:38:29.920 --> 00:38:35.210
+John Talburt: Working there 2 years, 4 years, so these are… Different people in the company.
+
+321
+00:38:35.450 --> 00:38:40.980
+John Talburt: And then, we can… We know, then, for each of those.
+
+322
+00:38:41.140 --> 00:38:44.889
+John Talburt: What is the salary of those people in thousands of dollars?
+
+323
+00:38:46.560 --> 00:38:55.380
+John Talburt: So here's a guy that's been there 2 years, and he's making $37,000, and somebody there 44 years making $45,000, and so on.
+
+324
+00:38:55.790 --> 00:38:58.940
+John Talburt: So what we're trying to do…
+
+325
+00:38:59.180 --> 00:39:01.490
+John Talburt: When we're looking at this data.
+
+326
+00:39:02.890 --> 00:39:04.900
+John Talburt: Especially if we look at it as a graph.
+
+327
+00:39:05.320 --> 00:39:09.970
+John Talburt: So along the x-axis, We put the,
+
+328
+00:39:10.580 --> 00:39:13.029
+John Talburt: The number of years of seniority.
+
+329
+00:39:13.490 --> 00:39:18.209
+John Talburt: And along the y-axis, we're putting in the scales the salary in thousands.
+
+330
+00:39:18.970 --> 00:39:20.820
+John Talburt: And so, when we do that.
+
+331
+00:39:25.960 --> 00:39:27.660
+John Talburt: And we applaud all those.
+
+332
+00:39:28.380 --> 00:39:39.399
+John Talburt: we see that they kind of line up, right? So, the idea is there's a direct relationship. The longer the seniority, the larger the seniority value.
+
+333
+00:39:39.510 --> 00:39:41.250
+John Talburt: The larger the salary.
+
+334
+00:39:41.380 --> 00:39:49.969
+John Talburt: And so there's some… it's not perfect, right? So what we really want to do here is… is understand.
+
+335
+00:39:50.220 --> 00:39:55.020
+John Talburt: what the correlation is here. How can we predict
+
+336
+00:39:55.260 --> 00:40:00.639
+John Talburt: Given this kind of data, if we had another person that wasn't part of this.
+
+337
+00:40:00.910 --> 00:40:10.820
+John Talburt: And we said, okay, what's your seniority? How could we, based on what we already know, predict what their salary might be?
+
+338
+00:40:11.530 --> 00:40:15.469
+John Talburt: So, the way we go about this is…
+
+339
+00:40:15.620 --> 00:40:23.639
+John Talburt: that we do a calculation that's called the correlation. We're trying to correlate the seniority with the salary.
+
+340
+00:40:24.430 --> 00:40:27.139
+John Talburt: And the way we do that is,
+
+341
+00:40:27.640 --> 00:40:33.870
+John Talburt: Well, there's many ways to do it, but the most common is what's called Pearson Product Moment coefficient.
+
+342
+00:40:34.300 --> 00:40:37.100
+John Talburt: I guess these are the guys… Pearson invented it.
+
+343
+00:40:38.660 --> 00:40:45.560
+John Talburt: And it's got a kind of a squirrely formula, but it looks a lot like the standard deviation, right? Because,
+
+344
+00:40:45.860 --> 00:40:52.749
+John Talburt: What we're doing, instead of adding up the difference between each value and the mean.
+
+345
+00:40:52.840 --> 00:41:12.199
+John Talburt: and squaring it. Instead of squaring it, remember we've got two values. We've got an X value and a Y value. So there's an X value, X sub 1, and a corresponding Y value, Y sub 1, like we saw before. For 2-year seniority, there was a certain salary, I think it was 37, something like that.
+
+346
+00:41:12.400 --> 00:41:25.560
+John Talburt: Anyway, so in the numerator, we add up all those products, the products of the difference between the X mean and the X value times the difference between the Y mean and the Y value.
+
+347
+00:41:25.980 --> 00:41:32.760
+John Talburt: And then we divide that by the standard deviations of X and Y times n minus 1.
+
+348
+00:41:33.580 --> 00:41:38.670
+John Talburt: So, I mean, that's just the formula. You don't need to memorize that, but there is a formula for it.
+
+349
+00:41:39.140 --> 00:41:44.689
+John Talburt: Where X bar represents the average X value, Y bar is the average Y value.
+
+350
+00:41:44.890 --> 00:41:52.399
+John Talburt: S sub X is the standard deviation of the X values. S sub Y is the standard deviation of the Y values.
+
+351
+00:41:52.680 --> 00:42:02.039
+John Talburt: And when we calculate this number, mathematically, it turns out that this will always have to be a number between 1 and minus 1.
+
+352
+00:42:02.270 --> 00:42:07.439
+John Talburt: And it's called the correlation coefficient. And the way we interpret it is this.
+
+353
+00:42:08.100 --> 00:42:17.299
+John Talburt: If the number is very large, that is, this coefficient falls between .8 and 1,
+
+354
+00:42:17.710 --> 00:42:27.489
+John Talburt: then we consider that a high positive correlation. That means that as X gets bigger, Y gets bigger in a predictable amount.
+
+355
+00:42:27.840 --> 00:42:32.720
+John Talburt: In other words, they correlate very closely in a predictive kind of way.
+
+356
+00:42:33.070 --> 00:42:45.919
+John Talburt: And on the other hand, there could be a negative, but it's still a high negative. In other words, if this coefficient turns out to be between minus 1 and minus 0.8, the other end.
+
+357
+00:42:46.150 --> 00:42:49.549
+John Talburt: It's a high negative prediction, which just means that
+
+358
+00:42:49.670 --> 00:42:55.639
+John Talburt: The larger… as X gets larger, Y gets smaller, but it gets smaller by a predictable amount.
+
+359
+00:42:56.310 --> 00:43:05.070
+John Talburt: The problem we run into is if this coefficient falls between minus 0.8 and plus 0.8 in between the
+
+360
+00:43:05.580 --> 00:43:11.570
+John Talburt: These… these values, then it means it's not that… it's not very predictive.
+
+361
+00:43:11.700 --> 00:43:18.130
+John Talburt: In other words, we don't find this strong correlation between changes in X and changes in Y.
+
+362
+00:43:18.300 --> 00:43:20.409
+John Talburt: So, this is what we're looking for.
+
+363
+00:43:20.670 --> 00:43:25.459
+John Talburt: Now, if we take this one over here and we do that calculation.
+
+364
+00:43:34.490 --> 00:43:38.070
+John Talburt: If we calculate the correlation in this little table here.
+
+365
+00:43:38.470 --> 00:43:43.950
+John Talburt: Which, again, excel to the rescue, right? So there's a function called Coral.
+
+366
+00:43:44.180 --> 00:43:46.690
+John Talburt: And we just give it those sets of values.
+
+367
+00:43:47.050 --> 00:43:49.349
+John Talburt: A1 through A6.
+
+368
+00:43:49.470 --> 00:43:52.709
+John Talburt: And, B1 through B6.
+
+369
+00:43:53.530 --> 00:43:57.400
+John Talburt: Although that… Bond of 6, I don't know.
+
+370
+00:43:57.870 --> 00:43:59.099
+John Talburt: Should be 8.
+
+371
+00:43:59.290 --> 00:44:01.929
+John Talburt: I have to look at that. But anyway…
+
+372
+00:44:02.070 --> 00:44:11.899
+John Talburt: The correlation coefficient here for… these are highly correlated, as we saw. In other words, if we go back to that graph, and we see how they…
+
+373
+00:44:12.100 --> 00:44:24.710
+John Talburt: as X goes up, Y goes up in a predictable amount. So this is a very high correlation. We don't usually get this, but this is almost a 98% correlation between X and Y.
+
+374
+00:44:25.900 --> 00:44:28.130
+John Talburt: So it's a high positive prediction.
+
+375
+00:44:28.620 --> 00:44:34.999
+John Talburt: So again, if we go back to our formula, I mean, if we go back to our data.
+
+376
+00:44:35.760 --> 00:44:38.140
+John Talburt: That means when we have a high…
+
+377
+00:44:38.440 --> 00:44:42.300
+John Talburt: positive or a high negative correlation. That means those
+
+378
+00:44:42.530 --> 00:44:45.569
+John Talburt: If we… let me quickly go back.
+
+379
+00:44:48.590 --> 00:44:55.920
+John Talburt: That this picture falls pretty much in a straight line, right? Even though it's a little crooked in places.
+
+380
+00:44:56.060 --> 00:45:02.149
+John Talburt: we can see that there's a steady increase in Y as there's a steady increase in X.
+
+381
+00:45:02.830 --> 00:45:06.529
+John Talburt: And so how… how can we characterize that? So we…
+
+382
+00:45:06.980 --> 00:45:12.870
+John Talburt: Go through, and we've calculated the correlation coefficient, which is 97,
+
+383
+00:45:13.540 --> 00:45:26.630
+John Talburt: So it's a high positive. We can actually turn that into a graph. We can model this with a straight line. Now, you know the formula for a straight line in the plane, in the Cartesian coordinates.
+
+384
+00:45:27.060 --> 00:45:32.509
+John Talburt: is the Y value is always A times X plus B.
+
+385
+00:45:33.030 --> 00:45:36.220
+John Talburt: Right? This is the formula for a straight line in the plane.
+
+386
+00:45:36.600 --> 00:45:42.710
+John Talburt: we're, B is where the line crosses the y-axis.
+
+387
+00:45:43.000 --> 00:45:47.129
+John Talburt: And A tells me how the line either goes up or goes down.
+
+388
+00:45:47.700 --> 00:45:58.890
+John Talburt: And so what we want to do is use this correlation. So, the correlation coefficient we've already calculated is the coefficient A that we need. That's what we're looking for.
+
+389
+00:45:59.290 --> 00:46:02.990
+John Talburt: A is 1.97, we already calculated that.
+
+390
+00:46:03.590 --> 00:46:06.969
+John Talburt: And again, we can, use Excel
+
+391
+00:46:09.140 --> 00:46:16.740
+John Talburt: Now, the B, what we need is… the B is the y-intercept, we call it, where it crosses the y-axis.
+
+392
+00:46:16.960 --> 00:46:24.070
+John Talburt: We can calculate that by taking the mean value of Y and subtracting A times the mean value of X.
+
+393
+00:46:24.330 --> 00:46:25.830
+John Talburt: And when we do that.
+
+394
+00:46:26.070 --> 00:46:40.630
+John Talburt: We get B to be 34.95. So we get a formula for a line that's like this. We've got a line that's Y is equal to 1.97 times X plus 34.95.
+
+395
+00:46:40.900 --> 00:46:43.020
+John Talburt: So what if we draw that line?
+
+396
+00:46:43.890 --> 00:46:47.789
+John Talburt: Well, here's the… here's the beauty of that.
+
+397
+00:46:48.090 --> 00:46:54.699
+John Talburt: We've come up with a way of approximating this formula for approximating
+
+398
+00:46:54.900 --> 00:46:59.569
+John Talburt: Predicting values, and so let's compare it against the actual values.
+
+399
+00:46:59.860 --> 00:47:02.970
+John Talburt: So if we go over, our actual value was that
+
+400
+00:47:03.090 --> 00:47:10.949
+John Talburt: If the seniority was 2 years, we were getting that the salary was 37. If we plug 2 into this formula.
+
+401
+00:47:11.300 --> 00:47:15.840
+John Talburt: We get that it's 38.9, so it's fairly close, it's a little higher.
+
+402
+00:47:16.640 --> 00:47:21.379
+John Talburt: If we look at the next one, where X is equal to 4,
+
+403
+00:47:21.800 --> 00:47:27.810
+John Talburt: We predict that the salary would be 42.8, the actual was 45.
+
+404
+00:47:29.270 --> 00:47:36.230
+John Talburt: And then, if we do 5, 7, we get, these values. Now.
+
+405
+00:47:36.370 --> 00:47:45.570
+John Talburt: So what's the point, right? I already knew what the values were, so again, what we're trying to do is we're trying to use data to predict new values, right?
+
+406
+00:47:45.710 --> 00:47:48.240
+John Talburt: So, now let's suppose, you know.
+
+407
+00:47:48.530 --> 00:47:55.160
+John Talburt: the actual values only have certain seniorities. But what if we looked at
+
+408
+00:47:56.020 --> 00:47:59.989
+John Talburt: a seniority of 8. In other words, that was a value that we didn't have.
+
+409
+00:48:00.350 --> 00:48:11.579
+John Talburt: But now what we can do is to say, well, if someone had 8 years of seniority, we would predict that their salary would be about $50.7,000.
+
+410
+00:48:13.470 --> 00:48:17.330
+John Talburt: So, again, what we can do, based on the data we have.
+
+411
+00:48:17.620 --> 00:48:21.629
+John Talburt: In this case, if we have a strong linear correlation.
+
+412
+00:48:21.790 --> 00:48:26.959
+John Talburt: We can use that to create a formula that can predict values that we didn't have already.
+
+413
+00:48:29.310 --> 00:48:32.599
+John Talburt: And if we look at this graphically.
+
+414
+00:48:34.950 --> 00:48:42.020
+John Talburt: This is the line that we calculated, and here's the actual value. Remember the dots that we had before?
+
+415
+00:48:42.260 --> 00:48:44.869
+John Talburt: And so, what does this line represent?
+
+416
+00:48:45.610 --> 00:48:55.570
+John Talburt: It's called the least squares fit, and the reason for that is This particular line… is the line…
+
+417
+00:48:59.210 --> 00:49:09.260
+John Talburt: That if we calculated the distance between each one of those dots, And the line,
+
+418
+00:49:11.060 --> 00:49:14.900
+John Talburt: And we took the square of those distances.
+
+419
+00:49:15.880 --> 00:49:24.330
+John Talburt: then that… the sum of all those would be the least possible. In other words, it's the best fit that we could put in there to minimize
+
+420
+00:49:24.600 --> 00:49:28.050
+John Talburt: The distances between the line and each of the values.
+
+421
+00:49:29.390 --> 00:49:34.029
+John Talburt: So, so that's, that's what this formula will give us.
+
+422
+00:49:34.790 --> 00:49:39.759
+John Talburt: So, it's approximately 2 times X plus 35, right?
+
+423
+00:49:40.280 --> 00:49:49.090
+John Talburt: So, that now becomes a predictive… so again, we're inferring now, based on the data that we were given initially.
+
+424
+00:49:49.240 --> 00:49:53.249
+John Talburt: We can use that to infer new data that we didn't have before.
+
+425
+00:49:53.450 --> 00:49:59.459
+John Talburt: In other words, we're being predictive, or inferring new values, inferential statistics.
+
+426
+00:50:01.860 --> 00:50:03.999
+John Talburt: Okay, everybody good with that?
+
+427
+00:50:04.920 --> 00:50:14.029
+Lester Carcamo: Yeah, you know, it's the first time that I see a Pearson correlation value being used, instead of the M slope.
+
+428
+00:50:14.990 --> 00:50:16.439
+John Talburt: Well, it is the slope.
+
+429
+00:50:16.440 --> 00:50:17.300
+Lester Carcamo: function.
+
+430
+00:50:17.510 --> 00:50:20.070
+Lester Carcamo: Yeah, so it's pretty, pretty clever.
+
+431
+00:50:20.430 --> 00:50:23.419
+John Talburt: It gives you the slope of the, yeah, line.
+
+432
+00:50:24.150 --> 00:50:27.719
+Lester Carcamo: Yeah, because, we have the other method, the slop method.
+
+433
+00:50:27.960 --> 00:50:31.889
+Lester Carcamo: And I was thinking, how close may they come?
+
+434
+00:50:31.890 --> 00:50:40.879
+John Talburt: Well, they're the same. So, again, the difference is this, just the correlation coefficient by itself, the Pearson correlation.
+
+435
+00:50:41.240 --> 00:50:45.480
+John Talburt: It's just another descriptive thing. It's just describing
+
+436
+00:50:45.650 --> 00:50:50.130
+John Talburt: How well those correlate, the values that you already have correlate.
+
+437
+00:50:50.620 --> 00:50:55.370
+John Talburt: But when I put it into a regression formula, in this case a simple line formula.
+
+438
+00:50:55.890 --> 00:50:59.170
+John Talburt: It now becomes predictive of other values.
+
+439
+00:50:59.900 --> 00:51:07.039
+John Talburt: So, the correlation coefficient by itself doesn't predict anything, it just tells you how much correlation you have between X and Y.
+
+440
+00:51:07.220 --> 00:51:13.819
+John Talburt: But when I put it into this linear formula, now I've got a linear regression formula that will predict
+
+441
+00:51:14.050 --> 00:51:18.310
+John Talburt: other values that I didn't have before, so now it becomes inferential.
+
+442
+00:51:20.180 --> 00:51:21.960
+Lester Carcamo: Really, I like it.
+
+443
+00:51:21.960 --> 00:51:22.610
+John Talburt: Yeah.
+
+444
+00:51:23.100 --> 00:51:24.510
+John Talburt: Not a lot of people do.
+
+445
+00:51:25.440 --> 00:51:28.920
+John Talburt: Any other questions or comments before we move on?
+
+446
+00:51:31.570 --> 00:51:32.520
+John Talburt: Okay.
+
+447
+00:51:33.160 --> 00:51:38.340
+John Talburt: So this is one example of inferential, how we infer things from data we already have.
+
+448
+00:51:38.500 --> 00:51:46.070
+John Talburt: Now, where we want to get to, though, is we want to get back to our normal distribution and our confidence that we talked about earlier.
+
+449
+00:51:46.770 --> 00:51:58.029
+John Talburt: And again, you'll remember… Maybe you don't remember, but… We have this issue, that,
+
+450
+00:51:58.320 --> 00:52:06.250
+John Talburt: that we have point estimates from a sample. In other words, we have a sample statistic. Because, again, we're dealing with problems
+
+451
+00:52:06.560 --> 00:52:11.769
+John Talburt: Where we can't measure directly the entire population.
+
+452
+00:52:13.080 --> 00:52:18.180
+John Talburt: So, we have to depend on samples, so this is just nomenclature. So, we call…
+
+453
+00:52:18.580 --> 00:52:22.569
+John Talburt: The sample statistic, now they're calling it a point estimate.
+
+454
+00:52:23.450 --> 00:52:31.529
+John Talburt: But then, we know that the population has some actual value, we just don't know what it is, and that's called the population parameter.
+
+455
+00:52:31.790 --> 00:52:37.220
+John Talburt: And usually the thing we're interested in is the mean value, some mean value statistic.
+
+456
+00:52:37.790 --> 00:52:42.719
+John Talburt: So we can take samples and calculate the mean value in a sample.
+
+457
+00:52:43.190 --> 00:52:45.609
+John Talburt: And what we're trying to infer
+
+458
+00:52:45.750 --> 00:52:51.399
+John Talburt: What we're trying to predict is what would be the mean of the entire population based on sample.
+
+459
+00:52:51.650 --> 00:53:05.570
+John Talburt: And we know that it's not always going to be the same, right? Because we expect, because we're only dealing with the sample of the population, that its mean is going to be different than what the actual population mean is.
+
+460
+00:53:05.690 --> 00:53:07.960
+John Talburt: And we call that the sampling error.
+
+461
+00:53:08.300 --> 00:53:14.240
+John Talburt: And so, again, in order to make inferences, we have to estimate the sampling error.
+
+462
+00:53:14.610 --> 00:53:20.539
+John Talburt: because we don't… we don't know the actual mean of the entire population.
+
+463
+00:53:20.820 --> 00:53:25.039
+John Talburt: So we… there's a very important theorem called the central limit theorem.
+
+464
+00:53:27.470 --> 00:53:32.880
+John Talburt: And it makes this claim, and this is the foundation of inferential statistics.
+
+465
+00:53:33.840 --> 00:53:41.169
+John Talburt: And we're looking at random samples of a particular size, and of different sizes, but we… for…
+
+466
+00:53:42.520 --> 00:53:52.110
+John Talburt: for one particular value of sample size, we're looking at all the possible samples we could draw. So, suppose we were looking at n equal 10.
+
+467
+00:53:52.460 --> 00:54:00.280
+John Talburt: Then we're saying, okay, consider all the possible ways of drawing 10 samples of size 10 out of the population.
+
+468
+00:54:00.560 --> 00:54:05.150
+John Talburt: And then look at the samples of size 11, and size 12, and so forth.
+
+469
+00:54:06.080 --> 00:54:08.880
+John Talburt: So here's what the theorem says.
+
+470
+00:54:09.800 --> 00:54:15.029
+John Talburt: It says that the sample mean, in other words, the means that I'm getting from the sample.
+
+471
+00:54:16.480 --> 00:54:25.250
+John Talburt: Form a normal distribution around a mean equal to the population mean. In other words.
+
+472
+00:54:25.550 --> 00:54:31.490
+John Talburt: Go back to the dart throwing thing, right, we talked about the other day. I'm throwing darts at a target.
+
+473
+00:54:32.030 --> 00:54:41.179
+John Talburt: And, what I'm saying here is that, if I… If I pick…
+
+474
+00:54:42.370 --> 00:54:51.249
+John Talburt: Let's go back to the example of size 10. So, I pull a sample of size 10 out of this population, calculate its mean.
+
+475
+00:54:51.540 --> 00:54:53.520
+John Talburt: It'll have some mean value.
+
+476
+00:54:53.950 --> 00:54:59.270
+John Talburt: And then I do another sample of size 10, it has something named after. So now I've got all of these numbers.
+
+477
+00:54:59.950 --> 00:55:07.239
+John Talburt: And so, of means of the samples of size 10. What this theorem says is.
+
+478
+00:55:07.710 --> 00:55:16.840
+John Talburt: that even though I don't know the mean of the population, these sample means are normally distributed around that mean.
+
+479
+00:55:17.930 --> 00:55:24.710
+John Talburt: So… so all of the samples of size 10, I take those means.
+
+480
+00:55:24.910 --> 00:55:28.920
+John Talburt: That set of numbers is normally distributed around
+
+481
+00:55:29.060 --> 00:55:38.079
+John Talburt: the… it forms a normal distribution where the mean of the normal distribution is the actual population mean that I'm looking for.
+
+482
+00:55:38.700 --> 00:55:51.140
+John Talburt: And… The standard deviation Of that normal distribution, Is the standard deviation
+
+483
+00:55:51.630 --> 00:55:55.459
+John Talburt: Of the sample divided by the size of the sample.
+
+484
+00:55:58.740 --> 00:56:02.070
+John Talburt: So, I get a normal distribution that looks like this.
+
+485
+00:56:02.740 --> 00:56:08.410
+John Talburt: for, a normally distributed
+
+486
+00:56:10.650 --> 00:56:23.250
+John Talburt: what the central limit theorem is telling me is for… this curve is for a particular sample size. Again, say this is for sample sizes of 10. If I take all of those samples of size 10,
+
+487
+00:56:23.790 --> 00:56:35.589
+John Talburt: then it… the distribution of those sample means will form a normal distribution like this, where the… where mu, in the middle of that standard deviation… I'm sorry, the…
+
+488
+00:56:35.770 --> 00:56:45.740
+John Talburt: The middle of that normal distribution will be what I'm looking for. It's clustering around the actual mean of the population.
+
+489
+00:56:45.940 --> 00:56:51.249
+John Talburt: Because the samples are getting me close to the mean, but I don't know which ones are
+
+490
+00:56:51.390 --> 00:56:56.220
+John Talburt: How close to what they are, other than through the standard deviation.
+
+491
+00:56:56.740 --> 00:57:01.540
+John Talburt: So, and so what happens is this.
+
+492
+00:57:03.040 --> 00:57:08.980
+John Talburt: By taking these, If the population
+
+493
+00:57:10.270 --> 00:57:14.250
+John Talburt: is normally distributed, then when I take these samples.
+
+494
+00:57:15.220 --> 00:57:27.790
+John Talburt: the sample distribution looks like this. In other words, I'm getting closer and closer to the actual shape, or I'm sorry, the closer and closer to the actual mean of the population.
+
+495
+00:57:28.420 --> 00:57:34.159
+John Talburt: as I take larger samples, because you can see that the standard error, or the standard
+
+496
+00:57:34.780 --> 00:57:37.780
+John Talburt: Deviation of my sample means.
+
+497
+00:57:38.580 --> 00:57:44.380
+John Talburt: Is the standard deviation of the population divided by…
+
+498
+00:57:44.530 --> 00:57:47.059
+John Talburt: The square root of the sample size.
+
+499
+00:57:47.280 --> 00:57:50.720
+John Talburt: So all this means is that the larger my sample.
+
+500
+00:57:51.120 --> 00:57:58.139
+John Talburt: the… the less error that I'm… in other words, the less variation that I'm going to see in these samples of size N.
+
+501
+00:57:58.910 --> 00:58:07.630
+John Talburt: So this is an extremely powerful theorem that drives all of the things that we're going to do with inferential statistics.
+
+502
+00:58:08.470 --> 00:58:14.120
+John Talburt: And it really talks… it's really talking about the power of sampling.
+
+503
+00:58:16.160 --> 00:58:18.059
+John Talburt: Let's look at an example here.
+
+504
+00:58:18.590 --> 00:58:26.480
+John Talburt: So, it says the manager of a large candle manufacturing plant estimates that, on average, each household
+
+505
+00:58:26.690 --> 00:58:29.560
+John Talburt: Spends $20 a year buying candles.
+
+506
+00:58:30.050 --> 00:58:35.840
+John Talburt: A research firm interviews 300 households at random about their candle purchases.
+
+507
+00:58:36.650 --> 00:58:38.350
+John Talburt: And the data shows…
+
+508
+00:58:38.700 --> 00:58:47.670
+John Talburt: That from the 300 samples of households that they interviewed, the average was actually $16 a year
+
+509
+00:58:47.810 --> 00:58:50.100
+John Talburt: Of candle purchases.
+
+510
+00:58:51.410 --> 00:58:56.559
+John Talburt: And that the standard deviation of that sample was $10.
+
+511
+00:58:57.940 --> 00:58:59.010
+John Talburt: So…
+
+512
+00:58:59.470 --> 00:59:07.030
+John Talburt: What I can do, then, is, does this sample support or contradict the manager's estimate of $20 a year?
+
+513
+00:59:08.640 --> 00:59:13.730
+John Talburt: So, well, $16 is close. Let's see what it says. How do we analyze this?
+
+514
+00:59:14.280 --> 00:59:31.749
+John Talburt: So, if these candle purchases are normally distributed around a mean of $20, then we expect the sample of 300 to be normally distributed about the mean of $20. That was what the central theorem said. If I'm sampling a population.
+
+515
+00:59:32.030 --> 00:59:40.719
+John Talburt: That those samples tend… their means tend to normally distribute around the actual mean of the population.
+
+516
+00:59:41.180 --> 00:59:49.489
+John Talburt: So I calculate the standard error of 300, so it's going to be the standard deviation
+
+517
+00:59:49.950 --> 00:59:59.109
+John Talburt: Of the population, and since we don't know the real standard deviation of the population, we're going to use the standard deviation of the
+
+518
+00:59:59.370 --> 01:00:00.610
+John Talburt: of the sample.
+
+519
+01:00:01.120 --> 01:00:08.879
+John Talburt: is 10, and the square root of 300, so I calculate that. That's .577.
+
+520
+01:00:11.650 --> 01:00:16.179
+John Talburt: And the z-score of that is minus 6.93.
+
+521
+01:00:18.220 --> 01:00:27.740
+John Talburt: So that the probability that the sample mean differs from the population mean is almost 7 standard deviations, is almost zero.
+
+522
+01:00:28.100 --> 01:00:34.020
+John Talburt: So… That means that the manufacturer's guess
+
+523
+01:00:34.340 --> 01:00:43.699
+John Talburt: That the, that the average, purchasing price of, for candles of households is $20 is way, way off.
+
+524
+01:00:44.020 --> 01:00:48.379
+John Talburt: Right? Because… The better guess would be
+
+525
+01:00:48.490 --> 01:00:58.159
+John Talburt: That we take the mean that we got from the sample, and we say, okay, let's look at two standard deviations on either side of 16.
+
+526
+01:00:59.390 --> 01:01:11.479
+John Talburt: And that… that would be between $14.84 and $17.15. And remember what we said, in a standard… I'm sorry, in a normal distribution.
+
+527
+01:01:11.800 --> 01:01:18.750
+John Talburt: If I go to… Standard deviations on either side of the mean.
+
+528
+01:01:19.270 --> 01:01:24.810
+John Talburt: Then that encloses just over 95% of the probability.
+
+529
+01:01:25.150 --> 01:01:30.109
+John Talburt: So, so the better guess would be this, is I look at that sample of 300,
+
+530
+01:01:31.030 --> 01:01:34.229
+John Talburt: And it gives me a mean of $16.
+
+531
+01:01:34.520 --> 01:01:40.729
+John Talburt: And then I go two standard deviations on either side, plus or minus 2 standard deviations.
+
+532
+01:01:41.140 --> 01:01:52.429
+John Talburt: I'm sorry, standard errors. I shouldn't say standard deviations, they're standard errors, but they're… but they are standard deviations of the sample, distribution.
+
+533
+01:01:52.780 --> 01:01:53.950
+John Talburt: And so…
+
+534
+01:01:54.110 --> 01:02:04.870
+John Talburt: that gives me the 14.84 and the 17.15, and so I can infer that 95% of the time.
+
+535
+01:02:05.340 --> 01:02:18.099
+John Talburt: That… or 5% of the time, the actual population mean would fall outside of that. So there's a 95% chance that the actual mean of the population, which is
+
+536
+01:02:18.350 --> 01:02:27.049
+John Talburt: Of all the people that buy candles, their average purchase price will fall between 14.84 and 17.15.
+
+537
+01:02:27.610 --> 01:02:42.580
+John Talburt: So this is an example of what we would call hypothesis testing. In other words, somebody guessed, this guy guessed, oh, I'm manufacturing candles, I think, you know, most people, most households spend about $20 a year buying candles.
+
+538
+01:02:43.000 --> 01:02:52.899
+John Talburt: I try to substantiate that by going out and doing a sample, which is a fairly large sample. I go and talk to 300 households, and I find that actually.
+
+539
+01:02:53.120 --> 01:03:02.959
+John Talburt: They're… on their average, of those 300 households, their average purchase is 16… Dollars a year.
+
+540
+01:03:03.350 --> 01:03:13.959
+John Talburt: And then, what's the standard deviation, for that sample, or the standard error for that sample? Turns out to be, about 57, 58 cents.
+
+541
+01:03:14.370 --> 01:03:16.740
+John Talburt: So, what it's really saying is.
+
+542
+01:03:16.990 --> 01:03:20.309
+John Talburt: That, based on the sample of 300,
+
+543
+01:03:20.610 --> 01:03:34.799
+John Talburt: that I can predict that there's a 95% chance that the actual spending of a household falls between $14.84 and $17.15.
+
+544
+01:03:35.000 --> 01:03:43.510
+John Talburt: It could have been 20, but it's not a very good guess, because only 5% of the time will it fall out of that range.
+
+545
+01:03:43.950 --> 01:03:48.199
+John Talburt: And… and that's actually… $20 is pretty far out of that range.
+
+546
+01:03:48.330 --> 01:03:55.920
+John Talburt: So it's probably a very, very small chance that it… again, we can't rule it out. We can never be certain when we're using statistics.
+
+547
+01:03:56.250 --> 01:04:02.459
+John Talburt: But what we can say is, we can have a 95% confidence, based on the central limit theorem.
+
+548
+01:04:02.810 --> 01:04:09.490
+John Talburt: That the actual population mean, which in this case is the actual household purchases of candles.
+
+549
+01:04:09.780 --> 01:04:15.180
+John Talburt: Falls between those two numbers, 14.84 and 17.15.
+
+550
+01:04:15.670 --> 01:04:35.250
+John Talburt: So… so we can either say, forget about the prediction, and just say, what do we think is… how do we estimate the annual purchases of candles in the population? We just go out… in either case, we take the sample of 300, and it depends on how we're interpreting it.
+
+551
+01:04:35.460 --> 01:04:46.959
+John Talburt: If we're interpreting as a hypothesis test, we would say, this guy that predicted $20 is probably wrong. There's a very small chance that he's right at $20.
+
+552
+01:04:47.260 --> 01:04:50.339
+John Talburt: And what we can say is what's probably right
+
+553
+01:04:50.470 --> 01:04:55.170
+John Talburt: Is that it's between 14.84 and 17.15.
+
+554
+01:04:55.680 --> 01:04:59.370
+John Talburt: So this is how we use sampling.
+
+555
+01:04:59.580 --> 01:05:04.719
+John Talburt: To either test hypothesis or give us estimates of the value that we're looking for.
+
+556
+01:05:08.330 --> 01:05:11.849
+John Talburt: Does that make sense?
+
+557
+01:05:13.220 --> 01:05:14.169
+Lester Carcamo: Yes, you bet.
+
+558
+01:05:15.660 --> 01:05:17.510
+John Talburt: No, there's a lot of numbers there.
+
+559
+01:05:21.530 --> 01:05:23.190
+John Talburt: Okay, so…
+
+560
+01:05:24.010 --> 01:05:35.430
+John Talburt: That's going to lead us to this idea of confidence intervals, and I think before we do that, and I mean, this is probably far enough to go today, again, the big thing that I wanted to cover today
+
+561
+01:05:35.760 --> 01:05:37.780
+John Talburt: Besides the linear regression.
+
+562
+01:05:38.090 --> 01:05:40.059
+John Talburt: Is the central limit theorem.
+
+563
+01:05:41.500 --> 01:05:42.989
+John Talburt: It's so powerful.
+
+564
+01:05:43.760 --> 01:05:49.750
+John Talburt: I've got this population that I'm assuming is normally distributed.
+
+565
+01:05:51.070 --> 01:05:57.960
+John Talburt: So I don't see any reason not to assume that candle purchases among households is a normally distributed thing.
+
+566
+01:05:58.770 --> 01:06:05.589
+John Talburt: And so, what I want to be able to do is, the central limit theorem tells me, for a certain size sample.
+
+567
+01:06:05.700 --> 01:06:08.460
+John Talburt: In this case, a sample size of 300.
+
+568
+01:06:09.430 --> 01:06:10.380
+John Talburt: that…
+
+569
+01:06:10.860 --> 01:06:27.310
+John Talburt: If I took all of those 300 samples, I mean, all possible samples of size 300, it would form a normal distribution that has the same center as the population mean. In other words, the mean of the 300 size sample distribution
+
+570
+01:06:27.550 --> 01:06:31.840
+John Talburt: is the same as the mean of the population that I'm taking the samples from.
+
+571
+01:06:32.040 --> 01:06:40.120
+John Talburt: But here's the difference, and you can see in the shape of the normal distribution curve, Is that… the…
+
+572
+01:06:40.470 --> 01:06:51.539
+John Talburt: Samples are normally distributed around the mean of the population, but it's standard deviation, or calling it a standard error, in other words, how much off
+
+573
+01:06:51.750 --> 01:06:53.110
+John Talburt: The samples are…
+
+574
+01:06:53.760 --> 01:07:00.980
+John Talburt: Is the standard deviation of the population divided by the square root of the size of the sample.
+
+575
+01:07:03.110 --> 01:07:04.040
+John Talburt: Now…
+
+576
+01:07:04.380 --> 01:07:12.910
+John Talburt: We're cheating just a little bit here in that, again, not only do we not know the mean of the population, mu, that's what we're trying to find.
+
+577
+01:07:13.310 --> 01:07:16.280
+John Talburt: We don't actually know the standard deviation.
+
+578
+01:07:16.560 --> 01:07:21.320
+John Talburt: of that population, either. So what we do as a substitute
+
+579
+01:07:21.740 --> 01:07:26.889
+John Talburt: For standard deviation of the population is we take the standard deviation of the mean.
+
+580
+01:07:27.310 --> 01:07:30.830
+John Talburt: And you'll note, I mean, a standard deviation of the sample.
+
+581
+01:07:31.490 --> 01:07:36.509
+John Talburt: And so they kind of glossed over that in this example that we looked at.
+
+582
+01:07:36.910 --> 01:07:40.789
+John Talburt: But that's what we do, and that's the reason he said, here.
+
+583
+01:07:41.980 --> 01:07:50.010
+John Talburt: You'll notice that it says that the standard error for size 300 is the standard deviation of the population
+
+584
+01:07:50.560 --> 01:08:03.379
+John Talburt: divided by the square root of 300, but since we don't know the square root of… we don't know the standard deviation of the population, you'll notice he's got this approximation sign. It's approximately
+
+585
+01:08:04.150 --> 01:08:08.019
+John Talburt: 10, which was the standard deviation of the sample.
+
+586
+01:08:08.170 --> 01:08:10.999
+John Talburt: Divided by the square root of the sample size.
+
+587
+01:08:11.300 --> 01:08:17.199
+John Talburt: So we're doing a little cheating here on the central limit theorem, but it's all that we have to work with.
+
+588
+01:08:18.840 --> 01:08:24.130
+John Talburt: So again, this diagram is… indicates the power of sampling.
+
+589
+01:08:24.720 --> 01:08:28.740
+John Talburt: And you can see, as we get bigger and bigger samples.
+
+590
+01:08:29.090 --> 01:08:32.929
+John Talburt: That error, the difference between what the sample
+
+591
+01:08:33.359 --> 01:08:42.539
+John Talburt: distribution mean is from the actual mean of the population. That curve gets skinnier and skinnier, and the top of it gets taller and taller.
+
+592
+01:08:42.640 --> 01:08:48.320
+John Talburt: Obviously, if the sample size was the actual size of the population.
+
+593
+01:08:48.470 --> 01:08:51.840
+John Talburt: Then it would actually collapse onto that dotted line.
+
+594
+01:08:52.710 --> 01:08:57.710
+John Talburt: So again, the larger the samples, the more power that we have.
+
+595
+01:08:57.890 --> 01:09:01.260
+John Talburt: In trying to determine our unknown, obviously.
+
+596
+01:09:05.600 --> 01:09:06.609
+John Talburt: Okay?
+
+597
+01:09:06.979 --> 01:09:08.529
+John Talburt: So,
+
+598
+01:09:10.300 --> 01:09:22.750
+John Talburt: I'm gonna leave it there. I did post, and you've got an assignment out there that exercises some of these things. We'll cover, on Thursday, we'll cover the confidence intervals.
+
+599
+01:09:22.930 --> 01:09:28.909
+John Talburt: But you should be able to do most all the problems with what we've covered so far in the lectures.
+
+600
+01:09:31.540 --> 01:09:34.849
+John Talburt: Any questions or comments before we leave today?
+
+601
+01:09:35.810 --> 01:09:41.339
+Dela Vanlare: Talbert, any chance we can get the answers for the… the midterm exams?
+
+602
+01:09:42.410 --> 01:09:43.060
+Dela Vanlare: Please.
+
+603
+01:09:43.069 --> 01:09:46.139
+John Talburt: Yeah, I can release that now, that…
+
+604
+01:09:46.140 --> 01:09:51.559
+Dela Vanlare: Yeah, because I just need to just go through and just make sure I understand exactly where I've messed up.
+
+605
+01:09:51.560 --> 01:09:54.520
+John Talburt: Well, I'll go turn off that setting where you can go in and look at it.
+
+606
+01:09:54.770 --> 01:10:01.359
+Dela Vanlare: Thank you. I understand where I went wrong, and learn a bit from it. Thank you.
+
+607
+01:10:02.470 --> 01:10:03.730
+John Talburt: Anything else?
+
+608
+01:10:06.100 --> 01:10:09.429
+John Talburt: Alright, if not, I'm gonna stop the recording and…
+
+609
+01:10:09.670 --> 01:10:11.390
+John Talburt: In the class. Thank you.
+

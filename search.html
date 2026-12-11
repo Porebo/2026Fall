@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search - 2026 Fall Classes</title>
+  <link rel="stylesheet" href="styles.css?v=activity-bar-6">
+</head>
+<body>
+  <main class="page">
+    <nav class="breadcrumb"><a href="index.html">Home</a> / Search</nav>
+
+    <header class="hero">
+      <p class="eyebrow">Site Search</p>
+      <h1>Search the Class Notes</h1>
+      <p class="lede">Search lecture notes, vocabulary terms, Zoom transcripts, and slide PDFs. All words must match; press <kbd>/</kbd> to jump to the search box.</p>
+    </header>
+
+    <section class="card search-panel" aria-label="Search">
+      <form class="search-form" id="search-form" role="search">
+        <label class="search-form__label" for="search-query">Search for</label>
+        <input id="search-query" class="search-form__input" type="search" name="q" autocomplete="off"
+               placeholder="e.g. standard error, timeliness, entity resolution" autofocus>
+      </form>
+      <div class="search-filters">
+        <fieldset class="search-filters__group">
+          <legend>Type</legend>
+          <label><input type="checkbox" name="type" value="note" checked> Notes</label>
+          <label><input type="checkbox" name="type" value="vocab" checked> Vocabulary</label>
+          <label><input type="checkbox" name="type" value="transcript" checked> Transcripts</label>
+          <label><input type="checkbox" name="type" value="slides" checked> Slides</label>
+        </fieldset>
+        <label class="search-filters__group">
+          Class
+          <select id="search-class" name="class">
+            <option value="">All classes</option>
+          </select>
+        </label>
+      </div>
+      <p class="search-status" id="search-status" aria-live="polite"></p>
+    </section>
+
+    <ol class="search-results" id="search-results"></ol>
+    <p class="search-more" id="search-more" hidden><button type="button" id="search-more-button">Show more results</button></p>
+  </main>
+  <script src="scripts/search-index.js"></script>
+  <script src="scripts/site-search.js"></script>
+  <script src="scripts/site-nav.js?v=activity-bar-6"></script>
+</body>
+</html>

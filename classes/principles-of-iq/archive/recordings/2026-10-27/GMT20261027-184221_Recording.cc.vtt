@@ -1,0 +1,1877 @@
+WEBVTT
+
+00:00:02.000 --> 00:00:05.000
+Thank you.
+
+00:00:05.000 --> 00:00:12.000
+All right. Well, welcome everybody. I just posted the scores for the
+
+00:00:12.000 --> 00:00:20.000
+Midterm retake and it looked like just about everybody did a little better on the second time around.
+
+00:00:20.000 --> 00:00:22.000
+That's good
+
+00:00:22.000 --> 00:00:32.000
+What I wanted to do today, I wanted to back up just a little bit. There was another thing that I've done is I've posted a new homework assignment
+
+00:00:32.000 --> 00:00:36.000
+That has to do with what we've been lecture, or I've been lecturing about on
+
+00:00:36.000 --> 00:00:39.000
+descriptive statistics
+
+00:00:39.000 --> 00:00:41.000
+Probability
+
+00:00:41.000 --> 00:00:46.000
+And what we're going to get into today, which is inferential statistics
+
+00:00:46.000 --> 00:00:52.000
+But I wanted to drop back one of the probabilities that we talked about was binomial distribution
+
+00:00:52.000 --> 00:00:58.000
+And you're going to need this on your homework assignment that I put out there
+
+00:00:58.000 --> 00:01:03.000
+And I wanted to cover something that I didn't cover originally
+
+00:01:03.000 --> 00:01:06.000
+So
+
+00:01:06.000 --> 00:01:14.000
+So before I begin, any questions about anything before I start?
+
+00:01:14.000 --> 00:01:21.000
+Okay, I want to back up to the binomial distribution. This is where we're
+
+00:01:21.000 --> 00:01:25.000
+One of those examples of a finite distribution
+
+00:01:25.000 --> 00:01:30.000
+Where you have a finite number of outcomes and
+
+00:01:30.000 --> 00:01:35.000
+And you can compute those for a particular outcome that you're looking for
+
+00:01:35.000 --> 00:01:48.000
+And the binomial is particularly interesting because what you're doing is you're trying to do something, and you have a certain probability of excess… of success on what you're trying to do
+
+00:01:48.000 --> 00:01:55.000
+And then you're trying to predict what your probability of multiple successes will be.
+
+00:01:55.000 --> 00:01:58.000
+So it takes 3 parameter
+
+00:01:58.000 --> 00:02:02.000
+There's the probability of success on a trial
+
+00:02:02.000 --> 00:02:09.000
+And the number of trials that you're going to do and then the number of successes that you're trying to get
+
+00:02:09.000 --> 00:02:15.000
+Now, where this… the reason I wanted to go back over this, there's a problem in your homework
+
+00:02:15.000 --> 00:02:21.000
+Where this would be applying, how would this apply to information and data quality?
+
+00:02:21.000 --> 00:02:26.000
+Well, I know in your research, oftentimes many people in their research
+
+00:02:26.000 --> 00:02:33.000
+want to deploy a survey. So this really fits in, even though we use the example of a coin toss
+
+00:02:33.000 --> 00:02:38.000
+Maybe a more realistic example would be that you're going to send out a questionnaire
+
+00:02:38.000 --> 00:02:51.000
+A survey question and you want to get responses back in order to do your research, your investigating some question where you're surveying people about certain
+
+00:02:51.000 --> 00:02:54.000
+Features
+
+00:02:54.000 --> 00:03:01.000
+So this would fit into this, right? So there's a certain probability that people will complete the survey
+
+00:03:01.000 --> 00:03:12.000
+And generally, there's a lot of rules of thumb about that, depending on the kind of survey, but you can look those up and you can get a pretty good estimate of how often
+
+00:03:12.000 --> 00:03:16.000
+The people that will respond to a survey
+
+00:03:16.000 --> 00:03:21.000
+And by the way, just having a lot of experience in helping students do this
+
+00:03:21.000 --> 00:03:28.000
+The biggest problem that I have, or that students have in doing surveys, is that they ask too many questions
+
+00:03:28.000 --> 00:03:38.000
+And people, when they see that it's going to take a long time, or there's page after page that they have to answer questions, they'll often abandon
+
+00:03:38.000 --> 00:03:40.000
+survey and not complete it
+
+00:03:40.000 --> 00:03:42.000
+But anyway.
+
+00:03:42.000 --> 00:03:49.000
+For a particular size survey, there's pretty good estimates of what the probability that someone would complete that
+
+00:03:49.000 --> 00:03:54.000
+Then the number of trials would be the number of surveys that you sent out
+
+00:03:54.000 --> 00:04:01.000
+And the number of successes would be, you know, how many do you need to do your research? Do you need
+
+00:04:01.000 --> 00:04:11.000
+At least 30 responses. Do you need at least 50 responses? You know, how many responses to your survey do you really need in order to have sound research
+
+00:04:11.000 --> 00:04:16.000
+So this fits into the idea of a survey
+
+00:04:16.000 --> 00:04:30.000
+Where my trial is sending out a survey and I send out a number of these surveys and then I'm looking for a certain threshold, a certain minimum number of returns of those surveys.
+
+00:04:30.000 --> 00:04:34.000
+We talked about, so this fits the binomial distribution
+
+00:04:34.000 --> 00:04:46.000
+Except the difference here is that P, the probability of success, is not going to be 50%. The probability of success on a survey is usually 10% or less
+
+00:04:46.000 --> 00:04:56.000
+And then the number of successes, that's what you need to complete your research. Like I said, so maybe you need 30
+
+00:04:56.000 --> 00:05:06.000
+So we can still use the coin flip idea. And what I wanted to cover was, okay, so if we look at the coin flip and there's a 50% chance that
+
+00:05:06.000 --> 00:05:11.000
+of a success, that is that the coin lands with heads up
+
+00:05:11.000 --> 00:05:23.000
+And you're going to say in this example, you're going to flip it five times, and you want to know what's the probability that in those 5 flips, heads will turn up exactly 4 times
+
+00:05:23.000 --> 00:05:32.000
+In other words, probability of exactly four heads and five flips. And you apply the formula, and if we plug the numbers in
+
+00:05:32.000 --> 00:05:37.000
+We see the probability of four heads or four successes
+
+00:05:37.000 --> 00:05:45.000
+Given the P is 50% and I'm doing five trials, I substitute it into my formula
+
+00:05:45.000 --> 00:05:58.000
+And it turns out then that the probability of flipping the coin five times and getting exactly 4 heads is about a little over 15%, almost 16% probability
+
+00:05:58.000 --> 00:06:00.000
+Now, here's what I really wanted to cover
+
+00:06:00.000 --> 00:06:08.000
+is, of course, I can go to Excel, and I… there's a… there's a formula in Excel called binome.dist
+
+00:06:08.000 --> 00:06:21.000
+And I can plug those numbers in. There's four successes out of 5 flips with 5% probability of success on each flip. Now, here's what I wanted to point out and what I didn't cover last time
+
+00:06:21.000 --> 00:06:27.000
+You'll notice that there's a fourth parameter in the Excel formula
+
+00:06:27.000 --> 00:06:38.000
+And you'll notice it's here is false. And what that fourth parameter is, is whether you want this to be cumulative or just for that exact number
+
+00:06:38.000 --> 00:06:48.000
+So in this case, we want exact… we're wanting the probability for exactly four heads coming up during the five clips
+
+00:06:48.000 --> 00:06:56.000
+So when I put false there, I mean I want it to be exactly for four heads out of five. And that turns out to be 16.
+
+00:06:56.000 --> 00:06:59.000
+But let's look at another example
+
+00:06:59.000 --> 00:07:06.000
+Suppose that instead of 4, we're looking at 3, so probability of 3 heads or less in 5 flips
+
+00:07:06.000 --> 00:07:15.000
+Now, the difference here is I'm not asking what in five flips, what are the probability of getting exactly 3 heads
+
+00:07:15.000 --> 00:07:25.000
+I'm asking, what's the probability of getting no heads, one head, or two heads or three heads? In other words, three or less in five flips
+
+00:07:25.000 --> 00:07:31.000
+Now, one way to do that would be, of course, to do this individual formula
+
+00:07:31.000 --> 00:07:46.000
+For each of those, do the formula for 0, do the formula for 1, do the formula for 2, do the formula for 3, and then add those up, and that would give me the probability of 3 heads or less in 5 flips.
+
+00:07:46.000 --> 00:07:51.000
+But there's an easier way, and again, if you use the formula
+
+00:07:51.000 --> 00:07:57.000
+The only difference here is you'll notice that the fourth parameter is true
+
+00:07:57.000 --> 00:08:13.000
+That means it's cumulative. In other words, I want to know what's the probability of getting three heads or less. In other words, 0, 1, 2, or three. I want to add all those up, up to 3. I want a cumulative probability
+
+00:08:13.000 --> 00:08:19.000
+And you can see here that in this case, it's pretty high
+
+00:08:19.000 --> 00:08:23.000
+It's 81% approximately
+
+00:08:23.000 --> 00:08:31.000
+Now, the other side of that, suppose I wanted to know what's the probability of getting more than 3
+
+00:08:31.000 --> 00:08:43.000
+Getting 4 or 5 hits and 5 flips. Again, now I go back to my basic law. I already know that the probability of getting
+
+00:08:43.000 --> 00:08:54.000
+three or less is 81%. So if I want to know the probability of getting 4 or more, and again, there's only five flips, so it's either 4 flips or five flips
+
+00:08:54.000 --> 00:09:00.000
+What I can do is simply
+
+00:09:00.000 --> 00:09:04.000
+Use my same formula
+
+00:09:04.000 --> 00:09:06.000
+And get rid of this
+
+00:09:06.000 --> 00:09:08.000
+Thank you
+
+00:09:08.000 --> 00:09:11.000
+I can use the same formula
+
+00:09:11.000 --> 00:09:16.000
+In other words, this is the probability of getting 3 or less
+
+00:09:16.000 --> 00:09:26.000
+and subtract that from 1, and that will give me the probability of getting 4 or more. Again, because all of my probabilities, I'm only flipping 5 times
+
+00:09:26.000 --> 00:09:32.000
+And the only outcomes are no heads, two heads, three heads, four heads, or five heads
+
+00:09:32.000 --> 00:09:43.000
+So I already know the cumulative probability of getting three or less, in other words, 0, 1, 2, or three heads, that was the 81%.
+
+00:09:43.000 --> 00:09:58.000
+So to get the probability of getting the 4 and 5, which is the rest of the outcomes, all I need to do is subtract that from 1, and that would give me the, almost 19%, 18.7%.
+
+00:09:58.000 --> 00:10:06.000
+So I wanted to go back over that because you're going to need this kind of thinking in your homework because there is a problem
+
+00:10:06.000 --> 00:10:11.000
+where you're doing a survey, and so the survey fits the binomial
+
+00:10:11.000 --> 00:10:16.000
+probabilities, because again, you're… each trial is sending out a survey
+
+00:10:16.000 --> 00:10:21.000
+The probability of success is the probability that someone will fill out that survey
+
+00:10:21.000 --> 00:10:30.000
+And then the question is, and then you send out so many surveys, how many would you expect to get back? What's your probability of success?
+
+00:10:30.000 --> 00:10:33.000
+Okay
+
+00:10:33.000 --> 00:10:36.000
+All right, so I won't
+
+00:10:36.000 --> 00:10:44.000
+Go back over everything, but I wanted to go back and touch that one. And we talked about this, we talked about the density function, or the distribution function
+
+00:10:44.000 --> 00:10:59.000
+They're really the same thing. We call it a density function. I have a distribution function that forms a curve and the density function is just the area under segments of that curve
+
+00:10:59.000 --> 00:11:05.000
+And we talked about that because this is the problem that we have of continuous distribution
+
+00:11:05.000 --> 00:11:16.000
+Along the x-axis there, we have infinitely many numbers, right? There are an infinite number of real numbers along the x-axis. So I can't assign
+
+00:11:16.000 --> 00:11:19.000
+A non-zero probability to each of those
+
+00:11:19.000 --> 00:11:22.000
+Because
+
+00:11:22.000 --> 00:11:31.000
+If I did, then remember the sum of all my probabilities is one
+
+00:11:31.000 --> 00:11:39.000
+And I can't do that no matter how small I make, the probability of any one of those real numbers along the x-axis
+
+00:11:39.000 --> 00:11:48.000
+When I add up infinitely many of them, the sum will grow larger and larger, way beyond 1 at some point
+
+00:11:48.000 --> 00:11:56.000
+So I can't assign, but then if I assign a zero probability to any of those numbers along the x-axis
+
+00:11:56.000 --> 00:12:07.000
+They're always going to add up to zero. So the way I get around it is that I can say the probability of a value of an outcome between A and
+
+00:12:07.000 --> 00:12:09.000
+In other words, in that interval
+
+00:12:09.000 --> 00:12:23.000
+is by integrating that function over the interval A to B and getting the area under that curve. And that area represents the probability of an outcome between A and B
+
+00:12:23.000 --> 00:12:33.000
+And so, unfortunately, that's the way we have to do it. And then we talked about the most important one, and this is where I'll pick up now with my lecture
+
+00:12:33.000 --> 00:12:37.000
+is the normal distribution. It's the one that we think about
+
+00:12:37.000 --> 00:12:42.000
+And we call it normal because it's sort of intuitively what we expect
+
+00:12:42.000 --> 00:12:48.000
+We expect there's a certain target, which is this mean value, the vertical line
+
+00:12:48.000 --> 00:12:57.000
+And we say that it's very likely that we're going to get that value or close to that value
+
+00:12:57.000 --> 00:13:12.000
+And so, the curve is high near when it's near the mean value. But as we get farther and farther from the mean, what we're expecting, the probabilities get smaller and smaller because there's less area under the curve. Remember
+
+00:13:12.000 --> 00:13:30.000
+It's the area under the curve. So again, we don't want to interpret this as saying, okay, I've got a value X here, and I go up and find the y value and that's the probability of X. That's not true. The probability of X, any value x along the x-axis is going to be 0.
+
+00:13:30.000 --> 00:13:39.000
+The only thing I can tell is what is going to be the area between two values.
+
+00:13:39.000 --> 00:13:49.000
+So that's where we were. So the normal curve is symmetric around the mean value, and it's the spread, the fatness or the narrowness of this curve
+
+00:13:49.000 --> 00:14:02.000
+how peaked it is will depend on the standard deviation. So again, those are the two factors that completely determine if you look at this formula up here on the upper right.
+
+00:14:02.000 --> 00:14:04.000
+The only variables
+
+00:14:04.000 --> 00:14:14.000
+that determine the shape of the curve are sigma, which is the standard deviation, and mu, which is the mean value
+
+00:14:14.000 --> 00:14:24.000
+So if I change those, I'll get a different shape curve. It'll look like this, it'll still be symmetric around the mean, but it'll either be fatter or slimmer
+
+00:14:24.000 --> 00:14:26.000
+We'll look at some examples of that
+
+00:14:26.000 --> 00:14:28.000
+So
+
+00:14:28.000 --> 00:14:41.000
+But it's completely determined by those two values. The mean value, which is the center, and the spread of it, or the fatness, or the thinness of it, is determined by sigma, which is the standard deviation
+
+00:14:41.000 --> 00:14:44.000
+So
+
+00:14:44.000 --> 00:14:48.000
+So what we can do is, again, we can
+
+00:14:48.000 --> 00:14:54.000
+use Excel, this is what you probably want to use, unless you have some special calculator
+
+00:14:54.000 --> 00:14:56.000
+And what it will do is this
+
+00:14:56.000 --> 00:15:02.000
+Given that I know the mean and the standard deviation
+
+00:15:02.000 --> 00:15:10.000
+And I want to know what is the probability of an outcome that's X or smaller? In other words, I have a certain value
+
+00:15:10.000 --> 00:15:16.000
+Again, the probability of that single value is zero, but the probability of
+
+00:15:16.000 --> 00:15:31.000
+Any value that's X or smaller, in other words, this arrow that shows taking going x all the way down to minus infinity. In other words, I want to know what is the area under the curve below X, all of
+
+00:15:31.000 --> 00:15:38.000
+And so I can calculate that
+
+00:15:38.000 --> 00:15:42.000
+By taking this… let's take an example
+
+00:15:42.000 --> 00:15:46.000
+Here's the example is that mu, the mean is 10
+
+00:15:46.000 --> 00:15:49.000
+And the standard deviation is two.
+
+00:15:49.000 --> 00:15:52.000
+And then I say, okay, I want to
+
+00:15:52.000 --> 00:15:59.000
+calculate what's the probability of a value 13 or less
+
+00:15:59.000 --> 00:16:05.000
+And let me put this in some realistic terms here. Again, we're talking about, I'm sorry
+
+00:16:05.000 --> 00:16:09.000
+information quality here in this
+
+00:16:09.000 --> 00:16:12.000
+Suppose that you're doing
+
+00:16:12.000 --> 00:16:18.000
+A data quality project, you've decided that you can improve
+
+00:16:18.000 --> 00:16:30.000
+Data quality management process, excuse me one second
+
+00:16:30.000 --> 00:16:45.000
+All right, I forgot to close my door. So say you're doing a project, and when you do a project planning, right, and the project is made up of these different tasks
+
+00:16:45.000 --> 00:16:57.000
+And you put these tasks into a sequence diagram, right? So certain tasks depend on each other. And so you get this network. You start at a certain time, you start completing these tasks
+
+00:16:57.000 --> 00:17:03.000
+that are related to your project, and then at some point, you're going to end the project
+
+00:17:03.000 --> 00:17:09.000
+And the way you figure out
+
+00:17:09.000 --> 00:17:17.000
+Or calculate the length of the project. If you look for the critical path, right? You look for those tasks
+
+00:17:17.000 --> 00:17:28.000
+Where you can, you don't have any leeway in starting or completing. In other words, they always have to start at a certain time, and they always have to end at a certain time
+
+00:17:28.000 --> 00:17:33.000
+And when you have a sequence of those, we call that the critical path
+
+00:17:33.000 --> 00:17:38.000
+And so that means the path where you don't have any leeway to shorten it or lengthen it
+
+00:17:38.000 --> 00:17:52.000
+If you go by the amount of time that each task you expect it to take. So let's suppose that we have a project, and here what this 10 means is that we expect it to complete in 10 days
+
+00:17:52.000 --> 00:17:58.000
+Okay, so that's our, and if we use that as the mean of the standard deviation
+
+00:17:58.000 --> 00:18:03.000
+I'm sorry, I would use it as the mean of this normal distribution
+
+00:18:03.000 --> 00:18:07.000
+Then, we can also calculate
+
+00:18:07.000 --> 00:18:17.000
+a sigma, a standard deviation, and I won't go into all the details of it, but by looking at each of those tasks that are along the critical path
+
+00:18:17.000 --> 00:18:29.000
+You can estimate what is their flexibility. In other words, what's the… even though you expect each of those tasks to take a certain number of a certain amount of time.
+
+00:18:29.000 --> 00:18:43.000
+You know from experience that it could be done in a shorter time or and sometimes it takes longer. So by using those numbers, those what we call optimal time or best time and worst case
+
+00:18:43.000 --> 00:18:52.000
+the longer time, you can come up, you can calculate a standard deviation. And so by looking at this curve, what we're saying is
+
+00:18:52.000 --> 00:18:57.000
+Okay, I've got a project that I expect to take 10 days, that's my mean
+
+00:18:57.000 --> 00:19:04.000
+But there's a certain amount of deviation there, and then the standard deviation is two
+
+00:19:04.000 --> 00:19:12.000
+So then the way I could interpret this curve here or interpret this picture that I'm showing you is to say
+
+00:19:12.000 --> 00:19:19.000
+What's the probability that my project will be completed in 13 days or less?
+
+00:19:19.000 --> 00:19:22.000
+In other words, X, this 13
+
+00:19:22.000 --> 00:19:38.000
+The probability of completing in exactly 13 days is zero, but I can calculate a probability of doing it over a range of values. In this case, it's all values 13 and less. In other words, what's the probability of completing this project
+
+00:19:38.000 --> 00:19:50.000
+and 13 days or less, given that the expected completion time is 10, but the standard deviation of the distribution of times is two, two days
+
+00:19:50.000 --> 00:19:55.000
+So that would allow me to then estimate
+
+00:19:55.000 --> 00:20:02.000
+that there's a 93% probability that I would complete this project in 13 days or less
+
+00:20:02.000 --> 00:20:15.000
+So this would be how I would apply this. Now, we talked about, so this is using the actual days, right? So 10 days for the mean
+
+00:20:15.000 --> 00:20:24.000
+Two days for the standard deviation, and what's my probability of completing in 13 days or less? So, I'm in units of days
+
+00:20:24.000 --> 00:20:32.000
+But remember when we were talking about descriptive statistics, we talked about this idea of a z-score
+
+00:20:32.000 --> 00:20:41.000
+Right? And when I said of numbers, like I've got here, and I know the mean of those numbers, and I know the standard deviation of those numbers
+
+00:20:41.000 --> 00:20:49.000
+I can normalize my values into z-scores, right? And a z-score means that I'm measuring
+
+00:20:49.000 --> 00:20:59.000
+Any value like x that I want by taking and measuring how far x is from the mean
+
+00:20:59.000 --> 00:21:13.000
+But in standard deviations. And so I can tell by just looking at this diagram that X is 1.5 standard deviations above the mean, right?
+
+00:21:13.000 --> 00:21:18.000
+So the mean is 10, 13 is 3 units
+
+00:21:18.000 --> 00:21:24.000
+In this case, three days above 10, if my standard deviation is 2, how
+
+00:21:24.000 --> 00:21:37.000
+How many standard deviations is three? Well, I just take 3 and divide it by 2, and it's 1.5 standard deviations. So I can recast the same diagram
+
+00:21:37.000 --> 00:21:40.000
+Into
+
+00:21:40.000 --> 00:21:44.000
+A z-score diagram
+
+00:21:44.000 --> 00:21:53.000
+And when I do that, you can see that that's unitless. In other words, the mean is always zero
+
+00:21:53.000 --> 00:22:03.000
+And the standard deviation will always be one because it is the standard deviation. It's always one standard deviation away from the mean
+
+00:22:03.000 --> 00:22:10.000
+And again, this value 13 now transforms into 1.5 z-score
+
+00:22:10.000 --> 00:22:18.000
+So this can be very useful and one of the reasons that it's useful is that it simplifies the calculation
+
+00:22:18.000 --> 00:22:28.000
+So this is the same thing we saw before. In other words, this is the same diagram here. It's expressed in units. And my example, these units were days
+
+00:22:28.000 --> 00:22:34.000
+But if I go to z-score, it becomes un… without unit, unitless
+
+00:22:34.000 --> 00:22:49.000
+And it looks like this. In other words, the mean will always transform into 0, and the standard deviation will always have a value of 1 or minus 1, depending on which side it's on. In this case, it's on the right side above the so
+
+00:22:49.000 --> 00:23:03.000
+The standard deviation would be plus one in a z-score. No matter what the actual standard deviation and mean were, because I'm normalizing, I'm transforming into unitless numbers
+
+00:23:03.000 --> 00:23:13.000
+And so X, this value 13 that I was interested in as a z-score is 1.5. I just followed that formula that's on the screen
+
+00:23:13.000 --> 00:23:28.000
+So now, I can say the normal distribution, I only need to know what is the z-score. I don't need to know the mean or the standard deviation, because those are all taken into account when I turn it into z-scores
+
+00:23:28.000 --> 00:23:39.000
+So you can see there's two formulas. This Excel formula I'm showing here is normal standardized distribution where I only need to give it the
+
+00:23:39.000 --> 00:23:49.000
+z-score of the value that I'm interested in, and it will tell me the probability of all the z-scores that are less than or equal to 1.5.
+
+00:23:49.000 --> 00:23:51.000
+Which is exactly the same
+
+00:23:51.000 --> 00:23:54.000
+As we had over here
+
+00:23:54.000 --> 00:23:57.000
+I'm sorry.
+
+00:23:57.000 --> 00:24:05.000
+As we had here, where we were leaving the units on, right? So we had 10 as the mean, we had 12 as the
+
+00:24:05.000 --> 00:24:22.000
+I'm sorry, 2 is the standard deviation and the value that I was looking for is 13. And you notice then that the Excel formula, I need to put all those in there. I need to put in that the value that I'm looking for is 13
+
+00:24:22.000 --> 00:24:32.000
+The mean is 10, the standard deviation is 2. And then just like we saw in the binomial theory, binomial formula
+
+00:24:32.000 --> 00:24:44.000
+The true means that I want to add up, I want to know all the possible… I want to know the probability for all the values from 13 or less
+
+00:24:44.000 --> 00:24:53.000
+Okay, so that area under the curve all the way from the left hand minus infinity all the way up to 13
+
+00:24:53.000 --> 00:24:55.000
+If I look at that area
+
+00:24:55.000 --> 00:25:11.000
+Here, I should shade it in, but if I look at this area of X 13 and below, that area is 93% of all the area. Remember, the total area under this curve, all the way
+
+00:25:11.000 --> 00:25:15.000
+minus infinity to plus infinity is one
+
+00:25:15.000 --> 00:25:23.000
+So you can see it gets down very, very close to X, but it never completely touches X.
+
+00:25:23.000 --> 00:25:24.000
+Okay
+
+00:25:24.000 --> 00:25:35.000
+So I can either do it as in units, full units, and use the other formula in Excel, or I can do it in z-scores
+
+00:25:35.000 --> 00:25:41.000
+And I can use this formula. And they both give me the same answer, 93
+
+00:25:41.000 --> 00:25:52.000
+Okay, now generally though, I don't want to know the probability from a certain value, everything less than that value. Usually I want to know in an interval
+
+00:25:52.000 --> 00:25:58.000
+So again, I do the same sort of thing that I did with the survey or the coin flip
+
+00:25:58.000 --> 00:26:06.000
+And I can say, what's the probability of my values falling in the interval from 11 to 13?
+
+00:26:06.000 --> 00:26:14.000
+So this one is easy, so I can just do it for 11. Remember, 11 as a z-score would be 0.5.
+
+00:26:14.000 --> 00:26:19.000
+Because it's a half a unit above the standard deviation.
+
+00:26:19.000 --> 00:26:25.000
+I'm sorry, it's a half a standard deviation above the mean
+
+00:26:25.000 --> 00:26:29.000
+So its z-score is 5, so I can calculate
+
+00:26:29.000 --> 00:26:32.000
+Then the z-score for
+
+00:26:32.000 --> 00:26:38.000
+13, and we already did that with the z-score for 13 is 1.5.
+
+00:26:38.000 --> 00:26:52.000
+So then I can say, all right, the probability of falling between 0.5 and 1.5 z-score, which would be the same as falling between 11 and 13 in my original units
+
+00:26:52.000 --> 00:27:00.000
+All I do is I take all the area up to 1.5 standard deviations
+
+00:27:00.000 --> 00:27:15.000
+Which would be this, normal distribution of 1.5. But then I subtract off the bottom part, which is all the values up to 11, or in z-scores, 0.5.
+
+00:27:15.000 --> 00:27:27.000
+So the difference between those two gives me the actual probability between the two values. So I just subtract off the tail of this longer one
+
+00:27:27.000 --> 00:27:43.000
+And I get the probability between 11 and 13, or in the case of z-scores, the probability between .5 and 1.5.
+
+00:27:43.000 --> 00:27:49.000
+So this is really important. Any questions, anything you want me to go back over for this
+
+00:27:49.000 --> 00:27:52.000
+Are you all familiar with
+
+00:27:52.000 --> 00:27:56.000
+Normal distribution and the z-scores
+
+00:27:56.000 --> 00:28:00.000
+Yeah, it's bringing back memories of these things
+
+00:28:00.000 --> 00:28:01.000
+So it does
+
+00:28:01.000 --> 00:28:02.000
+Good memories or bad memories
+
+00:28:02.000 --> 00:28:04.000
+Yeah, it does make sense.
+
+00:28:04.000 --> 00:28:07.000
+Okay
+
+00:28:07.000 --> 00:28:10.000
+Anyone else
+
+00:28:10.000 --> 00:28:16.000
+Okay, we're gonna… so again, if we… let's look at this in terms of
+
+00:28:16.000 --> 00:28:21.000
+My example of project management
+
+00:28:21.000 --> 00:28:27.000
+And I have this project that I expect to take 10 days
+
+00:28:27.000 --> 00:28:34.000
+And it has a normal… it has a standard deviation
+
+00:28:34.000 --> 00:28:36.000
+of two days
+
+00:28:36.000 --> 00:28:41.000
+then what this would represent here on this picture would say
+
+00:28:41.000 --> 00:28:48.000
+What's the probability that I will actually complete this project between 11 and 13 days?
+
+00:28:48.000 --> 00:28:50.000
+Well, it's
+
+00:28:50.000 --> 00:28:52.000
+24
+
+00:28:52.000 --> 00:29:09.000
+I mean, I generally would want to know probably within the expected time, but just as an example, this is what this is how I could calculate that because these completion times for a project fall into a normal distribution
+
+00:29:09.000 --> 00:29:15.000
+And I can calculate what the mean of that normal distribution is, and I can also calculate the standard deviation of that
+
+00:29:15.000 --> 00:29:17.000
+distribution for that project
+
+00:29:17.000 --> 00:29:26.000
+Based on… and we'll go over that if you take the project management course next semester, we'll go through how you make those calculations.
+
+00:29:26.000 --> 00:29:39.000
+But anyway, it's possible, and so I can know for my data quality project, the expected completion time, but I can also calculate the probabilities for completing in any particular interval of time
+
+00:29:39.000 --> 00:29:44.000
+In other words, the probability of completing it from between 10
+
+00:29:44.000 --> 00:29:46.000
+12 days
+
+00:29:46.000 --> 00:29:48.000
+Or
+
+00:29:48.000 --> 00:30:05.000
+10 and 13 days, or whatever, whatever I wanted to do, or what's the probability that it would take longer than 14 days. So I can calculate all these things assuming that I have a normal distribution of those project completion times
+
+00:30:05.000 --> 00:30:10.000
+So this is how I can apply this type of formula
+
+00:30:10.000 --> 00:30:16.000
+Now, there's some interesting things about the normal distribution, especially when I look at it in terms of z-scores
+
+00:30:16.000 --> 00:30:19.000
+So
+
+00:30:19.000 --> 00:30:22.000
+Again, what I can say is
+
+00:30:22.000 --> 00:30:32.000
+Because this is standardized in terms of z-scores, all these… the shapes here are all the same. What's different is I'm saying
+
+00:30:32.000 --> 00:30:43.000
+that how much area is under the curve. In other words, what's the probabilities between plus one and minus one standard deviations
+
+00:30:43.000 --> 00:30:49.000
+And so the answer to that question is always going to be 68.27%. So
+
+00:30:49.000 --> 00:30:52.000
+The probability
+
+00:30:52.000 --> 00:30:57.000
+For standard deviation, I'm sorry, for normal distribution
+
+00:30:57.000 --> 00:31:06.000
+In that range of minus 1 to plus 1 standard deviations is always going to be 68%, a little over 68%.
+
+00:31:06.000 --> 00:31:18.000
+The one that's more interesting is, generally, I'm more con… I want to have more certainty. I want a probability that's closer to 100%. I can never have 100%.
+
+00:31:18.000 --> 00:31:23.000
+But again, the wider I make that, the more area that I get
+
+00:31:23.000 --> 00:31:27.000
+Two standard deviations
+
+00:31:27.000 --> 00:31:32.000
+is a little over 95%, so this is sort of a magic number
+
+00:31:32.000 --> 00:31:39.000
+Two standard deviations above and two standard deviations below, and I look at the area under that
+
+00:31:39.000 --> 00:31:44.000
+That encloses 95% of the area, 95.4
+
+00:31:44.000 --> 00:31:47.000
+And then, if I want to go 3 standard deviations
+
+00:31:47.000 --> 00:31:50.000
+then my probability increases
+
+00:31:50.000 --> 00:31:58.000
+to 99.73% when I go 3 standard deviations. And the other way of looking at that
+
+00:31:58.000 --> 00:32:07.000
+is that the probability of something falling outside of three standard deviations
+
+00:32:07.000 --> 00:32:19.000
+Either way, is going to be about 2/10 of a percent, right? 2.7%. If I subtract 99.73
+
+00:32:19.000 --> 00:32:26.000
+From one, that would be all the area that's outside of three standard deviations
+
+00:32:26.000 --> 00:32:34.000
+It gets pretty small, right? I can see it's going to be 0.27%.
+
+00:32:34.000 --> 00:32:44.000
+So that would be saying that the probability of falling outside of 3 sigma or 3 standard deviations is
+
+00:32:44.000 --> 00:32:48.000
+0.2% approximately
+
+00:32:48.000 --> 00:32:54.000
+So where do we use this term sigma when we talk about errors and
+
+00:32:54.000 --> 00:32:59.000
+Quality. Anybody know?
+
+00:32:59.000 --> 00:33:07.000
+There's a methodology that's named after Sigma. Does anybody know what it is?
+
+00:33:07.000 --> 00:33:08.000
+Six Sigma
+
+00:33:08.000 --> 00:33:21.000
+Yeah, so this is exactly, but I don't have the picture here, but you can see what they mean is if I take the same diagram and I go out, instead of going three sigma
+
+00:33:21.000 --> 00:33:26.000
+Right and left. If I go six sigma left, right and left
+
+00:33:26.000 --> 00:33:36.000
+Then the area under the curve is almost 100%, right? I can't remember the exact, but it's 99.999 something
+
+00:33:36.000 --> 00:33:51.000
+that falls outside. And so the whole idea of Six Sigma is that I want a process that's so correct that the probability of error falls outside of Six Sigma, which means it's a very, very small probability of an error.
+
+00:33:51.000 --> 00:34:08.000
+So Six Sigma process is a very accurate process, meaning that I want it to be so accurate that the probability that there's something wrong, that there's some error, falls outside of Six Sigma in the normal distribution curve
+
+00:34:08.000 --> 00:34:14.000
+So
+
+00:34:14.000 --> 00:34:23.000
+All right, so now I think we're ready. Well, any questions, anything you want me to go back over before we get into the next topic
+
+00:34:23.000 --> 00:34:31.000
+which is inferential statistic. How can we draw conclusions from the data, not just describe the data
+
+00:34:31.000 --> 00:34:35.000
+Okay, well, we'll find out
+
+00:34:35.000 --> 00:34:39.000
+So let me
+
+00:34:39.000 --> 00:34:42.000
+Hold up
+
+00:34:42.000 --> 00:35:00.000
+The next set of slides
+
+00:35:00.000 --> 00:35:02.000
+Okay
+
+00:35:02.000 --> 00:35:10.000
+So we started off, we've covered two topics. So the first topic was descriptive statistics. So we wanted to describe data
+
+00:35:10.000 --> 00:35:24.000
+We described it in terms of graphs, we described it in terms of its centrality, right? The mean, the median, and the mode. And then we want to describe it in terms of its dispersion, right? So we talked about range
+
+00:35:24.000 --> 00:35:37.000
+And standard deviation and variance. It turns out variance is not very interesting, it's just the square of the standard deviation, or looking at it the other way, standard deviation is the square root of the variation
+
+00:35:37.000 --> 00:35:40.000
+So they're basically just ones that transform and the other.
+
+00:35:40.000 --> 00:35:57.000
+And then we talked about how we can use those two numbers, or two of those numbers, the mean representing a centrality and a standard deviation to describe what we call a normal distribution. So that's what we just got through looking at
+
+00:35:57.000 --> 00:36:12.000
+And so this is going to become key to understanding this idea of inferential statistics. So now we're looking at data and based on these statistics, what can we infer? What can we tell something that we didn't know before
+
+00:36:12.000 --> 00:36:17.000
+What can we extract out of the data? What can we infer from the data?
+
+00:36:17.000 --> 00:36:20.000
+So let's look at some methodologies for that
+
+00:36:20.000 --> 00:36:28.000
+So again, it's a set of methods that use to make generalizations, estimates, predictions, or decisions
+
+00:36:28.000 --> 00:36:35.000
+Based on a population of data
+
+00:36:35.000 --> 00:36:37.000
+And
+
+00:36:37.000 --> 00:36:48.000
+statistical inference is the relationship between population and samples drawn from the population. So again, what we're interested in, the whole reason for statistics in the first place
+
+00:36:48.000 --> 00:36:52.000
+is that we're looking at
+
+00:36:52.000 --> 00:37:01.000
+something that we can't directly calculate because either the population is too large or is too inaccessible to us
+
+00:37:01.000 --> 00:37:06.000
+We take the example of the, you know, what's the average height of
+
+00:37:06.000 --> 00:37:10.000
+you know, a 30-year-old man in the United States
+
+00:37:10.000 --> 00:37:22.000
+Well, you know, it's kind of a moving target, and we couldn't possibly find all the 30-year-olds, we couldn't go in and get consent to measure them, and so there are certain populations of things we want to know about
+
+00:37:22.000 --> 00:37:34.000
+But it's just impractical or even impossible to directly measure it. And so that's then we turn to sampling, right? So we can't get all the 30-year-old men in the United States
+
+00:37:34.000 --> 00:37:37.000
+So we figure out some way to draw a sample
+
+00:37:37.000 --> 00:37:43.000
+And then we take the average of that sample, we take the sample statistic
+
+00:37:43.000 --> 00:37:57.000
+Which is the average height that we get from a sample. And then we try to infer from that what we think is the actual average or the mean of the population. What's the population parameter
+
+00:37:57.000 --> 00:38:04.000
+So this is the whole idea of statistics, and it occurs a lot, and when we're talking about data quality
+
+00:38:04.000 --> 00:38:09.000
+So there are many methods. So one method that we use a lot is what we call
+
+00:38:09.000 --> 00:38:17.000
+It's correlation is directly related to a concept we call regression, linear correlation and linear regression.
+
+00:38:17.000 --> 00:38:20.000
+So here's a very simple example
+
+00:38:20.000 --> 00:38:22.000
+We've got some data
+
+00:38:22.000 --> 00:38:24.000
+And
+
+00:38:24.000 --> 00:38:30.000
+from employees in a company, and we know how long they've been working there. That's their seniority, so
+
+00:38:30.000 --> 00:38:33.000
+Working there 2 years, four years, so these are
+
+00:38:33.000 --> 00:38:35.000
+different people in the company
+
+00:38:35.000 --> 00:38:41.000
+And then we can we know then for each of those
+
+00:38:41.000 --> 00:38:46.000
+What is the salary of those people in thousands of dollars?
+
+00:38:46.000 --> 00:38:56.000
+So here's a guy that's been there two years and he's making $37,000. Somebody there, 44 years making 45,000 and so on
+
+00:38:56.000 --> 00:38:59.000
+So what we're trying to do
+
+00:38:59.000 --> 00:39:03.000
+And when we're looking at this data
+
+00:39:03.000 --> 00:39:05.000
+Firstly, if we look at it as a graph
+
+00:39:05.000 --> 00:39:10.000
+So along the x-axis, we put
+
+00:39:10.000 --> 00:39:13.000
+The number of years of seniority
+
+00:39:13.000 --> 00:39:19.000
+And along the y-axis, we're putting in the scales the salary in thousands
+
+00:39:19.000 --> 00:39:26.000
+And so when we do that
+
+00:39:26.000 --> 00:39:28.000
+And we plot all those
+
+00:39:28.000 --> 00:39:39.000
+We see that they kind of line up, right? So the idea is there's a direct relationship. The longer the seniority, the larger the seniority value
+
+00:39:39.000 --> 00:39:48.000
+the larger the salary. And so there's some it's not perfect, right? So what we really want to do here is
+
+00:39:48.000 --> 00:39:51.000
+is understand
+
+00:39:51.000 --> 00:40:01.000
+What the correlation is here, how can we predict, given this kind of data, if we had another person that wasn't part of this
+
+00:40:01.000 --> 00:40:08.000
+And we said, okay, what's your seniority? How could we, based on what we already know
+
+00:40:08.000 --> 00:40:11.000
+predict what their salary might be
+
+00:40:11.000 --> 00:40:13.000
+So
+
+00:40:13.000 --> 00:40:24.000
+The way we go about this is that we do a calculation that's called the correlation. We're trying to correlate the seniority with the salary
+
+00:40:24.000 --> 00:40:27.000
+And the way we do that is
+
+00:40:27.000 --> 00:40:34.000
+Well, there's many ways to do it, but the most common is what's called Pearson product moment coefficient.
+
+00:40:34.000 --> 00:40:38.000
+I guess these are the guys. Pearson invented it
+
+00:40:38.000 --> 00:40:46.000
+And it's got us kind of squirrely formula, but it looks a lot like the standard deviation, right? Because
+
+00:40:46.000 --> 00:41:02.000
+What we're doing, instead of adding up the difference between each value and the mean and squaring it, instead of squaring it, remember, we've got two values. We've got an X value and a Y value. So there's an X value, x sub one
+
+00:41:02.000 --> 00:41:12.000
+And a corresponding Y value, y sub 1, like we saw before, for two-year seniority, there was a certain salary, I think it was 37, something like that
+
+00:41:12.000 --> 00:41:26.000
+Anyway, so in the numerator, we add up all those products, the products of the difference between the X mean and the X value times the difference between the Y mean and the Y value
+
+00:41:26.000 --> 00:41:33.000
+And then we divide that by the standard deviations of x and y times n minus 1.
+
+00:41:33.000 --> 00:41:39.000
+So, I mean, that's just the form. You don't need to memorize that, but there is a formula for it
+
+00:41:39.000 --> 00:41:45.000
+Where X bar represents the average X value, Y bar is the average y value
+
+00:41:45.000 --> 00:41:53.000
+S sub x is the standard deviation of the x values. S sub y is the standard deviation of the y values
+
+00:41:53.000 --> 00:42:02.000
+And when we calculate this number, mathematically, it turns out that this will always have to be a number between 1 and minus 1.
+
+00:42:02.000 --> 00:42:08.000
+And it's called the correlation coefficient. And the way we interpret it is this
+
+00:42:08.000 --> 00:42:17.000
+If the number is very large, that is this coefficient falls between 0.8 and 1,
+
+00:42:17.000 --> 00:42:28.000
+then we consider that a high positive correlation. That means that as X gets bigger, Y gets bigger in a predictable amount
+
+00:42:28.000 --> 00:42:33.000
+In other words, they correlate very closely in a predictive kind of way
+
+00:42:33.000 --> 00:42:46.000
+And on the other hand, there could be a negative, but it's still a high negative. In other words, if this coefficient turns out to be between minus 1 and minus 0.8, the other end
+
+00:42:46.000 --> 00:42:56.000
+It's a high negative prediction, which just means that the larger, as X gets larger, Y gets smaller, but it gets smaller by a predictable amount.
+
+00:42:56.000 --> 00:43:05.000
+The problem we run into is that this coefficient falls between minus 0.8 and plus 0.8 in between
+
+00:43:05.000 --> 00:43:12.000
+These values, then it means it's not that it's not very predictive.
+
+00:43:12.000 --> 00:43:18.000
+In other words, we don't find this strong correlation between changes in X and changes in Y.
+
+00:43:18.000 --> 00:43:21.000
+So this is what we're looking for
+
+00:43:21.000 --> 00:43:34.000
+Now, if we take this one over here and we do that calculation
+
+00:43:34.000 --> 00:43:38.000
+If we calculate the correlation in this little table here
+
+00:43:38.000 --> 00:43:44.000
+which again excel to the rescue, right? So there's a there's a function called coral
+
+00:43:44.000 --> 00:43:47.000
+And we just give it those sets of values
+
+00:43:47.000 --> 00:43:53.000
+A1 through A6 and B1 through B6
+
+00:43:53.000 --> 00:43:55.000
+Although
+
+00:43:55.000 --> 00:43:58.000
+One of six, I don't know
+
+00:43:58.000 --> 00:44:08.000
+Should be 8. I have to look at that. But anyway, the correlation coefficient here for these are highly correlated, as we saw
+
+00:44:08.000 --> 00:44:26.000
+In other words, we go back to that graph and we see as x goes up, Y goes up in a predictable amount. So this is a very high correlation. We don't usually get this, but this is almost a 98% correlation between X and Y
+
+00:44:26.000 --> 00:44:28.000
+So it's a high positive prediction
+
+00:44:28.000 --> 00:44:35.000
+So again, if we go back to our formula, I mean, if we go back to our data
+
+00:44:35.000 --> 00:44:38.000
+That means when we have a high
+
+00:44:38.000 --> 00:44:43.000
+positive or a high negative correlation, that means those
+
+00:44:43.000 --> 00:44:48.000
+If we, I mean, quickly go back
+
+00:44:48.000 --> 00:44:51.000
+That this picture
+
+00:44:51.000 --> 00:44:56.000
+Falls pretty much in a straight line, right? Even though it's a little crooked in places
+
+00:44:56.000 --> 00:45:02.000
+We can see that there's a steady increase, and Y is there's a steady increase in X
+
+00:45:02.000 --> 00:45:07.000
+And so how can we characterize that? So
+
+00:45:07.000 --> 00:45:13.000
+go through, and we've calculated the correlation coefficient, which is 97
+
+00:45:13.000 --> 00:45:27.000
+So it's high positive. We can actually turn that into a graph. We can model this with a straight line. And you know the formula for a straight line in the plane in the Cartesian coordinates
+
+00:45:27.000 --> 00:45:30.000
+Is the y value is always
+
+00:45:30.000 --> 00:45:33.000
+A times X plus B
+
+00:45:33.000 --> 00:45:36.000
+This is the formula for a straight line in the plane
+
+00:45:36.000 --> 00:45:43.000
+Where B is where the line crosses the y-axis
+
+00:45:43.000 --> 00:45:47.000
+And A tells me how the line either goes up or goes down
+
+00:45:47.000 --> 00:45:59.000
+And so what we want to do is use this correlation. So the correlation coefficient we've already calculated is the coefficient A that we need. That's what we're looking for.
+
+00:45:59.000 --> 00:46:03.000
+A is 1.97. We already calculated that
+
+00:46:03.000 --> 00:46:09.000
+And again, we can use Excel
+
+00:46:09.000 --> 00:46:17.000
+Now, the B, what we need is the B is the y-intercept we call it, where it crosses the y-axis
+
+00:46:17.000 --> 00:46:24.000
+We can calculate that by taking the mean value of Y and subtracting A times the mean value of X
+
+00:46:24.000 --> 00:46:26.000
+And when we do that
+
+00:46:26.000 --> 00:46:41.000
+We get B to be 34.95. So we get a formula for a line that's like this. We've got a line that's y is equal to 1.97 times x plus 34.9
+
+00:46:41.000 --> 00:46:45.000
+So what if we draw that line
+
+00:46:45.000 --> 00:46:48.000
+Well, here's the here's the beauty of that
+
+00:46:48.000 --> 00:46:55.000
+We've come up with a way of approximating this formula for approximating
+
+00:46:55.000 --> 00:47:00.000
+predicting values. And so let's compare it against the actual values
+
+00:47:00.000 --> 00:47:11.000
+So if we go over our actual value was that if the seniority was two years, we were getting that the salary was 37. If we plug two into this formula
+
+00:47:11.000 --> 00:47:16.000
+We get that it's 38.9, so it's fairly close, it's a little higher
+
+00:47:16.000 --> 00:47:22.000
+If we look at the next one where x is equal to four
+
+00:47:22.000 --> 00:47:29.000
+We predict that the salary would be $42.8, the actual was 45.
+
+00:47:29.000 --> 00:47:36.000
+And then if we do five, seven, we get these values. Now
+
+00:47:36.000 --> 00:47:46.000
+So what's the point, right? I already knew what the values were. So again, what we're trying to do is we're trying to use data to predict new values, right?
+
+00:47:46.000 --> 00:47:49.000
+So now let's suppose, you know.
+
+00:47:49.000 --> 00:47:56.000
+the actual values only have certain seniorities. But what if we looked at
+
+00:47:56.000 --> 00:48:00.000
+A seniority of eight. In other words, that was a value that we didn't have.
+
+00:48:00.000 --> 00:48:13.000
+But now what we can do is say, well, if someone had 8 years of seniority, we would predict that their salary would be about $50.7 thousand dollars
+
+00:48:13.000 --> 00:48:18.000
+So again, what we can do based on the data we have
+
+00:48:18.000 --> 00:48:29.000
+In this case, if we have a strong linear correlation, we can use that to create a formula that can predict values that we didn't have already
+
+00:48:29.000 --> 00:48:35.000
+And if we look at this graphically
+
+00:48:35.000 --> 00:48:42.000
+This is the line that we calculated and here's the actual value. Remember the dots that we had before
+
+00:48:42.000 --> 00:48:45.000
+And so what does this line represent?
+
+00:48:45.000 --> 00:48:50.000
+It's called the least squares fit, and the reason for that is
+
+00:48:50.000 --> 00:48:53.000
+This particular line
+
+00:48:53.000 --> 00:48:59.000
+Is the
+
+00:48:59.000 --> 00:49:05.000
+That if we calculated the distance between each one of those dots
+
+00:49:05.000 --> 00:49:11.000
+And the line
+
+00:49:11.000 --> 00:49:16.000
+And we took the square of those distances
+
+00:49:16.000 --> 00:49:24.000
+then that, the sum of all those would be the least possible. In other words, it's the best fit that we could put in there to minimize
+
+00:49:24.000 --> 00:49:29.000
+The distances between the line and each of the values
+
+00:49:29.000 --> 00:49:34.000
+So that's what this formula will give us.
+
+00:49:34.000 --> 00:49:40.000
+So it's approximately 2 times x plus 35.
+
+00:49:40.000 --> 00:49:49.000
+So that now becomes a particular, so again, we're inferring now, based on the data that we were given initially
+
+00:49:49.000 --> 00:49:53.000
+We can use that to infer new data that we didn't have before
+
+00:49:53.000 --> 00:50:02.000
+In other words, we're being predictive or inferring new values, inferential statistics
+
+00:50:02.000 --> 00:50:04.000
+Okay, everybody good with that?
+
+00:50:04.000 --> 00:50:14.000
+Yeah, you know, it's the first time that I see Pearson correlation value being used instead of the M slope
+
+00:50:14.000 --> 00:50:15.000
+Well, it is the slope, yeah.
+
+00:50:15.000 --> 00:50:17.000
+in the linear function
+
+00:50:17.000 --> 00:50:18.000
+Well.
+
+00:50:18.000 --> 00:50:20.000
+Yeah, so it's pretty, pretty clever
+
+00:50:20.000 --> 00:50:21.000
+And then
+
+00:50:21.000 --> 00:50:24.000
+It gives you the slope of the line
+
+00:50:24.000 --> 00:50:28.000
+Yeah, because we have the other method, the slop method
+
+00:50:28.000 --> 00:50:32.000
+And I was thinking how close may they come
+
+00:50:32.000 --> 00:50:33.000
+Dude
+
+00:50:33.000 --> 00:50:41.000
+Well, they're the same. So, again, the difference is this. Just the correlation coefficient by itself, the Pearson correlation
+
+00:50:41.000 --> 00:50:50.000
+is just another descriptive thing. It's just describing how well those correlate, the values that you already have correlate
+
+00:50:50.000 --> 00:50:56.000
+But when I put it into a regression formula, in this case a simple line formula.
+
+00:50:56.000 --> 00:51:00.000
+It now becomes predictive of other values
+
+00:51:00.000 --> 00:51:07.000
+So the correlation coefficient by itself doesn't predict anything. It just tells you how much correlation you have between x and y
+
+00:51:07.000 --> 00:51:14.000
+But when I put it into this linear formula, now I've got a linear regression formula that will predict
+
+00:51:14.000 --> 00:51:19.000
+other values that I didn't have before, so now it becomes inferential
+
+00:51:19.000 --> 00:51:21.000
+Really, I like it
+
+00:51:21.000 --> 00:51:23.000
+Yeah.
+
+00:51:23.000 --> 00:51:25.000
+Not a lot of people
+
+00:51:25.000 --> 00:51:31.000
+Any other questions or comments before we move on?
+
+00:51:31.000 --> 00:51:33.000
+Okay.
+
+00:51:33.000 --> 00:51:39.000
+So this is one example of inferential how we infer things from data we already have
+
+00:51:39.000 --> 00:51:46.000
+Now, where we want to get to, though, is we want to get back to our normal distribution and our confidence that we talked about earlier.
+
+00:51:46.000 --> 00:51:49.000
+And again.
+
+00:51:49.000 --> 00:51:51.000
+You'll remember
+
+00:51:51.000 --> 00:51:54.000
+Maybe you don't remember, but
+
+00:51:54.000 --> 00:51:58.000
+We have this issue
+
+00:51:58.000 --> 00:52:06.000
+that we have point estimates from a sample. In other words, we have a sample statistic, because again, we're dealing with problems
+
+00:52:06.000 --> 00:52:13.000
+Where we can't measure directly the entire population
+
+00:52:13.000 --> 00:52:18.000
+So we have to depend on samples. So this is just nomenclature. So we call
+
+00:52:18.000 --> 00:52:23.000
+The sample statistic, now they're calling it a point estimate
+
+00:52:23.000 --> 00:52:32.000
+But then we know that the population has some actual value. We just don't know what it is and that's called the population parameter.
+
+00:52:32.000 --> 00:52:37.000
+And usually the thing we're interested in is the mean value, some mean value statistic
+
+00:52:37.000 --> 00:52:43.000
+So we can take samples and calculate the mean value in a sample
+
+00:52:43.000 --> 00:52:52.000
+And what we're trying to infer, what we're trying to predict is what would be the mean of the entire population based on sample
+
+00:52:52.000 --> 00:53:06.000
+And we know that it's not always going to be the same, right? Because we expect because we're only dealing with the sample of the population, that its mean is going to be different than what the actual population mean is
+
+00:53:06.000 --> 00:53:08.000
+And we call that the sampling error
+
+00:53:08.000 --> 00:53:15.000
+And so, again, in order to make inferences, we have to estimate the sampling error
+
+00:53:15.000 --> 00:53:21.000
+Because we don't… we don't know the actual meaning of the entire population
+
+00:53:21.000 --> 00:53:27.000
+So there's a very important theorem called the central limit theorem
+
+00:53:27.000 --> 00:53:33.000
+And it makes this claim, and this is the foundation of inferential statistics
+
+00:53:33.000 --> 00:53:42.000
+And we're looking at random samples of a particular size and of different sizes, but for
+
+00:53:42.000 --> 00:53:52.000
+For one particular value of sample size, we're looking at all the possible samples we could draw. So suppose we were looking at n equal 10
+
+00:53:52.000 --> 00:54:00.000
+then we're saying, okay, consider all the possible ways of drawing 10 samples of size 10 out of the population
+
+00:54:00.000 --> 00:54:06.000
+And then look at the samples of size 11 and size 12 and so forth
+
+00:54:06.000 --> 00:54:09.000
+So here's what the theorem says
+
+00:54:09.000 --> 00:54:16.000
+It says that the sample mean, in other words, the means that I'm getting from the sample
+
+00:54:16.000 --> 00:54:19.000
+Form a normal distribution
+
+00:54:19.000 --> 00:54:25.000
+Around the mean equal to the population mean. In other words
+
+00:54:25.000 --> 00:54:32.000
+go back to the dart throwing thing, right? We talked about the other day, I'm throwing darts at a target
+
+00:54:32.000 --> 00:54:34.000
+And
+
+00:54:34.000 --> 00:54:37.000
+What I'm saying here is that
+
+00:54:37.000 --> 00:54:40.000
+If I
+
+00:54:40.000 --> 00:54:42.000
+If I pick
+
+00:54:42.000 --> 00:54:51.000
+Let's go back to the example of size 10. So I pull a sample of size 10 out of this population, calculate its mean
+
+00:54:51.000 --> 00:54:54.000
+It'll have some mean value
+
+00:54:54.000 --> 00:55:00.000
+And then I do another sample of size 10, and it has something about it. So now I've got all of these numbers
+
+00:55:00.000 --> 00:55:07.000
+And so of means of the samples of size 10, what this theorem says is
+
+00:55:07.000 --> 00:55:18.000
+That even though I don't know the mean of the population, these sample means are normally distributed around that mean
+
+00:55:18.000 --> 00:55:25.000
+So all of the samples of size 10, I take those means
+
+00:55:25.000 --> 00:55:38.000
+That set of numbers is normally distributed around the normal distribution where the mean of the normal distribution is the actual population mean that I'm looking for
+
+00:55:38.000 --> 00:55:40.000
+And
+
+00:55:40.000 --> 00:55:43.000
+The standard deviation
+
+00:55:43.000 --> 00:55:47.000
+of that normal distribution
+
+00:55:47.000 --> 00:55:51.000
+Is the standard deviation
+
+00:55:51.000 --> 00:55:58.000
+of the sample divided by the size of the sample
+
+00:55:58.000 --> 00:56:04.000
+So I get a normal distribution that looks like this.
+
+00:56:04.000 --> 00:56:10.000
+For a normally distributed
+
+00:56:10.000 --> 00:56:23.000
+What the central limit theorem is telling me is for this curve is for a particular sample size. Again, say this is for sample sizes of 10. If I take all of those samples of size 10
+
+00:56:23.000 --> 00:56:36.000
+Then the distribution of those sample means will form a normal distribution like this where mu in the middle of that standard deviation, sorry.
+
+00:56:36.000 --> 00:56:46.000
+The middle of that normal distribution will be what I'm looking for. It's clustering around the actual mean of the population
+
+00:56:46.000 --> 00:56:51.000
+Because the samples are getting me close to the mean, but I don't know which ones are
+
+00:56:51.000 --> 00:56:56.000
+How close to what they are, other than through the standard deviation
+
+00:56:56.000 --> 00:57:00.000
+So
+
+00:57:00.000 --> 00:57:03.000
+And so what happens is this
+
+00:57:03.000 --> 00:57:06.000
+By taking these
+
+00:57:06.000 --> 00:57:10.000
+If the population
+
+00:57:10.000 --> 00:57:15.000
+is normally distributed, then when I take these samples
+
+00:57:15.000 --> 00:57:28.000
+The sample distribution looks like this. In other words, I'm getting closer and closer to the actual shape, or I'm sorry, the closer and closer to the actual mean of the population
+
+00:57:28.000 --> 00:57:34.000
+As I take larger samples, because you can see that the standard error or the standard
+
+00:57:34.000 --> 00:57:38.000
+deviation of my sample means
+
+00:57:38.000 --> 00:57:42.000
+Is the standard deviation of the population
+
+00:57:42.000 --> 00:57:47.000
+divided by the square root of the sample size
+
+00:57:47.000 --> 00:57:51.000
+So all this means is that the larger my sample
+
+00:57:51.000 --> 00:57:59.000
+the less error that I… in other words, the less variation that I'm going to see in these samples of size N.
+
+00:57:59.000 --> 00:58:08.000
+So this is extremely powerful theorem that drives all of the things that we're going to do with inferential statistics
+
+00:58:08.000 --> 00:58:16.000
+And it really talks, it's really talking about the power of sampling
+
+00:58:16.000 --> 00:58:18.000
+Let's look at an example here
+
+00:58:18.000 --> 00:58:20.000
+So
+
+00:58:20.000 --> 00:58:27.000
+It says the manager of large candle manufacturing plant estimates that on average, each household
+
+00:58:27.000 --> 00:58:30.000
+Spends $20 a year buying candles
+
+00:58:30.000 --> 00:58:36.000
+A research firm interviews 300 households at random about their candle purchases
+
+00:58:36.000 --> 00:58:39.000
+And the data shows
+
+00:58:39.000 --> 00:58:48.000
+that from the 300 samples of households that they interviewed, the average was actually $16 a year
+
+00:58:48.000 --> 00:58:51.000
+of candle purchases
+
+00:58:51.000 --> 00:58:58.000
+And that the standard deviation of that sample was $10.
+
+00:58:58.000 --> 00:58:59.000
+So
+
+00:58:59.000 --> 00:59:08.000
+What I can do, then, is… does this sample support or contradict the manager's estimate of $20 a year?
+
+00:59:08.000 --> 00:59:14.000
+So well $16 is close. Let's see what it says. How do we analyze this
+
+00:59:14.000 --> 00:59:29.000
+So, if these candle purchases are normally distributed around a mean of $20, then we expect the sample of 300 to be normally distributed about the mean of $20. That was what the central theorem said
+
+00:59:29.000 --> 00:59:32.000
+If I'm sampling a population
+
+00:59:32.000 --> 00:59:41.000
+that those samples tend… their means tend to normally distribute around the actual mean of the population
+
+00:59:41.000 --> 00:59:50.000
+So I calculate the standard error of 300. So it's going to be the standard deviation
+
+00:59:50.000 --> 00:59:59.000
+Of the population, and since we don't know the real standard deviation of the population, we're going to use the standard deviation of the
+
+00:59:59.000 --> 01:00:01.000
+of the sample
+
+01:00:01.000 --> 01:00:11.000
+is 10, and the square root of 300, so I calculate that. That's .577
+
+01:00:11.000 --> 01:00:18.000
+And the z-score of that is minus 6.9
+
+01:00:18.000 --> 01:00:28.000
+So that the probability that the sample mean differs from the population mean is almost seven standard deviations, is almost zero
+
+01:00:28.000 --> 01:00:29.000
+So
+
+01:00:29.000 --> 01:00:34.000
+That means that the manufacturer's guess
+
+01:00:34.000 --> 01:00:44.000
+that the average purchasing price for candles of households is $20 is way, way off
+
+01:00:44.000 --> 01:00:46.000
+Right? Because
+
+01:00:46.000 --> 01:00:59.000
+The better guess would be that we take the mean that we got from the sample, and we say, okay, let's look at 2 standard deviations on either side of 16
+
+01:00:59.000 --> 01:01:12.000
+And that would be between $14.84 and $17.15. And remember what we said in a standard, I'm sorry, in a normal distribution
+
+01:01:12.000 --> 01:01:14.000
+If I go
+
+01:01:14.000 --> 01:01:19.000
+Standard deviations on either side of the mean
+
+01:01:19.000 --> 01:01:25.000
+Then that encloses just over 95% of the probability
+
+01:01:25.000 --> 01:01:31.000
+So the better guess would be this, is I look at that sample of 300
+
+01:01:31.000 --> 01:01:35.000
+And it gives me a mean of $16
+
+01:01:35.000 --> 01:01:41.000
+And then I go to standard deviations on either side, plus or minus two standard deviations
+
+01:01:41.000 --> 01:01:53.000
+I'm sorry, standard errors, I shouldn't say standard deviation, they're standard errors, but they are standard deviations of the sample distribution.
+
+01:01:53.000 --> 01:02:05.000
+And so that gives me the 14.84 and the 17.15. And so I can infer that 95% of the time
+
+01:02:05.000 --> 01:02:18.000
+That are 5% of the time, the actual population mean would fall outside of that. So there's a 95% chance that the actual mean of the population, which is
+
+01:02:18.000 --> 01:02:27.000
+of all the people that buy candles, their average purchase price will fall between 14.84 and 17.15.
+
+01:02:27.000 --> 01:02:43.000
+So this is an example of what we would call hypothesis testing. In other words, somebody guessed, this guy guessed, oh, I'm manufacturing candles. I think, you know, most people, most households spend about $20 a year buying candles
+
+01:02:43.000 --> 01:02:53.000
+I try to substantiate that by going out and doing a sample, which is a fairly large sample. I go and talk to 300 households, and I find that actually
+
+01:02:53.000 --> 01:03:01.000
+They're on their average of those 300 households, their average purchase is
+
+01:03:01.000 --> 01:03:03.000
+dollars a year
+
+01:03:03.000 --> 01:03:14.000
+And then, what's the standard deviation for that sample or the standard error for that sample? Turns out to be about 57, 58 cents
+
+01:03:14.000 --> 01:03:17.000
+So what it's really saying is
+
+01:03:17.000 --> 01:03:21.000
+that based on the sample of 300
+
+01:03:21.000 --> 01:03:35.000
+that I can predict that there's a 95% chance that the actual spending of a household falls between 14.84 and 17.15.
+
+01:03:35.000 --> 01:03:44.000
+It could have been 20, but it's not a very good guess, because only 5% of the time will it fall out of that range
+
+01:03:44.000 --> 01:03:56.000
+And that's actually $20 is pretty far out of that range. So it's probably a very, very small chance that again, we can't rule it out. We can never be certain when we're using statistics
+
+01:03:56.000 --> 01:04:03.000
+But what we can say is we can have a 95% confidence based on the central limit theorem
+
+01:04:03.000 --> 01:04:10.000
+the actual population mean, which in this case is the actual household purchases of candles
+
+01:04:10.000 --> 01:04:15.000
+falls between those two numbers, 14.84 and 17.1
+
+01:04:15.000 --> 01:04:33.000
+So we can either say, forget about the prediction and just say, what do we think is, how do we estimate the annual purchases of candles in the population? We just go out. In either case, we take the sample of 300
+
+01:04:33.000 --> 01:04:35.000
+And it depends on how we're interpreting it
+
+01:04:35.000 --> 01:04:47.000
+If we're interpreting as a hypothesis test, we would say this guy that predicted $20 is probably wrong. There's very small chance that he's right at $2
+
+01:04:47.000 --> 01:04:55.000
+And what we can say is, what's probably right is that it's between 14.84 and 17.1
+
+01:04:55.000 --> 01:04:58.000
+So this is how we use
+
+01:04:58.000 --> 01:05:00.000
+sampling
+
+01:05:00.000 --> 01:05:10.000
+To either test hypothesis or give us estimates of the value that we're looking for.
+
+01:05:10.000 --> 01:05:13.000
+Does that make sense?
+
+01:05:13.000 --> 01:05:15.000
+Yes, you bet
+
+01:05:15.000 --> 01:05:21.000
+No, there's a lot of numbers there.
+
+01:05:21.000 --> 01:05:24.000
+Okay, so
+
+01:05:24.000 --> 01:05:32.000
+That's going to lead us to this idea of confidence intervals. And I think before we do that, and I mean, it's probably far enough to go today
+
+01:05:32.000 --> 01:05:36.000
+Again, the big thing that I wanted to cover today
+
+01:05:36.000 --> 01:05:38.000
+Besides the linear regression
+
+01:05:38.000 --> 01:05:41.000
+is the central limit theorem
+
+01:05:41.000 --> 01:05:43.000
+It's so powerful.
+
+01:05:43.000 --> 01:05:47.000
+I've got this population
+
+01:05:47.000 --> 01:05:51.000
+That I'm assuming is normally distributed
+
+01:05:51.000 --> 01:05:58.000
+So I don't see any reason not to assume that candle purchases among households is a normally distributed thing
+
+01:05:58.000 --> 01:06:11.000
+And so what I want to be able to do is the central limit theorem tells me for a certain size sample, in this case, the sample size of 300
+
+01:06:11.000 --> 01:06:27.000
+If I took all of those 300 samples, I mean, all possible samples of size 300, it would form a normal distribution that has the same center as the population mean. In other words, the mean of the 300 size sample distribution
+
+01:06:27.000 --> 01:06:32.000
+is the same as the mean of the population that I'm taking the samples from
+
+01:06:32.000 --> 01:06:37.000
+But here's the difference, and you can see in the shape of the normal distribution curve
+
+01:06:37.000 --> 01:06:40.000
+is
+
+01:06:40.000 --> 01:06:52.000
+Samples are normally distributed around the mean of the population, but its standard deviation or calling it a standard error. In other words, how much off
+
+01:06:52.000 --> 01:06:53.000
+The samples
+
+01:06:53.000 --> 01:07:03.000
+Is the standard deviation of the population divided by the square root of the size of the sample
+
+01:07:03.000 --> 01:07:05.000
+Now
+
+01:07:05.000 --> 01:07:13.000
+We're cheating just a little bit here, in that, again, not only do we not know the mean of the population mu, that's what we're trying to find
+
+01:07:13.000 --> 01:07:16.000
+We don't actually know the standard deviation
+
+01:07:16.000 --> 01:07:21.000
+of that population either. So what we do as a substitute
+
+01:07:21.000 --> 01:07:27.000
+For standard deviation of the population, as we take the standard deviation of the mean
+
+01:07:27.000 --> 01:07:31.000
+And you'll notice, I mean, I have standard deviation of the sample
+
+01:07:31.000 --> 01:07:37.000
+And so they kind of glossed over that in this example that we looked at
+
+01:07:37.000 --> 01:07:42.000
+But that's what we do, and that's the reason he said here
+
+01:07:42.000 --> 01:07:50.000
+You'll notice that it says that the standard error for size 300 is the standard deviation of the population
+
+01:07:50.000 --> 01:08:04.000
+Divided by the square root of 300, but since we don't know the square root, we don't know the standard deviation of the population, you'll notice he's got this approximation sign. It's approximately
+
+01:08:04.000 --> 01:08:11.000
+10, which was the standard deviation of the sample divided by the square root of the sample size
+
+01:08:11.000 --> 01:08:18.000
+So we're doing a little cheating here on the central limit theorem, but it's all that we have to work with
+
+01:08:18.000 --> 01:08:24.000
+So again, this diagram is indicates the power of sampling
+
+01:08:24.000 --> 01:08:29.000
+And you can see as we get bigger and bigger samples
+
+01:08:29.000 --> 01:08:33.000
+that error, the difference between what the sample
+
+01:08:33.000 --> 01:08:43.000
+distribution mean is from the actual mean of the population, that curve gets skinnier and skinnier, and the top of it gets taller and taller
+
+01:08:43.000 --> 01:08:48.000
+Obviously, if the sample size was the actual size of the population
+
+01:08:48.000 --> 01:08:52.000
+then it would actually collapse onto that dotted line
+
+01:08:52.000 --> 01:08:58.000
+So again, the larger the samples, the more power that we have
+
+01:08:58.000 --> 01:09:05.000
+In trying to determine our unknown, obviously
+
+01:09:05.000 --> 01:09:07.000
+Okay
+
+01:09:07.000 --> 01:09:10.000
+So
+
+01:09:10.000 --> 01:09:23.000
+I'm going to leave it there. I did post and you've got an assignment out there that exercises some of these things. We'll cover on Thursday we'll cover the confidence intervals
+
+01:09:23.000 --> 01:09:31.000
+But you should be able to do most all the problems with what we've covered so far in the lectures
+
+01:09:31.000 --> 01:09:35.000
+Any questions or comments before we leave today?
+
+01:09:35.000 --> 01:09:42.000
+Tober, any chance we can get the answers for the midterm exams
+
+01:09:42.000 --> 01:09:43.000
+Please
+
+01:09:43.000 --> 01:09:48.000
+Yeah, I can release that now that everybody
+
+01:09:48.000 --> 01:09:49.000
+Okay.
+
+01:09:49.000 --> 01:09:51.000
+Yeah, because I just need to just go through and just make sure I understand exactly where I messed up, because, yeah.
+
+01:09:51.000 --> 01:09:55.000
+Okay, well, I'll go turn off that setting where you can go ahead and look at it
+
+01:09:55.000 --> 01:09:56.000
+All right, thanks.
+
+01:09:56.000 --> 01:09:58.000
+Okay, because it'd be good to just understand where I went wrong and
+
+01:09:58.000 --> 01:09:59.000
+Sure. Okay.
+
+01:09:59.000 --> 01:10:02.000
+and learn a bit from it. Thank you.
+
+01:10:02.000 --> 01:10:06.000
+Anything else
+
+01:10:06.000 --> 01:10:11.000
+All right, if not, I'm going to stop the recording and
+

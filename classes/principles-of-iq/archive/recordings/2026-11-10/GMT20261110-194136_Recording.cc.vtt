@@ -1,0 +1,1700 @@
+WEBVTT
+
+00:00:04.000 --> 00:00:08.000
+Okay, well, welcome everyone. Let's go ahead and get started.
+
+00:00:08.000 --> 00:00:14.000
+So I'm planned for finishing out the semester is that we will
+
+00:00:14.000 --> 00:00:19.000
+I'm going to go over a couple of sessions to refresh our memories about
+
+00:00:19.000 --> 00:00:27.000
+How we do data quality assessment and in particular, get into this area of data quality metrics
+
+00:00:27.000 --> 00:00:30.000
+And probably what we'll do is revisit
+
+00:00:30.000 --> 00:00:35.000
+Some of the work that you did previously on finding data quality requirements
+
+00:00:35.000 --> 00:00:39.000
+And see if we can perform some actual measurements
+
+00:00:39.000 --> 00:00:48.000
+And then also get into some of the newer techniques in data quality, including the use of AI.
+
+00:00:48.000 --> 00:00:58.000
+So, today, let me get started with the traditional data quality assessment and preparation, and then we'll talk about metrics.
+
+00:00:58.000 --> 00:01:07.000
+So some of this we've covered in other sessions, but I think it doesn't hurt to keep going over this
+
+00:01:07.000 --> 00:01:12.000
+Because this is sort of the bread and butter. If you get into any situation where you're
+
+00:01:12.000 --> 00:01:24.000
+doing data quality assessment, or you're monitoring or managing data quality assessment, helping design data quality assessment product, excuse me
+
+00:01:24.000 --> 00:01:30.000
+programs, then I think all this would be very helpful for you
+
+00:01:30.000 --> 00:01:39.000
+So let's first start talking about data quality assessment. And we have, I think to some extent before, but I like to think of it as a triangle because
+
+00:01:39.000 --> 00:01:44.000
+In order to really do a true assessment, you need what are the requirements
+
+00:01:44.000 --> 00:01:48.000
+What are the requirements? Remember you
+
+00:01:48.000 --> 00:01:53.000
+In the previous example, or a previous exercise
+
+00:01:53.000 --> 00:02:09.000
+You actually did some profiling and you did this the opposite way, which is often the case. When you don't have data quality requirements, then what you often do is profile the data. And I think some of you use OpenRefine and some of the other
+
+00:02:09.000 --> 00:02:11.000
+tools
+
+00:02:11.000 --> 00:02:21.000
+to look at what the data, what was in the data, and then deduce from that what you thought would be the correct data requirements. So the arrows go both ways
+
+00:02:21.000 --> 00:02:27.000
+If the world were perfect, then someone would give you the requirements, and then you would
+
+00:02:27.000 --> 00:02:31.000
+profile and see how well the requirements were being met
+
+00:02:31.000 --> 00:02:43.000
+But in many cases, like in our exercise that we did, you're just given data and you start by profiling that data and then try to deduce what you think the requirements should be.
+
+00:02:43.000 --> 00:03:00.000
+And then the third part, though, is the data architecture. And of course, for our simple assignments, that doesn't come into play very much. But when you get into more complex systems, especially when people are using relational database management systems that have a lot of tables
+
+00:03:00.000 --> 00:03:16.000
+Then it gets more complex. And there you have to look and assess whether the structure of the data really supports what you're trying to do. So these three things all work together, and they can all go either way
+
+00:03:16.000 --> 00:03:31.000
+Your profiling statistics can help you design a data architecture, or if you have a data architecture, it can help you understand how to look at the data. So, the arrows are always going both ways, depending on
+
+00:03:31.000 --> 00:03:33.000
+the situation that you end up in
+
+00:03:33.000 --> 00:03:41.000
+And it could be any of those. You might be starting completely fresh and the very first thing you're doing is designing a data architecture for a system
+
+00:03:41.000 --> 00:03:51.000
+In which case, you would then be producing the data requirements and then profiling the data once it's loaded into the system.
+
+00:03:51.000 --> 00:03:55.000
+So Information Quality Assessment. Now
+
+00:03:55.000 --> 00:04:06.000
+Remember, when we make this distinction between data quality and information quality. So data quality is we need requirements and data quality assessment, we're saying
+
+00:04:06.000 --> 00:04:12.000
+Do the data meet the requirements? So, data quality is
+
+00:04:12.000 --> 00:04:16.000
+When data meets the data quality requirements.
+
+00:04:16.000 --> 00:04:23.000
+So this… remember, we talked last time about this difference between quality assurance and quality control.
+
+00:04:23.000 --> 00:04:39.000
+So another way to think about data quality with respect to information quality is to think of data quality assessment as a quality assurance process. You're looking at the parts, you're looking at the data that's coming into the system
+
+00:04:39.000 --> 00:04:47.000
+And you're profiling it and seeing if it meets the requirements. We have very specific requirements in terms of
+
+00:04:47.000 --> 00:04:49.000
+These data quality dimensions
+
+00:04:49.000 --> 00:05:06.000
+On the other hand, information quality, remember, is about producing value from the data. So it sort of sits inside and you think of it as a quality assurance process that while I'm building, but then when I get to a particular product
+
+00:05:06.000 --> 00:05:18.000
+Then I'm looking to see is that product, that information product or information service that I'm building, is it meeting the consumer requirements
+
+00:05:18.000 --> 00:05:27.000
+In other words, is it creating value for those users and consequently, is it creating value for the organization?
+
+00:05:27.000 --> 00:05:43.000
+So again, information quality is much broader, and you can think of information quality as the quality control, something that I look at when I get to the final product of whatever I'm building, whatever kind of information product
+
+00:05:43.000 --> 00:05:51.000
+Our information service I'm building is that product or service meeting the requirements of the consumers
+
+00:05:51.000 --> 00:05:59.000
+And so it's a different kind of requirements. So for information quality, it's not so much about completeness and timeliness and missing values
+
+00:05:59.000 --> 00:06:11.000
+It's more about is that product or service meeting the needs of the consumer, whatever their requirements are, and those could be different.
+
+00:06:11.000 --> 00:06:22.000
+We know that we need good data going into, so we do need data quality. We need to be sure that the data going into the product or service is good
+
+00:06:22.000 --> 00:06:25.000
+But, again
+
+00:06:25.000 --> 00:06:34.000
+We can think of these two things as, like, quality assurance, being sure that the parts are going to fit together so that when we build the product
+
+00:06:34.000 --> 00:06:39.000
+then the quality control will succeed
+
+00:06:39.000 --> 00:06:49.000
+And so remember we talked about this IQ gap in that the gap is that many people just focus on the data quality cleaning
+
+00:06:49.000 --> 00:06:56.000
+And they don't really relate the data and the steps they're doing to
+
+00:06:56.000 --> 00:07:02.000
+quality assured the data with what the quality control requirements, that is, what
+
+00:07:02.000 --> 00:07:07.000
+What kind of feedback do we need to get from the data product
+
+00:07:07.000 --> 00:07:19.000
+users to build a better product. And so that's where we get into product information quality product or information product management
+
+00:07:19.000 --> 00:07:34.000
+We talked a little bit about this before, profiling techniques, like things that we do typically or distinct value, count, look for invalid values, redundancy analysis, frequency distributions, pattern matching
+
+00:07:34.000 --> 00:07:44.000
+Value ranges and outliers and table and cross table links
+
+00:07:44.000 --> 00:07:45.000
+Alright, let me get mine
+
+00:07:45.000 --> 00:07:49.000
+Cursor adjusted here
+
+00:07:49.000 --> 00:07:51.000
+And
+
+00:07:51.000 --> 00:07:56.000
+Referential integrity, so let's talk a little bit about the unique values, this
+
+00:07:56.000 --> 00:08:04.000
+Again, most of this is centered around tabular format, which most data is in a tabular format
+
+00:08:04.000 --> 00:08:11.000
+Even if it's in a relational database system, that's comprises a whole set of tables
+
+00:08:11.000 --> 00:08:15.000
+that are related to each other, linked together through foreign keys
+
+00:08:15.000 --> 00:08:26.000
+And even now, when we talk about big data and we feed data in, it's still fed in typically in a tabular format, comma separated values
+
+00:08:26.000 --> 00:08:34.000
+It's just not normalized as we would do in a relational database system, where we look at normal form.
+
+00:08:34.000 --> 00:08:37.000
+typically denormalized, but there's still tables
+
+00:08:37.000 --> 00:08:46.000
+So we can think of tables with rows and columns and unique values are the count of numbers, state values in a particular column
+
+00:08:46.000 --> 00:08:59.000
+And it detects a lot of things. For example, if all of the values in that column are the same, that is, there's only one unique value, then it's a constant field, and maybe it's that way on purpose
+
+00:08:59.000 --> 00:09:06.000
+More typically, what you'll find is that there are many columns that are entirely null. If nothing has ever been defined
+
+00:09:06.000 --> 00:09:16.000
+When they set up the system, they said they needed this column, but after they put the system into operation, it turns out that it wasn't used for anything, so it remained null
+
+00:09:16.000 --> 00:09:34.000
+And then it can help you understand that there's fields that should have a specific or at least a limited number of values. In other words, a column that's only supposed to have a yes or a no, or a state postal code, we know that there's only going to be 50 of those or so. Actually, there's a few more
+
+00:09:34.000 --> 00:09:45.000
+Because of the US protectorates. But anyway, it gives us some idea. If you look at postal codes and there's 100 unique values, you know that something is wrong because there shouldn't be that many.
+
+00:09:45.000 --> 00:09:58.000
+And then also the opposite is maybe that field should be unique in some kind of identifier. And so therefore there shouldn't be any, every value should be distinct. There shouldn't
+
+00:09:58.000 --> 00:10:05.000
+be any duplicates in that at all. They're all… if I have 100 rows, there should be 100 distinct values
+
+00:10:05.000 --> 00:10:09.000
+And so, again, I can find problems there that way.
+
+00:10:09.000 --> 00:10:15.000
+And this looks very much… remember we looked at another one in class, I believe, before
+
+00:10:15.000 --> 00:10:27.000
+This example is actually a real one that I adapted. It's not all the real data, but I adapted this from a study that was done over at the Medical Sciences campus next door to us
+
+00:10:27.000 --> 00:10:31.000
+That had to do with DNA samples
+
+00:10:31.000 --> 00:10:38.000
+And I'm not going to reveal any personal information here, but just to show you some of the
+
+00:10:38.000 --> 00:10:45.000
+data assessment work that we did on it. And so it was a study and they brought people in
+
+00:10:45.000 --> 00:10:50.000
+And so the first thing is that there was a DNA
+
+00:10:50.000 --> 00:10:58.000
+ID that was assigned. In other words, each person who donated DNA to the study was given a unique identifier
+
+00:10:58.000 --> 00:11:01.000
+But when we went through the table
+
+00:11:01.000 --> 00:11:04.000
+It turns out that
+
+00:11:04.000 --> 00:11:07.000
+Not all the values where you need
+
+00:11:07.000 --> 00:11:11.000
+Certainly, there was some null values, there were nine null values
+
+00:11:11.000 --> 00:11:16.000
+But if you look at
+
+00:11:16.000 --> 00:11:20.000
+the count, there's 537
+
+00:11:20.000 --> 00:11:32.000
+And then you subtract 9 from that, there should be 538 unique, but when you look at the unique count, you see it's only 527. And you also see
+
+00:11:32.000 --> 00:11:41.000
+There's a suspicious thing that there's a mode. So if I have all unique values, I shouldn't really have a mode, but it turns out there's a mode
+
+00:11:41.000 --> 00:11:47.000
+1, 2, 3, 4, 5. Of course, I kind of disguised this data
+
+00:11:47.000 --> 00:11:49.000
+So
+
+00:11:49.000 --> 00:11:55.000
+And so it's not 100% unique, it's only 99.81%. It's almost unique
+
+00:11:55.000 --> 00:11:58.000
+But there apparently is at least
+
+00:11:58.000 --> 00:12:00.000
+one duplicate value
+
+00:12:00.000 --> 00:12:06.000
+And so I can tell a lot by just looking at the overall profile, but I can get a lot more specific
+
+00:12:06.000 --> 00:12:15.000
+If I look at the actual frequency count, so what I would expect is that every one of the ID values to have a frequency count of one
+
+00:12:15.000 --> 00:12:24.000
+So I see there are my nine null values that show up at the beginning, but now there's that ID, 12345.
+
+00:12:24.000 --> 00:12:35.000
+that was duplicated. So, that tells me then that there's where the problem is in my table. There's two rows that are labeled with 1, 2, 3, 4, 5.
+
+00:12:35.000 --> 00:12:49.000
+And so that would give me then, I need to investigate and find out if this was some kind of entry error, or the record was put in twice, or two different people were assigned the same DNA identifier
+
+00:12:49.000 --> 00:12:58.000
+So it just points me to where the problem is, and then it's up to me as a data steward to try to solve that problem.
+
+00:12:58.000 --> 00:13:06.000
+Invalid values. And of course, an invalid values is a value that's in your table
+
+00:13:06.000 --> 00:13:18.000
+in a column that's not defined for that field. In other words, it's an outlaw in that field. That value shouldn't be there for that particular column.
+
+00:13:18.000 --> 00:13:28.000
+And one of the ways that we often look for it are by looking at the maximum and minimum values, the extreme values, the extremely small, extremely large
+
+00:13:28.000 --> 00:13:36.000
+And that could be in value, or it could be if we're looking at strings, long or short strings, so we want to look at both of them.
+
+00:13:36.000 --> 00:13:40.000
+And then we could have unusual patterns of characters
+
+00:13:40.000 --> 00:13:50.000
+And then we can just look at the value frequency distributions, like we did on the previous one. That told us that we had a problem, because we were supposed to have all unique values.
+
+00:13:50.000 --> 00:14:04.000
+But here, always keep in mind this, that validation is not verification. In other words, it's not just because a value is valid means that it is a valid value for that column
+
+00:14:04.000 --> 00:14:07.000
+It's not necessarily the correct value
+
+00:14:07.000 --> 00:14:13.000
+So, again, validation is helpful, but it's asymmetrical
+
+00:14:13.000 --> 00:14:20.000
+If it fails validation, excuse me, then we probably know that
+
+00:14:20.000 --> 00:14:29.000
+The value is not accurate because it's not a valid value for that field. So failing validation tells me that it's not accurate
+
+00:14:29.000 --> 00:14:44.000
+But the opposite is not true. Passing validation doesn't tell me that it is accurate. It just says that it's a rational, reasonable value that should be in that column. But it's not necessarily the correct value.
+
+00:14:44.000 --> 00:14:50.000
+Which then leads to sometimes people call validating, correcting the data
+
+00:14:50.000 --> 00:14:55.000
+It's not. It's really just standardizing the data, not correcting it.
+
+00:14:55.000 --> 00:15:06.000
+So here's another one. Now remember we're looking at DNA, not gender here. So biologically, we should only have two sexes, the XX value and the XY chromosome values
+
+00:15:06.000 --> 00:15:16.000
+So if we look at that for this particular data, then we see, well, there's 536 non-null values here
+
+00:15:16.000 --> 00:15:27.000
+And we're expecting to only find two values, male, XX, and female X, I'm sorry, the other way around female XX, male XY
+
+00:15:27.000 --> 00:15:33.000
+But what we're finding is, here's a maximum value of X
+
+00:15:33.000 --> 00:15:39.000
+Of course, we're not looking at the chromosome, we're looking at the code. So the code should be M or F.
+
+00:15:39.000 --> 00:15:46.000
+And so we know we already have a problem here, because we're appearing here in the overall
+
+00:15:46.000 --> 00:15:53.000
+profile that we see there's again this maximum value, there's an outlier is an X. It shouldn't be in there
+
+00:15:53.000 --> 00:16:01.000
+The motive, that doesn't surprise us. There were more female volunteers for the study than there were males
+
+00:16:01.000 --> 00:16:11.000
+But then another thing that tells us that there's a problem is that the unique count is four. So that means there's four different unique values
+
+00:16:11.000 --> 00:16:16.000
+In this column, when there should only be two unique values
+
+00:16:16.000 --> 00:16:19.000
+So we know there's another problem besides the eggs
+
+00:16:19.000 --> 00:16:22.000
+We already see that. So
+
+00:16:22.000 --> 00:16:39.000
+If we go then and look at the actual frequencies, then it jumps out immediately to us. We can see there, yes, there's 373 female chromosomes, 160 male, but then there's a U, there are two of those and there's one X that we already saw in the previous one
+
+00:16:39.000 --> 00:16:48.000
+So again, depending on what the problem is, the profiling, the type of profiling is going to be helpful
+
+00:16:48.000 --> 00:16:55.000
+So in this case, the value frequency is really the most helpful thing, because it gives us
+
+00:16:55.000 --> 00:17:05.000
+Every value that's in that column, and how frequently it occurs. So we've isolated the problem down to three rows
+
+00:17:05.000 --> 00:17:16.000
+Nulls, again, are a problem, but they're sort of special. We only have to deal with null values in a relational database system.
+
+00:17:16.000 --> 00:17:26.000
+And gnolls don't have a data type. It just means that nothing was defined for that particular cell of that particular row and column
+
+00:17:26.000 --> 00:17:30.000
+Nothing was ever defined for it. It was never used
+
+00:17:30.000 --> 00:17:38.000
+And so the original idea of having nulls was it was going to save storage in the database and the way it's actually stored in the system
+
+00:17:38.000 --> 00:17:41.000
+Nulls don't take up any room
+
+00:17:41.000 --> 00:17:48.000
+So it's sort of an artifact of the design of relational databases
+
+00:17:48.000 --> 00:17:55.000
+And those can't participate in any kind of matching or clustering because they're really not defined values at all.
+
+00:17:55.000 --> 00:18:02.000
+So, the main thing you need to remember is they're different than an empty value
+
+00:18:02.000 --> 00:18:15.000
+in a relational database. A cell in a relational database can be empty and not null. In other words, it was defined. We were defined that we were going to put something in there
+
+00:18:15.000 --> 00:18:27.000
+We defined it to be that sex code for the DNA, but we never did populate or we haven't got to the point we're populating it, so it's not null, it's just not
+
+00:18:27.000 --> 00:18:33.000
+We didn't put any value in it. It's null if it was never defined
+
+00:18:33.000 --> 00:18:42.000
+So it's better to keep this confusion from empty and null. Sometimes it's better to use actually
+
+00:18:42.000 --> 00:18:47.000
+some kind of value, some kind of character value
+
+00:18:47.000 --> 00:18:55.000
+And so, the nulls are different from an empty cell, a black cell, which has blanks in it, which are hard to see
+
+00:18:55.000 --> 00:19:00.000
+And other types of missing values
+
+00:19:00.000 --> 00:19:04.000
+So nulls are just one type of missing value
+
+00:19:04.000 --> 00:19:12.000
+In string or character fields, you can have an empty string, that is, it's defined to be a string, but you don't have any characters in it
+
+00:19:12.000 --> 00:19:18.000
+And so that's different than a null value, but it's an empty value, an empty string
+
+00:19:18.000 --> 00:19:26.000
+But then you could also have blank strings, which actually have something in them. They have blank characters or
+
+00:19:26.000 --> 00:19:30.000
+you know, white, sometimes we call them
+
+00:19:30.000 --> 00:19:39.000
+A white space characters that you can't visibly see. They don't have any visible representation
+
+00:19:39.000 --> 00:19:47.000
+But they count as characters, so I could have a character string of 3 blank characters, so its length is 3, it's not empty
+
+00:19:47.000 --> 00:19:52.000
+It's just that all the value, all the characters in it are representing Black characters
+
+00:19:52.000 --> 00:19:56.000
+And then the worst one, worse than black
+
+00:19:56.000 --> 00:20:01.000
+are placeholder values, you know, not applicable, none
+
+00:20:01.000 --> 00:20:07.000
+No middle name, question mark, all these kind of things that sometimes get into these values
+
+00:20:07.000 --> 00:20:09.000
+in these rows and columns
+
+00:20:09.000 --> 00:20:15.000
+that are placeholders, they're not, so they're missing values. We don't know what the actual value should be.
+
+00:20:15.000 --> 00:20:29.000
+But somebody just stuck something in there to hold the place. And so those can be very deceiving, because now they show up as actual values, but they're not valid values.
+
+00:20:29.000 --> 00:20:33.000
+For numeric fields, another problem that you often have
+
+00:20:33.000 --> 00:20:37.000
+is having zero fields
+
+00:20:37.000 --> 00:20:46.000
+And that can be ambiguous. I ran into this quite a bit when I was working at Axiom, and we would get an input feed from a company
+
+00:20:46.000 --> 00:20:48.000
+And
+
+00:20:48.000 --> 00:20:55.000
+And it was a common separated value field
+
+00:20:55.000 --> 00:21:06.000
+And one of the feels for it was the number of children in a family. It was one of the demographics that we were collecting
+
+00:21:06.000 --> 00:21:09.000
+However, the problem was this
+
+00:21:09.000 --> 00:21:21.000
+The way they coded it is that if they left the value empty, in other words, they didn't put anything in there, there were just two commas next together in the comma-separated values
+
+00:21:21.000 --> 00:21:25.000
+Then what that meant was they didn't know
+
+00:21:25.000 --> 00:21:29.000
+But if they put an actual zero in there
+
+00:21:29.000 --> 00:21:35.000
+Then it meant that there were no children in the family, and then one meant there was one child, two, and so forth.
+
+00:21:35.000 --> 00:21:40.000
+So, an empty value was
+
+00:21:40.000 --> 00:21:43.000
+supposed to be different than a zero value
+
+00:21:43.000 --> 00:21:56.000
+But the problem was that often many systems, especially relational systems, when you load a table from a comma-separated file like that, and it sees that there's a null value, that… not null, but an empty value
+
+00:21:56.000 --> 00:22:02.000
+It will automatically turn that into a zero. For example, Excel will do that
+
+00:22:02.000 --> 00:22:19.000
+And so now we have misinformation. We have two signals. One signal is that the string is empty, the other is that the string has a zero in it, meaning two different things. But once they go into the system, they get changed to the same thing
+
+00:22:19.000 --> 00:22:25.000
+Of all of the records where they didn't know whether there were any children in the family or not
+
+00:22:25.000 --> 00:22:30.000
+All got put in as saying that there were no children in the family
+
+00:22:30.000 --> 00:22:39.000
+Because the empty values were changed over to a zero. So you have to be very careful in using zeros for representation.
+
+00:22:39.000 --> 00:22:44.000
+Because oftentimes the system can generate zeros from empty strings
+
+00:22:44.000 --> 00:22:49.000
+Another one is a zero date field
+
+00:22:49.000 --> 00:22:54.000
+might look like a valid date in some systems. Again, look at Excel
+
+00:22:54.000 --> 00:23:06.000
+The way Excel does dates is that it has an established starting value and I forget the exact year that it starts, but a January 1st on a certain year
+
+00:23:06.000 --> 00:23:12.000
+And when you put a date in there, it calculates how
+
+00:23:12.000 --> 00:23:20.000
+How many days since the starting date, so that you can subtract 2 by 2 dates
+
+00:23:20.000 --> 00:23:27.000
+In Excel, just like you would subtract two numbers, and it will give you the correct number of days between those dates, so it's very clever.
+
+00:23:27.000 --> 00:23:43.000
+But the problem is that if you put in 0, it just says, well, that's just zero offset from that beginning date, and it shows up as the starting date for the baseline date for the system
+
+00:23:43.000 --> 00:23:50.000
+So one thing we've already seen is that the value frequency distribution can be one of the most helpful tables.
+
+00:23:50.000 --> 00:24:03.000
+It's very, very powerful for finding issues and strings, date fields, and we can compare the expectation of distinct values to actual distinct values
+
+00:24:03.000 --> 00:24:08.000
+For example, things like gender, race, or unique ID fields
+
+00:24:08.000 --> 00:24:14.000
+So, an example of character pattern analysis using the same example
+
+00:24:14.000 --> 00:24:19.000
+It helps to identify format and structure issue… well, I'm sorry.
+
+00:24:19.000 --> 00:24:27.000
+This is the value frequency. The other type of analysis is this character pattern. We've looked at that before
+
+00:24:27.000 --> 00:24:33.000
+Where we look, we don't look at individual characters, but we substitute generic characters
+
+00:24:33.000 --> 00:24:44.000
+And it helps to find format and structure issues, especially in string fields, or edited fields like date, social security number, special codes
+
+00:24:44.000 --> 00:24:47.000
+For example
+
+00:24:47.000 --> 00:24:59.000
+And the way this generally works is that for digits, we substitute 9 for every digit. Sometimes they're represented like here, there's four digits, you put four nines
+
+00:24:59.000 --> 00:25:09.000
+In other systems, they will sort of simplify that and say 9 in the parenthesis means occurs four times
+
+00:25:09.000 --> 00:25:16.000
+And similarly, most systems will substitute a capital A for any capital letter
+
+00:25:16.000 --> 00:25:22.000
+So again, John would give us AAAA cow caps
+
+00:25:22.000 --> 00:25:28.000
+And then, most systems also recognize lowercase different than uppercase.
+
+00:25:28.000 --> 00:25:34.000
+Here, John, the J is uppercase, so it gets an uppercase a, but the OHN
+
+00:25:34.000 --> 00:25:38.000
+is in lowercase, so it gets the lowercase a
+
+00:25:38.000 --> 00:25:46.000
+So again, in the abbreviated representation, it would be A followed by three lowercase a's.
+
+00:25:46.000 --> 00:25:51.000
+So John Doe would appear giving this kind of pattern
+
+00:25:51.000 --> 00:25:57.000
+Our social security number a pattern like this
+
+00:25:57.000 --> 00:26:01.000
+And then a written date
+
+00:26:01.000 --> 00:26:04.000
+Would look like this
+
+00:26:04.000 --> 00:26:13.000
+And you'll notice that anything that's not a letter or a digit is preserved as is, including black
+
+00:26:13.000 --> 00:26:17.000
+So January blank 7, 2009
+
+00:26:17.000 --> 00:26:21.000
+gets coded in the pattern of
+
+00:26:21.000 --> 00:26:26.000
+Uppercase a followed by the
+
+00:26:26.000 --> 00:26:28.000
+lowercase a's
+
+00:26:28.000 --> 00:26:39.000
+And then there's a blank, so the blank stays in the pattern, and then the 7 turns to a 9, the comma stays in the pattern, the blank after the comma stays in the pattern
+
+00:26:39.000 --> 00:26:44.000
+And then we have four nines representing the 2009
+
+00:26:44.000 --> 00:27:00.000
+And here would be another example if we had a dollar amount, dollar and cents. Again, the dollar sign is preserved. The digits all get changed to 9, but the comma and the period stay in there
+
+00:27:00.000 --> 00:27:04.000
+So here's an example. The record IDs
+
+00:27:04.000 --> 00:27:13.000
+There's 536, which is good. And you see that there's 536 unique values
+
+00:27:13.000 --> 00:27:18.000
+However, something kind of pops out. Two things. One is
+
+00:27:18.000 --> 00:27:21.000
+The maximum value
+
+00:27:21.000 --> 00:27:24.000
+11:053
+
+00:27:24.000 --> 00:27:33.000
+It's actually, if that were a number, is smaller than the minimum value, or I'm sorry
+
+00:27:33.000 --> 00:27:35.000
+That's not true.
+
+00:27:35.000 --> 00:27:42.000
+You can sort of see it in the maximum value
+
+00:27:42.000 --> 00:27:48.000
+The zero actually is an O, and where it really shows up is in the pattern count
+
+00:27:48.000 --> 00:27:54.000
+In other words, all of those record IDs should follow the same pattern. They're just 5 digits.
+
+00:27:54.000 --> 00:28:00.000
+So they should be five nines, but it's the pattern count is two
+
+00:28:00.000 --> 00:28:07.000
+And it's being caused by the fact, and then it becomes more obvious when we look at the pattern distribution
+
+00:28:07.000 --> 00:28:10.000
+That almost everything
+
+00:28:10.000 --> 00:28:15.000
+534 of those ID values
+
+00:28:15.000 --> 00:28:17.000
+Our
+
+00:28:17.000 --> 00:28:20.000
+Our numbers, five-digit numbers
+
+00:28:20.000 --> 00:28:23.000
+But we see that there are two instances
+
+00:28:23.000 --> 00:28:29.000
+Where there's a letter in the middle of the number, and so what we… you can see then when we were looking at this
+
+00:28:29.000 --> 00:28:37.000
+that that 11 is really an O, not a 0. 11053, which we often say when we're talking about numbers
+
+00:28:37.000 --> 00:28:41.000
+But O's are obviously different than zeros in the system
+
+00:28:41.000 --> 00:28:48.000
+So again, it pops out. And so this is just again telling us how powerful the profiling
+
+00:28:48.000 --> 00:28:54.000
+can be in helping find data quality issues.
+
+00:28:54.000 --> 00:28:59.000
+And as we see here
+
+00:28:59.000 --> 00:29:01.000
+In the overall
+
+00:29:01.000 --> 00:29:06.000
+Assessment of the overall
+
+00:29:06.000 --> 00:29:21.000
+table here where we're looking at the column profiling overview, it only gives us one minimum value and one maximum value, but in many systems it will give you the top five and the bottom five or 10 or however many you want
+
+00:29:21.000 --> 00:29:28.000
+In other words, instead of just giving you the smallest value and the largest value, it'll give you the five smallest and the five largest
+
+00:29:28.000 --> 00:29:33.000
+And that helps, again, to find these outliers, these junk values
+
+00:29:33.000 --> 00:29:41.000
+that oftentimes show up at the ends of the data. In other words, if I sort the data out from smallest to largest
+
+00:29:41.000 --> 00:29:48.000
+then these outliers often show up as either small values or very large values.
+
+00:29:48.000 --> 00:29:54.000
+And you to really understand, though, you kind of need to know the sorting order that the system is using.
+
+00:29:54.000 --> 00:29:57.000
+In most systems, the
+
+00:29:57.000 --> 00:29:59.000
+Numbers
+
+00:29:59.000 --> 00:30:04.000
+will show up before letters and then special characters like
+
+00:30:04.000 --> 00:30:13.000
+Question marks and things like that. Well, depending on system that you're using, will either show up as a very small values or very large values.
+
+00:30:13.000 --> 00:30:16.000
+And then you have to be careful
+
+00:30:16.000 --> 00:30:24.000
+If you're… the type of data you're looking at, so if you're looking at data as string variables, in other words, as characters
+
+00:30:24.000 --> 00:30:29.000
+Then 1,000 will come before 99
+
+00:30:29.000 --> 00:30:35.000
+Right? Because they're going to be left justified, and when you sort, one will come before nine
+
+00:30:35.000 --> 00:30:41.000
+But as numeric values, obviously 99 will come before 1,000
+
+00:30:41.000 --> 00:30:48.000
+Also, again, you have to be very careful about dates. And again, for example, Excel is very good. You can sort
+
+00:30:48.000 --> 00:30:57.000
+by dates, if you define a field as a date field, but if it's just a string field and hasn't been converted to a real date
+
+00:30:57.000 --> 00:31:03.000
+Then again, the sorting that you get, it comes out in unusual
+
+00:31:03.000 --> 00:31:08.000
+So January 1st of 2010 would come before
+
+00:31:08.000 --> 00:31:19.000
+September 21st, 1945, even though obviously 1945 is much earlier than 2010, but it's because if you treat them like strings
+
+00:31:19.000 --> 00:31:24.000
+then the 1 will come before the nine
+
+00:31:24.000 --> 00:31:27.000
+And then another thing that will trip you up sometimes
+
+00:31:27.000 --> 00:31:31.000
+Because you're sorting name
+
+00:31:31.000 --> 00:31:36.000
+Excuse me, sorry
+
+00:31:36.000 --> 00:31:51.000
+Then we get anomalies like this, William coming before Aaron. But the problem is that Aaron, there's an invisible blank there between the quote sign and the first A.
+
+00:31:51.000 --> 00:31:58.000
+Which often happens when we don't trim values. We don't trim the blanks off the front and the end of values
+
+00:31:58.000 --> 00:32:00.000
+And so that throws things off
+
+00:32:00.000 --> 00:32:16.000
+And in many systems, then those black values will sort after the letter values. So Aaron would come after William because it actually starts with a blank instead of starting with an A.
+
+00:32:16.000 --> 00:32:22.000
+And so here's another example of profiling on the same DNA study
+
+00:32:22.000 --> 00:32:28.000
+So what was the date that the volunteer came in and donated their DNA to the study
+
+00:32:28.000 --> 00:32:35.000
+And so that the visit date, if we look at it, everything seems to be okay
+
+00:32:35.000 --> 00:32:39.000
+Except that we see that
+
+00:32:39.000 --> 00:32:52.000
+There's one null value, so there's really only 535 non-nulls, but they're all unique down the unique count is 535. So that all looks okay.
+
+00:32:52.000 --> 00:32:53.000
+But then we see a problem here
+
+00:32:53.000 --> 00:32:56.000
+Is that the study
+
+00:32:56.000 --> 00:33:04.000
+was supposed to be done from January 1st, 2004 to May of 2009
+
+00:33:04.000 --> 00:33:11.000
+And when we look at the smallest visit date, it's 2000, which is before the start of the study.
+
+00:33:11.000 --> 00:33:17.000
+And then we see that the maximum value, that there is one in there, there's at least one visit
+
+00:33:17.000 --> 00:33:24.000
+that was done in October 2011, when the study ended in 2009
+
+00:33:24.000 --> 00:33:34.000
+So we know that that was actually the only days of the study, so we're pretty sure that the problem is that someone misrecorded the date
+
+00:33:34.000 --> 00:33:39.000
+But again, what we can do is we can go in and look and see if there's any more
+
+00:33:39.000 --> 00:33:46.000
+And we do find there's actually 3 of them. If we do the smallest five and the largest five
+
+00:33:46.000 --> 00:33:51.000
+We see that one that we saw before, the May 22nd, 2000
+
+00:33:51.000 --> 00:34:02.000
+But we see that there's a couple of outliers at the top end, too. There's a November 8th, 2011, and a May 26th, 2010. So those are the ones
+
+00:34:02.000 --> 00:34:15.000
+We need to investigate. Now, again, remember, we're only validating, so we know that these are wrong, or should be wrong, because the study wasn't conducted during those times.
+
+00:34:15.000 --> 00:34:25.000
+However, the ones that are within the range, in other words, on the left side, the January 30th, 2004
+
+00:34:25.000 --> 00:34:27.000
+That falls within the range
+
+00:34:27.000 --> 00:34:34.000
+But we don't know for that particular record if that was actually the date that the person visited and donated their DNA.
+
+00:34:34.000 --> 00:34:41.000
+It just seems reasonable value. It falls within the right range, but it's not necessarily accurate
+
+00:34:41.000 --> 00:34:42.000
+It's just valid
+
+00:34:42.000 --> 00:34:48.000
+And again, we have this asymmetry. We can see the invalid ones we know must be wrong
+
+00:34:48.000 --> 00:34:55.000
+the valid ones, we don't know that they have to be right.
+
+00:34:55.000 --> 00:35:06.000
+So another thing that we run into when we're working with relational databases is referential integrity
+
+00:35:06.000 --> 00:35:15.000
+And the way that works is we connect the tables by giving every table a primary key to reference a row in that table
+
+00:35:15.000 --> 00:35:26.000
+And then we reference that row in another table, but not as the key, but as what we call a foreign key, just a value that's in the record
+
+00:35:26.000 --> 00:35:34.000
+And so, but they all need to match up. A good example would be, and I think we looked at this before, is
+
+00:35:34.000 --> 00:35:38.000
+We have a product sales table, a table of the sales of products
+
+00:35:38.000 --> 00:35:47.000
+And within that, each row of that table, there's a column for product ID, which identifies the product that was sold
+
+00:35:47.000 --> 00:35:58.000
+And we expect that that product ID is a primary key in the product table so that we could look up and see exactly what product got sold in that transaction.
+
+00:35:58.000 --> 00:36:11.000
+And so we need to be sure that those match up. That product, we need to go and take that product ID out of the sales table and go look it up and see if it's actually in the master product table.
+
+00:36:11.000 --> 00:36:17.000
+And if it's not, then sometimes we call these orphan keys
+
+00:36:17.000 --> 00:36:23.000
+They're in the table, but they don't really connect to anything.
+
+00:36:23.000 --> 00:36:30.000
+between what we call the foreign key, which is the one, the value that's inside of the record
+
+00:36:30.000 --> 00:36:33.000
+And then the parent is the primary key
+
+00:36:33.000 --> 00:36:36.000
+So, foreign keys that
+
+00:36:36.000 --> 00:36:44.000
+that are in a table that don't match up with the primary key of another table, we call those orphans
+
+00:36:44.000 --> 00:36:49.000
+So there's some things to watch for
+
+00:36:49.000 --> 00:36:59.000
+One especially is this idea of a derived value column. When one field value can be derived or calculated from the values in other fields in the same row. For example.
+
+00:36:59.000 --> 00:37:09.000
+Maybe we have a cost column that's actually the product of the price and quantity in a sales table
+
+00:37:09.000 --> 00:37:17.000
+Often this is kind of a dangerous thing to do because things can get out of sequence, but you can validate
+
+00:37:17.000 --> 00:37:24.000
+And be sure that these have been done correctly through a query
+
+00:37:24.000 --> 00:37:32.000
+Another big problem in relational databases is overloaded fields. Identifying fields with mixed values
+
+00:37:32.000 --> 00:37:38.000
+There are different codes for the same purpose is one way. For example
+
+00:37:38.000 --> 00:37:50.000
+You might have a gender column, and sometimes the gender male is coded as an M, and other times it's coded as a 1. But they're intended to mean the same thing. But again, it's very misleading
+
+00:37:50.000 --> 00:37:55.000
+And another would be to use different codes for different purposes. And this is when
+
+00:37:55.000 --> 00:38:01.000
+The designer for the database system didn't think ahead, and they needed two different columns
+
+00:38:01.000 --> 00:38:10.000
+But they didn't allow for that. They only have one column, and so what they try to do is use the one column to carry two different types of information. I've seen this many times
+
+00:38:10.000 --> 00:38:12.000
+For example
+
+00:38:12.000 --> 00:38:19.000
+They want to know for a particular family
+
+00:38:19.000 --> 00:38:22.000
+For a particular address, say
+
+00:38:22.000 --> 00:38:25.000
+What is the
+
+00:38:25.000 --> 00:38:36.000
+Well, so for household, say you've got a record for each household, and one of the things you wanted to store for each household is what's the value of their home
+
+00:38:36.000 --> 00:38:40.000
+And what is the… but if they're not homeowners
+
+00:38:40.000 --> 00:38:50.000
+What's the income bracket if they're renting? So you got one row that could be a homeowner or it could be a bracket. I'm sorry, a renter
+
+00:38:50.000 --> 00:38:55.000
+And so, since I didn't allow a way to distinguish
+
+00:38:55.000 --> 00:39:12.000
+What they've been doing then is they're using different codes, and they say, well, if the code is a letter, like A through E, that means that it's a homeowner, and that gives me a code for the home value
+
+00:39:12.000 --> 00:39:23.000
+But if I see a digit 1 through 5, then that tells me that that row really is for a renter. And that's the income bracket of that renter.
+
+00:39:23.000 --> 00:39:27.000
+And so, again, this can lead to tremendous kinds of problems
+
+00:39:27.000 --> 00:39:35.000
+And we call that overloading a field. In other words, we're using one field, one column, to represent more than one thing.
+
+00:39:35.000 --> 00:39:40.000
+And then the worst case is that you use the same codes for different purposes
+
+00:39:40.000 --> 00:39:46.000
+And that would be that A and E indicate either home value or income
+
+00:39:46.000 --> 00:39:55.000
+And you have to go to some other field to see whether they're a renter or homeowner to know what the A through E means.
+
+00:39:55.000 --> 00:39:59.000
+And those were the worst case
+
+00:39:59.000 --> 00:40:29.000
+And I'm gonna pause just for a minute. I'm sorry to do this, but I need to go get a drink of water real quick.
+
+00:41:19.000 --> 00:41:22.000
+Oh, sorry about that, I'm back now.
+
+00:41:22.000 --> 00:41:28.000
+Let's talk a little bit about some terminology that people use. Data curation
+
+00:41:28.000 --> 00:41:31.000
+Data wrangling and data preparation
+
+00:41:31.000 --> 00:41:44.000
+So data curation is where we manage data throughout its lifecycle from when we create it, we store it, we maintain it, particularly when we use it to get it ready to build some kind of
+
+00:41:44.000 --> 00:41:49.000
+Information, product or service. And then finally, when it gets archived
+
+00:41:49.000 --> 00:41:53.000
+It's everything we do today throughout its entire lifecycle
+
+00:41:53.000 --> 00:42:02.000
+Data preparation is something, it's an automated, repeatable process to get data ready for a specific application.
+
+00:42:02.000 --> 00:42:08.000
+We're going to do a particular build of a data product
+
+00:42:08.000 --> 00:42:11.000
+And data wrangling, sometimes called data munging
+
+00:42:11.000 --> 00:42:24.000
+is an ad hoc process for mapping raw data into another format for convenient consumption. In other words, you get data off and you get data as a comma separated values, and you want to load it into
+
+00:42:24.000 --> 00:42:30.000
+A database table, you go through some wrangling, you might need to change some values
+
+00:42:30.000 --> 00:42:35.000
+Might need to make certain adjustments to it, so it's the kind of things that you do
+
+00:42:35.000 --> 00:42:45.000
+ad hoc that weren't necessarily planned as part of the repeatable process to try to get data in the format that you need it.
+
+00:42:45.000 --> 00:42:50.000
+So in data preparation
+
+00:42:50.000 --> 00:42:59.000
+And this is another topic we're going to talk about more when we talk about some of the new paradigms, especially AI paradigms.
+
+00:42:59.000 --> 00:43:02.000
+In traditional data curation
+
+00:43:02.000 --> 00:43:10.000
+In day to preparation. The reason we do data preparation is to standardize the data because
+
+00:43:10.000 --> 00:43:20.000
+Systems that are consuming it, say relational database or whatever, is expecting the data to be in a certain format or certain layout
+
+00:43:20.000 --> 00:43:27.000
+And so we do a lot of preparation of the data to get it ready to go into other systems
+
+00:43:27.000 --> 00:43:35.000
+That's beginning to change somewhat now with AI in the, I'm sure all of you have been using
+
+00:43:35.000 --> 00:43:42.000
+AI to some extent, and you can upload a file or, you know, even if it's just a text file
+
+00:43:42.000 --> 00:43:54.000
+To the AI model and it seems to be able to read it okay regardless, you don't have to put you don't have to be sure that everything's spelled correctly. It can overcome misspelling
+
+00:43:54.000 --> 00:44:03.000
+You don't need to be sure that everything's capitalized, the commas are in the right place, and so forth. You can pretty much take data the way it is and understand it
+
+00:44:03.000 --> 00:44:10.000
+So that's beginning to change, but in most systems, most legacy systems
+
+00:44:10.000 --> 00:44:21.000
+The systems are really expecting data to be in a very exact format. And so to use the systems properly, we have to go through a data preparation.
+
+00:44:21.000 --> 00:44:30.000
+And it's interesting that one of the big uses of AI now is to do data preparation. So even though the AI itself
+
+00:44:30.000 --> 00:44:35.000
+If it were processing the data, it wouldn't necessarily need it to be cleaned up
+
+00:44:35.000 --> 00:44:37.000
+and standardized
+
+00:44:37.000 --> 00:44:41.000
+Because we're using legacy systems that were already built
+
+00:44:41.000 --> 00:44:50.000
+that do what we want to do, then oftentimes, instead of using AI to process the data to get the answers that we want
+
+00:44:50.000 --> 00:44:57.000
+We instead use it to pre-process the data to get it into a format that our systems are expecting to find.
+
+00:44:57.000 --> 00:45:06.000
+So this is a big application of AI. We see that a lot where we have unstructured data, like a contract or an email
+
+00:45:06.000 --> 00:45:17.000
+And we asked the AI system to read it and then put it into a structured format that the downstream system is expecting to see
+
+00:45:17.000 --> 00:45:22.000
+And again, two of the biggest enemies of
+
+00:45:22.000 --> 00:45:27.000
+of data quality
+
+00:45:27.000 --> 00:45:32.000
+Inconsistent representation
+
+00:45:32.000 --> 00:45:37.000
+Like many ways of representing the state of Arkansas in an address
+
+00:45:37.000 --> 00:45:41.000
+An incompleteness missing values
+
+00:45:41.000 --> 00:45:55.000
+Here, you know, I've got the same name, basically, Bob Williams or instead R probably for R. Robert Williams Jr. And so I don't have the junior in one of the sides and the other side I don't have
+
+00:45:55.000 --> 00:45:57.000
+The actual first name spelled out
+
+00:45:57.000 --> 00:46:03.000
+So, these are the kinds of things that we deal with. I like to call these
+
+00:46:03.000 --> 00:46:05.000
+Problems, acute
+
+00:46:05.000 --> 00:46:07.000
+And chronic
+
+00:46:07.000 --> 00:46:15.000
+So I called incompleteness an acute problem. Again, we've got this medical doctor over here. If you have an acute illness
+
+00:46:15.000 --> 00:46:25.000
+It's something that's really bad, but it's something you need to address right away, and once you address it, you can fix it
+
+00:46:25.000 --> 00:46:31.000
+Having a broken arm would be an acute problem. You need to have some attention
+
+00:46:31.000 --> 00:46:37.000
+Right away, you put it in a cache and assuming you don't break it again, you're fixed
+
+00:46:37.000 --> 00:46:40.000
+But on the other hand
+
+00:46:40.000 --> 00:46:46.000
+Inconsistent representation turns out to be a lot more chronic problem, a problem that's ongoing
+
+00:46:46.000 --> 00:46:54.000
+Like diabetes or other types of problems that don't necessarily have a cure, but have to be constantly treated
+
+00:46:54.000 --> 00:47:12.000
+And that's certainly true for inconsistent representation. You're getting data all the time, it's coming in, and every time you get new data, you have to go back in and straighten it all out and get it to be consistent. You have to change all the ARKs to AR and the addresses and so forth.
+
+00:47:12.000 --> 00:47:19.000
+But these are the two main problems that most people have with their data
+
+00:47:19.000 --> 00:47:26.000
+Another one that's not so common, you probably don't have to deal with so much, most systems kind of do this automatically, but
+
+00:47:26.000 --> 00:47:31.000
+There are cases, as a matter of fact, I just had a case the other day
+
+00:47:31.000 --> 00:47:34.000
+In working with the system I was building
+
+00:47:34.000 --> 00:47:37.000
+of encoding conversion. In other words.
+
+00:47:37.000 --> 00:47:43.000
+The way characters are actually encoded into the system as binary numbers
+
+00:47:43.000 --> 00:47:47.000
+will vary depending on what system that you're using
+
+00:47:47.000 --> 00:47:51.000
+There's ASCII, Incident, Unicode, UTF-8
+
+00:47:51.000 --> 00:47:56.000
+Most people now are using UTF-Aid, which is pretty universal
+
+00:47:56.000 --> 00:48:08.000
+But still, there are occasions where you have to account for moving data from one encoding to another encoding
+
+00:48:08.000 --> 00:48:13.000
+And then, of course, there's language conversion. I'm working with an industry partner right now
+
+00:48:13.000 --> 00:48:18.000
+That does, international work
+
+00:48:18.000 --> 00:48:28.000
+And they have, you know, they're working with parts or replacement parts, machine parts, pipes, valves, things like that
+
+00:48:28.000 --> 00:48:38.000
+But they're going to a worldwide audience. And so they have to deal with at least eight different languages where they sell those parts
+
+00:48:38.000 --> 00:48:46.000
+And so they have a problem of language conversion, which again is another area where AI has tremendously helped
+
+00:48:46.000 --> 00:48:49.000
+to help their process to be able to translate
+
+00:48:49.000 --> 00:49:01.000
+Although it's sometimes a little, especially when you're dealing with assets like valves and, you know, ball bearings and things like that that are quite specific
+
+00:49:01.000 --> 00:49:14.000
+A lot of times the language models only use very general translations, whereas for those kinds of things, you need very specific translations. And nevertheless, it's been a big help to them.
+
+00:49:14.000 --> 00:49:20.000
+So, for example, here converting Spanish to English Nina to girl
+
+00:49:20.000 --> 00:49:27.000
+Another big one that's present a huge problem, but again, has been helped a lot by AI
+
+00:49:27.000 --> 00:49:33.000
+is Romanisation of Chinese. So Chinese use an entirely different character set
+
+00:49:33.000 --> 00:49:38.000
+So, to translate them into our character set
+
+00:49:38.000 --> 00:49:41.000
+Roman characters
+
+00:49:41.000 --> 00:49:44.000
+Can be a real challenge.
+
+00:49:44.000 --> 00:49:47.000
+And then data type conversion
+
+00:49:47.000 --> 00:49:57.000
+Again, characters to strings to numeric and to dates and so forth. And you have to be very conscious of what data type is, because
+
+00:49:57.000 --> 00:50:06.000
+different things can happen, like we saw before, like sorting will be different if our store dates as characters rather than as a date type
+
+00:50:06.000 --> 00:50:08.000
+Then
+
+00:50:08.000 --> 00:50:18.000
+It causes me to have problems with things like sorting or trying to determine the number of days between days.
+
+00:50:18.000 --> 00:50:20.000
+So
+
+00:50:20.000 --> 00:50:28.000
+Then a big thing that we just talked about is this standardization or consistent representation
+
+00:50:28.000 --> 00:50:33.000
+Because, again, until the advent of language models
+
+00:50:33.000 --> 00:50:40.000
+Computers were very, very picky, right? I mean, for a standard program
+
+00:50:40.000 --> 00:50:43.000
+When it's reading characters
+
+00:50:43.000 --> 00:50:49.000
+you know, if there's one character different, it's a different string. It doesn't match
+
+00:50:49.000 --> 00:50:52.000
+And so
+
+00:50:52.000 --> 00:50:58.000
+The big effort that goes into many processes that standardize data
+
+00:50:58.000 --> 00:51:04.000
+is to try to get at, you know, the things that we kind of do as people, as humans
+
+00:51:04.000 --> 00:51:09.000
+That we can, you know, kind of gloss over, so it doesn't really matter to us
+
+00:51:09.000 --> 00:51:18.000
+Whether there's a period after initial or not, right? John R. Talbert, doesn't matter if the R has just an R or it's an R period
+
+00:51:18.000 --> 00:51:24.000
+But in the computer, when we're looking at strings, those are two different strains
+
+00:51:24.000 --> 00:51:29.000
+So before AI then, what we often had to do is
+
+00:51:29.000 --> 00:51:35.000
+Be sure that we go through every string and standardize it so that punctuation
+
+00:51:35.000 --> 00:51:39.000
+is usually removed or replaced
+
+00:51:39.000 --> 00:51:45.000
+For example, this is a problem we ran into at Axiom in processing names.
+
+00:51:45.000 --> 00:51:51.000
+Here's the same name, but it could be standardized in different ways
+
+00:51:51.000 --> 00:51:57.000
+So the name itself is an O apostrophe mali, O'Malley. O means son of
+
+00:51:57.000 --> 00:52:01.000
+And
+
+00:52:01.000 --> 00:52:12.000
+So O'Malley, the way most people would write it, would be with the apostrophe. But if we didn't want to deal with the apostrophe, we'd say, well, we're just going to get rid of it and replace it with blank
+
+00:52:12.000 --> 00:52:17.000
+Or we say, well, but we don't want a blank in the middle of the name, so we
+
+00:52:17.000 --> 00:52:21.000
+We concatenate the O with the M.
+
+00:52:21.000 --> 00:52:34.000
+And then, do we really need to keep the M to be capital or not? And so another version of it might be just an O with a lowercase M following. So there are many choices, but the problem is
+
+00:52:34.000 --> 00:52:49.000
+Or at least what we need to be aware of, it may not make that much difference other than the fact that we always need to do it consistently, right? So we always handle it the same way, because all four of those are different strings in the computer
+
+00:52:49.000 --> 00:52:57.000
+And if we try to compare them just as strings, they're different. They're not equal strings
+
+00:52:57.000 --> 00:53:04.000
+But again, most AI systems, now language models, want to have a problem with that
+
+00:53:04.000 --> 00:53:12.000
+Another thing that we would run into a lot are nicknames. So
+
+00:53:12.000 --> 00:53:16.000
+These were often put in as parenthetical statements
+
+00:53:16.000 --> 00:53:21.000
+Like Joseph, Big Joe Harrigan
+
+00:53:21.000 --> 00:53:27.000
+The one that we ran into. Another use of this oftentimes is that
+
+00:53:27.000 --> 00:53:35.000
+Instead of being a nickname for women, this often was used to enclose a maiden name
+
+00:53:35.000 --> 00:53:42.000
+So you have, again, you need to understand what these things mean. Like here, Mary Jane
+
+00:53:42.000 --> 00:53:50.000
+Parenthesis of Smith means that that was her maiden name, Mary Jane Smith, before she married, and now it's Mary Jane Jones.
+
+00:53:50.000 --> 00:54:00.000
+And then another problem you run into, especially, again, with address data, is that you have things addressed to more than one person, John and Mary Doe or Mr. and Mrs. Doe.
+
+00:54:00.000 --> 00:54:08.000
+And so really then you need to figure out how to do split these into two records or two names
+
+00:54:08.000 --> 00:54:20.000
+And that could be really important in some applications, especially if you're trying to do senses and count people, then that's really two people, not one
+
+00:54:20.000 --> 00:54:27.000
+And then another convention that we ran into a lot is what's called a care of postal
+
+00:54:27.000 --> 00:54:32.000
+So you're mailing to Bob Smith
+
+00:54:32.000 --> 00:54:48.000
+But then you put on there CO, meaning in Caro, John Doe. So Bob Smith is actually the recipient, but you're going to deliver it to John Doe in the hopes that John Doe then will in turn deliver it to Bob Smith
+
+00:54:48.000 --> 00:54:52.000
+So you need to be able to recognize those special codes
+
+00:54:52.000 --> 00:54:56.000
+And
+
+00:54:56.000 --> 00:55:00.000
+You can run into some interesting things. For example, in Spanish
+
+00:55:00.000 --> 00:55:03.000
+Papa
+
+00:55:03.000 --> 00:55:06.000
+means potato
+
+00:55:06.000 --> 00:55:20.000
+But the accent marks are very important, so this is another issue when you're standardizing, you might say, well, an A with an accent, a grave accent mark, you know, we'll just replace it with a standard A, but it gives it a different meaning.
+
+00:55:20.000 --> 00:55:22.000
+For example, here, Papa
+
+00:55:22.000 --> 00:55:31.000
+Without the accent is potato, the papa, where the accent is on the second syllable, is father or dad
+
+00:55:31.000 --> 00:55:40.000
+So you have to be careful when you're dealing with characters and standardizing that you don't lose meaning.
+
+00:55:40.000 --> 00:55:45.000
+So field standardization
+
+00:55:45.000 --> 00:55:50.000
+It also includes consistent alphabetical casing
+
+00:55:50.000 --> 00:55:54.000
+So we have upper… all uppercase, which used to be
+
+00:55:54.000 --> 00:55:59.000
+And now, with data science people, now all the new kids
+
+00:55:59.000 --> 00:56:06.000
+I guess in rebellion against the uppercase, wanted to put everything in lowercase
+
+00:56:06.000 --> 00:56:09.000
+Then you can have proper case
+
+00:56:09.000 --> 00:56:15.000
+And then you can put them together, and some people call this camel case
+
+00:56:15.000 --> 00:56:23.000
+Then uniform spacing. So, again, we saw in one example there of maximum minimum values
+
+00:56:23.000 --> 00:56:28.000
+If you have a blank in front of a string, it can throw off its sorting order.
+
+00:56:28.000 --> 00:56:31.000
+Cause it to be out of order
+
+00:56:31.000 --> 00:56:37.000
+So, one thing that's often done is to trim blanks from the beginning and ending of strings
+
+00:56:37.000 --> 00:56:49.000
+And also, if the internal spacing, you want it to be standard as well. And so if you've got two blanks between a word, you want to go back and change that to one blank
+
+00:56:49.000 --> 00:56:53.000
+So the internal spacing. Again, all this effort
+
+00:56:53.000 --> 00:56:56.000
+Just to try to get strings
+
+00:56:56.000 --> 00:57:01.000
+To all be handled in the same way so that if I have
+
+00:57:01.000 --> 00:57:08.000
+Two strings that are supposed to be representing the same person or the same company or whatever
+
+00:57:08.000 --> 00:57:11.000
+that they will look alike
+
+00:57:11.000 --> 00:57:16.000
+That they will… so that we do… we treat everything the same way, but it's really losing battle
+
+00:57:16.000 --> 00:57:25.000
+And so, the idea now that AI is helping us a lot with that is it has that basic understanding, just like a person would
+
+00:57:25.000 --> 00:57:39.000
+And so it can be very, very useful in either helping us standardize or forget the standardization and consume the data directly without standardization.
+
+00:57:39.000 --> 00:57:46.000
+And again, to be consistent, we have to be consistent about the treatment of missing values
+
+00:57:46.000 --> 00:57:51.000
+We need to agree on a single value that represents a missing value
+
+00:57:51.000 --> 00:58:01.000
+And then consistent formatting, this is one of the biggest issues of all. We have phone numbers represented in many, many different ways
+
+00:58:01.000 --> 00:58:06.000
+And again, if we leave it this way, and we're using traditional systems
+
+00:58:06.000 --> 00:58:18.000
+It sees these as different, even though they're exactly the same phone number. We can see that as people. And again, AI models can do the same thing. They can see those as the same number.
+
+00:58:18.000 --> 00:58:22.000
+Same with social security number. It has a pattern to it
+
+00:58:22.000 --> 00:58:32.000
+But again, it'll be different if we represent it with different punctuation, and whether we treat it as a character, as a number
+
+00:58:32.000 --> 00:58:40.000
+And one thing that I found out very early in my career is you should never treat Social Security numbers as numbers
+
+00:58:40.000 --> 00:58:45.000
+Because some valid social security numbers begin with a zero
+
+00:58:45.000 --> 00:58:49.000
+And most systems will suppress a leading zero
+
+00:58:49.000 --> 00:58:54.000
+making it instead of a 9-digit number
+
+00:58:54.000 --> 00:58:59.000
+I'm sorry, instead of making it a
+
+00:58:59.000 --> 00:59:03.000
+10-digit number.
+
+00:59:03.000 --> 00:59:04.000
+I attended, Your Honor
+
+00:59:04.000 --> 00:59:09.000
+it becomes no it's a nine digit number. Sorry.
+
+00:59:09.000 --> 00:59:16.000
+It becomes an 8-digit number because the leading zero gets suppressed
+
+00:59:16.000 --> 00:59:18.000
+Same thing with dates
+
+00:59:18.000 --> 00:59:27.000
+Now, there are standards for dates, though. The ISO standard for a date is that middle representation. An ISO standard date
+
+00:59:27.000 --> 00:59:32.000
+The ISO standard is you go from largest to smallest always consistently
+
+00:59:32.000 --> 00:59:45.000
+So 2011 is the year is larger than the month, which is 07, which is larger than the day, which is 01. So that's the standard representation in ISO
+
+00:59:45.000 --> 00:59:48.000
+for July the 1st, 201
+
+00:59:48.000 --> 00:59:53.000
+And that's one that I would recommend everybody use
+
+00:59:53.000 --> 01:00:02.000
+So again, as you get into larger, more complex fields, the standardization becomes harder
+
+01:00:02.000 --> 01:00:06.000
+When you're talking about addresses, names and addresses
+
+01:00:06.000 --> 01:00:11.000
+We have certain standards, like ISO standards for states
+
+01:00:11.000 --> 01:00:19.000
+We have a postal standards. The Postal Service has standards for streets of street, road, drive, boulevard, avenue
+
+01:00:19.000 --> 01:00:25.000
+And then we run into the problem of aliases or nicknames
+
+01:00:25.000 --> 01:00:29.000
+Bob and Robert are essentially
+
+01:00:29.000 --> 01:00:32.000
+The same
+
+01:00:32.000 --> 01:00:39.000
+In most English names, Jim and James, Rich and Richard, so forth and so on
+
+01:00:39.000 --> 01:00:45.000
+And again, without you just have to have knowledge of that
+
+01:00:45.000 --> 01:00:51.000
+And again, this is where AI helps because AI has looked at so much, been trained on so much data
+
+01:00:51.000 --> 01:00:59.000
+It readily recognizes these nicknames. It really understands that Bob and Robert are essentially the same name
+
+01:00:59.000 --> 01:01:11.000
+It's a little harder when we use things like MLK to represent Martin Luther King, which you often see
+
+01:01:11.000 --> 01:01:20.000
+But within a field, we have standardization, but then there's also the need to enter field standardization between fields
+
+01:01:20.000 --> 01:01:26.000
+And we run into that a lot. For example, city, state, and zip codes have certain relationships
+
+01:01:26.000 --> 01:01:33.000
+This is a problem I ran into before. There's a town over here
+
+01:01:33.000 --> 01:01:37.000
+That's west of Little Rock called Mayflower
+
+01:01:37.000 --> 01:01:48.000
+But for the Postal Service, they don't recognize Mayflower because there's no post office in Mayflower. It's a community, and people call themselves the City of Mayflower
+
+01:01:48.000 --> 01:01:52.000
+But from the Postal Service, it's a part of Connelly
+
+01:01:52.000 --> 01:02:01.000
+So to correctly encode the address, it really the knife flower needs to be replaced by Conway to get a standard postal address.
+
+01:02:01.000 --> 01:02:07.000
+Also, your zip code needs to match. For example.
+
+01:02:07.000 --> 01:02:16.000
+post office box has usually has a different zip code than the neighborhood area that the post office is in
+
+01:02:16.000 --> 01:02:19.000
+So you have to be sure that those match up correctly
+
+01:02:19.000 --> 01:02:26.000
+And again, we often call all this a correction, but that's misleading. We're just standardizing
+
+01:02:26.000 --> 01:02:39.000
+And so that they will meet validation rules, but we're not verifying that these zip codes are correct or this zip code is the correct for that city and state
+
+01:02:39.000 --> 01:02:44.000
+Another thing we often do is try to enhance data or augment it and add to it
+
+01:02:44.000 --> 01:02:52.000
+Add new data, like demographic data, homeowner, renter, estimated home household income
+
+01:02:52.000 --> 01:02:54.000
+gender coding
+
+01:02:54.000 --> 01:03:02.000
+This can be a little tricky, but there are systems that will take common names and say, well.
+
+01:03:02.000 --> 01:03:07.000
+We're probably 99% sure that someone named Robert Johnson is male
+
+01:03:07.000 --> 01:03:18.000
+Then there's ethnic coding based on name and address. Lupita Gutierrez pretty much pretty certain that it's a Hispanic name
+
+01:03:18.000 --> 01:03:26.000
+And then, for example, out in California, if you almost 97% of the people living in the zip code
+
+01:03:26.000 --> 01:03:29.000
+90023 are Hispanic
+
+01:03:29.000 --> 01:03:32.000
+So you can make a guess just based on where they live.
+
+01:03:32.000 --> 01:03:43.000
+Geographic coding where we had longitude and latitude based on an address, this has become quite common. You can do this online yourself.
+
+01:03:43.000 --> 01:03:46.000
+So that gets us to
+
+01:03:46.000 --> 01:03:52.000
+Data quality metrics and monitoring
+
+01:03:52.000 --> 01:03:54.000
+And there's two types of measures
+
+01:03:54.000 --> 01:03:59.000
+Data quality measures. One is subjective and the other is objective
+
+01:03:59.000 --> 01:04:04.000
+Subjective measures we do with things like surveys, interviews with people
+
+01:04:04.000 --> 01:04:10.000
+stories that people tell, whereas objective measures are metrics, where we
+
+01:04:10.000 --> 01:04:17.000
+Take numerical values, counts, scorecards, things like that
+
+01:04:17.000 --> 01:04:23.000
+To get subjective, typically we do it through a survey
+
+01:04:23.000 --> 01:04:29.000
+And we'll talk about one that was created by Dr. Wang at MIT
+
+01:04:29.000 --> 01:04:36.000
+And it's based on the 16 dimensions of data quality that we've talked about before
+
+01:04:36.000 --> 01:04:42.000
+And what it does is measure stakeholders' perception of information quality
+
+01:04:42.000 --> 01:04:44.000
+It has eight sections
+
+01:04:44.000 --> 01:04:48.000
+These eight sections are the characteristics of the information
+
+01:04:48.000 --> 01:04:51.000
+The assessment by dimension
+
+01:04:51.000 --> 01:04:58.000
+The context assessment, the background, the information, the collection, information storage
+
+01:04:58.000 --> 01:05:00.000
+and information use
+
+01:05:00.000 --> 01:05:06.000
+And the importance writing, which is also dimensional
+
+01:05:06.000 --> 01:05:12.000
+So I don't think we have time to go through all this. I'll tell you what we'll do. We'll just stop here.
+
+01:05:12.000 --> 01:05:19.000
+And we'll pick up here with subjective and objective measures.
+
+01:05:19.000 --> 01:05:25.000
+And we should be able to finish this next time I'll be giving you an assignment
+
+01:05:25.000 --> 01:05:28.000
+about these metrics
+
+01:05:28.000 --> 01:05:30.000
+And
+
+01:05:30.000 --> 01:05:32.000
+We'll go from there.
+
+01:05:32.000 --> 01:05:35.000
+Any questions or comments from
+
+01:05:35.000 --> 01:05:46.000
+Class
+
+01:05:46.000 --> 01:05:47.000
+Thank you.
+
+01:05:47.000 --> 01:05:48.000
+If not, thank you for listening and I'll stop the recording and end the session.
+
+01:05:48.000 --> 01:05:52.000
+Thank
+

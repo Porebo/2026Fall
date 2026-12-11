@@ -53,6 +53,26 @@
       "date": "2026-11-26",
       "title": "No class: Thanksgiving week fall break.",
       "url": "w01/2026-08-25.html#course-dates-heading"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Final exam announcement: schedule, coverage, and Agentic DQ exclusion.",
+      "url": "w13/2026-12-01.html#final-exam-announcement"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Final exam window opens (online, multiple choice; open through December 12).",
+      "url": "final-exam-review.html"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Final exam window (online, December 10-12).",
+      "url": "final-exam-review.html"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Final exam window closes at midnight.",
+      "url": "final-exam-review.html"
     }
   ],
   "lectures": [
@@ -165,6 +185,11 @@
       "date": "2026-11-12",
       "title": "Information quality metrics and monitoring",
       "url": "w12/2026-11-12.html"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Agentic data quality & course wrap-up",
+      "url": "w13/2026-12-01.html"
     }
   ]
 }

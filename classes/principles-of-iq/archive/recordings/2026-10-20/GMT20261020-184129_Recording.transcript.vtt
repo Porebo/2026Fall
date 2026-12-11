@@ -1,0 +1,2730 @@
+WEBVTT
+
+1
+00:00:06.230 --> 00:00:17.760
+John Talburt: Okay, so let's pick up where we left off last time. We were talking about descriptive statistics. Well, before I get into that, I had a request
+
+2
+00:00:18.710 --> 00:00:24.839
+John Talburt: for more time on the midterm. I see that no one has tried to retake the midterm yet.
+
+3
+00:00:25.810 --> 00:00:29.069
+John Talburt: And I had, tentatively set it to close
+
+4
+00:00:30.040 --> 00:00:33.819
+John Talburt: At the beginning of class on Thursday.
+
+5
+00:00:35.280 --> 00:00:39.480
+John Talburt: And I had a request to keep it open longer. Is that something that you want?
+
+6
+00:00:44.760 --> 00:00:46.050
+Lucia Izevbigie: Yes, thank you.
+
+7
+00:00:47.280 --> 00:00:48.470
+John Talburt: How much longer?
+
+8
+00:00:49.330 --> 00:00:51.589
+Dela Vanlare: Until the weekend, please.
+
+9
+00:00:52.620 --> 00:00:56.509
+John Talburt: Well, I can do like last time, I can keep it open until Saturday evening.
+
+10
+00:00:56.910 --> 00:00:58.150
+Dela Vanlare: Thank you. Thank you.
+
+11
+00:00:59.480 --> 00:01:01.750
+John Talburt: Okay, let me make a note to do that.
+
+12
+00:01:12.450 --> 00:01:15.979
+John Talburt: Alright, so let's get back to the, lecture.
+
+13
+00:01:16.240 --> 00:01:25.040
+John Talburt: So, we had covered standard deviation already, but I wanted to kind of go back over it because there's a really important distinction that we looked at.
+
+14
+00:01:25.820 --> 00:01:32.799
+John Talburt: And that is, if we look at most of the statistics, remember we talked about that there…
+
+15
+00:01:33.100 --> 00:01:38.440
+John Talburt: Is a population parameter, some measure of the entire population.
+
+16
+00:01:39.090 --> 00:01:44.349
+John Talburt: And then there's, a sample,
+
+17
+00:01:45.250 --> 00:01:58.780
+John Talburt: statistic. We… we… when we take a sample out of the big population, then we can look at the same statistic that we were looking at as a parameter in the big population. And ordinarily.
+
+18
+00:01:58.960 --> 00:02:01.240
+John Talburt: Those are calculated the same.
+
+19
+00:02:02.020 --> 00:02:08.560
+John Talburt: But there is an exception, and it's a very important exception, and that's the standard deviation.
+
+20
+00:02:08.750 --> 00:02:13.570
+John Talburt: So the way we calculate the standard deviation of an entire population
+
+21
+00:02:13.990 --> 00:02:21.130
+John Talburt: It's slightly different than the way we calculate the standard deviation in a sample, or as a sample statistic.
+
+22
+00:02:21.760 --> 00:02:24.450
+John Talburt: So I just wanted to go back over that quickly.
+
+23
+00:02:25.380 --> 00:02:35.160
+John Talburt: So, remember, standard deviation is a way of trying to measure the spread of a population.
+
+24
+00:02:35.600 --> 00:02:48.120
+John Talburt: the two things that we're usually most interested in, we talked about ways to look at where the center of the population is, right? We talked about the mean and the median.
+
+25
+00:02:48.560 --> 00:02:57.699
+John Talburt: And we talked about the mode, the three M's, right? And they all tell us a little bit different story, and usually what we'll do is calculate all of those.
+
+26
+00:02:57.930 --> 00:03:11.909
+John Talburt: The least reliable is the mode, because the mode can vary quite a bit. There can be no mode, or there can be multiple modes, so there's… in general, there's not often just one mode, depending on the data you're looking at.
+
+27
+00:03:12.410 --> 00:03:21.420
+John Talburt: But the average and the median are very important ways of trying to measure the center of a population.
+
+28
+00:03:21.650 --> 00:03:31.730
+John Talburt: So we generally do both of those. Then we get to looking at how spread out is the population? How thin is it, or how clustered together is it?
+
+29
+00:03:32.030 --> 00:03:46.829
+John Talburt: And, we looked at one very simple measure, which was the range, right? And that's where we just take the largest value and subtract the smallest value from that, and we know that everything, all the values fall within that range.
+
+30
+00:03:47.130 --> 00:03:50.309
+John Talburt: But again, just sort of like the, average.
+
+31
+00:03:50.440 --> 00:04:00.590
+John Talburt: it can be skewed quite a bit by very large values or very small values. So, a better way to look at the… a more uniform way of looking at
+
+32
+00:04:00.820 --> 00:04:06.420
+John Talburt: The spreading of a population is the standard deviation. Excuse me one second.
+
+33
+00:04:14.810 --> 00:04:16.749
+John Talburt: Forgot to close the door.
+
+34
+00:04:17.029 --> 00:04:18.480
+John Talburt: So,
+
+35
+00:04:19.410 --> 00:04:28.219
+John Talburt: So let's look at the standard… because the standard… whereas the range only looks at two values, the standard deviation looks at every value.
+
+36
+00:04:28.940 --> 00:04:38.440
+John Talburt: So, if we look at the standard deviation for an entire population, remember when we look at parameters for a population, we use these Greek letters.
+
+37
+00:04:38.580 --> 00:04:41.480
+John Talburt: So generally, we use sigma to represent that.
+
+38
+00:04:41.700 --> 00:04:47.380
+John Talburt: So, sigma in mathematical symbolism is this, which is very simple. It just says, take each
+
+39
+00:04:47.650 --> 00:04:50.990
+John Talburt: value in your population, that's X sub i.
+
+40
+00:04:51.690 --> 00:04:56.800
+John Talburt: Subtract the mean from it. Remember, this is the population mean, mu.
+
+41
+00:04:57.220 --> 00:05:11.259
+John Talburt: So we take each value in the population, subtract the mean from it, and then we square it. And again, the reason that we square it is if we didn't square it, if we just summed up all those differences, it would always add to zero.
+
+42
+00:05:11.700 --> 00:05:15.920
+John Talburt: In other words, if I take all the differences in the values and the mean.
+
+43
+00:05:16.160 --> 00:05:21.680
+John Talburt: Then those will add up to zero, but when I square it, I make all those positive.
+
+44
+00:05:22.250 --> 00:05:36.520
+John Talburt: And so, it's sort of like a mean in a way, because I'm taking the mean value of all my population, subtracting it from each population value, squaring that, adding all those up, that big sigma.
+
+45
+00:05:36.690 --> 00:05:39.970
+John Talburt: The sigma sine represents addition.
+
+46
+00:05:40.090 --> 00:05:46.769
+John Talburt: So I add up all of those squares, divide it by N, and then I take the square root of it.
+
+47
+00:05:47.320 --> 00:05:52.760
+John Talburt: So that's the way I calculate the standard deviation of a population, sigma.
+
+48
+00:05:53.750 --> 00:05:57.479
+John Talburt: However, it's gonna be different when I look at a sample.
+
+49
+00:05:57.800 --> 00:06:02.729
+John Talburt: So this is one of the big exceptions in statistics, where the parameter
+
+50
+00:06:02.870 --> 00:06:06.840
+John Talburt: Statistic is different than the sample statistic.
+
+51
+00:06:07.180 --> 00:06:13.320
+John Talburt: So now, when I'm in a sample of size N, I use a small n instead of a capital N,
+
+52
+00:06:13.620 --> 00:06:18.969
+John Talburt: And now I'm using the standard deviation as S rather than sigma.
+
+53
+00:06:19.520 --> 00:06:22.710
+John Talburt: So S, the standard deviation of the sample.
+
+54
+00:06:23.040 --> 00:06:28.879
+John Talburt: is quite similar. I do take the mean of the sample, that's X bar.
+
+55
+00:06:29.140 --> 00:06:35.460
+John Talburt: Take the mean of the sample and subtract it from every sample value, but square that difference.
+
+56
+00:06:35.640 --> 00:06:41.229
+John Talburt: Add all those up, and now here's the difference. Instead of dividing by the size of the sample.
+
+57
+00:06:41.460 --> 00:06:51.570
+John Talburt: I divide by 1 less than the size of the sample. So if my sample is 32, I would divide by 31, and then I take the square root of that fraction.
+
+58
+00:06:52.320 --> 00:06:55.200
+John Talburt: Anyway, that's an important distinction.
+
+59
+00:06:55.670 --> 00:06:57.000
+John Talburt: That we need to make.
+
+60
+00:06:57.280 --> 00:07:02.960
+John Talburt: So, I think we looked at this last time, and we were looking at…
+
+61
+00:07:03.550 --> 00:07:11.710
+John Talburt: the difference in calculation, I'm taking the same set of numbers, 2, 4, 4, 8, and 12, But…
+
+62
+00:07:11.860 --> 00:07:18.670
+John Talburt: the standard deviation will depend on whether I'm considering those 6… I'm sorry, those 5 values.
+
+63
+00:07:18.860 --> 00:07:26.419
+John Talburt: to be the entire population, or just a sample. Of course, that would be a very small population, but this is just for illustration.
+
+64
+00:07:26.890 --> 00:07:30.959
+John Talburt: So, the answer is, I add all these up.
+
+65
+00:07:31.120 --> 00:07:34.329
+John Talburt: And take, the average is 6,
+
+66
+00:07:35.140 --> 00:07:42.739
+John Talburt: And then I take and subtract that 6, the average, from each of the values. Subtract it from 2, subtract it from 4,
+
+67
+00:07:42.860 --> 00:07:48.400
+John Talburt: Subtract it from 8, from 12, and then square those, multiply them by themselves.
+
+68
+00:07:48.510 --> 00:07:50.390
+John Talburt: Then I get 64.
+
+69
+00:07:50.510 --> 00:07:55.640
+John Talburt: And so, my calculation is the sum of the squares is 64,
+
+70
+00:07:55.760 --> 00:08:00.279
+John Talburt: And I'm dividing by 5, which is the total size of the population.
+
+71
+00:08:00.360 --> 00:08:18.160
+John Talburt: I take the square root of that and normalize it. So the square root of the fraction is the square root of the numerator divided by the square root of the denominator, which would be 8 divided by the square root of 5. But remember, we always normalize these. We don't want any radicals in the denominator.
+
+72
+00:08:18.380 --> 00:08:23.560
+John Talburt: So we take the fraction and multiply numerator and denominator by the square root of 5.
+
+73
+00:08:23.970 --> 00:08:34.510
+John Talburt: That puts the square root of 5 in the numerator, 8 times the square root of 5. But in the denominator, I normalize that the square root of 5 times the square root of 5 is just 5.
+
+74
+00:08:34.650 --> 00:08:39.679
+John Talburt: And then when I actually make the calculation, It's 3.578.
+
+75
+00:08:39.870 --> 00:08:44.500
+John Talburt: So this would be, if I consider those 5 numbers, to be the entire population.
+
+76
+00:08:44.740 --> 00:08:48.170
+John Talburt: And the difference being that in my calculation.
+
+77
+00:08:48.350 --> 00:08:53.619
+John Talburt: In the denominator, I divide by the full size of the population, which is 5.
+
+78
+00:08:55.590 --> 00:09:04.300
+John Talburt: But, however, if I consider that… those 5 numbers as a sample of a bigger population, the calculation is slightly different.
+
+79
+00:09:04.620 --> 00:09:14.739
+John Talburt: The numerator is the same. I'm going to take the average. I still take the average of the sample or of the population. That doesn't change.
+
+80
+00:09:15.000 --> 00:09:22.540
+John Talburt: And so, when I subtract the average, or the mean, from each one of those and square it, I get the same value, 64.
+
+81
+00:09:22.730 --> 00:09:40.320
+John Talburt: But the difference comes in now that I'll be dividing, instead of dividing by 5, I'll be dividing by 5 minus 1 or 4, and that gives me 4. So, the standard deviation as a sample is slightly larger than the standard deviation, if I consider it an entire population.
+
+82
+00:09:41.560 --> 00:09:43.679
+John Talburt: Anyway, I thought we'd go back over that.
+
+83
+00:09:45.440 --> 00:09:58.239
+John Talburt: Now, the last one, that we'll talk about… remember we talked about three, measures of centrality. We talked about the median… the mo… sorry, the median.
+
+84
+00:09:58.340 --> 00:10:06.530
+John Talburt: And the mode and the mean… well, in the order that we did it, we talked… first talked about the mean, which is just the ordinary average.
+
+85
+00:10:06.780 --> 00:10:13.009
+John Talburt: Then we talked about the median, which is the middle value, and we talked about the mode, the most frequent value.
+
+86
+00:10:13.520 --> 00:10:25.270
+John Talburt: there's 3 of them for the spread of the population. So we talked about the range where we calculate, just take the largest value and subtract the smallest value. That gives us the range of values.
+
+87
+00:10:25.560 --> 00:10:29.120
+John Talburt: And then we just got through talking about the standard deviation.
+
+88
+00:10:29.310 --> 00:10:40.120
+John Talburt: And how the standard deviation calculation varies whether… depending on whether I'm taking the standard deviation of an entire population, or just of a sample.
+
+89
+00:10:40.190 --> 00:10:50.470
+John Talburt: Then the third way, is a little bit cheating here, is the variance of the data. And the variance is just the square of the standard deviation.
+
+90
+00:10:51.270 --> 00:10:56.910
+John Talburt: So it's really not a different calculation, per se. It's just…
+
+91
+00:10:57.370 --> 00:11:05.630
+John Talburt: A variance, a variation of the, The standard deviation, so…
+
+92
+00:11:06.060 --> 00:11:10.299
+John Talburt: for that reason that I usually just denote it by.
+
+93
+00:11:10.610 --> 00:11:15.310
+John Talburt: Sigma being standing for the standard deviation squared.
+
+94
+00:11:15.620 --> 00:11:23.600
+John Talburt: So that would be for a population. Of course, for a sample, we use Latin letters. So for a sample, the variance of a sample
+
+95
+00:11:23.720 --> 00:11:29.049
+John Talburt: would be S squared, where S is the standard deviation of the sample.
+
+96
+00:11:29.310 --> 00:11:34.090
+John Talburt: So, we just have to be careful when we're discussing variants.
+
+97
+00:11:34.300 --> 00:11:45.800
+John Talburt: And standard deviation are directly related to each other. One is the square of the other. Variance is the square of the standard deviation. Standard deviation is the square root of the variance.
+
+98
+00:11:45.910 --> 00:11:49.630
+John Talburt: So they… they're closely related mathematically.
+
+99
+00:11:51.370 --> 00:12:02.429
+John Talburt: Now, here's something to be important for you, especially if you're getting into any kind of data analysis, you end up working in that kind of role. Some of you may already be in that role.
+
+100
+00:12:02.660 --> 00:12:05.130
+John Talburt: And this is the idea of a z-score.
+
+101
+00:12:06.910 --> 00:12:09.329
+John Talburt: It's really a pretty straightforward idea.
+
+102
+00:12:09.460 --> 00:12:12.059
+John Talburt: It's a way to normalize data.
+
+103
+00:12:12.570 --> 00:12:15.150
+John Talburt: And sometimes we need to do that.
+
+104
+00:12:15.540 --> 00:12:25.579
+John Talburt: And so what we do is, if we have data that's in certain units, maybe we've got data that's in miles, or number of units, or,
+
+105
+00:12:25.890 --> 00:12:28.340
+John Talburt: You know, some kind of,
+
+106
+00:12:28.520 --> 00:12:34.990
+John Talburt: ohms or something for… for… for electronics. Anyway, we don't know, maybe it's,
+
+107
+00:12:35.190 --> 00:12:41.110
+John Talburt: You know, average income or something that we're working with, working a bank or something.
+
+108
+00:12:41.330 --> 00:12:45.769
+John Talburt: So, if we're looking at data, it is measured in its own units.
+
+109
+00:12:46.150 --> 00:12:48.559
+John Talburt: And so what a z-score does.
+
+110
+00:12:48.680 --> 00:13:03.890
+John Talburt: is normalize it so that we can consider… we can compare data that's in different units, because what we're going to do is take and discard the units of the data and put it into a uniform,
+
+111
+00:13:04.020 --> 00:13:10.060
+John Talburt: set of units called a z-score. And the way we do that, all we do is we just say, okay.
+
+112
+00:13:10.180 --> 00:13:28.199
+John Talburt: A value is going to be reverted as a z-score is the distance from the mean in units of standard deviation. So remember, if we've got a set of numbers, we can always calculate the mean of that, the average, and then we can calculate the standard deviation.
+
+113
+00:13:28.670 --> 00:13:34.219
+John Talburt: So we know those two numbers, and once we know those two numbers, then we can calculate the z-score.
+
+114
+00:13:34.720 --> 00:13:47.129
+John Talburt: So the z-score of any value in my population is simply going to be that the value in the original units, whether that's miles or dollars or whatever we're measuring in.
+
+115
+00:13:47.580 --> 00:13:54.149
+John Talburt: And we subtract the mean value from that, and divide by the standard deviation.
+
+116
+00:13:54.580 --> 00:13:56.270
+John Talburt: And that normalizes it.
+
+117
+00:13:56.460 --> 00:14:05.670
+John Talburt: So, it's unitless now. In other words, it's not miles anymore, it's not income, it's not dollars anymore, it's a z-score.
+
+118
+00:14:05.960 --> 00:14:10.050
+John Talburt: And that's very helpful sometimes when we're trying to compare populations.
+
+119
+00:14:10.160 --> 00:14:12.219
+John Talburt: Is to look at the z-score.
+
+120
+00:14:13.520 --> 00:14:16.749
+John Talburt: And it's a way to standardize measurements.
+
+121
+00:14:20.120 --> 00:14:34.660
+John Talburt: And the z-score of the mean, right, so if we've got a set of numbers, every number will have a z-score, but it'll always be true that the z-score of the mean would be zero, because if you look at the formula.
+
+122
+00:14:34.710 --> 00:14:43.580
+John Talburt: If X is the mean, I've got the mean minus the mean, which is 0, divided by the standard deviation, which is still 0.
+
+123
+00:14:43.790 --> 00:14:49.320
+John Talburt: So when I standard… when I… Standardize these measurements.
+
+124
+00:14:49.500 --> 00:14:53.080
+John Talburt: The mean will always be a zero value.
+
+125
+00:14:53.240 --> 00:15:04.730
+John Talburt: Values that are smaller than the mean will be negative values, and values in my population that were larger than the mean will be positive values when I calculate the z-scores.
+
+126
+00:15:06.060 --> 00:15:12.229
+John Talburt: So, I just said that. So, a z-score of value greater than mean is positive, and less than the mean is negative.
+
+127
+00:15:12.850 --> 00:15:14.489
+John Talburt: So here's,
+
+128
+00:15:14.780 --> 00:15:20.049
+John Talburt: An example, this kind of comes out of real estate, right? So, we have lots of statistics.
+
+129
+00:15:20.160 --> 00:15:21.640
+John Talburt: about houses.
+
+130
+00:15:21.940 --> 00:15:32.560
+John Talburt: And so here we're looking at 4 houses, and we're looking at, one characteristic of each of the 4 houses is the square feet.
+
+131
+00:15:34.810 --> 00:15:42.760
+John Talburt: And so we measure the heated area of a home or an edifice of some kind in square feet.
+
+132
+00:15:42.990 --> 00:15:44.560
+John Talburt: And so,
+
+133
+00:15:44.840 --> 00:15:57.080
+John Talburt: those numbers, you know, range from 500 to 2,000. On the other hand, another thing, we might be interested in the age of the structure. How long is the… when was the structure built? So, how old is it?
+
+134
+00:15:57.370 --> 00:16:13.300
+John Talburt: And here, we've got a range of numbers, but it's much smaller, right? It goes from 1 to 100, whereas square footage goes from 500 to 2,000. But if we normalize those, and you can see how we do it, we take
+
+135
+00:16:13.450 --> 00:16:16.679
+John Talburt: The average for the square feet is 2,000.
+
+136
+00:16:17.050 --> 00:16:21.799
+John Talburt: And the standard deviation is 1,541.
+
+137
+00:16:21.970 --> 00:16:30.370
+John Talburt: So what we do is we go in and we take each value, each of the four values. So, for example, 500, we subtract
+
+138
+00:16:30.540 --> 00:16:48.409
+John Talburt: 1,541, the standard deviation… I'm sorry, we don't. We subtract 2,000, we subtract the average. So we take 500, we subtract the mean value, the average, 2,000, that would be, minus 1,500,
+
+139
+00:16:48.660 --> 00:16:54.639
+John Talburt: And then we divide it by the standard deviation. So we take minus 1500 and divide it by
+
+140
+00:16:54.900 --> 00:16:58.790
+John Talburt: 1541, and you can see it's almost…
+
+141
+00:16:58.890 --> 00:17:07.809
+John Talburt: The standard deviation is almost that difference, but it's a little… the standard deviation's a little larger, so we come out with a negative number just smaller than 1.
+
+142
+00:17:08.270 --> 00:17:11.669
+John Talburt: On the other hand, we take the next one, 1,000,
+
+143
+00:17:11.829 --> 00:17:18.980
+John Talburt: We subtract the average, so we'll get a negative 1,000. 1,000 minus 2,000 is minus 1,000.
+
+144
+00:17:19.130 --> 00:17:25.889
+John Talburt: We take the 1,000 and divide it by 1541, and we get negative .650.
+
+145
+00:17:26.200 --> 00:17:28.519
+John Talburt: And then, the average…
+
+146
+00:17:28.680 --> 00:17:36.970
+John Talburt: we see here is, is 2,000. We… it gives us a, a normal, a,
+
+147
+00:17:37.270 --> 00:17:54.849
+John Talburt: z-score of 0, and then the largest value, 4500, we subtract 2000, that's 2,500, divide it by 1541, and we get 1.62. So we get a range of numbers from minus .97 up to 1.62.
+
+148
+00:17:55.190 --> 00:18:02.030
+John Talburt: And we get similar numbers over here for the age. If we normalize the age, we do the same thing. The average is 34.
+
+149
+00:18:02.420 --> 00:18:12.479
+John Talburt: So, for the first age, 1 year, it's 1 minus 34, which would be minus 33, divided by the standard deviation is 39.
+
+150
+00:18:12.690 --> 00:18:15.850
+John Talburt: Gives us, minus .85.
+
+151
+00:18:16.290 --> 00:18:24.690
+John Talburt: The age of 10 years, subtract 34, we get 24 divided by 39, gives us minus .62.
+
+152
+00:18:25.130 --> 00:18:26.899
+John Talburt: And then 25,
+
+153
+00:18:27.090 --> 00:18:40.390
+John Talburt: We subtract, 34 from that. It gives us 9 divided by 39 is minus .23. And then the 100 minus 34 is, 66.
+
+154
+00:18:40.570 --> 00:18:46.490
+John Talburt: And we, take 66 divided by 39, it gives us 1.69.
+
+155
+00:18:46.820 --> 00:18:51.750
+John Talburt: So, that normalizes the range of values in the scores as z-scores.
+
+156
+00:18:51.950 --> 00:18:55.949
+John Talburt: So, age is no longer years when we go to z-score.
+
+157
+00:18:56.060 --> 00:19:02.570
+John Talburt: And the square feet is gone when we normalize z-scores for the area.
+
+158
+00:19:05.760 --> 00:19:07.300
+John Talburt: Everybody good with that?
+
+159
+00:19:07.950 --> 00:19:12.709
+John Talburt: Any questions about anything we covered on descriptive statistics?
+
+160
+00:19:15.780 --> 00:19:16.720
+John Talburt: Okay.
+
+161
+00:19:17.140 --> 00:19:28.320
+John Talburt: Alright, let's… let's move forward then. Let me, gildiff… And,
+
+162
+00:19:31.170 --> 00:19:34.810
+John Talburt: Now we're going to talk about a slightly different subject.
+
+163
+00:19:38.770 --> 00:19:40.089
+John Talburt: But related.
+
+164
+00:19:53.450 --> 00:19:56.329
+John Talburt: Okay, let's talk a little bit about probability.
+
+165
+00:19:57.390 --> 00:20:02.719
+John Talburt: So, yeah, I need to update the course number on these slides.
+
+166
+00:20:03.250 --> 00:20:06.880
+John Talburt: But the nice thing is probability doesn't change much over the years.
+
+167
+00:20:07.150 --> 00:20:16.790
+John Talburt: So, the key thing… well, probability is always about counting things.
+
+168
+00:20:17.400 --> 00:20:19.779
+John Talburt: So let's talk a little bit about counting.
+
+169
+00:20:20.410 --> 00:20:28.170
+John Talburt: and it's… there's some really important formulas that… that you really need to know, by heart.
+
+170
+00:20:28.830 --> 00:20:30.190
+John Talburt: memorize.
+
+171
+00:20:30.540 --> 00:20:34.039
+John Talburt: One is the sum of the integers from 1 to n.
+
+172
+00:20:34.970 --> 00:20:44.089
+John Talburt: And this one is extremely important. You're going to come across this one a lot, and that's the combination of N things, M at a time.
+
+173
+00:20:45.180 --> 00:20:49.750
+John Talburt: And the total… and a special case of that is the total number of pairs.
+
+174
+00:20:49.950 --> 00:20:53.599
+John Talburt: of the MOVs. You'll run into this if you ever get into
+
+175
+00:20:54.210 --> 00:20:59.420
+John Talburt: Any kind of analytics around, Data integration.
+
+176
+00:21:01.510 --> 00:21:05.949
+John Talburt: So let's look at those three. So the sum of the integers from 1 to N
+
+177
+00:21:06.850 --> 00:21:08.729
+John Talburt: There's a nice little formula.
+
+178
+00:21:08.840 --> 00:21:12.079
+John Talburt: If I add up from 1 up to N,
+
+179
+00:21:12.260 --> 00:21:19.889
+John Talburt: Then, the quick way to do that sum is to take n times n plus 1 divided by 2.
+
+180
+00:21:20.940 --> 00:21:26.640
+John Talburt: So, for example, the sum of the integers from 1 to 10 is 10,
+
+181
+00:21:26.760 --> 00:21:34.090
+John Talburt: times 11 divided by 2. I can divide the 2 into 10, give me 5. 5 times 11 is 55.
+
+182
+00:21:34.530 --> 00:21:37.929
+John Talburt: So it's a pretty easy calculation when I'm dealing with small numbers.
+
+183
+00:21:38.270 --> 00:21:41.150
+John Talburt: And that can come in to be very useful sometimes.
+
+184
+00:21:41.710 --> 00:21:44.569
+John Talburt: But the most useful one is combinations.
+
+185
+00:21:45.350 --> 00:21:51.930
+John Talburt: combinations… Is, and here's gonna be a distinction we'll talk about.
+
+186
+00:21:52.210 --> 00:21:58.859
+John Talburt: The total number of unordered. So, you need to understand for any particular problem.
+
+187
+00:21:59.160 --> 00:22:02.390
+John Talburt: Does the order of choice matter?
+
+188
+00:22:03.360 --> 00:22:09.289
+John Talburt: Because what I'm trying to do is choose M things out of N.
+
+189
+00:22:09.620 --> 00:22:12.839
+John Talburt: Or N things taken M at a time.
+
+190
+00:22:13.110 --> 00:22:17.840
+John Talburt: Provided that it doesn't matter which order I choose the M things.
+
+191
+00:22:18.780 --> 00:22:30.619
+John Talburt: And we'll look at that difference in a minute. And the formula involves, something that we call a factorial. So the combination of N things selected, M, M things select…
+
+192
+00:22:30.870 --> 00:22:34.229
+John Talburt: M things, selected from N things.
+
+193
+00:22:34.800 --> 00:22:38.170
+John Talburt: The formula is N factorial.
+
+194
+00:22:38.320 --> 00:22:43.109
+John Talburt: divided by the product of M factorial times N minus m factorial.
+
+195
+00:22:44.010 --> 00:22:46.880
+John Talburt: And you'll recall from your algebra.
+
+196
+00:22:47.200 --> 00:22:52.670
+John Talburt: that, factorials are simply, if I have a positive number in.
+
+197
+00:22:52.990 --> 00:23:01.549
+John Talburt: The factorial is just taking n times n minus 1 times n minus 2 times N minus 3, keep going down until I get down to 1.
+
+198
+00:23:01.720 --> 00:23:07.260
+John Talburt: So I'm taking the product of all the integers from 1 to n as the factorial.
+
+199
+00:23:07.470 --> 00:23:16.890
+John Talburt: Now, the one little squirrely thing you need to remember is That, by definition, 0 factorial is 1.
+
+200
+00:23:17.120 --> 00:23:20.510
+John Talburt: And the reason that it's 1 is that it makes all the formulas work.
+
+201
+00:23:21.160 --> 00:23:23.609
+John Talburt: So let's look at some examples.
+
+202
+00:23:24.690 --> 00:23:30.250
+John Talburt: So how many ways can a committee of 3 people be selected from a group of 10 people?
+
+203
+00:23:30.510 --> 00:23:34.489
+John Talburt: So here, my N, my total population is 10,
+
+204
+00:23:34.780 --> 00:23:40.640
+John Talburt: And the subset that I'm cl… Selecting is 3.
+
+205
+00:23:40.990 --> 00:23:56.460
+John Talburt: And again, in the case of a committee, it doesn't matter what order I select the three people, it'll still be the same committee. So this is a case where the order of selection is not important. It's only the final outcome of the selection.
+
+206
+00:23:56.600 --> 00:24:02.960
+John Talburt: So how many ways can I select 3 people out of 10 to form this 3-person committee?
+
+207
+00:24:03.130 --> 00:24:05.560
+John Talburt: Well, again, I just apply my formula.
+
+208
+00:24:06.010 --> 00:24:10.660
+John Talburt: So the numerator is N factorial. In this case, n is 10.
+
+209
+00:24:10.980 --> 00:24:19.370
+John Talburt: So that… if I calculate this all out independently, you'll see that there's going to be a shortcut here.
+
+210
+00:24:19.470 --> 00:24:27.879
+John Talburt: If I try to do 10 factorial by itself, I have to multiply 10 times 9 times 8 times 7 times 6, so forth and so on.
+
+211
+00:24:28.070 --> 00:24:37.909
+John Talburt: But, I've got a shortcut here, because I have a denominator that has 3 factorial in it, and then 10 minus 3 factorial.
+
+212
+00:24:38.560 --> 00:24:44.399
+John Talburt: So, the one that's most useful is the 10 minus 3, because that's 7.
+
+213
+00:24:44.770 --> 00:24:50.880
+John Talburt: So, my formula is 10 factorial divided by 3 factorial divided by 7 factorial.
+
+214
+00:24:51.330 --> 00:25:04.470
+John Talburt: But when I divide 10 factorial by 7 factorial, I'm cutting off the tail of 10 factorial, right? So 10 factorial is 10 times 9 times 8, but then when it hits 7,
+
+215
+00:25:04.890 --> 00:25:09.460
+John Talburt: It's 7 times 6 times 5, that's the same as 7 factorial.
+
+216
+00:25:09.890 --> 00:25:18.900
+John Talburt: So when I divide 7 factorial into 10 factorial, it just leaves 10, 9, and 8. 10 times 9 times 8, because I cut off
+
+217
+00:25:18.980 --> 00:25:29.979
+John Talburt: 7, 6, so forth, when I canceled out the 7 factorial in the denominator. So that only leads me to 3 factorial, and I can do some more cancellation, right?
+
+218
+00:25:30.180 --> 00:25:43.519
+John Talburt: I can divide the 3 into the 9, which just leaves me a 3, and divide the 2 into the 10, which leaves me a 5. So really, all I'm left with is 5 times 3 times 8, which is 120.
+
+219
+00:25:44.080 --> 00:25:56.760
+John Talburt: So, believe it or not, if I have a group of 10 people, 10 students, and I want to form a committee of 3 out of that, there's 120 ways to do it. I can form 120 different committees.
+
+220
+00:25:57.600 --> 00:26:01.500
+John Talburt: So, this is a really handy formula to know.
+
+221
+00:26:03.820 --> 00:26:09.760
+John Talburt: And again, remember, the order is important, because if…
+
+222
+00:26:10.030 --> 00:26:12.719
+John Talburt: If the order of selection is different.
+
+223
+00:26:13.100 --> 00:26:15.549
+John Talburt: I mean, makes a difference.
+
+224
+00:26:15.670 --> 00:26:21.109
+John Talburt: then it's gonna make a difference in the calculation. So, here's an example where order does.
+
+225
+00:26:21.350 --> 00:26:25.950
+John Talburt: So, I wanna… I wanna assign 3 drivers to 10 race cars.
+
+226
+00:26:26.250 --> 00:26:31.530
+John Talburt: That's different than forming a committee, because I'm assigning the drivers to different cars, right?
+
+227
+00:26:31.800 --> 00:26:37.969
+John Talburt: So, assigning driver A to car A is different than assigning driver A to car B.
+
+228
+00:26:38.480 --> 00:26:46.120
+John Talburt: so, the order of selection becomes important. So here, and actually, the calculation is much simpler, because
+
+229
+00:26:46.370 --> 00:26:48.979
+John Talburt: For the first driver.
+
+230
+00:26:49.180 --> 00:26:56.590
+John Talburt: the choice is 10, right? All the cars are empty, and I assign the first driver to one of 10 cars.
+
+231
+00:26:56.830 --> 00:27:05.060
+John Talburt: Once I do that, there's only 9 cars left, and so the second one… second driver is assigned to one of the 9 cars.
+
+232
+00:27:05.180 --> 00:27:14.539
+John Talburt: and the third driver to one of the eight, because I'm dropping out a car each time I make an assignment, because it's important which driver is in which car.
+
+233
+00:27:14.680 --> 00:27:26.229
+John Talburt: So, in the end, I've got 10 choices for the first driver, 9 choices for the second, 8 choices for the third, so the total number of choices is just going to be the product.
+
+234
+00:27:26.570 --> 00:27:31.040
+John Talburt: There's 720 ways, so you can see then that
+
+235
+00:27:31.310 --> 00:27:37.899
+John Talburt: that the order… if the order of choice is important, it makes a big difference in the total number of ways I can do things.
+
+236
+00:27:38.190 --> 00:27:40.249
+John Talburt: So, for 10 people.
+
+237
+00:27:40.430 --> 00:27:46.319
+John Talburt: and I'm forming a committee of three, and the order is not important when I'm forming a committee.
+
+238
+00:27:46.580 --> 00:27:49.559
+John Talburt: then I've got 120 ways to do that.
+
+239
+00:27:49.820 --> 00:27:55.959
+John Talburt: But if I have 10 cars, and I'm assigning, Three drivers to those cars.
+
+240
+00:27:56.080 --> 00:28:01.859
+John Talburt: It turns out there's 720 ways to do that, because now order becomes important.
+
+241
+00:28:04.460 --> 00:28:06.460
+John Talburt: Any question on that one?
+
+242
+00:28:08.880 --> 00:28:19.470
+John Talburt: Okay, so, now, there's a special case, and this, again, is very important for data integration.
+
+243
+00:28:20.440 --> 00:28:24.229
+John Talburt: Especially my area of research is in entity resolution.
+
+244
+00:28:24.540 --> 00:28:33.979
+John Talburt: And here, we're interested in pairs, right? So, for example, we've got a whole, set of customer records of
+
+245
+00:28:34.570 --> 00:28:39.459
+John Talburt: I've got records that describe customers, their name and address, and so forth.
+
+246
+00:28:39.580 --> 00:28:41.469
+John Talburt: And I asked the question.
+
+247
+00:28:41.680 --> 00:28:46.940
+John Talburt: Which of these are the same customer? Which of these records represent the same customer?
+
+248
+00:28:47.060 --> 00:28:50.069
+John Talburt: And in order to do that, I need to compare
+
+249
+00:28:50.240 --> 00:28:57.670
+John Talburt: each record with other records, so how many ways can I compare… how many different pairs of records do I need to look at?
+
+250
+00:28:57.810 --> 00:29:12.369
+John Talburt: So this would be… and again, it doesn't matter the order, right? If I've got a record for one customer and a record for another, and I'm comparing, it doesn't matter the order of comparison, doesn't really make any difference. I'm just comparing the two.
+
+251
+00:29:12.780 --> 00:29:17.570
+John Talburt: So, so that's a special case of combinations.
+
+252
+00:29:18.050 --> 00:29:24.409
+John Talburt: Where M is 2. In other words, I'm choosing two things out of N, and so when I apply my formula.
+
+253
+00:29:24.610 --> 00:29:26.650
+John Talburt: It becomes a little simpler.
+
+254
+00:29:27.040 --> 00:29:37.930
+John Talburt: And again, you can see why, because you remember the cancellation, so my numerator is the total number of things I'm choosing from, so it's still N factorial.
+
+255
+00:29:38.210 --> 00:29:42.779
+John Talburt: But in the denominator, I have 2 factorial because I'm choosing two things.
+
+256
+00:29:43.200 --> 00:29:46.269
+John Talburt: And then I have n minus 2 factorial.
+
+257
+00:29:47.960 --> 00:29:51.359
+John Talburt: And so you can see the same cancellation happens.
+
+258
+00:29:51.750 --> 00:29:57.399
+John Talburt: N minus 2 factorial cancels off the tail of N factorial.
+
+259
+00:29:58.060 --> 00:30:08.169
+John Talburt: So now I have n times n minus 1, but then now when I get to N minus 2, it corresponds to the n minus 2 factorial in the denominator.
+
+260
+00:30:08.240 --> 00:30:14.290
+John Talburt: So I cut off the tail, and all I'm left with in the numerator is n times n minus 1.
+
+261
+00:30:14.300 --> 00:30:29.030
+John Talburt: Because all the rest of them, n minus 2, minus 3, and so forth, have been canceled out by the n minus 2 factorial in the denominator. I'm still left with 2 factorial, but that's an easy calculation. It's just 2 times 1, which is 2.
+
+262
+00:30:29.180 --> 00:30:31.620
+John Talburt: So, in the end, I'm left with…
+
+263
+00:30:31.870 --> 00:30:39.309
+John Talburt: The formula for choosing two things out of N things is N times n minus 1 over 2.
+
+264
+00:30:39.520 --> 00:30:55.960
+John Talburt: You'll notice it looks very similar to the sum of the integers from 1 to N. You remember the sum of the integers from 1 to n was n times n plus 1 divided by 2. But here, the difference is that we're choosing two things out of n things.
+
+265
+00:30:56.070 --> 00:31:01.089
+John Talburt: And so the formula is n times n minus 1 divided by 2.
+
+266
+00:31:01.250 --> 00:31:02.699
+John Talburt: So,
+
+267
+00:31:02.830 --> 00:31:20.899
+John Talburt: simple, for example, suppose that I have, you know, 5 dots on a piece of paper, and I want to know how many ways can I… how many ways are there to connect the 5 dots together, right? So, in other words, I'm asking how many pairs of dots are there out of 5?
+
+268
+00:31:21.700 --> 00:31:29.149
+John Talburt: And so I could apply this formula. 5 times 5 minus 1 would be 4, And then,
+
+269
+00:31:29.480 --> 00:31:43.179
+John Talburt: remember, one of these will always be even. Either n or n minus 1 will be even, so I can always divide by 2. So if it's 5, I have 5 times 4 divided by 2, 4 divided by 2
+
+270
+00:31:43.180 --> 00:31:51.210
+John Talburt: is 2, so really, there would be 10 ways to connect 5 dots together and draw a line between each pair of dots.
+
+271
+00:31:52.050 --> 00:32:01.810
+John Talburt: So here's one more like I was talking about, and I've got 10 records, and I want to compare them together, all the possible pairs of 10 records.
+
+272
+00:32:02.350 --> 00:32:06.090
+John Talburt: So the ways that I can select 2 records out of 10
+
+273
+00:32:06.560 --> 00:32:13.010
+John Talburt: And again, order of comparison is not important. A compared to B is the same as B compared to A.
+
+274
+00:32:13.530 --> 00:32:18.349
+John Talburt: So I apply the formula. It's the combination of 10 things taken 2 at a time.
+
+275
+00:32:18.480 --> 00:32:23.629
+John Talburt: So it's going to be 10 times 10 minus 1 divided by 2.
+
+276
+00:32:23.930 --> 00:32:39.180
+John Talburt: And so, again, you see, one of these is always going to have to be even, so in this case, it's 10 divided by 2 is 5. 5 times 9 is 45. So if I've got 10 records, and I want to compare all of the possible pairs out of 10 records.
+
+277
+00:32:39.330 --> 00:32:41.989
+John Talburt: There would be 45 ways to do that.
+
+278
+00:32:44.840 --> 00:32:46.520
+John Talburt: Any questions on that?
+
+279
+00:32:49.940 --> 00:32:57.480
+John Talburt: Okay, so counting is very important. We want to talk about probability. So probability is just all about counting.
+
+280
+00:32:58.110 --> 00:33:03.770
+John Talburt: And in this case, it's like…
+
+281
+00:33:03.970 --> 00:33:07.129
+John Talburt: We were talking about, in the descriptive statistics.
+
+282
+00:33:07.730 --> 00:33:17.499
+John Talburt: We have a population that we're talking about. And generally, though, instead of talking about things, we're talking about events, but it doesn't matter, it could be either one.
+
+283
+00:33:18.030 --> 00:33:23.110
+John Talburt: And so I've got all the possible ways things can happen.
+
+284
+00:33:23.580 --> 00:33:27.010
+John Talburt: And I represent that by capital omega.
+
+285
+00:33:27.760 --> 00:33:32.859
+John Talburt: And so here's an example. Rolling a pair of dies. So I've got 2 die…
+
+286
+00:33:33.290 --> 00:33:43.630
+John Talburt: And so, there's 36 possible outcomes. I throw them, the first die could come up one of six ways, because that's 6 sides.
+
+287
+00:33:44.050 --> 00:33:50.130
+John Talburt: And then the second dive could come up 106 ways, so the total number of ways it could come up
+
+288
+00:33:50.320 --> 00:33:54.990
+John Talburt: Is, is 6 times 6, or 36.
+
+289
+00:33:55.480 --> 00:34:06.609
+John Talburt: Because the roll of one die doesn't depend on the roll of the other die. They roll independently. So, in that case, just like the driver thing, I just multiply these,
+
+290
+00:34:07.030 --> 00:34:14.189
+John Talburt: prob… I'm sorry, multiply these, possibilities together. So, rolling a pair of dice.
+
+291
+00:34:14.699 --> 00:34:18.270
+John Talburt: Gives me 36 possible outcomes.
+
+292
+00:34:18.380 --> 00:34:23.460
+John Talburt: But suppose I'm interested in only a certain part of the population, certain outcomes.
+
+293
+00:34:24.239 --> 00:34:30.050
+John Talburt: So, so this gives me the idea of probability. It's associated with the relative frequency
+
+294
+00:34:30.290 --> 00:34:41.540
+John Talburt: of a certain subset of events in my outcome space. So my outcome space is the role of two diodes, 36 outcomes, but I'm only interested in certain outcomes.
+
+295
+00:34:41.889 --> 00:34:50.289
+John Talburt: So, for example, what's the probability that the total of the dice will be 2?
+
+296
+00:34:50.780 --> 00:34:54.159
+John Talburt: Well, even though there's 36 possible outcomes.
+
+297
+00:34:54.570 --> 00:35:03.770
+John Talburt: I can only get two showing in one outcome, right? And that is that the first die is a 1, and the second die is a 1,
+
+298
+00:35:03.900 --> 00:35:09.509
+John Talburt: then the total will be 2. So that's only one way out of 36 that that could happen.
+
+299
+00:35:09.660 --> 00:35:14.969
+John Talburt: So I would say the probability of throwing dice and getting a 2 for the total
+
+300
+00:35:15.320 --> 00:35:18.270
+John Talburt: Is, little less than 3%.
+
+301
+00:35:20.940 --> 00:35:27.139
+John Talburt: there's only one of those events in the outcome space, but if I take a bigger total, say 4,
+
+302
+00:35:27.460 --> 00:35:42.560
+John Talburt: It could happen in, 3 different ways, right? So I can get a 4, I can get a 2 on the first die, and the 2 on the second die. That would be 4. But I could also get a 1 on the first die, and a 3 on the second die. That would be a 4.
+
+303
+00:35:42.660 --> 00:35:47.779
+John Talburt: And then vice versa, the first die could have been a 3, and the second die could be 1.
+
+304
+00:35:48.010 --> 00:35:52.270
+John Talburt: And that's the only way that I can get 4 out of those 36 outcomes.
+
+305
+00:35:52.600 --> 00:36:03.410
+John Talburt: So the probability of that outcome, of the total of the die being 4, is 336, which is a little higher, it's a little over 8% that that could happen.
+
+306
+00:36:04.800 --> 00:36:08.290
+John Talburt: What is the most probable outcome of throwing two dots?
+
+307
+00:36:08.780 --> 00:36:10.550
+John Talburt: What the sum?
+
+308
+00:36:11.080 --> 00:36:12.120
+John Talburt: Anybody?
+
+309
+00:36:19.950 --> 00:36:23.260
+John Talburt: Which outcome can happen, most frequently?
+
+310
+00:36:28.270 --> 00:36:30.830
+John Talburt: Nobody ever plays, crabs.
+
+311
+00:36:31.730 --> 00:36:36.970
+John Talburt: Or… No, no gamblers.
+
+312
+00:36:41.300 --> 00:36:42.290
+Dela Vanlare: Nope.
+
+313
+00:36:42.620 --> 00:36:44.609
+Sri Krishna Chaitanya Kancheti: No sir. No sir.
+
+314
+00:36:45.060 --> 00:36:45.890
+John Talburt: What the?
+
+315
+00:36:47.030 --> 00:36:48.700
+Lucia Izevbigie: How about page 6?
+
+316
+00:36:49.810 --> 00:36:51.410
+John Talburt: No, close.
+
+317
+00:36:51.410 --> 00:36:52.149
+Lucia Izevbigie: Excuse me.
+
+318
+00:36:53.700 --> 00:36:55.130
+John Talburt: It's 7.
+
+319
+00:36:56.050 --> 00:36:59.130
+John Talburt: Right? Because think of all the ways you can get a 7.
+
+320
+00:36:59.510 --> 00:37:04.789
+John Talburt: Remember, you've got a 6 on the die, so you could have 1 on the first die and 6 on the second.
+
+321
+00:37:05.370 --> 00:37:08.240
+John Talburt: 2 on the 1st, and 5 on the 2nd.
+
+322
+00:37:08.530 --> 00:37:11.170
+John Talburt: 3 on the 1st and 4 on the 2nd.
+
+323
+00:37:11.560 --> 00:37:15.779
+John Talburt: 4 on the 1st, 3 on the second, 5 on the 1st.
+
+324
+00:37:15.940 --> 00:37:19.630
+John Talburt: 2 on the 2nd, 6 on the first, and 1 on the 2nd.
+
+325
+00:37:21.710 --> 00:37:24.979
+John Talburt: Six ways that you could come up with,
+
+326
+00:37:28.570 --> 00:37:33.409
+John Talburt: So that's the most probable event, and so that's the reason that in gambling.
+
+327
+00:37:34.270 --> 00:37:36.980
+John Talburt: Nobody knows how to play crabs.
+
+328
+00:37:42.300 --> 00:37:45.699
+John Talburt: Well, let me explain it to you, in case you ever go to the casino.
+
+329
+00:37:46.090 --> 00:37:51.970
+John Talburt: So you take the two die, and you throw them, and whatever you… if you throw a…
+
+330
+00:37:52.640 --> 00:37:55.079
+John Talburt: A 7 on the first one, you win.
+
+331
+00:37:56.010 --> 00:37:57.920
+John Talburt: But, if you don't.
+
+332
+00:37:58.730 --> 00:38:18.709
+John Talburt: then that's called your point. Suppose you throw a 3 on the first, you have a 1 and a 2, so you got 3. So that becomes your point. And so what you try to do is throw… keep throwing the dice to get your point again, to get another 3 before you get a 7. Because if you get a 7, you're… you're crap, you're… you're out of the game.
+
+333
+00:38:19.230 --> 00:38:31.550
+John Talburt: So, and the reason they choose 7, it's the most probable one, so it's very unlike… it's less likely, as you keep throwing the dice, you're going to get to your point before, you get to a 7.
+
+334
+00:38:34.400 --> 00:38:38.469
+John Talburt: Although you've got that really good chance of throwing the 7 the very first time.
+
+335
+00:38:38.650 --> 00:38:41.239
+John Talburt: But it's less than 50% probability.
+
+336
+00:38:42.520 --> 00:38:45.590
+John Talburt: Okay.
+
+337
+00:38:46.090 --> 00:38:49.940
+John Talburt: So, let's talk about logical propositions, enough about gambling.
+
+338
+00:38:50.790 --> 00:38:52.190
+John Talburt: It's bad for your health.
+
+339
+00:38:54.720 --> 00:39:04.329
+John Talburt: So, here we're going to be talking about what we call logical propositions, or just statements that describe a condition or event that either has to be true or false.
+
+340
+00:39:06.210 --> 00:39:12.799
+John Talburt: By the way, this is changing a lot, because this is, like, binary, right? So, if we talk about
+
+341
+00:39:12.950 --> 00:39:14.679
+John Talburt: binary storage.
+
+342
+00:39:17.010 --> 00:39:20.750
+John Talburt: Then, the… We store a bit.
+
+343
+00:39:21.400 --> 00:39:27.420
+John Talburt: that bid is either a 0 or a 1, a true or a false. How is that changing now?
+
+344
+00:39:34.780 --> 00:39:37.490
+John Talburt: What's the new technology that's changing now?
+
+345
+00:39:40.810 --> 00:39:42.230
+Sheron Philip Koshy: Quantum technology.
+
+346
+00:39:43.060 --> 00:39:46.490
+John Talburt: Yeah, exactly, quantum, right? So, instead of bits.
+
+347
+00:39:46.620 --> 00:39:52.080
+John Talburt: We have quantum bits, or qubits, they call it, And a cubit…
+
+348
+00:39:52.560 --> 00:39:55.769
+John Talburt: Can be in a state of called superposition.
+
+349
+00:39:56.650 --> 00:40:02.379
+John Talburt: Superposition, meaning that it's in a state that's somewhere between 0 and 1.
+
+350
+00:40:02.560 --> 00:40:04.840
+John Talburt: But not necessarily one of those.
+
+351
+00:40:05.240 --> 00:40:10.920
+John Talburt: And, until you go to read it, you don't know what it is. It collapses at that time.
+
+352
+00:40:12.800 --> 00:40:24.409
+John Talburt: And so, anyway, but still, logical, we're not going to get into quantum theory. So, let's talk about logical prophecies. So, they're either true or false, they're either 0 or 1.
+
+353
+00:40:26.460 --> 00:40:33.379
+John Talburt: However, we can get into sort of the qubit thing, is that the number between 0 and 1
+
+354
+00:40:33.730 --> 00:40:40.980
+John Talburt: Represents the likelihood that that proposition will be true, that it will actually turn out to be a 1.
+
+355
+00:40:43.640 --> 00:40:56.500
+John Talburt: And so, we use this notation, P of A, where A is a logical expression, the P of A represents the probability that that expression is true.
+
+356
+00:40:57.230 --> 00:41:01.240
+John Talburt: So there's basic, probability, actions
+
+357
+00:41:02.450 --> 00:41:09.989
+John Talburt: And so, again, we're using the notation that P of A represents the probability of a certain logical expression being true.
+
+358
+00:41:11.260 --> 00:41:18.729
+John Talburt: Then that always… and this is cardinal rule, all probabilities have to fall between 0 and 1.
+
+359
+00:41:19.140 --> 00:41:24.550
+John Talburt: Zero meaning that there's no probability that the statement is true.
+
+360
+00:41:24.920 --> 00:41:28.450
+John Talburt: If it's 1, it means the statement is always true.
+
+361
+00:41:29.030 --> 00:41:42.550
+John Talburt: But usually it falls somewhere in between. The probability, you know, if it's 60%, then 60% of the time it's true. And again, it's just like we were talking about throwing the dice. There's a certain probability of a particular outcome.
+
+362
+00:41:43.160 --> 00:41:47.600
+John Talburt: In other words, our statement A could be that a throw of the dice is equal to 7.
+
+363
+00:41:48.530 --> 00:42:01.759
+John Talburt: the total of 7. That would be a probability, and we can calculate the probability of that being true by going back and counting how many ways I can get a 7 out of 36 times, or 36 possibilities.
+
+364
+00:42:02.690 --> 00:42:07.500
+John Talburt: Again, P of A is 1 only if A is certain or always true.
+
+365
+00:42:08.100 --> 00:42:12.670
+John Talburt: And the probability that the statement is not true
+
+366
+00:42:13.020 --> 00:42:17.749
+John Talburt: Is a 1 minus the probability that it is true.
+
+367
+00:42:18.300 --> 00:42:22.759
+John Talburt: Because again, the probabilities always have to add up to be 1.
+
+368
+00:42:23.170 --> 00:42:24.450
+John Talburt: The total probabilities.
+
+369
+00:42:26.080 --> 00:42:32.950
+John Talburt: So, given two logical statements, A and B, the probability that A or B is true
+
+370
+00:42:33.260 --> 00:42:39.380
+John Talburt: is not directly the sum of the probability. And by the way, this is very much like set theory, right?
+
+371
+00:42:39.820 --> 00:42:44.069
+John Talburt: So, if you think about this like A and B being sets.
+
+372
+00:42:44.920 --> 00:42:49.950
+John Talburt: the probability of A or B, A or is like a union, right? So…
+
+373
+00:42:50.100 --> 00:43:00.709
+John Talburt: how many… how many items are in the union of two sets, A and B, right? It's not the sum of the number of items, because they can have an intersection.
+
+374
+00:43:00.800 --> 00:43:15.329
+John Talburt: And I have to subtract out the intersection, right? So, the same thing is true here. Probability of A or B is the probability of A plus the probability of B minus the probability of A and B together.
+
+375
+00:43:17.090 --> 00:43:25.220
+John Talburt: So, think of it like counting how many items are in a set. If A and B are sets, and I look at a VIN diagram, and they're overlapping, right?
+
+376
+00:43:25.590 --> 00:43:32.289
+John Talburt: then if I've got 10 things in set A, and 12 things in set B,
+
+377
+00:43:32.630 --> 00:43:46.179
+John Talburt: I don't… and they overlap with each other. The total number of items is not 10 plus 12, because they share certain items in the intersection, so I have to subtract out the number of items that are in the intersection, right?
+
+378
+00:43:48.830 --> 00:44:04.780
+John Talburt: However, if A and B are mutually exclusive, so going back to my set thing, if I think of A and B as being separated and not intersecting, they don't have anything to do with each other, they're mutually exclusive or disjoint, then it is true
+
+379
+00:44:04.910 --> 00:44:12.179
+John Talburt: that the, total number, or the probability of A or B being true is just the sum of the probabilities.
+
+380
+00:44:12.780 --> 00:44:18.910
+John Talburt: The same way if I count how many items are in set A, and how many items are in set B,
+
+381
+00:44:19.010 --> 00:44:23.870
+John Talburt: Then the total number of items would be the sum if they don't intersect with each other, they're disjointed.
+
+382
+00:44:25.720 --> 00:44:32.410
+John Talburt: Now, this one is… Not,
+
+383
+00:44:32.520 --> 00:44:36.239
+John Talburt: It's not as bad as… it's sort of like opera, it's not as bad as it sounds.
+
+384
+00:44:36.450 --> 00:44:40.179
+John Talburt: Conditional probability, and it trips a lot of people up here.
+
+385
+00:44:40.500 --> 00:44:45.069
+John Talburt: So, the idea is that…
+
+386
+00:44:45.220 --> 00:44:52.500
+John Talburt: The probability of one event may be influenced by the outcome of another event, or another condition.
+
+387
+00:44:52.920 --> 00:44:55.850
+John Talburt: And this is the idea of a conditional probability.
+
+388
+00:44:56.310 --> 00:45:00.650
+John Talburt: And it's written like this. It's the probability of A
+
+389
+00:45:00.760 --> 00:45:06.619
+John Talburt: Given B, or given that event B, or the condition B, is in place.
+
+390
+00:45:07.270 --> 00:45:16.880
+John Talburt: and that, that, the, the thing to remember… is that…
+
+391
+00:45:17.650 --> 00:45:23.899
+John Talburt: Remember, the key thing about probability is knowing what is the denominator, what is the
+
+392
+00:45:24.100 --> 00:45:27.300
+John Talburt: total number of outcomes that I'm considering.
+
+393
+00:45:27.740 --> 00:45:32.849
+John Talburt: Because I'm… remember, my probability always needs to be 1 or smaller.
+
+394
+00:45:33.050 --> 00:45:47.449
+John Talburt: So, I always start with an initial population of total outcomes, and I'm only counting certain numbers of those outcomes, right? So, back to my dais, there's 33 possible outcomes, that's my…
+
+395
+00:45:47.630 --> 00:45:51.630
+John Talburt: the…
+
+396
+00:45:52.120 --> 00:45:59.519
+John Talburt: my total space, and then I'm only interested in certain events, like certain sums being 5 or 7 or whatever.
+
+397
+00:45:59.870 --> 00:46:04.159
+John Talburt: So, again, when I look at a conditional probability.
+
+398
+00:46:04.560 --> 00:46:12.040
+John Talburt: that this given B always tells me what is the population that I'm looking at.
+
+399
+00:46:12.900 --> 00:46:22.759
+John Talburt: And so, I'm asking for total population B, how many of them have characteristic A, so to speak, okay?
+
+400
+00:46:23.210 --> 00:46:24.630
+John Talburt: So,
+
+401
+00:46:29.770 --> 00:46:32.880
+John Talburt: If I have two statements, A and B,
+
+402
+00:46:33.630 --> 00:46:48.830
+John Talburt: the probability of A and B together is the probability of A given B times the probability of B, but it's actually symmetric. I can turn it around and say it the other way. It's the probability of B given A times the probability of A.
+
+403
+00:46:50.360 --> 00:47:00.489
+John Talburt: So, and that can extend that to many, but we're not going to be messing with that. Many logical statements. I could have, you know, n logical statements, and…
+
+404
+00:47:00.590 --> 00:47:03.509
+John Talburt: Ask what's the probability of all these happening at once.
+
+405
+00:47:03.880 --> 00:47:07.299
+John Talburt: I think it'll be clear when we look at a simple example here.
+
+406
+00:47:07.910 --> 00:47:15.470
+John Talburt: So, let's look at the probability of drawing 2 aces from a deck of 52 cards. So, we're just looking at 52 cards, no jokers.
+
+407
+00:47:15.870 --> 00:47:19.900
+John Talburt: Just the 4 suits with 13 cards each.
+
+408
+00:47:20.900 --> 00:47:29.100
+John Talburt: So, we want to know what's the probability of drawing two aces from the day. So, we look at it as two events.
+
+409
+00:47:29.350 --> 00:47:32.699
+John Talburt: A is the probability of drawing an ace.
+
+410
+00:47:33.110 --> 00:47:39.240
+John Talburt: Well, we know that there are 4 aces in the full pack of cards. There's 52 cards, 4 of those are aces.
+
+411
+00:47:39.360 --> 00:47:48.050
+John Talburt: So, it's pretty easy, then. Out of 52 cards, only 4 of them have the characteristics that we want, so the probability is 4 50 seconds.
+
+412
+00:47:48.980 --> 00:47:52.710
+John Talburt: Now… However, when we draw the second card.
+
+413
+00:47:53.230 --> 00:48:01.429
+John Talburt: it's different. Now we're looking at a conditional probability, because now, what's the probability of drawing a second ace, given
+
+414
+00:48:01.580 --> 00:48:06.610
+John Talburt: So my bar represents a given, that the first card was an ace.
+
+415
+00:48:07.760 --> 00:48:15.490
+John Talburt: And so, let's think about it a minute. So, I've got 52 cards, I drew 1 ace out of it, so now I only have 51 cards left.
+
+416
+00:48:16.150 --> 00:48:18.219
+John Talburt: And how many aces are left?
+
+417
+00:48:18.530 --> 00:48:31.290
+John Talburt: Well, there's only 3, because I drew one of them. So my second… the probability of B… the probability of drawing that second ace, given that I've already drawn one ace, is going to be 3 51st.
+
+418
+00:48:31.840 --> 00:48:39.149
+John Talburt: So that means, then, the probability of drawing, of both of those happening, the probability of A and B together, drawing.
+
+419
+00:48:39.340 --> 00:48:41.760
+John Talburt: The first draw is a nice, and the second draw.
+
+420
+00:48:42.040 --> 00:48:49.080
+John Talburt: It's going to be simply the product, right? Probability of A, that was the 4 50 seconds.
+
+421
+00:48:49.200 --> 00:48:58.290
+John Talburt: probability of that first ace, times the probability of the second ace, given that I'd already drawn an ace out of the deck, which is 351st.
+
+422
+00:48:58.520 --> 00:49:04.839
+John Talburt: So that probability is, about, you know, it's less than 1%.
+
+423
+00:49:05.780 --> 00:49:10.379
+John Talburt: It's close to a half of a percent chance that I could do that.
+
+424
+00:49:11.170 --> 00:49:15.700
+John Talburt: So this is how the condition… in other words, one event influences the other.
+
+425
+00:49:15.870 --> 00:49:19.030
+John Talburt: The first event of drawing an ice out of the deck
+
+426
+00:49:19.260 --> 00:49:26.319
+John Talburt: now affects the probability of drawing a second ACE. In other words, these events are related.
+
+427
+00:49:28.190 --> 00:49:31.659
+John Talburt: Now, if I have independent events, I have the product rule.
+
+428
+00:49:32.430 --> 00:49:36.509
+John Talburt: If A and B are independent, then it's just the product, right?
+
+429
+00:49:36.740 --> 00:49:45.529
+John Talburt: And, and that's, Makes sense, because one does not depend on the other, so if… if…
+
+430
+00:49:46.080 --> 00:49:51.980
+John Talburt: B doesn't depend on A, it's just the probability of B, and so the probability of A and B
+
+431
+00:49:52.220 --> 00:49:56.769
+John Talburt: So we're… an example of this, like we had in… I'm sorry, the…
+
+432
+00:49:56.880 --> 00:50:03.790
+John Talburt: if we… maybe I should add this. If we go back to that same example of drawing,
+
+433
+00:50:04.140 --> 00:50:06.750
+John Talburt: From a… from a deck of cards, right?
+
+434
+00:50:07.100 --> 00:50:12.860
+John Talburt: This would be the case… suppose that I say, what's the probability of drawing two aces
+
+435
+00:50:13.290 --> 00:50:17.740
+John Talburt: Provided that I replace the card. In other words, I draw an ace.
+
+436
+00:50:18.240 --> 00:50:23.260
+John Talburt: and then I put that card back in, what's the probability that I'll draw an ace again?
+
+437
+00:50:23.680 --> 00:50:30.709
+John Talburt: Because they're not… the first draw is not influencing the second, because I'm replacing the card, putting it back in the deck.
+
+438
+00:50:31.170 --> 00:50:44.730
+John Talburt: then the probability would just be 4 50 seconds times 4 50 seconds, because the probability of drawing the first ace is the same as the probability of drawing the second ace. So the probability of two aces
+
+439
+00:50:44.790 --> 00:50:55.190
+John Talburt: in that scenario would just be the product of those two, because one is not influencing the other if I'm putting the cards that I draw back into the deck before I draw again.
+
+440
+00:50:55.940 --> 00:50:58.879
+John Talburt: So those… that would be a case where I have independent events.
+
+441
+00:51:01.700 --> 00:51:08.269
+John Talburt: So, here's a… here's a question. What's the probability of drawing a pair of jacks or better?
+
+442
+00:51:08.540 --> 00:51:15.609
+John Talburt: From a deck of 52 cards. By the way, why is this an important statement? What gambling game does this come from?
+
+443
+00:51:17.880 --> 00:51:19.140
+John Talburt: Anybody know?
+
+444
+00:51:20.130 --> 00:51:21.180
+John Talburt: I don't have any gambling.
+
+445
+00:51:21.180 --> 00:51:22.140
+Lester Carcamo: Blackjack?
+
+446
+00:51:22.820 --> 00:51:23.840
+Lester Carcamo: Tell me what?
+
+447
+00:51:24.690 --> 00:51:25.600
+John Talburt: No?
+
+448
+00:51:28.920 --> 00:51:31.829
+John Talburt: Where do I have to have a pair of jacks or better?
+
+449
+00:51:32.040 --> 00:51:33.019
+John Talburt: to open.
+
+450
+00:51:36.010 --> 00:51:44.329
+John Talburt: I guess nobody plays poker anymore, yeah. You play poker, you have to have a pair of, jacks or better before you can place a bet.
+
+451
+00:51:45.540 --> 00:51:50.169
+John Talburt: okay, so what's the probability of drawing a pair of jacks?
+
+452
+00:51:50.500 --> 00:51:53.020
+John Talburt: Queens, kings, or Aces.
+
+453
+00:51:53.920 --> 00:52:02.069
+John Talburt: That's what we mean by jacks are better, right? We rank them jacked, queen, king, ace, in an order.
+
+454
+00:52:02.280 --> 00:52:06.309
+John Talburt: So, from a deck of H2 cards.
+
+455
+00:52:08.170 --> 00:52:13.069
+John Talburt: Alright, so, how many Jacks, queens, kings, and Aces are there?
+
+456
+00:52:15.540 --> 00:52:17.279
+John Talburt: And a deck of 52 cards.
+
+457
+00:52:20.850 --> 00:52:22.380
+John Talburt: How many jacks are there?
+
+458
+00:52:27.110 --> 00:52:31.329
+John Talburt: Four? Nobody plays any card? Yeah, four. How many queens are there?
+
+459
+00:52:31.980 --> 00:52:32.760
+Lester Carcamo: Or…
+
+460
+00:52:33.080 --> 00:52:33.630
+John Talburt: Yeah.
+
+461
+00:52:34.010 --> 00:52:35.630
+John Talburt: Kings and Isis.
+
+462
+00:52:37.270 --> 00:52:38.720
+Lester Carcamo: Quota of 4? 16?
+
+463
+00:52:38.720 --> 00:52:45.020
+John Talburt: Yes. There's 16 cards that, if I drew one of those 16 cards on the first draw.
+
+464
+00:52:45.380 --> 00:52:47.299
+John Talburt: Then,
+
+465
+00:52:47.780 --> 00:53:04.120
+John Talburt: that… that would give me, my first jack or better, right? So that would be, 16 of 50 seconds, right? The probability of drawing one of those four is, because there's 16 of them, is 16 50 seconds, right?
+
+466
+00:53:06.700 --> 00:53:07.470
+Lester Carcamo: Yes.
+
+467
+00:53:09.150 --> 00:53:19.409
+John Talburt: All right, before I give you the total answer. Now, so I've drawn, either a jack, a queen, or a king, or knights. Now, what's the probability of drawing another card that matches it?
+
+468
+00:53:22.960 --> 00:53:26.610
+Lester Carcamo: 52 minus 16 divided, 52.
+
+469
+00:53:28.530 --> 00:53:31.520
+John Talburt: Well, I only have 51 cards left, that's true.
+
+470
+00:53:32.960 --> 00:53:36.689
+John Talburt: But how many of the same card that I drew first are left?
+
+471
+00:53:40.300 --> 00:53:41.950
+John Talburt: Suppose I drew a jack.
+
+472
+00:53:45.230 --> 00:53:46.789
+John Talburt: How many jacks are left?
+
+473
+00:53:48.820 --> 00:53:49.470
+Lester Carcamo: Three.
+
+474
+00:53:49.860 --> 00:53:51.649
+John Talburt: Yeah, 3 out of 51, right?
+
+475
+00:53:52.140 --> 00:53:55.570
+John Talburt: So, this is definitely conditional, because the first
+
+476
+00:53:55.900 --> 00:53:59.689
+John Talburt: The first draw not only influences how many cards there are.
+
+477
+00:54:00.020 --> 00:54:08.940
+John Talburt: But now I've restricted it down, I have to match, right? If I drew a queen on the first one, it doesn't matter if I draw a jack on the second one. I haven't drawn a pair.
+
+478
+00:54:09.410 --> 00:54:22.280
+John Talburt: So… so even though I have 16 choices on the first draw, or 16 possibilities, once I make that… that draw, and I get one of those, there's only 3 of that same kind left, right?
+
+479
+00:54:23.270 --> 00:54:24.250
+John Talburt: So…
+
+480
+00:54:25.530 --> 00:54:37.690
+John Talburt: The probability of the first card being a jack or better, we already decided, was 16, 52nd. There are 52 cards, there's 16 of those jacks or better in there. Jacks, queen, king, or nays. However…
+
+481
+00:54:37.920 --> 00:54:41.219
+John Talburt: If I'm… probability of the second card matches.
+
+482
+00:54:42.140 --> 00:54:46.960
+John Talburt: is only 3 51st, right? I'm down… I only have 51 cards total.
+
+483
+00:54:47.210 --> 00:55:02.390
+John Talburt: But I've already established in the first draw which kind of card that I've gotten, either a jack, or a queen, or a king, or an ace. And so once I've established that, in the second draw, I have to match it, and so there's only 3 of them left.
+
+484
+00:55:02.760 --> 00:55:04.120
+John Talburt: So, again.
+
+485
+00:55:04.250 --> 00:55:12.570
+John Talburt: The total probability of drawing both of them, drawing two jacks or queens or kings, is the product of those.
+
+486
+00:55:12.930 --> 00:55:18.560
+John Talburt: the probability of A times the probability of A, B given A,
+
+487
+00:55:18.980 --> 00:55:22.310
+John Talburt: And so, the probability there is only,
+
+488
+00:55:22.470 --> 00:55:25.539
+John Talburt: a little less than 2% that I would do that.
+
+489
+00:55:29.540 --> 00:55:31.040
+John Talburt: Everybody good with that?
+
+490
+00:55:31.710 --> 00:55:32.290
+John Talburt: boilers.
+
+491
+00:55:32.290 --> 00:55:32.810
+Lester Carcamo: Yep.
+
+492
+00:55:33.170 --> 00:55:33.900
+John Talburt: Okay.
+
+493
+00:55:34.390 --> 00:55:35.360
+John Talburt: Alright.
+
+494
+00:55:36.030 --> 00:55:41.759
+John Talburt: Now, this brings us to another extremely important probabilistic tool.
+
+495
+00:55:41.900 --> 00:55:47.320
+John Talburt: That, again, That, as a data scientist, is really, really important.
+
+496
+00:55:48.160 --> 00:55:51.939
+John Talburt: And a lot of, a lot of people in data science really get tripped up in this.
+
+497
+00:55:52.540 --> 00:55:54.510
+John Talburt: And it's called Bayes' Theorem.
+
+498
+00:55:54.800 --> 00:55:56.370
+John Talburt: And it's really important.
+
+499
+00:55:57.090 --> 00:56:05.170
+John Talburt: And what Bayes' theorem is is a way to calculate or update probabilities given new evidence.
+
+500
+00:56:07.270 --> 00:56:11.960
+John Talburt: And so how this might come up, for example, here we're talking about
+
+501
+00:56:12.580 --> 00:56:18.539
+John Talburt: we have a prior hypothesis. In other words, something we already know.
+
+502
+00:56:18.850 --> 00:56:22.520
+John Talburt: For example, we could say, alright, what is the,
+
+503
+00:56:23.400 --> 00:56:28.589
+John Talburt: Probability… so, suppose you're an analyst and you're looking at mortgages, right?
+
+504
+00:56:28.810 --> 00:56:36.840
+John Talburt: And so the mortgage company, their underwriter, they want to know what's the probability that a mortgage will go into default
+
+505
+00:56:37.040 --> 00:56:40.059
+John Talburt: If there's been a divorce in the family.
+
+506
+00:56:40.300 --> 00:56:41.110
+John Talburt: Mmm.
+
+507
+00:56:42.410 --> 00:56:50.729
+John Talburt: So, they know already the probability of default overall. In other words, they say, oh, well.
+
+508
+00:56:50.850 --> 00:56:53.859
+John Talburt: 5% of our mortgages default.
+
+509
+00:56:54.100 --> 00:56:57.239
+John Talburt: Let me just know that from overall statistics.
+
+510
+00:56:57.590 --> 00:57:04.939
+John Talburt: But if we have new evidence, we have a mortgage, and we know there's been a divorce in that family.
+
+511
+00:57:05.360 --> 00:57:20.730
+John Talburt: is there an influence? Is there a way to… is that going to cause a higher probability, or not, that… that that particular mortgage will go into default? So I've got new evidence, I've got some new factor that I need to consider.
+
+512
+00:57:20.990 --> 00:57:26.470
+John Talburt: So the way Bayes' theorem works is I've got a prior hypothesis, what I already know.
+
+513
+00:57:26.620 --> 00:57:31.639
+John Talburt: And now I've got some new evidence. So D is new data, or new evidence.
+
+514
+00:57:32.210 --> 00:57:34.780
+John Talburt: And so now I'm asking the question.
+
+515
+00:57:35.170 --> 00:57:41.670
+John Talburt: what is the… what we call the posterior hypothesis? What is now the new probability
+
+516
+00:57:41.980 --> 00:57:48.569
+John Talburt: By factoring in this new thing. In other words, let me call that the probability of H given D.
+
+517
+00:57:49.510 --> 00:57:56.839
+John Talburt: And so in this… in my example, it would be the probability of mortgage going into default, given that there was a divorce in the household.
+
+518
+00:57:57.490 --> 00:58:08.630
+John Talburt: So… so what I'm looking for is my old probability. My old probability is I knew overall there's, like, a 5% chance that any mortgage would go into default.
+
+519
+00:58:08.920 --> 00:58:16.209
+John Talburt: But now I want to know, how do I modify that? What factor do I multiply that 5% by?
+
+520
+00:58:16.440 --> 00:58:24.970
+John Talburt: If I… based on this new evidence, what's going to be the impact factor? So think of that as an impact factor. So I want to calculate that.
+
+521
+00:58:26.100 --> 00:58:29.649
+John Talburt: So hold on to your seats, because here's the factor.
+
+522
+00:58:30.180 --> 00:58:35.819
+John Talburt: Oh, ouch, right? So, the factor that we need is
+
+523
+00:58:36.210 --> 00:58:41.639
+John Talburt: The probability of the new evidence given the old hypothesis
+
+524
+00:58:41.980 --> 00:58:46.519
+John Talburt: Divided by the sum of the probability of the
+
+525
+00:58:46.690 --> 00:58:52.080
+John Talburt: The new evidence given the old hypothesis times, again, the probability of the original hypothesis.
+
+526
+00:58:52.530 --> 00:58:59.250
+John Talburt: Plus, the probability of the data given that we don't have the original hypothesis.
+
+527
+00:58:59.460 --> 00:59:04.489
+John Talburt: Times the probability of not the original hypothesis.
+
+528
+00:59:04.810 --> 00:59:10.590
+John Talburt: I know it looks kind of squirrely in mathematical notation, but it's not as bad as it seems.
+
+529
+00:59:11.650 --> 00:59:18.620
+John Talburt: So that means Bayes' theorem, then, if the probability of H given the new evidence D,
+
+530
+00:59:19.520 --> 00:59:30.780
+John Talburt: is this factor that I'm multiplying times the old hypothesis, the old… the old probability that I knew before, and I substitute in for the factor this expression, then it looks like this.
+
+531
+00:59:31.640 --> 00:59:47.290
+John Talburt: It's the probability of H times the probability of D given H, divided by the probability of D given H times the probability of H, plus the probability of D given not H, times the probability of not H.
+
+532
+00:59:48.180 --> 00:59:56.029
+John Talburt: I think it'll be clear if we look at an example, and we can see kind of where people go wrong in their analysis sometimes.
+
+533
+00:59:57.990 --> 01:00:13.890
+John Talburt: So, again, the probability of H is the new probability that we're trying to calculate. In other words, we had an old probability, H, and now we've got new evidence D, new data, and we want to know now what's the new probability, given that we know D?
+
+534
+01:00:15.080 --> 01:00:18.599
+John Talburt: And, again, probability of H, we already knew that.
+
+535
+01:00:18.770 --> 01:00:24.289
+John Talburt: Now, here's the new factors that we need, or the new calculations we need.
+
+536
+01:00:24.840 --> 01:00:34.899
+John Talburt: D given H. Now, these are not the same. One thing you don't want to fall into is this idea that the probability of H given D, in other probability of A given B,
+
+537
+01:00:35.350 --> 01:00:40.019
+John Talburt: is the same as the probability of B given A. In other words, if I reverse those.
+
+538
+01:00:40.230 --> 01:00:41.779
+John Talburt: They're not the same.
+
+539
+01:00:42.330 --> 01:00:46.630
+John Talburt: So the probability of the data, the new data given H,
+
+540
+01:00:47.160 --> 01:00:53.960
+John Talburt: Is the probability that the new data is present, for the given hypothesis?
+
+541
+01:00:55.570 --> 01:01:03.360
+John Talburt: In other words, going back to my example, if what I'm wanting to know is the probability of… if H represents default of the mortgage.
+
+542
+01:01:03.740 --> 01:01:09.860
+John Talburt: probability of the default of the mortgage given in the divorce, so D stands for divorce in this example.
+
+543
+01:01:10.000 --> 01:01:23.160
+John Talburt: That's what I'm after. One of the things that I need to know to calculate that is what is the probability that there was a divorce given that there was a default in the mortgage? That's D given age.
+
+544
+01:01:23.440 --> 01:01:28.219
+John Talburt: H given D is what's the probability of default given there was a divorce?
+
+545
+01:01:28.550 --> 01:01:34.809
+John Talburt: But this third term is what's the probability that there was a divorce, given that there was a default in the mortgage?
+
+546
+01:01:36.040 --> 01:01:41.760
+John Talburt: I need to know that. I need… that tells me what is the influence of divorce, in
+
+547
+01:01:42.200 --> 01:01:51.709
+John Talburt: And then this one is, okay, then what's the probability that there was a divorce in a household, but there was no, given that there was no default?
+
+548
+01:01:52.180 --> 01:02:00.110
+John Talburt: So these two terms are trying to sort of give me the measure of the impact of D, in this case, divorce.
+
+549
+01:02:00.160 --> 01:02:13.539
+John Talburt: Because I need to know what's the probability that there was a divorce given that there was a default in the mortgage. So I'm only looking at defaulted mortgages, and how many of those defaulted mortgages were there a divorce?
+
+550
+01:02:13.620 --> 01:02:23.120
+John Talburt: And then the fourth one, I'm saying, okay, what's the probability that there was divorce and there was not? In other words, I look at all the mortgages that did not default.
+
+551
+01:02:23.200 --> 01:02:34.659
+John Talburt: And how many of those were divorces in place? So those two numbers are gauging the impact of divorce on my hypothesis of default.
+
+552
+01:02:35.190 --> 01:02:36.800
+John Talburt: So I need to know those.
+
+553
+01:02:38.420 --> 01:02:53.860
+John Talburt: And again, what's the probability that there's not any default? So if I'm… again, this is easy. If I said that overall there's a probability of 5% default overall, then the probability of not default is 95%.
+
+554
+01:02:54.670 --> 01:03:03.579
+John Talburt: So that's an easy one to calculate. The two that we need to worry about are the two middle ones, the probability of my data, or…
+
+555
+01:03:03.750 --> 01:03:08.710
+John Talburt: Given my hypothesis, and the probability of my data given not the hypothesis.
+
+556
+01:03:10.290 --> 01:03:12.979
+John Talburt: The D given H, and the D.
+
+557
+01:03:13.360 --> 01:03:18.510
+John Talburt: But let's look at an example, but we're not gonna look at divorce, we're gonna look at something more medical, huh?
+
+558
+01:03:18.950 --> 01:03:26.170
+John Talburt: So, the, the probability…
+
+559
+01:03:27.650 --> 01:03:36.079
+John Talburt: That, someone in the pro… so… suppose that, you know, there's… there's some gene that gives me the…
+
+560
+01:03:36.960 --> 01:03:40.410
+John Talburt: Probability of some… something bad happening.
+
+561
+01:03:40.820 --> 01:03:53.679
+John Talburt: But we know that that abnormal gene, in general, in the whole population, is only 1 out of a thousand. It's a tenth of a percent. Only 1 out of a thousand people have this abnormal gene.
+
+562
+01:03:54.860 --> 01:04:02.430
+John Talburt: And, so somebody comes up with a new test, right? So this would be some data analyst that's come up and said.
+
+563
+01:04:02.710 --> 01:04:08.089
+John Talburt: you know, I've got a way to go in and measure something in your DNA,
+
+564
+01:04:08.360 --> 01:04:11.900
+John Talburt: And it will tell me if you have that gene or not.
+
+565
+01:04:12.300 --> 01:04:19.790
+John Talburt: However, my test… has a 3% false positive. In other words, 3% of the time.
+
+566
+01:04:20.400 --> 01:04:23.740
+John Talburt: When I do the test, and the test is positive.
+
+567
+01:04:23.930 --> 01:04:26.130
+John Talburt: The gene is really not present.
+
+568
+01:04:27.390 --> 01:04:38.290
+John Talburt: In other words, you could say, well, the test is 97%… 97% of the time, the gene is really there, but 3% of the time, it'll say that it's there.
+
+569
+01:04:38.400 --> 01:04:39.609
+John Talburt: But it's not.
+
+570
+01:04:39.870 --> 01:04:44.459
+John Talburt: And also, the test has a 2% false negative rate, meaning
+
+571
+01:04:44.770 --> 01:04:55.419
+John Talburt: that, when I perform the test, and the test says the gene is not there, 2% of the time it's wrong that the gene really was there, and it didn't pick it up.
+
+572
+01:04:56.850 --> 01:05:08.700
+John Talburt: Okay, so… and generally, you know, so suppose you're doing some kind of analysis, you're constructing some kind of support vector, machine learning, and, you know, you're coming up with a test.
+
+573
+01:05:08.890 --> 01:05:13.950
+John Talburt: And it… generally, any test will have a certain false positive and false negative rate.
+
+574
+01:05:14.110 --> 01:05:18.819
+John Talburt: it won't be 100% accurate. So this test for the gene
+
+575
+01:05:19.120 --> 01:05:26.170
+John Talburt: has a 3% false positive. 3% of the time, it will give you a positive result that's incorrect.
+
+576
+01:05:26.370 --> 01:05:32.620
+John Talburt: And as a 2% false negative rate, in the 2% of the time, it'll say you don't have it when you really do.
+
+577
+01:05:33.420 --> 01:05:37.100
+John Talburt: Okay, now… Here's a question.
+
+578
+01:05:37.540 --> 01:05:44.240
+John Talburt: If someone… takes the test, that shows positive.
+
+579
+01:05:44.360 --> 01:05:49.030
+John Talburt: What's the probability that that person really has the gene?
+
+580
+01:05:50.220 --> 01:05:52.310
+John Talburt: What do you think?
+
+581
+01:06:13.640 --> 01:06:14.970
+John Talburt: Any guesses?
+
+582
+01:06:19.520 --> 01:06:20.230
+Lester Carcamo: Mmm.
+
+583
+01:06:23.440 --> 01:06:26.279
+John Talburt: Well, they got tested, and they got a positive.
+
+584
+01:06:28.610 --> 01:06:30.589
+John Talburt: So how good is that positive?
+
+585
+01:06:38.570 --> 01:06:44.000
+John Talburt: Well, most people would guess 97%, right? Because it's 3% false positive rate.
+
+586
+01:06:47.960 --> 01:06:53.550
+John Talburt: However, that's really not true. We're going to see what the calculation should be, so we're going to apply
+
+587
+01:06:54.830 --> 01:07:00.900
+John Talburt: Bayes, okay? So Bayes says, alright, here's my starting probability. Overall, I know
+
+588
+01:07:01.090 --> 01:07:06.670
+John Talburt: That the probability of having the gene is only 1 in 1,000, 1 tenth of a percent.
+
+589
+01:07:07.690 --> 01:07:12.409
+John Talburt: So, the probability of not having the gene is .999%.
+
+590
+01:07:13.150 --> 01:07:15.990
+John Talburt: These are not percents, these are fractions, right?
+
+591
+01:07:16.960 --> 01:07:18.420
+John Talburt: 0.999.
+
+592
+01:07:19.340 --> 01:07:22.540
+John Talburt: Which would be 99.9% as a percentage.
+
+593
+01:07:23.430 --> 01:07:26.659
+John Talburt: So, D is testing positive for the gene.
+
+594
+01:07:26.970 --> 01:07:28.530
+John Talburt: So here's the question.
+
+595
+01:07:29.080 --> 01:07:47.389
+John Talburt: What's the probability… well, what I'm looking for is the probability that I have the gene given that I tested positive. Probability of H given D. That's what I'm after. What's… how can I know? I've gone in, I've walked in the doctor's office, and he's administered this test D,
+
+596
+01:07:47.540 --> 01:07:49.380
+John Talburt: It says, you're positive.
+
+597
+01:07:49.640 --> 01:07:50.769
+John Talburt: For the gene.
+
+598
+01:07:51.110 --> 01:07:55.610
+John Talburt: And so now I really want to know, well, what's the probability that I really have that gene?
+
+599
+01:07:56.250 --> 01:08:00.930
+John Talburt: What's the probability that I have the gene given that I tested positive with this test?
+
+600
+01:08:01.830 --> 01:08:06.470
+John Talburt: So, I remember I need these two reverse things. So, what's the probability
+
+601
+01:08:06.710 --> 01:08:11.290
+John Talburt: Of a positive result if you have the gene, alright?
+
+602
+01:08:11.550 --> 01:08:19.020
+John Talburt: Well, we know that because the false negative rate was 2%, then that's… the 98% are .9A.
+
+603
+01:08:19.779 --> 01:08:27.590
+John Talburt: In other words, the probability that I get a positive result, given that I have the gene, is 98%.
+
+604
+01:08:29.819 --> 01:08:35.450
+John Talburt: The probability that, I test positive that I didn't have it
+
+605
+01:08:35.689 --> 01:08:43.750
+John Talburt: That's the… remember, that's the, the false positives Then it's… it's 3%.
+
+606
+01:08:43.920 --> 01:08:45.560
+John Talburt: 03.
+
+607
+01:08:46.399 --> 01:08:53.020
+John Talburt: That's my false positive rate, because that's what it's asking. What's the probability that I showed positive, then I really didn't have it?
+
+608
+01:08:54.180 --> 01:09:05.649
+John Talburt: Now, I can put all those into my formula. So the prob… this is what I'm after. What's the probability that I have the gene given that I tested positive? So I go through this calculation.
+
+609
+01:09:05.920 --> 01:09:10.509
+John Talburt: I take my original probability, which is .001,
+
+610
+01:09:10.689 --> 01:09:16.270
+John Talburt: And I multiply it times the probability of D given H, which is .98,
+
+611
+01:09:17.069 --> 01:09:19.199
+John Talburt: Anyway, we showed the numbers here.
+
+612
+01:09:19.300 --> 01:09:28.779
+John Talburt: So, in the numerator, I have .98 times .001. In the denominator, I have .98 times .001+,
+
+613
+01:09:28.970 --> 01:09:34.290
+John Talburt: 0.03, that's my probability that I tested positive, even though I didn't have it.
+
+614
+01:09:34.460 --> 01:09:40.310
+John Talburt: times the probability that I don't have it, Which is .999.
+
+615
+01:09:40.500 --> 01:09:41.959
+John Talburt: It gives me 3.
+
+616
+01:09:42.620 --> 01:09:44.520
+John Talburt: The .031.
+
+617
+01:09:44.939 --> 01:09:51.450
+John Talburt: So, there's really only… you went in and you tested positive for that gene, with that new test.
+
+618
+01:09:51.720 --> 01:09:55.989
+John Talburt: You're really only a 3% probability that you even have the gene.
+
+619
+01:09:57.360 --> 01:09:58.830
+John Talburt: How can that be?
+
+620
+01:10:02.630 --> 01:10:04.739
+John Talburt: What's the moral to this story?
+
+621
+01:10:13.520 --> 01:10:14.970
+John Talburt: Do you even believe it?
+
+622
+01:10:17.760 --> 01:10:19.469
+John Talburt: I've got this test.
+
+623
+01:10:23.360 --> 01:10:26.380
+John Talburt: That has a 3% false positive rate.
+
+624
+01:10:26.830 --> 01:10:30.490
+John Talburt: Only 3% of the time, it'll tell me positive when I don't have it.
+
+625
+01:10:31.150 --> 01:10:34.500
+John Talburt: And a 2% false negative rate.
+
+626
+01:10:35.950 --> 01:10:40.799
+John Talburt: There's only 2% of the time that it won't tell me I have it when I really do.
+
+627
+01:10:41.860 --> 01:10:45.029
+John Talburt: And when I do Bayes, apply Bayes' theorem.
+
+628
+01:10:45.590 --> 01:10:52.669
+John Talburt: And it says if you go in and you test positive with that test D, there's only a 3% chance that you've got the gene.
+
+629
+01:10:54.300 --> 01:10:56.330
+Lester Carcamo: It's a very low for our ability.
+
+630
+01:10:57.270 --> 01:11:01.270
+John Talburt: Yeah? But why is it so low if the… if the test has a…
+
+631
+01:11:01.760 --> 01:11:05.400
+John Talburt: 3% false positive and 2% false negative, right?
+
+632
+01:11:15.910 --> 01:11:19.610
+John Talburt: Well, let me tell you the answer, since we're running out of time.
+
+633
+01:11:19.730 --> 01:11:22.529
+John Talburt: And here's the moral of the story for data analysts.
+
+634
+01:11:23.100 --> 01:11:24.670
+John Talburt: The problem is this.
+
+635
+01:11:27.180 --> 01:11:33.939
+John Talburt: If you look at the overall probability of having the gene, It's extremely small.
+
+636
+01:11:34.230 --> 01:11:37.189
+John Talburt: It's only a tenth of a percent, one in a thousand.
+
+637
+01:11:37.670 --> 01:11:39.809
+John Talburt: But if I look at the test.
+
+638
+01:11:40.970 --> 01:11:50.319
+John Talburt: the test is very crude compared to that, right? Whereas the rate of occurrence is only a tenth of a percent.
+
+639
+01:11:50.700 --> 01:11:56.780
+John Talburt: The false positive and false negative rates of the test, in other words, the inaccuracies of the test.
+
+640
+01:11:57.110 --> 01:12:00.930
+John Talburt: Our order… is our order of the magnitude larger?
+
+641
+01:12:01.850 --> 01:12:09.100
+John Talburt: Right? In other words, the probability of actually having it is only… I'm looking for something that only occurs very rarely.
+
+642
+01:12:10.030 --> 01:12:15.459
+John Talburt: But the test I'm using is not very accurate, comparatively.
+
+643
+01:12:16.140 --> 01:12:28.070
+John Talburt: You might say overall, well, 3% false positive, 2% false negative. That would be fine if I was looking for something that occurred 10% or 20% of the time.
+
+644
+01:12:29.600 --> 01:12:35.050
+John Talburt: The moral to this story is that the measurement you use, in other words, if you're going to measure
+
+645
+01:12:35.620 --> 01:12:42.290
+John Talburt: The radius of some ball bearing or something.
+
+646
+01:12:42.770 --> 01:12:51.640
+John Talburt: That's… that's several millimeters And you're trying to do it with a, you know, a yardstick,
+
+647
+01:12:51.790 --> 01:12:59.420
+John Talburt: it just doesn't work. In other words, the accuracy or the level of precision, I should say.
+
+648
+01:12:59.520 --> 01:13:05.819
+John Talburt: Of my measurement tool, should be on the same order of magnitude as what I'm looking for.
+
+649
+01:13:08.700 --> 01:13:19.580
+John Talburt: In other words, I don't want to look for microbes and measure how long they are with a foot-long ruler. It just doesn't make any sense.
+
+650
+01:13:19.760 --> 01:13:25.260
+John Talburt: Because the precision of my ruler is nowhere close to the actual size of what I'm trying to measure.
+
+651
+01:13:25.900 --> 01:13:34.920
+John Talburt: So this is the reason that even though it sounds good, that I've got this great test that only is wrong 3 or 2% of the time.
+
+652
+01:13:35.830 --> 01:13:41.770
+John Talburt: when I'm trying to use that tool to measure something that only occurs a tenth of a percent of the time.
+
+653
+01:13:42.350 --> 01:13:45.899
+John Talburt: then the readings that I get are totally unreliable.
+
+654
+01:13:46.000 --> 01:13:53.569
+John Talburt: In other words, even though I tested positive, and the doctor says, hey, you've got… you're tested positive for this disease, or this gene.
+
+655
+01:13:54.260 --> 01:13:59.570
+John Talburt: The truth of the matter is, here in this case, it's really only 3% that he was right.
+
+656
+01:14:01.200 --> 01:14:07.350
+John Talburt: So the moral of the story is when you're doing these calculations and you're developing these tests.
+
+657
+01:14:07.650 --> 01:14:23.550
+John Talburt: where you're trying to go back to the idea that we were talking about before, more practical. I'm analyzing mortgages, and I'm trying to predict defaults, right? Instead of trying to predict whether you have a gene, I'm trying to predict whether a given mortgage will default, given
+
+658
+01:14:23.590 --> 01:14:28.289
+John Talburt: that I have a certain test. In other words, if my test was a divorce in the household.
+
+659
+01:14:29.670 --> 01:14:35.219
+John Talburt: I need to be careful and go through this calculation to see how often
+
+660
+01:14:35.360 --> 01:14:44.790
+John Talburt: You know, I get false positive and false negative related to the overall rate at which I know that mortgages go into default.
+
+661
+01:14:45.670 --> 01:14:51.339
+John Talburt: So, this is a way of validating any kind of analytical test that you have.
+
+662
+01:14:51.530 --> 01:14:54.859
+John Talburt: To see if it's really giving probative value or not.
+
+663
+01:14:56.480 --> 01:15:00.169
+John Talburt: So, I think we're gonna have to stop here with Bayes' theorem.
+
+664
+01:15:00.430 --> 01:15:05.329
+John Talburt: I'm gonna put out a little bit of homework and let you start exercising some of these things.
+
+665
+01:15:05.860 --> 01:15:09.040
+John Talburt: And I will extend, I guess I'll…
+
+666
+01:15:09.400 --> 01:15:15.769
+John Talburt: You've talked me into extending the takeover till… the retake of the midterm until Saturday, okay?
+
+667
+01:15:16.520 --> 01:15:17.799
+Lester Carcamo: Alright, thank you.
+
+668
+01:15:17.940 --> 01:15:20.850
+John Talburt: Thank you. Anything else? All right. Thanks, everybody.
+
+669
+01:15:20.850 --> 01:15:23.600
+Lester Carcamo: You know what I was… what I was trying to see?
+
+670
+01:15:23.960 --> 01:15:28.339
+Lester Carcamo: is, I didn't know which answers I had, right or wrong.
+
+671
+01:15:28.670 --> 01:15:29.190
+Lester Carcamo: on the…
+
+672
+01:15:29.190 --> 01:15:32.550
+John Talburt: Well, I can't let you do that if I'm gonna let you take the test again.
+
+673
+01:15:32.740 --> 01:15:33.660
+Dela Vanlare: Hello!
+
+674
+01:15:36.980 --> 01:15:38.100
+Lester Carcamo: That's… that's funny.
+
+675
+01:15:38.100 --> 01:15:39.600
+John Talburt: Pretty reasonable, okay?
+
+676
+01:15:40.020 --> 01:15:42.480
+Lester Carcamo: Okay, let's be real simple.
+
+677
+01:15:42.820 --> 01:15:50.330
+Dela Vanlare: I just thought, because I obviously am going to go through the lecture slides again, but what you're saying is most of the answers are on the lecture slides?
+
+678
+01:15:50.330 --> 01:15:54.790
+John Talburt: Yeah, almost all of them. There were only one or two questions out of the book.
+
+679
+01:15:57.170 --> 01:15:58.210
+John Talburt: Okay.
+
+680
+01:15:58.500 --> 01:15:58.880
+Dela Vanlare: Okay.
+
+681
+01:15:58.880 --> 01:15:59.900
+John Talburt: Anything else?
+
+682
+01:16:02.220 --> 01:16:04.669
+John Talburt: Alright, I'm gonna stop the recording.
+

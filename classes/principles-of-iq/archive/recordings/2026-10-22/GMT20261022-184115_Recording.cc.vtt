@@ -1,0 +1,2162 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.000
+Look at this
+
+00:00:02.000 --> 00:00:05.000
+Go ahead and get started.
+
+00:00:05.000 --> 00:00:13.000
+So, first of all, you probably should have received an announcement. I've gone… I had a request to extend the
+
+00:00:13.000 --> 00:00:16.000
+Retake of the midterm through Saturday
+
+00:00:16.000 --> 00:00:21.000
+Yeah, through Saturday, if you haven't already taken the midterm
+
+00:00:21.000 --> 00:00:24.000
+Raken the midterm.
+
+00:00:24.000 --> 00:00:30.000
+Also, several of you had had some problems, I think, trying to access it.
+
+00:00:30.000 --> 00:00:42.000
+But that was some kind of system problem and apparently went away. I see that a number of students have already successfully taken the exam
+
+00:00:42.000 --> 00:00:47.000
+So with that, let's get back to where we were in our
+
+00:00:47.000 --> 00:00:48.000
+Our material
+
+00:00:48.000 --> 00:00:57.000
+We had moved from descriptive statistics where we spent quite a bit of time talking about
+
+00:00:57.000 --> 00:01:02.000
+sets of data and how we… different ways we measure their centrality
+
+00:01:02.000 --> 00:01:07.000
+And the different ways we measure their dispersion
+
+00:01:07.000 --> 00:01:18.000
+And now we've taken a turn. We're looking at probabilities, which again is all about… statistics is all about probabilities and confidence levels
+
+00:01:18.000 --> 00:01:26.000
+And last time I think we stopped, we had just looked at an example and I wanted to kind of quickly go back over that
+
+00:01:26.000 --> 00:01:28.000
+Because again
+
+00:01:28.000 --> 00:01:31.000
+It involves
+
+00:01:31.000 --> 00:01:40.000
+Conditional probabilities, and that's something you're going to run into a lot. As a matter of fact, we're right now completely surrounded
+
+00:01:40.000 --> 00:01:44.000
+In our world today by conditional probabilities
+
+00:01:44.000 --> 00:01:50.000
+And of course, what I'm talking about are large language models
+
+00:01:50.000 --> 00:02:00.000
+The, you know, people talk about this one has 4 billion parameters and this one has 100 million parameters
+
+00:02:00.000 --> 00:02:04.000
+When they're talking about these parameters of the language model
+
+00:02:04.000 --> 00:02:12.000
+A parameter is a conditional probability. It's one of these things here
+
+00:02:12.000 --> 00:02:19.000
+And I'll get on my screen.
+
+00:02:19.000 --> 00:02:22.000
+Can't get my cursor over there. There we go.
+
+00:02:22.000 --> 00:02:36.000
+So that's a conditional probability. This is just saying the probability of H given D. And so for the language models, those are usually tokens, which most of the time are words, but not always
+
+00:02:36.000 --> 00:02:40.000
+And so, you know, given the
+
+00:02:40.000 --> 00:02:52.000
+The token John, the word John, what's the probability that it would be followed by Talbert or that it would be followed by Smith, or it would be followed by
+
+00:02:52.000 --> 00:03:01.000
+Anything you can think of, and so you can see that there are many, many possibilities of what word could follow the word John
+
+00:03:01.000 --> 00:03:17.000
+And so each one of those, then, each one of those probabilities is represented as a conditional probability that's counted as a parameter. And so, obviously, there's so many choices, that's the reason these models have billions of parameters.
+
+00:03:17.000 --> 00:03:20.000
+There are just billions of conditional probabilities.
+
+00:03:20.000 --> 00:03:23.000
+And so
+
+00:03:23.000 --> 00:03:32.000
+Bayes' formula that we talked about last time is very important one for people that are doing data analytics, data scientists
+
+00:03:32.000 --> 00:03:38.000
+People like that, because it has to do with the idea, if I know some probability
+
+00:03:38.000 --> 00:03:44.000
+How do I adjust that probability given new data or new evidence
+
+00:03:44.000 --> 00:03:50.000
+And so that's what this means is that
+
+00:03:50.000 --> 00:03:52.000
+It's kind of out of order.
+
+00:03:52.000 --> 00:04:04.000
+The probability of age is what I already knew. It's what I already knew the probability of. I think we use the example of a default of a home mortgage. I already know for my company
+
+00:04:04.000 --> 00:04:12.000
+in any given year, there's a X probability, 5% probability that
+
+00:04:12.000 --> 00:04:16.000
+Any one of those mortgages would go
+
+00:04:16.000 --> 00:04:23.000
+into default, and the company would have to then take the property back and auction it off
+
+00:04:23.000 --> 00:04:30.000
+probably sustained some kind of loss. So we want to avoid that. And so we want to refine our
+
+00:04:30.000 --> 00:04:41.000
+Our idea, so that we can be more predictive, the general pro… you know, it's good for general financial health to know overall it's a 5% rate
+
+00:04:41.000 --> 00:04:50.000
+But is there any way that I can refine that by getting more information and improving my odds
+
+00:04:50.000 --> 00:04:56.000
+And so if we take D to be new data that's related to all of those
+
+00:04:56.000 --> 00:05:02.000
+mortgages in which there has been a divorce during the year
+
+00:05:02.000 --> 00:05:08.000
+Then we could say, okay, that's… there seems to be some connection here
+
+00:05:08.000 --> 00:05:20.000
+A general observation, but how can I put a number on it? How can I calculate what's the probability of default this year, given that there's been a divorce in the
+
+00:05:20.000 --> 00:05:28.000
+in the household. So this, again, one of the things that a conditional probability does is it reduces my population
+
+00:05:28.000 --> 00:05:35.000
+So my original population, where all of the mortgages that had been issued during the year
+
+00:05:35.000 --> 00:05:49.000
+That's my population, but once I say what's the probability of a default given that I know there was a divorce, now I'm looking at a subsection or not really a sample, but
+
+00:05:49.000 --> 00:06:01.000
+A strata of that population, only those mortgages that were issued to a household where there had been a divorce. So I've reduced my population now
+
+00:06:01.000 --> 00:06:12.000
+And one thing to always remember when we're talking about these conditional probabilities is that second value, that the thing behind the bar, like the D here
+
+00:06:12.000 --> 00:06:15.000
+is the indicator of the population
+
+00:06:15.000 --> 00:06:22.000
+And the thing in front of it, the H in this case, is what I'm looking for
+
+00:06:22.000 --> 00:06:31.000
+I'm looking for default given that I know there has been a divorce. It's probably a bad example, but anyway
+
+00:06:31.000 --> 00:06:35.000
+Seems likely
+
+00:06:35.000 --> 00:06:50.000
+So what Bayes is trying to do, everything I've said, you can sort of infer generally and say, well, yeah, I get new evidence, I should be able to find it. But how? How do I calculate that? So what Bayes' formula
+
+00:06:50.000 --> 00:06:58.000
+There's a way to calculate. And what we need, though, are what are the effects of this new data, the D
+
+00:06:58.000 --> 00:07:07.000
+And the way I look at it is, okay, but Dee, what's the probability of D itself occurring? In this case, the divorce
+
+00:07:07.000 --> 00:07:15.000
+So what's the probability that there was a divorce, given already that there has been
+
+00:07:15.000 --> 00:07:18.000
+A default
+
+00:07:18.000 --> 00:07:28.000
+I just remember represents a default of the mortgage. So I turn it around the other way and these are different. Again, this is very important to remember
+
+00:07:28.000 --> 00:07:34.000
+The probability of H given D is not the same as the probability of D given age.
+
+00:07:34.000 --> 00:07:37.000
+Probability of H given D is
+
+00:07:37.000 --> 00:07:50.000
+I'm looking at a population of all mortgages that… where there was a divorce, and I'm asking the question, how many of those, what's the probability that that will cause a default
+
+00:07:50.000 --> 00:07:57.000
+Here, P of D given age is I have
+
+00:07:57.000 --> 00:08:04.000
+The probability that there is a divorce in a defaulted mortgage
+
+00:08:04.000 --> 00:08:15.000
+And then I can… another thing I need to know, though, is what's the opposite? In other words, what I'm trying to figure out here is what is the impact of D of divorce
+
+00:08:15.000 --> 00:08:22.000
+And so the next one is, okay, well, what's the probability there was a divorce in those households that didn't default?
+
+00:08:22.000 --> 00:08:33.000
+So I'm asking, what's the probability in households where there was a default and probability in those households where there was not a default? So these two things are kind of giving me
+
+00:08:33.000 --> 00:08:38.000
+How much impact, what's the impact factor of divorce
+
+00:08:38.000 --> 00:08:45.000
+And then, of course, I can look at the opposite. What's the overall probability that there was not any default
+
+00:08:45.000 --> 00:08:57.000
+I already know that because I already know the probability of default, say it's 5%, then I know obviously by my axiom, this is 95%, right? They have to add up to 100%.
+
+00:08:57.000 --> 00:08:59.000
+Oops
+
+00:08:59.000 --> 00:09:01.000
+Sorry.
+
+00:09:01.000 --> 00:09:03.000
+I'll keep going
+
+00:09:03.000 --> 00:09:14.000
+Okay, so those are the factors that I need in order to calculate. I need to know what were my prior hypothesis overall what I already know
+
+00:09:14.000 --> 00:09:21.000
+What I'm looking for is how is this new evidence impacting that knowledge
+
+00:09:21.000 --> 00:09:26.000
+And in order to do that, I first have to get to some investigation to see
+
+00:09:26.000 --> 00:09:33.000
+What is the impact of that factor on the overall population
+
+00:09:33.000 --> 00:09:37.000
+And in the case that
+
+00:09:37.000 --> 00:09:48.000
+Both that it's causing, it seems to be a cause, like probability of D given age, or that it's not… it doesn't have any effect at all, the D given not H.
+
+00:09:48.000 --> 00:09:52.000
+So, using those numbers
+
+00:09:52.000 --> 00:09:57.000
+We can apply it. And the one that we looked at last time was
+
+00:09:57.000 --> 00:10:01.000
+Again, we're looking at a big population of people
+
+00:10:01.000 --> 00:10:06.000
+And we're saying that overall in this population
+
+00:10:06.000 --> 00:10:12.000
+There's 1 tenth of a percent, so 1 in 1,000 in this population
+
+00:10:12.000 --> 00:10:15.000
+carries an abnormal gene
+
+00:10:15.000 --> 00:10:33.000
+And so what we're going to try to figure out is, can we develop a test? So this is sort of a data science thing, right? How can I overall I know that any one person out of a thousand could have this abnormal gene. Could I develop some, get more data in a way
+
+00:10:33.000 --> 00:10:42.000
+that I could be more certain whether a person has it or not. So they're going to develop this test, and so they have a new test for the gene G
+
+00:10:42.000 --> 00:10:46.000
+However, it's not perfect
+
+00:10:46.000 --> 00:10:51.000
+The test, if I'd give the test to somebody and it comes back positive
+
+00:10:51.000 --> 00:10:59.000
+There's a 3% chance that the test was wrong, but there's a 97% chance that it was right
+
+00:10:59.000 --> 00:11:04.000
+And then the other thing is if I administer this test and it comes back false
+
+00:11:04.000 --> 00:11:16.000
+Then it has a 2% false negative rate, meaning that even though the test said it was false, there's a 2% chance that the person actually does have that gene, even though the test said it was false
+
+00:11:16.000 --> 00:11:27.000
+So I'm 98% certain that they don't have it, but I'm not 100% certain they don't have it, just because the test gives me a negative outcome.
+
+00:11:27.000 --> 00:11:32.000
+So then the question we're asking is, if I go in and take this test
+
+00:11:32.000 --> 00:11:41.000
+What's the pro… and it shows positive. In other words, I took the test, it comes back positive. What's the probability that
+
+00:11:41.000 --> 00:11:44.000
+That I really do have that gene
+
+00:11:44.000 --> 00:11:52.000
+And so sort of the immediate response is, well, I go back and look at my false positive, right? So, it only had a 3% false positive rate.
+
+00:11:52.000 --> 00:11:56.000
+Then I could say.
+
+00:11:56.000 --> 00:12:01.000
+Then couldn't I be 97% sure?
+
+00:12:01.000 --> 00:12:08.000
+Because the test said positive that I've got a 97% chance that I really have it.
+
+00:12:08.000 --> 00:12:11.000
+But here's the factor that we're leaving out
+
+00:12:11.000 --> 00:12:16.000
+Remember, our prior hypothesis that we started with
+
+00:12:16.000 --> 00:12:22.000
+is that only 1 out of 1,000 people actually has that gene to start with
+
+00:12:22.000 --> 00:12:31.000
+So we have to take that into consideration and the moral to the story that we're about to talk, and I mentioned it last time
+
+00:12:31.000 --> 00:12:37.000
+is that if you're coming up with some kind of analysis or test to be predictive
+
+00:12:37.000 --> 00:12:43.000
+Then the accuracy or the precision, I should say, the precision of that test
+
+00:12:43.000 --> 00:12:45.000
+Should be
+
+00:12:45.000 --> 00:12:59.000
+On the same order of magnitude is what is the probability of expecting to find it without the test. So in this case, without any test, I only have a tenth of a percent probability of finding this
+
+00:12:59.000 --> 00:13:10.000
+And so with this test, I would think intuitively that it would make this better. It wouldn't be one out of 1,000, maybe it's one out of 10 or something like that.
+
+00:13:10.000 --> 00:13:21.000
+But what we're going to find out is because the precision of this test is in whole percentages, right, it's false positive rate is a full 3%
+
+00:13:21.000 --> 00:13:37.000
+And it's false negative rate is a full 2%. 3% and 2%, even though they seem small, they are very large in comparison to the actual probability of having the gene in the first place, which is only a tenth of a percent
+
+00:13:37.000 --> 00:13:45.000
+So we're an order, actually a little over an order of magnitude difference between
+
+00:13:45.000 --> 00:13:52.000
+The overall probability of having it, and the precision of the test that I'm trying to find it with
+
+00:13:52.000 --> 00:14:01.000
+So, in some ways, you know, we're trying to measure the diameter of a sewing needle with a 12 inch ruler
+
+00:14:01.000 --> 00:14:14.000
+And we can't do it because the markings on most rulers only go down to… some of them only go down to a sixteenth of an inch, some maybe to a 32nd of an inch
+
+00:14:14.000 --> 00:14:30.000
+But the diameter of that needle is much, much smaller than that. So all I can say is, yeah, the diameter is between two marks, so I couldn't get any closer than either a 16th of an inch or maybe even 32nd of an inch
+
+00:14:30.000 --> 00:14:36.000
+And so that's the story here. So
+
+00:14:36.000 --> 00:14:40.000
+And we can show that by Bayes' theorem
+
+00:14:40.000 --> 00:14:45.000
+So we already know the probability of having the gene is only a tenth of a percent
+
+00:14:45.000 --> 00:14:54.000
+So that means the probability of not having it is almost certain, right? It's 99.9% that I don't have it
+
+00:14:54.000 --> 00:14:57.000
+And now I come up with this test, but remember
+
+00:14:57.000 --> 00:15:04.000
+Strictly speaking, the test is a little bit crude. It has a 3% false positive, 2% false negative
+
+00:15:04.000 --> 00:15:11.000
+So I need to know the impact of this new data on my hypothesis.
+
+00:15:11.000 --> 00:15:13.000
+of having the gene, and so
+
+00:15:13.000 --> 00:15:23.000
+So I need to know what's the probability that the test will be positive. That's what D means. D means the test is positive
+
+00:15:23.000 --> 00:15:31.000
+And H means that you have the gene, so we're asking, what's the probability that I'll get a positive result if I have the gene
+
+00:15:31.000 --> 00:15:38.000
+Well, we already said that's 98%, right? Because if
+
+00:15:38.000 --> 00:15:47.000
+If I look at the false negative rate, it's 2%. So if I come back with a positive score, then
+
+00:15:47.000 --> 00:15:49.000
+Then I've got the
+
+00:15:49.000 --> 00:15:52.000
+98% chance
+
+00:15:52.000 --> 00:15:59.000
+And the other side of that, what's the probability that I will test positive given that I don't have the gene
+
+00:15:59.000 --> 00:16:06.000
+And that was the false positive rate was 3%, so it's .0
+
+00:16:06.000 --> 00:16:12.000
+So those are the two factors that I need to make my calculations. So I put it in my formula
+
+00:16:12.000 --> 00:16:24.000
+And it turns out that when I put it in the formula, that getting a false, I'm sorry, getting a positive reading on this test after I'm tested
+
+00:16:24.000 --> 00:16:32.000
+The positive reading from that test only gives me a 3% chance that I've actually got the gene
+
+00:16:32.000 --> 00:16:39.000
+And again, it's sort of intuitively what we think, well, no, it should be like 97% sure
+
+00:16:39.000 --> 00:16:47.000
+But no, and the reason is that the sensitivity or the precision of my test
+
+00:16:47.000 --> 00:16:56.000
+is much greater than the precision of the overall probability of having that gene
+
+00:16:56.000 --> 00:17:06.000
+So one needs to be careful when you're developing these predictive models that you're not falling into this intuitive trap
+
+00:17:06.000 --> 00:17:08.000
+So it's very valuable
+
+00:17:08.000 --> 00:17:15.000
+And again, where we kind of trip up in our thinking is we think that
+
+00:17:15.000 --> 00:17:25.000
+The probability of H given D is going to be the same as the probability of D given H, and that in general, could be true sometimes, but often more or less
+
+00:17:25.000 --> 00:17:29.000
+It's usually not true, I should say it this way
+
+00:17:29.000 --> 00:17:31.000
+And
+
+00:17:31.000 --> 00:17:34.000
+The correct relationship is this
+
+00:17:34.000 --> 00:17:37.000
+The probability of H given D
+
+00:17:37.000 --> 00:17:45.000
+is the probability of D given age times this factor, this ratio of the probability of H over the probability of D
+
+00:17:45.000 --> 00:17:50.000
+And so you can sort of see that here, the probability of H in our example
+
+00:17:50.000 --> 00:17:54.000
+Probability of testing positive
+
+00:17:54.000 --> 00:18:05.000
+I'm sorry, the probability of having the gene, H stands for having the gene, it was only 1/10 of a percent
+
+00:18:05.000 --> 00:18:12.000
+But the probability that we've tested positive for that
+
+00:18:12.000 --> 00:18:19.000
+is much larger. So that that's what reduces that down to say that
+
+00:18:19.000 --> 00:18:26.000
+Even though I have tested positive for having that gene, P the
+
+00:18:26.000 --> 00:18:32.000
+probability of D given age. I reduce it by that fraction, that ratio amount
+
+00:18:32.000 --> 00:18:34.000
+And so that's what we see
+
+00:18:34.000 --> 00:18:38.000
+In this example
+
+00:18:38.000 --> 00:18:48.000
+All right, so let's go to another example. Again, where we're using conditional probabilities. We're going to look at some probabilities and then some conditional probabilities
+
+00:18:48.000 --> 00:18:52.000
+And I keep harping on the conditional, they're very important, as I just mentioned
+
+00:18:52.000 --> 00:19:00.000
+conditional probabilities of the heart and soul of AI models, at least the new language models
+
+00:19:00.000 --> 00:19:05.000
+And so it's really important to try to understand what we're talking about
+
+00:19:05.000 --> 00:19:13.000
+So what we're going to do is we're going to have 6 patient records. We're going to have 3 records for 1 patient
+
+00:19:13.000 --> 00:19:15.000
+Patient number
+
+00:19:15.000 --> 00:19:28.000
+And he's been checked into the hospital and sometimes he gets checked in under his nickname, Bill, and sometimes under his legal name William, but it's the same patient. He's
+
+00:19:28.000 --> 00:19:34.000
+Bildo, William Doe, Bill Doe. So he's had three encounters in the hospital, three admissions
+
+00:19:34.000 --> 00:19:38.000
+Now, there's another patient. That patient is named
+
+00:19:38.000 --> 00:19:50.000
+Mary Smith, but Mary Smith got married to a guy named Jones, and so it was the second time she checked into the hospital, she checked in as Mary Jones. But even though the names are different
+
+00:19:50.000 --> 00:19:57.000
+For those 2 admissions, it's the same patients, the same Mary
+
+00:19:57.000 --> 00:20:09.000
+And then we have a third patient we're looking at, and the third patient is also named Mary Smith, quite a common name. Mary is a very common first name. Smith is a very common surname, at least in the US
+
+00:20:09.000 --> 00:20:19.000
+And so we've got patient three is another Mary Smith. And even though the names are different for one admission, I mean the same
+
+00:20:19.000 --> 00:20:25.000
+For one, a mission of patient two, both of them use the name Mary Smith. They're different patients
+
+00:20:25.000 --> 00:20:29.000
+So those are our six patient records. Now
+
+00:20:29.000 --> 00:20:31.000
+Here we go
+
+00:20:31.000 --> 00:20:50.000
+Remember our formula that we talked about earlier. So oops, I didn't mean to give it away. We've got six things here. And so we're going to compare these records together. We're going to compare two, but we want to do all the possible ways of comparing two of these records
+
+00:20:50.000 --> 00:21:01.000
+However, it's an unordered, right? It doesn't matter which order we compare them. So, what we're really saying is how many ways can we draw two records out of these six?
+
+00:21:01.000 --> 00:21:07.000
+Or like we said back then, how many ways could I form a committee of two out of six individuals
+
+00:21:07.000 --> 00:21:17.000
+Here, we're not talking about individuals, we're talking about records. So I've got six records and I want to know how many ways can I select two of those records
+
+00:21:17.000 --> 00:21:25.000
+And again, I go back to my handy formula. And remember, our formula was N times N minus 1 over 2.
+
+00:21:25.000 --> 00:21:35.000
+So it turns out that for those six records, there's 15 ways to make pairs of them, unordered pairs
+
+00:21:35.000 --> 00:21:39.000
+So I can count them all because there's only 15
+
+00:21:39.000 --> 00:21:48.000
+So I can compare the first record for patient one to the second record for patient one
+
+00:21:48.000 --> 00:21:53.000
+I could compare the first record for patient one to the third patient for record one
+
+00:21:53.000 --> 00:21:56.000
+I'm sorry for patient one
+
+00:21:56.000 --> 00:22:00.000
+And then the one I'm missing here is comparing
+
+00:22:00.000 --> 00:22:05.000
+Record one
+
+00:22:05.000 --> 00:22:07.000
+Record, I'm sorry.
+
+00:22:07.000 --> 00:22:19.000
+The first one I'm comparing record one to record two for patient one. The second time is record one to record three, and now I need to go back and compare record one
+
+00:22:19.000 --> 00:22:20.000
+to record
+
+00:22:20.000 --> 00:22:23.000
+4 for Mary Smith
+
+00:22:23.000 --> 00:22:36.000
+Then I can compare record one for Bill Doe to the record five for Mary Jones. So what I'm doing here is I'm starting with record one
+
+00:22:36.000 --> 00:22:41.000
+For the first patient and comparing it to every other record
+
+00:22:41.000 --> 00:22:46.000
+So there's five ways to do that. Now then
+
+00:22:46.000 --> 00:22:56.000
+So I'm just trying to do this systematically. I picked the first record that I had, and comparing it to all the five remaining ones. So those 5 pairs
+
+00:22:56.000 --> 00:23:06.000
+Now, to be systematic, I'm going to go to the second record that I had. I'm going to ignore the first one because I've already compared the first one to all the others
+
+00:23:06.000 --> 00:23:16.000
+Now, for the sixth pair, I'm taking the second one of my record. Now I'm going to do the same thing and compare the second one to the third one
+
+00:23:16.000 --> 00:23:20.000
+Second one to the fourth one, second one to the fifth one
+
+00:23:20.000 --> 00:23:30.000
+And the second one to the sixth one. So I'm systematically, I'm reducing each time. So now I've taken record 1 and record 2 and done all their comparisons
+
+00:23:30.000 --> 00:23:37.000
+Now, I'll start with record 3, compare it to record 4, 5, and 6
+
+00:23:37.000 --> 00:23:47.000
+And I've completed now all the comparisons for record three. And now I need to go to record four. So I compare record 4 to Record 5
+
+00:23:47.000 --> 00:23:52.000
+And record 4 to Record 6, and then the last one that I have to do
+
+00:23:52.000 --> 00:23:54.000
+will be
+
+00:23:54.000 --> 00:23:56.000
+Let me move this over.
+
+00:23:56.000 --> 00:24:11.000
+We'll be comparing the fifth one to the sixth one, record five records. So I've systematically gone through and compared and made all the possible comparisons that are possible. Those are the 15
+
+00:24:11.000 --> 00:24:13.000
+Now
+
+00:24:13.000 --> 00:24:16.000
+Some things I can notice about this
+
+00:24:16.000 --> 00:24:21.000
+is that the pairs that are for the same patient, if I look
+
+00:24:21.000 --> 00:24:32.000
+And when I compare record one to record two, those are both for the same patient, patient one. And also when I compared record
+
+00:24:32.000 --> 00:24:39.000
+to record 3, I was comparing, those two all belong to patient
+
+00:24:39.000 --> 00:24:46.000
+And then down here, when I compare record two to record three
+
+00:24:46.000 --> 00:24:50.000
+Those are for the same patient, and I was patient number one
+
+00:24:50.000 --> 00:24:54.000
+And then also down here, when I compared Mary Smith to Mary Jones
+
+00:24:54.000 --> 00:25:03.000
+For patient 2, then those two were for the same patient. So in all of these 15 pairs of records
+
+00:25:03.000 --> 00:25:09.000
+4 of them are comparing records for the same patient
+
+00:25:09.000 --> 00:25:15.000
+Another thing to observe is that of all these 15 pairs
+
+00:25:15.000 --> 00:25:17.000
+Only two of them
+
+00:25:17.000 --> 00:25:21.000
+The comparison I'm comparing records that have the same name
+
+00:25:21.000 --> 00:25:27.000
+So, when I compared Record 1 to Record 3, I was comparing Bildo to Bill Doe
+
+00:25:27.000 --> 00:25:38.000
+And then down here, when I was comparing record four to record six, I was the both names are the same Mary Smith. But you'll notice they're for different patients
+
+00:25:38.000 --> 00:25:42.000
+Okay, so how can I use this information? I
+
+00:25:42.000 --> 00:25:47.000
+I've got 16 pairs, and I can say, okay.
+
+00:25:47.000 --> 00:25:57.000
+Four of those pairs have the same patient name. I'm sorry, are for the same patient. And two of those have the same name
+
+00:25:57.000 --> 00:26:00.000
+So I can answer these questions now.
+
+00:26:00.000 --> 00:26:12.000
+If I select a pair of records at random from here, what's the probability that they will be for the same patient
+
+00:26:12.000 --> 00:26:14.000
+That's a question
+
+00:26:14.000 --> 00:26:23.000
+Given what we know, what's the probability that any two records that I compare out of the 15
+
+00:26:23.000 --> 00:26:28.000
+Pairs will be for the same patient.
+
+00:26:28.000 --> 00:26:32.000
+1 in 15
+
+00:26:32.000 --> 00:26:34.000
+Nope
+
+00:26:34.000 --> 00:26:36.000
+4 or 15
+
+00:26:36.000 --> 00:26:43.000
+So how many… what's my population here? How many pairs do I have?
+
+00:26:43.000 --> 00:26:44.000
+You have 15 pairs
+
+00:26:44.000 --> 00:26:56.000
+Okay, I have 15 pairs. That's my population because I'm just asking. And the question is, of those 15, how many of those pairs were for the same patient?
+
+00:26:56.000 --> 00:26:57.000
+Fourth
+
+00:26:57.000 --> 00:27:07.000
+Yeah, four. So four 15th is the probability that if I had randomly choose two of those records, that they would be for the same patient
+
+00:27:07.000 --> 00:27:21.000
+This is back to our basic probability because my total population are all the pairs, and I'm only asking out of all the pairs which pairs are for the same patient. So it's 415.
+
+00:27:21.000 --> 00:27:31.000
+Then I could ask, what's the probability that a pair will have the same name
+
+00:27:31.000 --> 00:27:47.000
+And again, forget the previous one. I'm asking question over again. I'm looking at all the pairs. I'm saying I've got 15 pairs. That's my population. How many of those have the same, how many of those pairs have the same name
+
+00:27:47.000 --> 00:27:51.000
+Yeah, too. So the answer is two 15th
+
+00:27:51.000 --> 00:28:04.000
+So the simple probabilities here, but again, I always have to be mindful what's my population. And now here, my probability I'm asking for is over the entire population of pairs
+
+00:28:04.000 --> 00:28:09.000
+Which ones were for the same patient? Well, there's four. So four 15s
+
+00:28:09.000 --> 00:28:14.000
+And which pairs out of the 15 have the same name? That's two, two 15th
+
+00:28:14.000 --> 00:28:17.000
+Now, here's where we want to
+
+00:28:17.000 --> 00:28:23.000
+To be a little more careful because now we're saying, okay, what's the probability
+
+00:28:23.000 --> 00:28:30.000
+that a pair will be for the same patient, given that they have the same name
+
+00:28:30.000 --> 00:28:41.000
+So here's where we need to put on our thinking caps here. Remember, the thing that comes after the bar tells me my population.
+
+00:28:41.000 --> 00:28:53.000
+So my population that I'm looking at here is all the pairs that have the same name and how many of them were there?
+
+00:28:53.000 --> 00:28:57.000
+How many pairs had the same name?
+
+00:28:57.000 --> 00:29:04.000
+So I'm looking, right, this probability has a population of two pairs
+
+00:29:04.000 --> 00:29:07.000
+And I'm saying, of those two pairs
+
+00:29:07.000 --> 00:29:13.000
+How many of those were for the same patient
+
+00:29:13.000 --> 00:29:14.000
+Once
+
+00:29:14.000 --> 00:29:21.000
+Well, you probably don't. Yeah, but you'll remember if you back, I should have brought the same
+
+00:29:21.000 --> 00:29:34.000
+slide by. Yeah, of those two, only one, remember the Mary Smith was… had the same name, but they were two different patients, right? So we formed a pair of Mary Smiths
+
+00:29:34.000 --> 00:29:43.000
+That had the same name, so they fall in that same name population, but they don't fall into the numerator because they don't have
+
+00:29:43.000 --> 00:29:49.000
+They're not the same patient, but the Bill Doe was. There were two Bill Doe records
+
+00:29:49.000 --> 00:29:55.000
+And they were for the same patient, Bill Doe. So this would be 50%. This is one half
+
+00:29:55.000 --> 00:29:59.000
+The probability that
+
+00:29:59.000 --> 00:30:05.000
+I have the same patient given that they have the same name
+
+00:30:05.000 --> 00:30:13.000
+And so again, we can apply that. Here, this is the reverse. So what we're trying to do is show that these two things are different.
+
+00:30:13.000 --> 00:30:24.000
+So here we're asking, what's the probability that two records have the same name given that they're for the same patient
+
+00:30:24.000 --> 00:30:36.000
+So how many records how many pairs were for the same patient
+
+00:30:36.000 --> 00:30:46.000
+Yeah, 4. There were four pairs for the same patient, and this one you might not remember how many of those
+
+00:30:46.000 --> 00:30:53.000
+Had the same name
+
+00:30:53.000 --> 00:30:57.000
+Well, I can tell you the answer is one
+
+00:30:57.000 --> 00:31:02.000
+So there's only one. Let's go back and look at it real quick
+
+00:31:02.000 --> 00:31:10.000
+The pairs, if you look up the top, the pairs for the same patient. There was build O compared to William Doe
+
+00:31:10.000 --> 00:31:15.000
+And, Bill, though, compared to Bildo, and there we had the same name
+
+00:31:15.000 --> 00:31:22.000
+And then we had William Doe compared to Bill Doe, that was pair six. They had different names
+
+00:31:22.000 --> 00:31:28.000
+And then we had Mary Smith compared to Mary Jones. Those were the same patient
+
+00:31:28.000 --> 00:31:38.000
+But the Danes were different. So out of those four pairs for the same patient, only one pair was the name. The name was the same
+
+00:31:38.000 --> 00:31:42.000
+So when we look at this, again.
+
+00:31:42.000 --> 00:31:50.000
+Sorry. Our population is on the right side of the bar, some people call it the pipe character
+
+00:31:50.000 --> 00:31:56.000
+The number on the right side there, SP, the same patient
+
+00:31:56.000 --> 00:32:09.000
+then there was… that defines our population. So the parish for the same patient, there was 4 of them. That's our population. Out of those 4, how many had the same name? And we just saw that it was one.
+
+00:32:09.000 --> 00:32:18.000
+So here, the answer is 1/4. The probability that they have the same name given that the pairs were for the same patient.
+
+00:32:18.000 --> 00:32:28.000
+And so what this illustrates is that the reverse of these two, the probability of SP given S and N is different than the probability of SN given sp
+
+00:32:28.000 --> 00:32:31.000
+In the first case, it was one half
+
+00:32:31.000 --> 00:32:35.000
+And in the second case, it was one fourth, so they're not the same.
+
+00:32:35.000 --> 00:32:45.000
+You have to be mindful of what population that I'm talking about
+
+00:32:45.000 --> 00:32:49.000
+And so this is just the answer that we already knew.
+
+00:32:49.000 --> 00:33:02.000
+Only one of these had, this is looking at the population where we have the same name. There's only two pairs that had the same name and only one of them was for the same patient
+
+00:33:02.000 --> 00:33:08.000
+Same thing we were looking at. There were four pairs for the same patient, but only one of them had the same name.
+
+00:33:08.000 --> 00:33:18.000
+So the probabilities are 415, the probability that a pairs with the same, for the same patient, there were 4 was 4 15th
+
+00:33:18.000 --> 00:33:24.000
+Probability of the pairs that had the same name, there was only two, 215.
+
+00:33:24.000 --> 00:33:30.000
+And then the probability that we had the same patient, given that we had the same name, was 1/2.
+
+00:33:30.000 --> 00:33:37.000
+And the probability that we had the same name, given we had the same patient, was only 1 fourth
+
+00:33:37.000 --> 00:33:50.000
+So again, you can see the denominators here are given by the populations, if you will, are given by that second value on the right side of the pipe character
+
+00:33:50.000 --> 00:33:56.000
+So all the pairs with the same name, there was only two of them, and one of them
+
+00:33:56.000 --> 00:33:59.000
+was for the same patient
+
+00:33:59.000 --> 00:34:01.000
+And then the last one.
+
+00:34:01.000 --> 00:34:06.000
+The population for the same patient, there were four records for the same patient
+
+00:34:06.000 --> 00:34:14.000
+4 pairs for the same patient and only one of them had the same name so we get different values for those 2.
+
+00:34:14.000 --> 00:34:23.000
+So, and we can see this is going to be true by Bayes if we do this calculation
+
+00:34:23.000 --> 00:34:25.000
+This ratio
+
+00:34:25.000 --> 00:34:28.000
+We can see that
+
+00:34:28.000 --> 00:34:31.000
+The probability of the same patient was 41
+
+00:34:31.000 --> 00:34:37.000
+times the… and then we invert and multiply for the fraction, right? The probability
+
+00:34:37.000 --> 00:34:44.000
+for the same name was 215, but when we divide, this was supposed to be the fraction in front where you invert
+
+00:34:44.000 --> 00:34:58.000
+And then we multiply, and when we carry out that calculation, we can see that this ratio gives us the right relationship between the two. Probability of having the same patient with the same name
+
+00:34:58.000 --> 00:35:09.000
+is that factor, that ratio, times the probability of having the same name for the same pairs with the same patient
+
+00:35:09.000 --> 00:35:11.000
+Okay.
+
+00:35:11.000 --> 00:35:24.000
+Again, it can be a little confusing, but that's helped me a lot when I talk about or when I think about conditional probabilities, which I do a lot in my area of research and entity resolution
+
+00:35:24.000 --> 00:35:28.000
+We use this conditional probability a lot
+
+00:35:28.000 --> 00:35:33.000
+And the way to try to keep it straight in your mind, again, is to think of
+
+00:35:33.000 --> 00:35:36.000
+If I have A given B
+
+00:35:36.000 --> 00:35:42.000
+The given, the be, tells me what is the population that I'm looking at
+
+00:35:42.000 --> 00:35:47.000
+And then, of that population which have the characteristic A
+
+00:35:47.000 --> 00:35:52.000
+So the probability of A given B. So again.
+
+00:35:52.000 --> 00:35:55.000
+The probability that
+
+00:35:55.000 --> 00:35:58.000
+That
+
+00:35:58.000 --> 00:36:01.000
+The Talbot
+
+00:36:01.000 --> 00:36:07.000
+Father's John is one of the parameters that
+
+00:36:07.000 --> 00:36:17.000
+in a large language model, the probability that Talbert follows John would be the conditional probability. What's the probability
+
+00:36:17.000 --> 00:36:22.000
+that the next word is Talbert, given that the first word was John.
+
+00:36:22.000 --> 00:36:34.000
+So John, all of the Johns are my population. All of the names or any doesn't necessarily have to be a name could be a business or something. Anyway, I have a word John
+
+00:36:34.000 --> 00:36:41.000
+And then, so what's the probability out of all of those that the word Talbert is going to follow that?
+
+00:36:41.000 --> 00:36:50.000
+So the conditional probabilities that we have in language models are, well, it works on conditional probabilities
+
+00:36:50.000 --> 00:36:53.000
+And we use tokens or words
+
+00:36:53.000 --> 00:37:00.000
+The reason we say tokens is that not all the tokens are necessary words, because even though these are huge
+
+00:37:00.000 --> 00:37:09.000
+They don't always contain every possible word. And so sometimes they'll run when they're building the model, they'll run into
+
+00:37:09.000 --> 00:37:12.000
+are using the model
+
+00:37:12.000 --> 00:37:18.000
+Somebody will give it a prompt or something that has a word in it
+
+00:37:18.000 --> 00:37:21.000
+that's not already in the model
+
+00:37:21.000 --> 00:37:31.000
+Some weird name or some misspelling that's not in the model. And so what happens then is it breaks that string or that word
+
+00:37:31.000 --> 00:37:44.000
+Down into engrams, in other words, groups of three letters or two letters or four letters, depends on the model. And then it will check those because all the models have those
+
+00:37:44.000 --> 00:37:48.000
+All the models have these fragments, if you will, or engrams
+
+00:37:48.000 --> 00:37:51.000
+But in general, it's words
+
+00:37:51.000 --> 00:37:55.000
+that they're working with
+
+00:37:55.000 --> 00:37:58.000
+Okay, any questions about
+
+00:37:58.000 --> 00:38:03.000
+Probability, especially conditional probability
+
+00:38:03.000 --> 00:38:04.000
+I know it takes all folks
+
+00:38:04.000 --> 00:38:07.000
+That is
+
+00:38:07.000 --> 00:38:08.000
+Go ahead.
+
+00:38:08.000 --> 00:38:12.000
+That's in your book, Entity Resolution and Information Quality.
+
+00:38:12.000 --> 00:38:15.000
+Yeah,
+
+00:38:15.000 --> 00:38:20.000
+Yeah, there's a fundamental theorem
+
+00:38:20.000 --> 00:38:28.000
+Entity resolution and it's actually called record linking, which is sort of the same thing, record linking
+
+00:38:28.000 --> 00:38:35.000
+There's a theory of record linking that was put forth by a couple of statisticians. It's
+
+00:38:35.000 --> 00:38:41.000
+A hallmark of entity resolution for many years, because it was published in
+
+00:38:41.000 --> 00:38:47.000
+68 or 9, I forget. So it's been a long time ago
+
+00:38:47.000 --> 00:38:52.000
+And what they did is they established
+
+00:38:52.000 --> 00:39:01.000
+that, you know, the way to predict whether records should be linked, in other words, like we were talking about patient records
+
+00:39:01.000 --> 00:39:04.000
+Or customer records, whatever
+
+00:39:04.000 --> 00:39:13.000
+You want to know what's the probability that they're really representing the same patient or the same customer
+
+00:39:13.000 --> 00:39:18.000
+How do you calculate that? And they use a lot of conditional probabilities
+
+00:39:18.000 --> 00:39:24.000
+And that's the heart of the Felagy-Sunter theorem, which interestingly enough, now is
+
+00:39:24.000 --> 00:39:29.000
+We see that same thing now in our large language models, conditional probabilities
+
+00:39:29.000 --> 00:39:32.000
+So they've gone from
+
+00:39:32.000 --> 00:39:36.000
+The sort of deterministic theories
+
+00:39:36.000 --> 00:39:40.000
+to now these language model AI theories
+
+00:39:40.000 --> 00:39:46.000
+Can you give us a PDF on some of that? I see you wrote like two books on it
+
+00:39:46.000 --> 00:39:47.000
+Yeah.
+
+00:39:47.000 --> 00:39:55.000
+Yeah, I've got a PDF of one in the book I can share. I'll put it in the resources
+
+00:39:55.000 --> 00:39:56.000
+Sure.
+
+00:39:56.000 --> 00:39:57.000
+Thank you, Professor. That's great.
+
+00:39:57.000 --> 00:40:00.000
+Okay.
+
+00:40:00.000 --> 00:40:10.000
+All right, so now we want to talk about probability distributions and probability variables. So we add another layer to all of this.
+
+00:40:10.000 --> 00:40:14.000
+But it's really important as the foundation of statistics
+
+00:40:14.000 --> 00:40:27.000
+So random variables, right? So again, it's like our dash throwing. So it's a variable that takes on the values in some kind of an outcome space
+
+00:40:27.000 --> 00:40:31.000
+And what we're
+
+00:40:31.000 --> 00:40:41.000
+I'm sorry. What we're trying to do is map our outcomes base, like our 36 ways that diets could roll into some kind of numerical value
+
+00:40:41.000 --> 00:40:45.000
+So we want to work with numbers.
+
+00:40:45.000 --> 00:40:49.000
+And so we can view
+
+00:40:49.000 --> 00:40:56.000
+This is as giving the event a probabilistic outcome
+
+00:40:56.000 --> 00:41:01.000
+And we've already looked at that example. So for example, discrete
+
+00:41:01.000 --> 00:41:03.000
+It's where the
+
+00:41:03.000 --> 00:41:05.000
+that
+
+00:41:05.000 --> 00:41:08.000
+that the probability
+
+00:41:08.000 --> 00:41:19.000
+We'll take on the value of V. So I've got a probability distribution function P for a random variable x. So x is mapping into
+
+00:41:19.000 --> 00:41:22.000
+the real numbers
+
+00:41:22.000 --> 00:41:25.000
+And
+
+00:41:25.000 --> 00:41:36.000
+And what we're interested in is the probability that it will take on a value. And we denote that like this. So the probability is kind of weird
+
+00:41:36.000 --> 00:41:46.000
+We say the probability of V is the probability that this random variable takes on the value V
+
+00:41:46.000 --> 00:41:50.000
+Statisticians are a little weird that way.
+
+00:41:50.000 --> 00:42:00.000
+But it's just the probability of V, but this anchors it in a particular space, this x represents all of my different
+
+00:42:00.000 --> 00:42:02.000
+Possible outcomes
+
+00:42:02.000 --> 00:42:05.000
+So if the random variable is discrete
+
+00:42:05.000 --> 00:42:08.000
+That is meaning that it's finite
+
+00:42:08.000 --> 00:42:22.000
+Then we can add them all up. We can say, well, okay, all the probabilities, in other words, if I look over my entire outcome space, capital X
+
+00:42:22.000 --> 00:42:31.000
+And I add up all the probabilities of the values in that space, they have to add up to 1, right? So we're back to our fundamental
+
+00:42:31.000 --> 00:42:39.000
+axiom about probabilities, that all the probabilities have to add up to one over a given outcome space
+
+00:42:39.000 --> 00:42:45.000
+So, and the point here is, as a discrete variable, or discrete distribution
+
+00:42:45.000 --> 00:42:51.000
+I can sum them, right? Each I get a number of terms, right?
+
+00:42:51.000 --> 00:42:55.000
+10 terms, 100 terms, 1,000 terms, whatever it is
+
+00:42:55.000 --> 00:42:59.000
+But I can add them all up because they're discrete
+
+00:42:59.000 --> 00:43:09.000
+So again, we go back to our dice example, right? So all of our outcomes that we have, there's 11 outcomes
+
+00:43:09.000 --> 00:43:13.000
+That we can get from throwing two dice
+
+00:43:13.000 --> 00:43:26.000
+And the outcomes are that they read two or three or four or five, six, seven, eight, nine, 10, 11. However, the probabilities of those outcomes are different. And we did some calculations on that
+
+00:43:26.000 --> 00:43:42.000
+And so, for example, we said, well, the probability of the outcome 2, that is the probability that N my X, all of those possibilities, when it's 2, it's 136, because there's 36 ways
+
+00:43:42.000 --> 00:43:52.000
+That the two dice could be thrown or have outcomes. The first dice has six sides, so the top could be any one of six
+
+00:43:52.000 --> 00:43:58.000
+And the second one could be any one of six. So altogether, it's 6 times 6, or 36 possible outcomes
+
+00:43:58.000 --> 00:44:10.000
+I'm sorry, 36, yeah, possible ways that the dice could land, but we're looking at an outcome as the sum of what's showing on the top of the dice
+
+00:44:10.000 --> 00:44:21.000
+So the outcomes are two through 12, but there's 36 ways we could arrive at those. And so that's what our probability function is telling us, our distribution function
+
+00:44:21.000 --> 00:44:24.000
+is that
+
+00:44:24.000 --> 00:44:36.000
+What for an outcome to how what's the probability? And so I need to know how many ways the two could come up on those 36 rows. And we talked about the only way it can happen
+
+00:44:36.000 --> 00:44:44.000
+is if the first die has a one dot and the second die has a one dot, that's the only way it could happen. So it's only 1 out of 36
+
+00:44:44.000 --> 00:44:55.000
+But when we get to three, it turns out there's a couple of ways, right? We could have one on the first die and two on the second, or reverse, two on the second first, and one on the second
+
+00:44:55.000 --> 00:45:13.000
+So there's two ways that could happen. So I get 236 or 1 18th probability for the outcome of three, which also turns out to be the same as the outcome for 11. These are kind of symmetric. And the same thing is true for 12, right? There's only one way to get a 12
+
+00:45:13.000 --> 00:45:16.000
+And that's a six on the first one and a 6 on the second one.
+
+00:45:16.000 --> 00:45:20.000
+So these are kind of symmetric
+
+00:45:20.000 --> 00:45:28.000
+4 is there's three ways to get a 4, right? We can get a 1 and a 3
+
+00:45:28.000 --> 00:45:30.000
+A two and a
+
+00:45:30.000 --> 00:45:33.000
+And a 3 and a 1.
+
+00:45:33.000 --> 00:45:40.000
+So, there's 3 ways we could get those. So there's 336, which also turns out to be true
+
+00:45:40.000 --> 00:45:41.000
+For 10
+
+00:45:41.000 --> 00:45:45.000
+In order to get a 10, we could
+
+00:45:45.000 --> 00:45:53.000
+Get a 6 and a 4, a 5 and a 5, or a 4 and a 6
+
+00:45:53.000 --> 00:46:03.000
+And then for five, it turns out there's four ways to get a 5. We have a 1 and a 4, a 2 and a 3, a 3 and a 2, and a 4 and a 1.
+
+00:46:03.000 --> 00:46:08.000
+And then, as we talked about last time
+
+00:46:08.000 --> 00:46:13.000
+the… well, there's 5 ways to get 6. 1 in
+
+00:46:13.000 --> 00:46:21.000
+Two and four, three and two, two and four and one
+
+00:46:21.000 --> 00:46:26.000
+I'm sorry, four and two and five and one. So
+
+00:46:26.000 --> 00:46:29.000
+There's five ways to get a six.
+
+00:46:29.000 --> 00:46:35.000
+And then the seven was the big one, right? So that's the one that most
+
+00:46:35.000 --> 00:46:36.000
+To get a seven
+
+00:46:36.000 --> 00:46:39.000
+There's six ways to do that, right? You can get
+
+00:46:39.000 --> 00:46:42.000
+A one and a 6,
+
+00:46:42.000 --> 00:46:45.000
+Two and a five, three and a four
+
+00:46:45.000 --> 00:46:50.000
+4 and a 3, 5 and a 2, and a 6 and a 1, so there's six different ways
+
+00:46:50.000 --> 00:46:53.000
+And that's the most probable outcome of those
+
+00:46:53.000 --> 00:47:01.000
+Anyway, the point is that for discrete variables where I can have a finite number of outcomes like this
+
+00:47:01.000 --> 00:47:03.000
+You know, what's the probability of each outcome
+
+00:47:03.000 --> 00:47:08.000
+And they all have to add up. If I add all those up
+
+00:47:08.000 --> 00:47:11.000
+then I get one
+
+00:47:11.000 --> 00:47:16.000
+And I won't add all those up for maybe I've got it here. Yeah, there it is.
+
+00:47:16.000 --> 00:47:23.000
+So if I add up all those probabilities, probabilities of getting 2, 3, 4, 5, all the way up to 12
+
+00:47:23.000 --> 00:47:26.000
+Then they'll all add up to one
+
+00:47:26.000 --> 00:47:31.000
+So every outcome has to be accounted for
+
+00:47:31.000 --> 00:47:34.000
+No
+
+00:47:34.000 --> 00:47:40.000
+This sort of leads to another type of distribution we call the binomial distribution.
+
+00:47:40.000 --> 00:47:42.000
+And this one
+
+00:47:42.000 --> 00:47:49.000
+Instead of using dice, it's better sort of illustrated by coin tossing
+
+00:47:49.000 --> 00:47:55.000
+So the way it works is, what's the probability we're doing trials, we're doing events
+
+00:47:55.000 --> 00:47:58.000
+Sort of like throwing the dice
+
+00:47:58.000 --> 00:48:03.000
+But what's the probability of success on any given trial
+
+00:48:03.000 --> 00:48:11.000
+But now what we're doing is multiple trials. So what's the difference between this and what we're talking about with the diet? So we're just talking with the dyes
+
+00:48:11.000 --> 00:48:21.000
+And with the distribution, we were just talking about one trial or one event, and what's the probabilities of different outcomes of that event
+
+00:48:21.000 --> 00:48:29.000
+But now we're doing it differently. We're saying, okay, we're going to have multiple events, and we know the probability of success on any particular event
+
+00:48:29.000 --> 00:48:35.000
+We want to know how that adds up and tells us for repeated trials
+
+00:48:35.000 --> 00:48:39.000
+What's the probability of success? So
+
+00:48:39.000 --> 00:48:46.000
+N represents the number of trials that we're going to do. So we're going to do a number of… we're going to successively do trials
+
+00:48:46.000 --> 00:48:52.000
+And for each trial, there's a probability that we will have a success, however we define success
+
+00:48:52.000 --> 00:48:57.000
+And so S is the number of successes that we're looking for
+
+00:48:57.000 --> 00:49:02.000
+And when we, this looks should look very familiar to you
+
+00:49:02.000 --> 00:49:06.000
+And so what this is saying is that
+
+00:49:06.000 --> 00:49:14.000
+The probability of a certain number of successes of end trials
+
+00:49:14.000 --> 00:49:19.000
+are, you know, given that we have a certain probability of success on any certain
+
+00:49:19.000 --> 00:49:28.000
+on any given trial, and we have a certain number of trials, given that, what's the probabilities that we will have a certain number of successes
+
+00:49:28.000 --> 00:49:30.000
+And the formula looks similar to
+
+00:49:30.000 --> 00:49:34.000
+The one that we had for selection, right?
+
+00:49:34.000 --> 00:49:44.000
+We end, so that's the number of trials, n factorial, divided by S factorial, where S is the number of successes
+
+00:49:44.000 --> 00:49:51.000
+times n minus S factorial. But then what's different is that we multiply that times
+
+00:49:51.000 --> 00:49:55.000
+The probability of success on a trial
+
+00:49:55.000 --> 00:50:02.000
+raised to the power of S, which is the number of successes, and then its complement, 1 minus P
+
+00:50:02.000 --> 00:50:06.000
+divided by the complement of S, which is
+
+00:50:06.000 --> 00:50:10.000
+I'm sorry, of N, which is n minus S.
+
+00:50:10.000 --> 00:50:14.000
+So let's look at an example here
+
+00:50:14.000 --> 00:50:18.000
+Coin flip, that's the favorite example
+
+00:50:18.000 --> 00:50:26.000
+And so, the success we're looking for is ahead when we flip the coin, heads and tails
+
+00:50:26.000 --> 00:50:39.000
+And so we're assuming then that the corn is even and we're a good flipper and whatever, and it's 50% chance, right? It's an even chance either to come up heads or come up tails.
+
+00:50:39.000 --> 00:50:44.000
+And then we're saying, okay, we're gonna flip the coin 5 times
+
+00:50:44.000 --> 00:50:53.000
+And so if we do that, there are a number of outcomes that we could get, right? So one outcome would be that we got heads every time
+
+00:50:53.000 --> 00:50:55.000
+We got five heads
+
+00:50:55.000 --> 00:51:03.000
+But another outcome could be that we got four heads and one tail and so forth and so on
+
+00:51:03.000 --> 00:51:10.000
+So we could have different outcomes, but one we're interested in right here is what's the probability that we get four hits? Now.
+
+00:51:10.000 --> 00:51:13.000
+Foreheads could happen many different ways, right?
+
+00:51:13.000 --> 00:51:23.000
+foreheads, I could get a head on the first one, second, third, and fourth, but on the fifth one, I got a tail. But then I could get, well
+
+00:51:23.000 --> 00:51:29.000
+There was the opposite. I could get a tail on the first one, and then heads on the next four
+
+00:51:29.000 --> 00:51:36.000
+That would give me 4 heads, but then there'd be all kind of mixtures, right? I could get a head, head, tail, head, head
+
+00:51:36.000 --> 00:51:45.000
+Head, tail, head, head, head, so forth and so on. You can imagine, then, all the different ways that I could get four heads out of 5 flips
+
+00:51:45.000 --> 00:51:57.000
+So we want to know then what's the probability that that would happen? If I flip it five times, what's the probability that after five times, I will have come up with exactly four heads
+
+00:51:57.000 --> 00:52:05.000
+So, I put it into my formula, right? So my formula says I take the outcome I'm looking for, S,
+
+00:52:05.000 --> 00:52:11.000
+And I want to know, given that the probability on
+
+00:52:11.000 --> 00:52:17.000
+flip is a half, and I'm going to do 5 flips
+
+00:52:17.000 --> 00:52:20.000
+What's the probability of success given that?
+
+00:52:20.000 --> 00:52:23.000
+So I take my number flip 5 factorial
+
+00:52:23.000 --> 00:52:25.000
+I'm going to show you the numbers
+
+00:52:25.000 --> 00:52:28.000
+Whoops, sorry
+
+00:52:28.000 --> 00:52:35.000
+So I substitute n to those. So n is 5, so I've got 5 factorial. I'm going to divide it by
+
+00:52:35.000 --> 00:52:43.000
+N minus… I'm sorry, S, S, which is mine, number of successes I'm looking for is 4. So 4 factorial
+
+00:52:43.000 --> 00:52:48.000
+And then my number of
+
+00:52:48.000 --> 00:52:55.000
+flips minus the number of successes I'm looking for, 5 minus 4 factorial
+
+00:52:55.000 --> 00:53:07.000
+And then P, the probability of success is 0.5. I raise it to the S power, which is how many successes I'm looking for. And then I take the
+
+00:53:07.000 --> 00:53:23.000
+The compliment, the probability that I don't get success, which is 1 minus 1.5, which is going to be 0.5 again, but I only raise that to the power of 5 minus 4, which is the number of flips minus the number of outcomes I'm looking
+
+00:53:23.000 --> 00:53:28.000
+So this looks ugly, but it's pretty simple to calculate because
+
+00:53:28.000 --> 00:53:35.000
+Now what I've got is that
+
+00:53:35.000 --> 00:53:41.000
+My phi factorial reduces down quite a bit, right? My 5 factorial
+
+00:53:41.000 --> 00:53:45.000
+Reduces down to just 5.
+
+00:53:45.000 --> 00:53:54.000
+Five factorial divided by 4 factorial is 5. And then the other term 5 minus 4 is 1, and 1 factorial is one
+
+00:53:54.000 --> 00:54:00.000
+So, really, that whole fraction of factorials just turns into 5.
+
+00:54:00.000 --> 00:54:08.000
+Then, what I need to know next is what is 0.5 to the fourth power? Well, it turns out to be 0.0625.
+
+00:54:08.000 --> 00:54:09.000
+And then
+
+00:54:09.000 --> 00:54:17.000
+The next one is 1 minus 0.5, which is .5, and I raise it to the first power, which is just .5.
+
+00:54:17.000 --> 00:54:27.000
+So these three terms in the formula just boil down to those three numbers, 5 times 0.0625 times 0.5.
+
+00:54:27.000 --> 00:54:29.000
+And so
+
+00:54:29.000 --> 00:54:34.000
+That all comes out to be a little over 15%.
+
+00:54:34.000 --> 00:54:40.000
+So the answer is that in a repeated five-trial test
+
+00:54:40.000 --> 00:54:44.000
+where I'm doing five flips, and the probability on each flip
+
+00:54:44.000 --> 00:54:52.000
+It has half of our… I'm sorry, one half probability, or 0.5 probability of success
+
+00:54:52.000 --> 00:54:58.000
+then the overall probability of conducting those five trials and getting exactly 4 heads
+
+00:54:58.000 --> 00:55:00.000
+is about
+
+00:55:00.000 --> 00:55:04.000
+15 and a half percent
+
+00:55:04.000 --> 00:55:10.000
+So this is what we call the binomial theorem because it
+
+00:55:10.000 --> 00:55:15.000
+And binomials, we're dealing with powers
+
+00:55:15.000 --> 00:55:16.000
+And
+
+00:55:16.000 --> 00:55:28.000
+We're looking at successive trials and wanting to know, you know, what's the probability of getting a certain number of outcomes in these successive trials
+
+00:55:28.000 --> 00:55:30.000
+So that's the binomial
+
+00:55:30.000 --> 00:55:44.000
+And by the way, there's a nice Excel formula for that and you just put in those facts. So the first thing you put in is how many successes am I looking for? The second thing is that I want to know
+
+00:55:44.000 --> 00:55:59.000
+how many trials? And then the third thing is what's the probability on trial? And the false means I don't want to add these up. I want to know for exactly 4. I don't want to know the answer… a probability of 1 through 4, which would be cumulative.
+
+00:55:59.000 --> 00:56:01.000
+I just want to know the
+
+00:56:01.000 --> 00:56:04.000
+probability for getting exactly four
+
+00:56:04.000 --> 00:56:11.000
+That's where I can get that number. I don't have to go through all those calculations
+
+00:56:11.000 --> 00:56:13.000
+Now, density function
+
+00:56:13.000 --> 00:56:20.000
+So here's where things get weird again. So we've already had some weird things, right? So one of them is
+
+00:56:20.000 --> 00:56:26.000
+That 0 factorial is 1.
+
+00:56:26.000 --> 00:56:28.000
+So
+
+00:56:28.000 --> 00:56:33.000
+What we're going to run into is, in this case
+
+00:56:33.000 --> 00:56:36.000
+Is the problem with infinity
+
+00:56:36.000 --> 00:56:40.000
+Definitely some problems when I get to infinity
+
+00:56:40.000 --> 00:56:47.000
+And so here we're talking about a continuous random variable
+
+00:56:47.000 --> 00:56:52.000
+And here's the issue
+
+00:56:52.000 --> 00:56:57.000
+If I have an infinite number of outcomes
+
+00:56:57.000 --> 00:57:02.000
+Before, I had finite numbers, right? Those discrete probabilities
+
+00:57:02.000 --> 00:57:07.000
+Like rolling the dice, there, you know, there was only
+
+00:57:07.000 --> 00:57:17.000
+11 outcomes that I could get out of there were 36 ways that the dice could fall and there's only
+
+00:57:17.000 --> 00:57:19.000
+11 outcomes
+
+00:57:19.000 --> 00:57:32.000
+And then, like on the binomial, we're doing a finite number of trials, we're doing 5 flips, or 10 flips, or 20, it doesn't matter. There's a certain number that we were doing, and we could add up
+
+00:57:32.000 --> 00:57:44.000
+Go back to the ice example, then there were only 11 outcomes. Each outcome had a finite probability and all those probabilities added up to one
+
+00:57:44.000 --> 00:57:50.000
+So that… so that we accounted for all the probabilities. But here's the problem we have
+
+00:57:50.000 --> 00:57:51.000
+The problem is
+
+00:57:51.000 --> 00:57:58.000
+Suppose there are infinitely an infinite number of outcomes, like real numbers, right?
+
+00:57:58.000 --> 00:58:05.000
+So we know in the real number scale, there's infinitely many real numbers that we could have
+
+00:58:05.000 --> 00:58:10.000
+And if each one of those represented an outcome
+
+00:58:10.000 --> 00:58:22.000
+The problem is there's an infinite number of real numbers in a continuous interval, even if we restricted it to 0 to 1, or 5 to 6, or whatever
+
+00:58:22.000 --> 00:58:28.000
+Within that interval, there are infinitely many possible numbers
+
+00:58:28.000 --> 00:58:31.000
+And so
+
+00:58:31.000 --> 00:58:37.000
+Here's the problem we run into. What we were trying to do before is say, okay, we want to assign
+
+00:58:37.000 --> 00:58:41.000
+a probability to each outcome
+
+00:58:41.000 --> 00:58:46.000
+But here's what happens. No matter how small a value
+
+00:58:46.000 --> 00:58:51.000
+that I assign to one of these outcomes
+
+00:58:51.000 --> 00:58:56.000
+If there are infinitely many of those outcomes, they can never add up to one
+
+00:58:56.000 --> 00:59:10.000
+They're always going to add up to an infinite value, right? Because I can add infinitely many times. So no matter how small could pick point 000 many zeros as I want, put a one and say that's the probability
+
+00:59:10.000 --> 00:59:15.000
+For that real number, that real value
+
+00:59:15.000 --> 00:59:24.000
+when I add all of those up, even though those are each very, very small, if I add infinitely many together, I'll get an infinite outcome.
+
+00:59:24.000 --> 00:59:29.000
+So when I'm talking about a continuous random variable
+
+00:59:29.000 --> 00:59:35.000
+The probability that I assign to any one value has to be zero
+
+00:59:35.000 --> 00:59:42.000
+But then that brings up another problem. Another problem is, okay, so I've got infinitely many outcomes
+
+00:59:42.000 --> 00:59:56.000
+Now, you tell me I can't give them a finite, a positive value, because no matter how small that positive value is, all of those are going to add up to infinity, because I've got infinitely many outcomes
+
+00:59:56.000 --> 01:00:00.000
+Then my alternative is, well, I give them a zero value
+
+01:00:00.000 --> 01:00:06.000
+But here's the problem there. Even if I have infinitely many zeros, it's still zero.
+
+01:00:06.000 --> 01:00:09.000
+So I can't get to one
+
+01:00:09.000 --> 01:00:16.000
+by a continuous value like variable, random variable that's continuous
+
+01:00:16.000 --> 01:00:26.000
+I can't give a probability to each possible outcome like I did before when I was rolling dice. You know, those were the good old days.
+
+01:00:26.000 --> 01:00:31.000
+So how do I handle that? What does that mean? So
+
+01:00:31.000 --> 01:00:34.000
+So all I can do then
+
+01:00:34.000 --> 01:00:40.000
+is calculate probabilities over an interval of values in X
+
+01:00:40.000 --> 01:00:49.000
+I can't give each individual value of probability, but I can give an interval of values of probability.
+
+01:00:49.000 --> 01:00:57.000
+So, and so how do I do that? Well, I have to come up with a density function over these intervals
+
+01:00:57.000 --> 01:01:06.000
+Where the density function is basically the area of under the curve under that interval
+
+01:01:06.000 --> 01:01:17.000
+And I get that area through the integral, right? So if I've got an interval from A to B of this continuous variable, random variable
+
+01:01:17.000 --> 01:01:36.000
+And f sub x is my curve that comes over that interval, then the integral from A to B of that function, if that's a continuous function, is basically the way I interpret it is the area under that density function curve
+
+01:01:36.000 --> 01:01:38.000
+So
+
+01:01:38.000 --> 01:01:47.000
+We call that a distribution of that function, that distribution function, the total area under the density function
+
+01:01:47.000 --> 01:01:54.000
+has to be equal to 1, because again, if I add up all the probabilities, I have to get to one
+
+01:01:54.000 --> 01:02:02.000
+But if I want to know a particular probability, so again, this is where the probabilities are the confidence come in
+
+01:02:02.000 --> 01:02:04.000
+I can't know
+
+01:02:04.000 --> 01:02:12.000
+The probability of a individual single value, but I can know the probability of a
+
+01:02:12.000 --> 01:02:16.000
+an interval of values within a particular interval
+
+01:02:16.000 --> 01:02:21.000
+And I do that with the distribution function
+
+01:02:21.000 --> 01:02:27.000
+And so it's better to look at it as a picture. So here's my distribution function, that curve
+
+01:02:27.000 --> 01:02:32.000
+And the area, the total area under the curve is one. In other words.
+
+01:02:32.000 --> 01:02:41.000
+The entire area underneath my distribution function has to be 1, because all of my
+
+01:02:41.000 --> 01:02:45.000
+Very… all of my probabilities have to add up to one
+
+01:02:45.000 --> 01:02:49.000
+But again, the way I get there is not by
+
+01:02:49.000 --> 01:02:58.000
+I can't say, okay, what's the probability of the value A? Well, actually, I can. The probability of the value A is 0.
+
+01:02:58.000 --> 01:03:10.000
+Because any one individual value has to have a probability of zero. But I can say, what's the probability of a value falling between A and B
+
+01:03:10.000 --> 01:03:12.000
+Now I've got an interval
+
+01:03:12.000 --> 01:03:23.000
+I can say, well, the probability of a value falling between A and B is… and what I do is I calculate the area under the curve between A and B, which was that
+
+01:03:23.000 --> 01:03:26.000
+Integral function
+
+01:03:26.000 --> 01:03:31.000
+Dysfunction. Type the integral
+
+01:03:31.000 --> 01:03:36.000
+And that will give… so I can't… so again, in probabilities
+
+01:03:36.000 --> 01:03:38.000
+in statistics
+
+01:03:38.000 --> 01:03:45.000
+What we're shifting from is determinism, where I can say, okay, this is exactly what I expect
+
+01:03:45.000 --> 01:03:57.000
+To now to say, well, I can expect within this range, you know, so you hear it all the time. You say, well, you know, right now we're in election season and we can say, well.
+
+01:03:57.000 --> 01:04:00.000
+We've got
+
+01:04:00.000 --> 01:04:02.000
+two contestants here
+
+01:04:02.000 --> 01:04:09.000
+And we've got 48% of the population is favoring a contestant A
+
+01:04:09.000 --> 01:04:15.000
+But they always put on this caveat, but there is an error factor of 2%.
+
+01:04:15.000 --> 01:04:30.000
+So they can say, well, within 2%, I can't say exactly that it's exactly 48%, but I can say that it's 48% plus or minus two. So it could be 46, could be 47
+
+01:04:30.000 --> 01:04:41.000
+Could be 48, could be 49, could be 50. But even there, they're not saying that it has to fall in that. They can only say
+
+01:04:41.000 --> 01:04:47.000
+I'm 90% confident or 80% or 95% confident
+
+01:04:47.000 --> 01:04:50.000
+that it falls in the range between
+
+01:04:50.000 --> 01:05:04.000
+46 and 50%. In other words, my number that I got was 48% from taking my sample. But I know because that was a sample and it wasn't the entire population of voters
+
+01:05:04.000 --> 01:05:15.000
+There's an error factor, so I can calculate that I can be confident, 90% confident, 95% of the time, if I repeated this experiment over and over
+
+01:05:15.000 --> 01:05:19.000
+That 95% of the time
+
+01:05:19.000 --> 01:05:25.000
+The value that I get from the survey falls within 2% of 48
+
+01:05:25.000 --> 01:05:30.000
+So that's the way statistics and probability works. I don't
+
+01:05:30.000 --> 01:05:38.000
+come out and say, 48%, I'm 100% certain that the 48% of the people are going to vote for this candidate
+
+01:05:38.000 --> 01:05:46.000
+I can say what my numbers tell me is there's about 48% plus or minus a certain factor. And even there
+
+01:05:46.000 --> 01:06:02.000
+I can only say I'm 95% confident. In other words, there's five out of 100 times, if I repeated the survey and repeated my calculations, there's a possibility that it could fall outside of that 2% range on each side
+
+01:06:02.000 --> 01:06:12.000
+Something could happen, unpredictable, we don't know. So we can only say that it's within a range of value with a certain level of confidence
+
+01:06:12.000 --> 01:06:21.000
+So what we want to do in the next little bit is how do we make those calculations? How do we decide
+
+01:06:21.000 --> 01:06:24.000
+What is our target
+
+01:06:24.000 --> 01:06:30.000
+what's the variability in the target, and how confident am I in that interval of
+
+01:06:30.000 --> 01:06:33.000
+of variability.
+
+01:06:33.000 --> 01:06:36.000
+No.
+
+01:06:36.000 --> 01:06:39.000
+So
+
+01:06:39.000 --> 01:06:43.000
+So again, we've got these distribution functions
+
+01:06:43.000 --> 01:06:48.000
+that give us the density, right? Think of the density as the area
+
+01:06:48.000 --> 01:06:53.000
+And so, there can be a lot of different shapes
+
+01:06:53.000 --> 01:07:00.000
+But one thing that they have to have in common is that the total area under these curves
+
+01:07:00.000 --> 01:07:04.000
+From all the way from minus infinity to plus infinity
+
+01:07:04.000 --> 01:07:06.000
+Has to be one
+
+01:07:06.000 --> 01:07:12.000
+In other words, the total amount of area under the curve has to be 1.
+
+01:07:12.000 --> 01:07:18.000
+And so
+
+01:07:18.000 --> 01:07:25.000
+So for both of these, we call these distribution functions
+
+01:07:25.000 --> 01:07:34.000
+So again, we look at a continuous. Now here, by far is the most famous density function or distribution function
+
+01:07:34.000 --> 01:07:39.000
+It's called the… we generally call it the normal distribution. Some people call it the bell curve
+
+01:07:39.000 --> 01:07:44.000
+It's probably called Gaussian after mathematician named Gauss.
+
+01:07:44.000 --> 01:07:49.000
+And the thing to notice about this is, and the reason we call it normal
+
+01:07:49.000 --> 01:07:54.000
+It's sort of like intuitively what we expect
+
+01:07:54.000 --> 01:07:58.000
+I always like the example
+
+01:07:58.000 --> 01:08:01.000
+You know, if you're in a bar
+
+01:08:01.000 --> 01:08:07.000
+Maybe you're never in the bar, but anyway, you're in a place where they throw darts. You're familiar with the dart game, right? So you have
+
+01:08:07.000 --> 01:08:13.000
+You have these darts with sharp points on the end, and you're throwing at a circular target
+
+01:08:13.000 --> 01:08:27.000
+It's got different rings in it, and each ring closer to the center has higher and higher values. And so you score points by getting in closer to the center toward those inner rings of the dartboard
+
+01:08:27.000 --> 01:08:33.000
+And if you think of somebody, okay, so they're really, every time they're trying to hit that center
+
+01:08:33.000 --> 01:08:41.000
+And you can think of the center as like in this curve. You've got that center point of the curve is symmetric on each side
+
+01:08:41.000 --> 01:08:43.000
+That's what we're trying to hit
+
+01:08:43.000 --> 01:08:57.000
+But there's always some little variation, and even though we're trying very hard, most of the time we get close to that, but sometimes we slip, sometimes it falls out in an outer ring, sometimes we miss the board altogether
+
+01:08:57.000 --> 01:09:08.000
+Especially if we've been drinking a lot. So we throw those darts and so we sort of expect normally they're going to cluster around that center if we're any good at dart throwing
+
+01:09:08.000 --> 01:09:10.000
+But they won't all be
+
+01:09:10.000 --> 01:09:23.000
+clustered around. There'll always be some outliers, and the farther we get from the center, the fewer that we find, and so it sort of represents, in this curve, like, we're getting the center, the top of that curve
+
+01:09:23.000 --> 01:09:37.000
+What we're aiming for, but we're seeing as we move farther and farther out, the curve gets lower, meaning that there's less probabilities of things falling out in these larger areas to the right or the left
+
+01:09:37.000 --> 01:09:46.000
+And so that's the reason we think of it as a normal distribution because we're normally expecting things to be close to what we're aiming for
+
+01:09:46.000 --> 01:09:52.000
+But we know that there's going to be some exceptions and some things will fall outside
+
+01:09:52.000 --> 01:10:07.000
+So there's a couple of really, really important things about this curve. Even though the formula looks pretty complex, and it is
+
+01:10:07.000 --> 01:10:11.000
+only has
+
+01:10:11.000 --> 01:10:17.000
+It's completely determined by two values
+
+01:10:17.000 --> 01:10:28.000
+And maybe you recognize them by looking at that formula. Where did we see sigma before?
+
+01:10:28.000 --> 01:10:30.000
+Standard standard deviation
+
+01:10:30.000 --> 01:10:32.000
+Standard deviation
+
+01:10:32.000 --> 01:10:39.000
+And then up in the exponent, you see mu. Where did we see mu before?
+
+01:10:39.000 --> 01:10:41.000
+That was the average
+
+01:10:41.000 --> 01:10:52.000
+Yeah, the mean, right? So museum means. So those two are variables for any given set of data, we see that, you know, we'd have to calculate to understand what is its
+
+01:10:52.000 --> 01:10:55.000
+This… what is
+
+01:10:55.000 --> 01:11:00.000
+dispersion, which was measured by the standard deviation sigma
+
+01:11:00.000 --> 01:11:07.000
+And what is its centrality measured by the mean, mu
+
+01:11:07.000 --> 01:11:12.000
+X is just the variable that goes along the x-axis
+
+01:11:12.000 --> 01:11:19.000
+And then everything else in there is a constant. There are two constants. What are those two constants that are in there?
+
+01:11:19.000 --> 01:11:22.000
+Two and one
+
+01:11:22.000 --> 01:11:28.000
+Well, you know, there's more than that. I'm sorry. What are the, yeah, there's four conscience
+
+01:11:28.000 --> 01:11:32.000
+two, one, and then there's two others
+
+01:11:32.000 --> 01:11:37.000
+The exponents
+
+01:11:37.000 --> 01:11:40.000
+Well, what is pi
+
+01:11:40.000 --> 01:11:44.000
+Oh yeah, that's a constant
+
+01:11:44.000 --> 01:11:47.000
+Yeah, that's the ratio of the
+
+01:11:47.000 --> 01:11:49.000
+circumference to the
+
+01:11:49.000 --> 01:11:51.000
+diameter of a circle, right?
+
+01:11:51.000 --> 01:11:53.000
+That's constant
+
+01:11:53.000 --> 01:11:54.000
+Oh, and the E number.
+
+01:11:54.000 --> 01:11:57.000
+Yeah, what's E
+
+01:11:57.000 --> 01:11:59.000
+I forgot, but it's a constant too
+
+01:11:59.000 --> 01:12:02.000
+Yeah, it's the base of natural logarithms.
+
+01:12:02.000 --> 01:12:11.000
+So that's a constant. So really then everything here that I use to calculate X, which is the shape of this curve
+
+01:12:11.000 --> 01:12:19.000
+is constant except for two values that determine its shape. Mu. And so mu really only determines that centers
+
+01:12:19.000 --> 01:12:28.000
+line, that white that you see the center of this diagram, that line that goes vertical, that represents mu
+
+01:12:28.000 --> 01:12:32.000
+And so Sigma then tells me
+
+01:12:32.000 --> 01:12:46.000
+The shape of the outside of the curve. In other words, how sharply is that going to fall from the peak and get closer to the x-axis? Is it going to be a skinny curve where most of the curve
+
+01:12:46.000 --> 01:13:01.000
+hugs up close to that vertical line, or is it going to be a fat curve where I go out and I fall off slowly, and I've got lots of area under the curve as I go farther out? In other words, I have a higher dispersion of my values.
+
+01:13:01.000 --> 01:13:04.000
+So this is the mean
+
+01:13:04.000 --> 01:13:06.000
+And the spread
+
+01:13:06.000 --> 01:13:17.000
+which is the sigma tells me how far out I go here that the curve falls off
+
+01:13:17.000 --> 01:13:22.000
+So how much of the area of this curve is under
+
+01:13:22.000 --> 01:13:25.000
+a sigma distance from the mean
+
+01:13:25.000 --> 01:13:28.000
+And the higher that curve is.
+
+01:13:28.000 --> 01:13:33.000
+Then when I have a larger
+
+01:13:33.000 --> 01:13:35.000
+Value
+
+01:13:35.000 --> 01:13:37.000
+of a sigma
+
+01:13:37.000 --> 01:13:47.000
+Then it tells me how much dispersion, in other words, the Sigma's measuring the values, then that affects the shape of this curve
+
+01:13:47.000 --> 01:13:50.000
+So
+
+01:13:50.000 --> 01:13:54.000
+One of the things, the way I interpret this
+
+01:13:54.000 --> 01:13:57.000
+Is that
+
+01:13:57.000 --> 01:14:00.000
+If I want to know the probability of X, right, so
+
+01:14:00.000 --> 01:14:05.000
+I can't know the probability of X. The probability of X
+
+01:14:05.000 --> 01:14:07.000
+is zero
+
+01:14:07.000 --> 01:14:13.000
+We've already determined that. So the height of the curve is not the probability
+
+01:14:13.000 --> 01:14:17.000
+What I say, if I say what is the
+
+01:14:17.000 --> 01:14:24.000
+All I can say is, what is the probability of all values from minus infinity up to x
+
+01:14:24.000 --> 01:14:28.000
+In other words, the area of the curve here
+
+01:14:28.000 --> 01:14:31.000
+Starting at X and going to the left
+
+01:14:31.000 --> 01:14:35.000
+And I look at all the parts of the curve that are
+
+01:14:35.000 --> 01:14:41.000
+Everything under the curve from minus infinity up to X
+
+01:14:41.000 --> 01:14:53.000
+That's all I can… that's what my normal distribution function, for example, here, if I use the Excel formula, norm.distribution, and I say, what is the
+
+01:14:53.000 --> 01:14:59.000
+The probability, the normal distribution for X, given that
+
+01:14:59.000 --> 01:15:05.000
+My curve has a center at mu, and its shape is determined by sigma
+
+01:15:05.000 --> 01:15:14.000
+In true, meaning I want the cumulative value. So what's the cumulative probability from minus infinity up to x? I can know that
+
+01:15:14.000 --> 01:15:33.000
+And so, again, I can't know the probability of any single value, but I can know an interval. And of course, this is a very big interval because it goes all the way from minus infinity to x, and usually I'm not interested in that. I want to know a probability between two particular values
+
+01:15:33.000 --> 01:15:35.000
+And so
+
+01:15:35.000 --> 01:15:40.000
+Here, what I would do is I would say, okay, suppose that I have this
+
+01:15:40.000 --> 01:15:43.000
+Sorry
+
+01:15:43.000 --> 01:15:54.000
+Suppose that I have this normal distribution where the median value is, I'm sorry, the mean value is 10. So that's the center
+
+01:15:54.000 --> 01:16:00.000
+And my standard deviation is 2, which would be up to a value of 12.
+
+01:16:00.000 --> 01:16:07.000
+And so now I'm interested is what's the probability of values falling between 13
+
+01:16:07.000 --> 01:16:10.000
+Well, what's the value? Let's go back
+
+01:16:10.000 --> 01:16:19.000
+Here I've got this… if I take 13, I can calculate the probability of all the values less than or equal to 13
+
+01:16:19.000 --> 01:16:24.000
+And then
+
+01:16:24.000 --> 01:16:29.000
+That's not what I wanted to show you. Okay.
+
+01:16:29.000 --> 01:16:32.000
+But we're essentially
+
+01:16:32.000 --> 01:16:38.000
+Out of time already. Sorry. Okay, we'll pick this up and I'll do a better illustration next time.
+
+01:16:38.000 --> 01:16:43.000
+Alright, so we'll pick up here, and I'll be giving you some homework to work on
+
+01:16:43.000 --> 01:16:51.000
+And all of you need to finish your second taking of the midterm if you want to.
+
+01:16:51.000 --> 01:16:53.000
+Okay
+
+01:16:53.000 --> 01:16:54.000
+Thank you
+
+01:16:54.000 --> 01:16:58.000
+All right. Thanks, everyone.
+
+01:16:58.000 --> 01:17:00.000
+See you tomorrow
+
+01:17:00.000 --> 01:17:04.000
+Yeah
+

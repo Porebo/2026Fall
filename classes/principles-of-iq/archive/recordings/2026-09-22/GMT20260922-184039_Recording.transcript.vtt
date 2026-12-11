@@ -1,0 +1,2634 @@
+WEBVTT
+
+1
+00:00:06.840 --> 00:00:10.189
+John Talburt: Okay, well, thanks, everyone, for joining.
+
+2
+00:00:11.140 --> 00:00:16.680
+John Talburt: Maybe some others will join as we go along. And let me start again with an apology about recordings.
+
+3
+00:00:17.010 --> 00:00:21.730
+John Talburt: I'm gonna briefly go back over what we covered last Thursday on…
+
+4
+00:00:22.220 --> 00:00:26.029
+John Talburt: data analysis and data profiling, and we'll try to go through it.
+
+5
+00:00:26.510 --> 00:00:32.420
+John Talburt: Fairly quickly, so that we can get on with the next section, which is data governance.
+
+6
+00:00:33.210 --> 00:00:38.490
+John Talburt: It's… So… Do you remember last time.
+
+7
+00:00:40.040 --> 00:00:44.649
+John Talburt: I emphasized how important it is to actually look at the data that you have
+
+8
+00:00:44.780 --> 00:00:48.010
+John Talburt: In your organization, or that you're responsible for.
+
+9
+00:00:48.350 --> 00:00:51.400
+John Talburt: Because what is supposed to be in there
+
+10
+00:00:51.630 --> 00:00:54.960
+John Talburt: Or presumed to be in there, it's not always what's in there.
+
+11
+00:00:55.280 --> 00:01:00.130
+John Talburt: So, it's always best to actually take a look, and there are many ways to do it.
+
+12
+00:01:00.250 --> 00:01:09.280
+John Talburt: You can just scroll through the data, pull it up in an editor, but to really be comprehensive, you need to do data profiling, which really looks at everything.
+
+13
+00:01:10.330 --> 00:01:11.780
+John Talburt: So,
+
+14
+00:01:12.970 --> 00:01:19.010
+John Talburt: And it's a lot of fun to do, I enjoy doing it myself, especially when you have some good tools to work with.
+
+15
+00:01:19.120 --> 00:01:24.610
+John Talburt: And one of your assignments is going to be, we're going to try to use a little bit of AI to look at some data.
+
+16
+00:01:25.370 --> 00:01:29.209
+John Talburt: But your current assignment is to do some calculations.
+
+17
+00:01:29.700 --> 00:01:38.900
+John Talburt: For, data quality metrics. And there are many ways it's done, although the most basic way is just a simple percentage of
+
+18
+00:01:39.130 --> 00:01:43.180
+John Talburt: Of good data versus, overall amount of data.
+
+19
+00:01:43.320 --> 00:01:45.509
+John Talburt: But anyway, we'll talk about that later.
+
+20
+00:01:47.180 --> 00:01:55.160
+John Talburt: So, we did last time talk about three-dimensional analysis, thinking of one dimension as just a column of data.
+
+21
+00:01:55.590 --> 00:02:01.519
+John Talburt: And then the full table, where you have rows and columns, is dependency, or second dimension.
+
+22
+00:02:02.250 --> 00:02:10.069
+John Talburt: And then, looking from table to table relationships, like in a relational database, there's a third dimension.
+
+23
+00:02:10.539 --> 00:02:17.079
+John Talburt: And that's where we look at redundancy and, foreign key integrity.
+
+24
+00:02:17.490 --> 00:02:25.640
+John Talburt: So, the basic column analysis… Gives you lots of, information
+
+25
+00:02:25.800 --> 00:02:30.479
+John Talburt: Some of the most common that you find in almost all profiling tools.
+
+26
+00:02:30.790 --> 00:02:38.510
+John Talburt: And remember, we looked at another… looked at a very sophisticated profiling tool, DataFlux, and we'll look at that again.
+
+27
+00:02:38.740 --> 00:02:48.779
+John Talburt: But most of the basic essentials is how unique are the values in that column? How many different types of… how many different values there are.
+
+28
+00:02:49.120 --> 00:02:52.669
+John Talburt: How frequent are each of these unique values?
+
+29
+00:02:52.910 --> 00:02:57.010
+John Talburt: And then many of them also support this idea of patterns.
+
+30
+00:02:57.340 --> 00:03:01.400
+John Talburt: What are the frequency of the different types of patterns?
+
+31
+00:03:01.510 --> 00:03:11.239
+John Talburt: Where we use generic characters in place of individual characters. Typically, a capital 9 for capital letters.
+
+32
+00:03:11.360 --> 00:03:17.700
+John Talburt: A lowercase a… I'm sorry, a capital A for all uppercase letters.
+
+33
+00:03:17.880 --> 00:03:22.869
+John Talburt: And a lowercase a for all lowercase letters, and then a 9 for any digits.
+
+34
+00:03:23.630 --> 00:03:31.239
+John Talburt: And then there are other helpful, like how many null values, and again, remember, null values only applies to relational databases.
+
+35
+00:03:31.870 --> 00:03:35.349
+John Talburt: So if you're looking at a flat file, this wouldn't apply.
+
+36
+00:03:35.970 --> 00:03:53.220
+John Talburt: often it will give you the inferred data type, what it thinks the data are, and in some tools, it's very sophisticated. Not will it just say, this is string data, but it would say this is name data, or this is telephone numbers, or something like that.
+
+37
+00:03:53.310 --> 00:03:58.520
+John Talburt: Try to identify the actual use of the data, besides just its type.
+
+38
+00:03:59.100 --> 00:04:08.790
+John Talburt: And then, one of the most valuable things you get in most of these profiling tools are the outliers, the largest and smallest values.
+
+39
+00:04:08.950 --> 00:04:16.779
+John Talburt: And we talked about how you can think of large and small in two different ways. One way is in the order or collation.
+
+40
+00:04:16.970 --> 00:04:19.670
+John Talburt: And the other is in its size or length.
+
+41
+00:04:20.269 --> 00:04:26.500
+John Talburt: And then when you're looking at numeric value, you can have all kinds of things, like averages and…
+
+42
+00:04:26.780 --> 00:04:36.790
+John Talburt: other types of numerical calculations. And so here's a great example that we looked at last time.
+
+43
+00:04:36.930 --> 00:04:39.119
+John Talburt: This is a column analysis.
+
+44
+00:04:39.520 --> 00:04:42.710
+John Talburt: You can see at the top tab the column profiling.
+
+45
+00:04:42.940 --> 00:04:45.740
+John Talburt: from a tool called Data Flux.
+
+46
+00:04:46.570 --> 00:04:50.839
+John Talburt: And we talked about this last time, and I think we concluded that
+
+47
+00:04:51.050 --> 00:04:56.799
+John Talburt: If you look at the evidence here, this is probably… was intended to be
+
+48
+00:04:56.940 --> 00:05:03.169
+John Talburt: a column to store, currency codes, ISO standard currency codes.
+
+49
+00:05:03.640 --> 00:05:13.190
+John Talburt: And, and you can see this gives a lot of information. It gives the ordinal position, in other words, which column is this? This is the 12th column.
+
+50
+00:05:13.540 --> 00:05:20.890
+John Talburt: How many rows are in it? 10,081 rows. 324 of those are null values.
+
+51
+00:05:21.220 --> 00:05:27.449
+John Talburt: No blank values, and again, in a relational database, those are two different things.
+
+52
+00:05:28.010 --> 00:05:31.239
+John Talburt: And then the minimum value and the maximum value.
+
+53
+00:05:31.360 --> 00:05:32.760
+John Talburt: And,
+
+54
+00:05:33.220 --> 00:05:40.350
+John Talburt: Since we can see down a little bit later that the data type here is character. It's a variable character length.
+
+55
+00:05:40.860 --> 00:05:45.740
+John Talburt: The minimum value here is,
+
+56
+00:05:46.000 --> 00:05:53.349
+John Talburt: It means this is the string that if I sorted them in ascending order, this would be the first string to be output.
+
+57
+00:05:53.770 --> 00:05:57.250
+John Talburt: And so the orthogram, or the hash character.
+
+58
+00:05:57.410 --> 00:06:00.960
+John Talburt: Sorts out before any, letters
+
+59
+00:06:01.180 --> 00:06:05.020
+John Talburt: At least in this particular system that we're using.
+
+60
+00:06:05.300 --> 00:06:11.849
+John Talburt: And so it comes out first. It's the minimum value and sorting order, or what we call collation order.
+
+61
+00:06:12.250 --> 00:06:18.459
+John Talburt: And the maximum value would be the… if we sorted them in ascending order, would be the last value.
+
+62
+00:06:18.610 --> 00:06:23.110
+John Talburt: And this makes sense, it's unknown, beginning with a U, and…
+
+63
+00:06:23.330 --> 00:06:32.600
+John Talburt: We'll see then that, This, gives us… We're… by the way, it's…
+
+64
+00:06:32.950 --> 00:06:41.629
+John Talburt: It's… it's a lowercase u, so upper and lowercase often sort differently, as do special characters.
+
+65
+00:06:42.000 --> 00:06:57.760
+John Talburt: So, anyway, the last… the last sorted value in this column would be unknown. We talked about this. These are actual string values, they're not messages from the system saying, I don't know what this is. These are the actual values that were in the column.
+
+66
+00:06:58.370 --> 00:07:05.379
+John Talburt: The mode, which is the most common, is USD, which we concluded meant U.S. dollars.
+
+67
+00:07:05.810 --> 00:07:10.609
+John Talburt: There are 9 different patterns, but there are only 13 different values.
+
+68
+00:07:10.940 --> 00:07:15.129
+John Talburt: And we'll see those in the next part, which is the frequency distribution.
+
+69
+00:07:15.810 --> 00:07:24.289
+John Talburt: And so there's… the uniqueness value, which is the percentage of unique to non-null values, is very, very small.
+
+70
+00:07:24.590 --> 00:07:28.469
+John Talburt: It's less than 2%, it's .13%.
+
+71
+00:07:28.640 --> 00:07:31.090
+John Talburt: 13 hundredths of a percent.
+
+72
+00:07:31.670 --> 00:07:34.750
+John Talburt: So it's not a very good primary key candidate.
+
+73
+00:07:35.130 --> 00:07:44.380
+John Talburt: And we've already concluded that it's a variable character. We talked about the fact that the data length is 255 characters.
+
+74
+00:07:44.570 --> 00:07:48.530
+John Talburt: But that just means that was the maximum that was allocated.
+
+75
+00:07:48.790 --> 00:07:51.310
+John Talburt: We can see down a little bit lower.
+
+76
+00:07:51.430 --> 00:07:56.900
+John Talburt: That the maximum length of any of the strings in this column is only 21 characters.
+
+77
+00:07:57.190 --> 00:08:01.579
+John Talburt: So even though we allocated storage for up to 255 characters.
+
+78
+00:08:01.690 --> 00:08:06.589
+John Talburt: We… actually, only… the most we ever use is 21 characters.
+
+79
+00:08:06.980 --> 00:08:15.059
+John Talburt: And the minimum length is 1 character, so there's no blank values. If there were blank values, we'd have a minimum length of zero.
+
+80
+00:08:15.740 --> 00:08:19.999
+John Talburt: Mean and median are numeric, and this is string, so they don't apply.
+
+81
+00:08:20.440 --> 00:08:27.730
+John Talburt: The non-null is simply the total number, 10,081, minus the 324 nulls.
+
+82
+00:08:27.880 --> 00:08:32.340
+John Talburt: Which gives us a non-null count of 9,757.
+
+83
+00:08:32.840 --> 00:08:38.060
+John Talburt: This is a nullable column, meaning that it is allowed to contain nulls.
+
+84
+00:08:38.570 --> 00:08:45.840
+John Talburt: Decimal places really doesn't matter here, as does standard deviation and standard error.
+
+85
+00:08:45.940 --> 00:08:50.350
+John Talburt: Those are only applicable to numeric fields.
+
+86
+00:08:50.500 --> 00:08:54.040
+John Talburt: And so the percentage of null is 3.2%.
+
+87
+00:08:55.140 --> 00:09:01.060
+John Talburt: So, you can see that in a good profiling tool, you get a tremendous amount of information
+
+88
+00:09:01.320 --> 00:09:03.899
+John Talburt: That can be very, very helpful.
+
+89
+00:09:04.410 --> 00:09:06.819
+John Talburt: And to go one step farther.
+
+90
+00:09:08.460 --> 00:09:12.100
+John Talburt: We switch over from the column to frequency distribution.
+
+91
+00:09:12.520 --> 00:09:19.709
+John Talburt: And we see in the frequency distribution, we see all 13 of the unique values.
+
+92
+00:09:20.120 --> 00:09:25.209
+John Talburt: We said there were 13 unique values. Of course, null doesn't count as a unique value.
+
+93
+00:09:25.670 --> 00:09:29.010
+John Talburt: So, the most common one, which was the mode.
+
+94
+00:09:29.350 --> 00:09:34.690
+John Talburt: It was 9,723. There's 324 null values.
+
+95
+00:09:35.010 --> 00:09:43.239
+John Talburt: We talked about this last time, that UDS is not really a valid currency code. It's likely a
+
+96
+00:09:43.400 --> 00:09:47.340
+John Talburt: Transposition of USD, as it was typed in.
+
+97
+00:09:47.530 --> 00:09:54.279
+John Talburt: The same thing with U.S. Someone just thought U.S. dollars were represented by U.S. and not USD.
+
+98
+00:09:54.910 --> 00:09:59.630
+John Talburt: Input error we discussed probably is machine-generated. Some…
+
+99
+00:09:59.940 --> 00:10:06.599
+John Talburt: Some program that feeds this database that puts values into this column.
+
+100
+00:10:07.130 --> 00:10:09.619
+John Talburt: Encountered some kind of a problem.
+
+101
+00:10:09.800 --> 00:10:14.109
+John Talburt: And so, instead, it made the entry pound sign input error.
+
+102
+00:10:14.390 --> 00:10:17.100
+John Talburt: And so there are 5, instances of that.
+
+103
+00:10:17.830 --> 00:10:27.349
+John Talburt: And then, GBP, we talked about, representing the Great British Pound… Great Britain Pound. There are 4 of those.
+
+104
+00:10:27.610 --> 00:10:35.450
+John Talburt: And then we talked about some of these others that tend to be data entry errors, and not valid… not errors, but
+
+105
+00:10:35.680 --> 00:10:39.390
+John Talburt: Someone making data entries that were not valid,
+
+106
+00:10:39.700 --> 00:10:45.149
+John Talburt: currency codes. Like, to be confirmed probably means that the operator entering
+
+107
+00:10:45.320 --> 00:10:56.339
+John Talburt: didn't know what the currency code was at the time, and so they said, well, we'll confirm this later. TBC probably means exactly the same thing, it's just shorter.
+
+108
+00:10:56.690 --> 00:11:05.160
+John Talburt: Unknown, they didn't know, and so they put in unknown. Same thing with the double question marks. They didn't really know, so they put in question marks.
+
+109
+00:11:05.910 --> 00:11:15.260
+John Talburt: Home, again, is not valid, just an operator saying, well, it's… the home currency depends on the address.
+
+110
+00:11:15.940 --> 00:11:20.649
+John Talburt: Hkd is a valid, Hong Kong dollar, code.
+
+111
+00:11:21.020 --> 00:11:27.870
+John Talburt: UKP is made as a made-up code, probably intended to be United Kingdom pound.
+
+112
+00:11:28.020 --> 00:11:30.530
+John Talburt: But that… it should be the Great British Pound.
+
+113
+00:11:30.640 --> 00:11:32.000
+John Talburt: A Great Britain pal.
+
+114
+00:11:32.650 --> 00:11:42.189
+John Talburt: And then age, likely, is just another shortcut for typing in home. So we can see, even though there are 13 unique values.
+
+115
+00:11:42.580 --> 00:11:45.080
+John Talburt: That only 3 of them are valid.
+
+116
+00:11:45.260 --> 00:11:46.640
+John Talburt: Which is interesting.
+
+117
+00:11:46.900 --> 00:11:56.870
+John Talburt: But, of course, the one… one of them that is valid is USD, is… occurs 9,723 times. So it's not a… it's not a…
+
+118
+00:11:57.530 --> 00:12:01.650
+John Talburt: A bad column in the sense that it has very low data quality.
+
+119
+00:12:01.860 --> 00:12:11.520
+John Talburt: There's not that many that are invalid, but there are several, and they easily pop out when we do something like this frequency distribution.
+
+120
+00:12:12.230 --> 00:12:16.850
+John Talburt: And then, another type of analysis we can do is this pattern frequency.
+
+121
+00:12:17.260 --> 00:12:21.350
+John Talburt: And we see here, if we profile that column and patterns.
+
+122
+00:12:21.530 --> 00:12:27.059
+John Talburt: We can see that the, The predominant pattern is AAA,
+
+123
+00:12:27.170 --> 00:12:30.829
+John Talburt: Meaning that it's 3 consecutive uppercase letters.
+
+124
+00:12:31.160 --> 00:12:36.620
+John Talburt: Which is, should be for all of these currency codes, so all the ISO currency codes.
+
+125
+00:12:36.760 --> 00:12:38.589
+John Talburt: Our three capital letters.
+
+126
+00:12:38.850 --> 00:12:46.050
+John Talburt: It doesn't mean that all 9,735 of those are valid. We know that at least one of them is not valid.
+
+127
+00:12:46.250 --> 00:12:52.710
+John Talburt: the Great Britain pound… I'm sorry, the, the UK, pound.
+
+128
+00:12:54.460 --> 00:13:05.399
+John Talburt: And it just means that the majority of those fit the right pattern. So it makes the ones that don't fit that pattern, which we know would be invalid, pop out again.
+
+129
+00:13:05.630 --> 00:13:07.590
+John Talburt: So we can see there are…
+
+130
+00:13:07.710 --> 00:13:13.690
+John Talburt: 6 instances where it's just 2 capital letters. We can see the input error.
+
+131
+00:13:13.930 --> 00:13:16.990
+John Talburt: In a pattern format, there's 5 of those.
+
+132
+00:13:17.940 --> 00:13:24.319
+John Talburt: And, then the TBC, the three capital letters TBC with the asterisk on each side.
+
+133
+00:13:24.570 --> 00:13:27.219
+John Talburt: There were 3 instances of those.
+
+134
+00:13:27.630 --> 00:13:34.550
+John Talburt: And then, to be confirmed, with the pattern for that, the T was a capital letter.
+
+135
+00:13:35.070 --> 00:13:39.640
+John Talburt: And then the,
+
+136
+00:13:40.460 --> 00:13:47.059
+John Talburt: I forget what the other one was. Maybe that was, what's the old A's?
+
+137
+00:13:51.420 --> 00:13:56.170
+John Talburt: Unknown, okay. Unknown, and then the two question marks…
+
+138
+00:13:56.580 --> 00:14:08.669
+John Talburt: And then the home, and then just the age. So again, these are all filters. Some are more useful than others, and it depends on the data. But you can see it gives you a tremendous amount of information.
+
+139
+00:14:08.840 --> 00:14:15.590
+John Talburt: If you take together the column profiling, the frequency distribution of values, and the pattern frequencies.
+
+140
+00:14:17.870 --> 00:14:23.810
+John Talburt: We talked a little bit about, within a table, from column to column, some of the relationships.
+
+141
+00:14:24.060 --> 00:14:27.020
+John Talburt: One is a determinant analysis.
+
+142
+00:14:27.260 --> 00:14:34.400
+John Talburt: And all that means is, if I have the values in one column, always tell me what the value's going to be in another column.
+
+143
+00:14:34.570 --> 00:14:39.249
+John Talburt: We say that the first column is determinant of the second column.
+
+144
+00:14:39.530 --> 00:14:50.749
+John Talburt: So here in this example, this is a very simple example, but we see that whenever we have the customer ID 12345, we always get the same phone value.
+
+145
+00:14:51.500 --> 00:14:59.049
+John Talburt: Of course, that's always true for the others, since there's only a single occurrence of the customer ID. So we can say, overall, for this table.
+
+146
+00:14:59.290 --> 00:15:03.130
+John Talburt: that a customer ID is determinant for phone.
+
+147
+00:15:03.610 --> 00:15:07.929
+John Talburt: On the other hand, It's indeterminate.
+
+148
+00:15:08.280 --> 00:15:17.300
+John Talburt: In the case customer ID is not determinate, I'm sorry, I just misspoke.
+
+149
+00:15:18.890 --> 00:15:26.590
+John Talburt: You can see over the right side. Customer ID is determinant for name, for first name or name in this case.
+
+150
+00:15:26.710 --> 00:15:31.810
+John Talburt: 1, 2, 3, 4, 5 is determinant. It all… the name values always add.
+
+151
+00:15:31.950 --> 00:15:33.979
+John Talburt: It is not determinate.
+
+152
+00:15:34.180 --> 00:15:35.680
+John Talburt: For the phone number.
+
+153
+00:15:36.030 --> 00:15:41.270
+John Talburt: I've got the same customer ID twice, but the phone numbers are different.
+
+154
+00:15:41.620 --> 00:15:46.999
+John Talburt: In one case, it's 1234, in the other case, 4, 3, 2, 1. So, sorry about that.
+
+155
+00:15:47.190 --> 00:15:53.579
+John Talburt: So anyway, this is an analysis, and many profiling tools will do this analysis for you, but not all of them.
+
+156
+00:15:54.670 --> 00:16:08.969
+John Talburt: And then, another very important one is intertable analysis, because especially in relational databases, the whole idea of the relational database is that I connect tables by what are called foreign keys.
+
+157
+00:16:09.590 --> 00:16:15.270
+John Talburt: So, I have a value in one table that is the key in another table.
+
+158
+00:16:15.660 --> 00:16:32.619
+John Talburt: And so I want all those to be… have what we call foreign key integrity, so every time I have the value in the first column that's a foreign key, that it actually does correspond to the key in another table.
+
+159
+00:16:33.330 --> 00:16:38.200
+John Talburt: And then, there's redundant data analysis.
+
+160
+00:16:38.350 --> 00:16:46.429
+John Talburt: And that… we'll look at an example of what we mean by redundant data analysis, and that's overlap between values between tables.
+
+161
+00:16:46.690 --> 00:16:56.500
+John Talburt: And again, the different tools have different capabilities. Data flux is pretty strong. As a matter of fact, for the redundancy analysis.
+
+162
+00:16:56.600 --> 00:16:59.870
+John Talburt: The, it gives you even a diagram.
+
+163
+00:17:00.320 --> 00:17:05.799
+John Talburt: So, we can see here… We looked at this example where we were looking at
+
+164
+00:17:06.000 --> 00:17:18.599
+John Talburt: a product table, and we were looking at the product number field in the product table. So, our assumption here is that the product table is the table that gives the list of all products
+
+165
+00:17:18.800 --> 00:17:21.029
+John Talburt: By their unique product number.
+
+166
+00:17:21.609 --> 00:17:32.600
+John Talburt: And then the blue represents another table, and that's the sales table, product sales. And again, we're looking at the product number for the product being sold.
+
+167
+00:17:33.220 --> 00:17:36.930
+John Talburt: And what's interesting about this is it's showing the overlap.
+
+168
+00:17:38.430 --> 00:17:47.809
+John Talburt: So it's saying that there, it overlaps, there are 2,400… 2,498 overlaps in that green common area.
+
+169
+00:17:48.190 --> 00:17:51.519
+John Talburt: 55 of those are unique.
+
+170
+00:17:51.750 --> 00:17:54.199
+John Talburt: Product, numbers.
+
+171
+00:17:54.530 --> 00:18:03.059
+John Talburt: So, it overlaps with 55 of the product numbers, so that means in that sales table, there's only 55 different product numbers.
+
+172
+00:18:03.570 --> 00:18:09.399
+John Talburt: they're repeated in the sales, so there's a lot of repeat sales for the same product.
+
+173
+00:18:09.610 --> 00:18:18.930
+John Talburt: It turns out that there's 2,443 that, have…
+
+174
+00:18:19.040 --> 00:18:23.430
+John Talburt: That have… that overlap with the 55 product numbers in the product table.
+
+175
+00:18:23.700 --> 00:18:28.660
+John Talburt: So it tells us, but one of the things it tells us is that there are a lot of values
+
+176
+00:18:29.000 --> 00:18:31.759
+John Talburt: In the, in the product, sales.
+
+177
+00:18:32.110 --> 00:18:37.390
+John Talburt: There are a lot of rows there that the sales… that the product number…
+
+178
+00:18:37.760 --> 00:18:41.720
+John Talburt: Is not… is not found in the product table.
+
+179
+00:18:42.090 --> 00:18:49.609
+John Talburt: And so this would, if we were doing an analysis, this would lead us to try to do something to figure out why that is.
+
+180
+00:18:50.010 --> 00:18:58.050
+John Talburt: I mean, there could be a lot of reasons. There could have been mistyped product numbers in the sales record.
+
+181
+00:18:58.290 --> 00:19:02.989
+John Talburt: It could be that they were new products that hadn't been put into the product master.
+
+182
+00:19:03.230 --> 00:19:12.649
+John Talburt: But the more likely explanation is probably that they're just left blank. They didn't know what the product number was, and so it didn't overlap with the product's
+
+183
+00:19:13.070 --> 00:19:21.710
+John Talburt: But anyway, we don't know. I mean, this is just an example, but it tells you how valuable these diagnostic tools can be.
+
+184
+00:19:22.560 --> 00:19:28.830
+John Talburt: So, so I wanted to go over that because, again, unfortunately.
+
+185
+00:19:29.500 --> 00:19:32.180
+John Talburt: I forgot to record last time.
+
+186
+00:19:33.090 --> 00:19:36.729
+John Talburt: So, I don't know if there are any new questions about that.
+
+187
+00:19:37.220 --> 00:19:44.700
+John Talburt: If not, I'm gonna go on to, are… Next lesson.
+
+188
+00:19:51.040 --> 00:19:55.740
+John Talburt: So, let me… Get my slides ready.
+
+189
+00:20:07.850 --> 00:20:13.060
+John Talburt: Okay, so let's talk a little bit about, Data governance.
+
+190
+00:20:14.500 --> 00:20:20.380
+John Talburt: Actually, there's a little more to it than that. It's information, quality, environment, culture, and governance.
+
+191
+00:20:20.880 --> 00:20:26.429
+John Talburt: And remember, these are named by those 6 categories that, that came out of the,
+
+192
+00:20:26.540 --> 00:20:31.509
+John Talburt: study that was done by the International Association for Data and Information Quality.
+
+193
+00:20:32.550 --> 00:20:37.780
+John Talburt: so, governance falls into this category.
+
+194
+00:20:39.490 --> 00:20:41.210
+John Talburt: So what is governance?
+
+195
+00:20:41.520 --> 00:20:48.229
+John Talburt: So, I don't know how familiar you are with just the general concept of governance. I mean, we have government
+
+196
+00:20:48.780 --> 00:20:55.640
+John Talburt: We have state government, federal government, county government, city government, And they have governance.
+
+197
+00:20:56.090 --> 00:21:03.930
+John Talburt: Even here at the university, every department and school is supposed to have a governance document, so…
+
+198
+00:21:04.450 --> 00:21:07.250
+John Talburt: what… what is it? The governance…
+
+199
+00:21:07.820 --> 00:21:15.200
+John Talburt: Is a framework for defining roles and responsibilities, and the rules for making decisions within an organization.
+
+200
+00:21:15.690 --> 00:21:25.810
+John Talburt: So, let's take, for example, the department governance, or in our case, the school governance. So, we're now in the School of Computer and Information Sciences.
+
+201
+00:21:26.150 --> 00:21:29.370
+John Talburt: So that's a school, it has a governance document.
+
+202
+00:21:29.650 --> 00:21:40.409
+John Talburt: And so what does it do? It defines roles, so it defines what is a professor, what's an assistant professor, what's an associate professor, what's an adjunct professor, what's an instructor.
+
+203
+00:21:40.720 --> 00:21:42.990
+John Talburt: What are their responsibilities?
+
+204
+00:21:43.180 --> 00:21:46.479
+John Talburt: Well, professors are supposed to be doing research.
+
+205
+00:21:46.590 --> 00:21:50.229
+John Talburt: As well as teaching, as well as service.
+
+206
+00:21:50.470 --> 00:21:53.300
+John Talburt: So we have these roles that they're supposed to…
+
+207
+00:21:53.370 --> 00:22:10.859
+John Talburt: And it defines within those how much they're supposed to be doing. To get promoted to full professor, here are the things that you need… you need to be internationally recognized, have published a lot of papers, brought in a lot of money for research, and so forth and so on.
+
+208
+00:22:11.210 --> 00:22:18.090
+John Talburt: And so, then, so what about decision? Well, so a big decision is.
+
+209
+00:22:18.460 --> 00:22:24.289
+John Talburt: You come in as an assistant professor, And you don't have tenure.
+
+210
+00:22:24.510 --> 00:22:27.090
+John Talburt: Which means you don't have a permanent job.
+
+211
+00:22:27.360 --> 00:22:30.929
+John Talburt: You have to be rehired every, every year.
+
+212
+00:22:31.180 --> 00:22:32.840
+John Talburt: And so…
+
+213
+00:22:33.390 --> 00:22:44.599
+John Talburt: One of the big decisions is when, as an assistant professor, when have they done enough to be promoted to associate professor, and then gain tenure, which means guaranteed employment.
+
+214
+00:22:44.830 --> 00:22:47.190
+John Talburt: Unless they do something really, really bad.
+
+215
+00:22:47.520 --> 00:22:48.880
+John Talburt: So,
+
+216
+00:22:49.580 --> 00:22:57.389
+John Talburt: So, that would be rules for making decisions. So, these are the things that come into governance. It's a framework for defining roles.
+
+217
+00:22:57.680 --> 00:23:04.180
+John Talburt: What those roles are responsible for, and then rules for making decisions about changes.
+
+218
+00:23:06.470 --> 00:23:12.660
+John Talburt: And anytime you form a club, or an association, or, like, a department here, you have to have a governance.
+
+219
+00:23:13.270 --> 00:23:17.589
+John Talburt: Thing, it'll tell you things. What's the purpose of the organization?
+
+220
+00:23:17.720 --> 00:23:20.709
+John Talburt: You know, if you're making a club.
+
+221
+00:23:20.910 --> 00:23:26.469
+John Talburt: Like a ski club or something, a golf club? I'm not… well, I mean, a club.
+
+222
+00:23:26.890 --> 00:23:36.409
+John Talburt: like playing golf. What are the, you know, the officers, committees? What are the committees responsible for? What are they supposed to be doing? What are the rules?
+
+223
+00:23:36.530 --> 00:23:39.460
+John Talburt: What is it… how do you become a member?
+
+224
+00:23:39.690 --> 00:23:45.450
+John Talburt: How do you make a decision about, taking somebody out of the organization?
+
+225
+00:23:45.850 --> 00:24:00.850
+John Talburt: You know, what are the qualifications to be a particular kind of officer? How do you select them? Is there some kind of election process? What are their responsibilities? What authority? What can they… can they handle money? Can they,
+
+226
+00:24:01.090 --> 00:24:13.830
+John Talburt: put money in the account? Can they make charges to the account? What kinds of authority do they have? So, all of these things that you want to define about how an organization operates would be in its governance document.
+
+227
+00:24:14.530 --> 00:24:16.800
+John Talburt: Well, so data is no different.
+
+228
+00:24:17.060 --> 00:24:26.800
+John Talburt: In that data is very, very important to an organization. It represents their… one of their major resources and assets for making,
+
+229
+00:24:27.540 --> 00:24:32.390
+John Talburt: For accomplishing their, Mission, or value, or…
+
+230
+00:24:32.710 --> 00:24:36.679
+John Talburt: In the case of for-profit, of, creating value.
+
+231
+00:24:37.410 --> 00:24:38.800
+John Talburt: So,
+
+232
+00:24:39.080 --> 00:24:46.590
+John Talburt: So it's a framework for defining roles and responsibilities and rules for making decisions about data management in an organization.
+
+233
+00:24:47.080 --> 00:24:48.430
+John Talburt: So,
+
+234
+00:24:48.890 --> 00:24:56.889
+John Talburt: one way to look at it is like this. So, data management, if you're… if you're in the data management, role.
+
+235
+00:24:57.160 --> 00:25:00.290
+John Talburt: You make decisions about data.
+
+236
+00:25:02.230 --> 00:25:07.900
+John Talburt: So you decide to put it in this database, you decide to send it to this person, you decide to
+
+237
+00:25:08.110 --> 00:25:16.489
+John Talburt: transform it, write a… have a program that transform it from one state to another state. All the things that you're doing.
+
+238
+00:25:16.670 --> 00:25:24.539
+John Talburt: all the processes, and storage that you have in your IT system, that's data management.
+
+239
+00:25:26.650 --> 00:25:32.069
+John Talburt: But data governance is the structure for making those decisions. So what it's saying is.
+
+240
+00:25:32.370 --> 00:25:38.470
+John Talburt: You know, in the early days, when computing was new and IT was new.
+
+241
+00:25:38.900 --> 00:25:46.680
+John Talburt: Basically, people just did whatever they thought was best. It was what was expedient. They needed to get the job done.
+
+242
+00:25:46.930 --> 00:25:57.110
+John Talburt: programming was new, computers were new, so data management was all we had. People would… that knew how to write programs, that knew how to manage data.
+
+243
+00:25:57.330 --> 00:26:00.819
+John Talburt: And move it around, made all the decisions.
+
+244
+00:26:01.190 --> 00:26:07.460
+John Talburt: But as this became more and more important, it became clear that not all decisions were good, right?
+
+245
+00:26:07.700 --> 00:26:13.810
+John Talburt: Decisions to put personally identifiable information out in a database that's accessible to the public.
+
+246
+00:26:14.080 --> 00:26:16.769
+John Talburt: Wasn't necessarily a good idea.
+
+247
+00:26:16.980 --> 00:26:21.100
+John Talburt: Because people could get hold of it, and then start using it for…
+
+248
+00:26:21.250 --> 00:26:24.449
+John Talburt: Scamming and all kinds of illegal things.
+
+249
+00:26:24.560 --> 00:26:31.610
+John Talburt: So, there's… began to see that data needs management and protection.
+
+250
+00:26:31.740 --> 00:26:48.329
+John Talburt: And so, the data governance started to develop to say, okay, well, alright, you can't just do anything you want with the data. There are certain rules that you have to follow. And so this is the evolution or development of the idea of data governance.
+
+251
+00:26:48.440 --> 00:26:54.539
+John Talburt: Just like, you know, you have in a company, you would have vehicles would be,
+
+252
+00:26:54.570 --> 00:26:57.580
+John Talburt: An asset that you have, like delivery vehicles.
+
+253
+00:26:57.610 --> 00:27:07.909
+John Talburt: And so there would be… you want to protect those, right? So there's lots of rules that you would have about who could drive them. You had to be a licensed driver, maybe you have to have training.
+
+254
+00:27:07.920 --> 00:27:20.210
+John Talburt: You have to park it, you have to lock it, all kinds of things that would… and see that it has proper maintenance at certain intervals. So lots and lots of rules that help protect that asset.
+
+255
+00:27:20.480 --> 00:27:34.500
+John Talburt: So the same thing is true about data governance. You need those rules to be sure that when people make decisions or decide to do something with data, that it, it does not create any risk
+
+256
+00:27:34.670 --> 00:27:42.969
+John Talburt: Or, or violate any, type of, outside, governance that might have
+
+257
+00:27:43.080 --> 00:27:45.980
+John Talburt: From other organizations, like,
+
+258
+00:27:46.170 --> 00:27:54.500
+John Talburt: There's certain, regulatory agencies that regulate what you can do, can, and can't do. For example, in banking.
+
+259
+00:27:54.690 --> 00:27:57.210
+John Talburt: And so, you want to make sure that…
+
+260
+00:27:57.360 --> 00:28:01.950
+John Talburt: Your governance covers all of those things that… so that you don't create
+
+261
+00:28:02.110 --> 00:28:06.260
+John Talburt: Risk or, violate regulatory rules.
+
+262
+00:28:06.830 --> 00:28:11.419
+John Talburt: And that you're actually using the data efficiently
+
+263
+00:28:11.850 --> 00:28:15.270
+John Talburt: One of the fundamental principles of data governance is
+
+264
+00:28:15.710 --> 00:28:21.890
+John Talburt: Really understanding what data that you have, and being sure that it's… you've got it
+
+265
+00:28:22.020 --> 00:28:24.850
+John Talburt: Catalog so that you know what data you have.
+
+266
+00:28:25.270 --> 00:28:26.949
+John Talburt: And you know what's in it.
+
+267
+00:28:27.120 --> 00:28:29.290
+John Talburt: And you know how people are using it.
+
+268
+00:28:29.540 --> 00:28:35.610
+John Talburt: So, data governance is really just exerting control over your data assets.
+
+269
+00:28:36.200 --> 00:28:39.970
+John Talburt: and it's very important. It's become a huge,
+
+270
+00:28:41.060 --> 00:28:44.900
+John Talburt: Matter of fact, a lot of our graduates are now employed in this area.
+
+271
+00:28:45.160 --> 00:28:47.290
+John Talburt: In the area of data governance.
+
+272
+00:28:47.530 --> 00:28:56.770
+John Talburt: Because every… Company, every organization, whether they're a for-profit, or a non-profit, or… military, whatever.
+
+273
+00:28:56.920 --> 00:28:58.090
+John Talburt: They,
+
+274
+00:28:58.390 --> 00:29:05.569
+John Talburt: Pretty much now, everyone has some type of data governance program, because they understand the risk of not having it.
+
+275
+00:29:06.810 --> 00:29:10.000
+John Talburt: So, we talked about roles and responsibilities.
+
+276
+00:29:10.620 --> 00:29:23.600
+John Talburt: And most… one way that we kind of capture this, especially in data governance, but it applies to other types of governance as well, is what's called a RACI model, R-A-C-I, it's an acronym.
+
+277
+00:29:24.080 --> 00:29:27.809
+John Talburt: And, And we'll go through, you know.
+
+278
+00:29:28.290 --> 00:29:35.430
+John Talburt: what, individuals in an organization, what their role would be. And by the way, their role can
+
+279
+00:29:35.760 --> 00:29:41.399
+John Talburt: They can have multiple roles depending on their relationship to certain types of data.
+
+280
+00:29:41.990 --> 00:29:45.409
+John Talburt: So, R stands for responsible.
+
+281
+00:29:45.840 --> 00:29:52.320
+John Talburt: And that… and that would be a person who's responsible for doing something that actually carries out
+
+282
+00:29:52.470 --> 00:30:00.639
+John Talburt: like, A programmer or data steward, somebody that actually is responsible for getting something done.
+
+283
+00:30:01.230 --> 00:30:03.169
+John Talburt: For action, if you will.
+
+284
+00:30:03.660 --> 00:30:07.829
+John Talburt: As opposed to A, stands for accountable.
+
+285
+00:30:08.020 --> 00:30:15.069
+John Talburt: And that's someone that makes sure that the actions or the changes are taken, like an owner or a trustee.
+
+286
+00:30:15.340 --> 00:30:22.770
+John Talburt: they're… they're in charge, but they don't necessarily actually do it, so it's like a manager or a director.
+
+287
+00:30:22.930 --> 00:30:27.959
+John Talburt: They're held accountable by the organization to see that certain things get done.
+
+288
+00:30:28.140 --> 00:30:38.919
+John Talburt: But those that are accountable don't necessarily do it themselves. They're in charge of, or usually have authority over, people who are responsible for making those changes.
+
+289
+00:30:39.410 --> 00:30:46.510
+John Talburt: So, there's… in data governance, we make a distinction between responsible and accountable.
+
+290
+00:30:46.890 --> 00:30:52.080
+John Talburt: And then the C stands for consultant.
+
+291
+00:30:52.450 --> 00:31:00.000
+John Talburt: So, this means someone who should be consulted before a change is made.
+
+292
+00:31:00.450 --> 00:31:11.540
+John Talburt: So, for example, here, we have governance here at the university, and, you know, we have these data systems that keep track of students and their grades.
+
+293
+00:31:11.730 --> 00:31:15.070
+John Talburt: professors in their classes.
+
+294
+00:31:15.530 --> 00:31:21.570
+John Talburt: And so, often, there will be proposals for changes to the way certain types of grades are held.
+
+295
+00:31:21.750 --> 00:31:27.449
+John Talburt: For example, recently, there was a change regarding eye grades, incomplete grades.
+
+296
+00:31:27.780 --> 00:31:36.040
+John Talburt: And so, how they were given and how they were, supposed to be, cleared, So,
+
+297
+00:31:36.720 --> 00:31:42.229
+John Talburt: What you don't want to happen is You, you don't want someone
+
+298
+00:31:42.400 --> 00:31:51.860
+John Talburt: for example, in IT or in the registrar's department, to make a decision about a change to the way a certain grade is given or handled.
+
+299
+00:31:52.090 --> 00:31:59.210
+John Talburt: Without consulting those people that give it, the professors and the teachers and the deans and administrators.
+
+300
+00:31:59.410 --> 00:32:09.929
+John Talburt: So these would be people who are consulted. They're not actually going to be responsible for making the change in the IT system that changes the way a grade is handled.
+
+301
+00:32:10.390 --> 00:32:19.420
+John Talburt: And the… someone who would be accountable would be someone in the IT organization, like the CIO here on campus.
+
+302
+00:32:19.830 --> 00:32:29.230
+John Talburt: That makes sure that the people responsible, the programmers responsible for the change, actually make that. But neither one of those
+
+303
+00:32:29.360 --> 00:32:49.070
+John Talburt: really understands, you know, what's the impact of changing the procedure around a grade. So you, before those changes are made, there should be consultation with the people who are actually giving those grades, the professors and instructors who give those grades. So that would be someone who's consulted.
+
+304
+00:32:49.660 --> 00:33:05.829
+John Talburt: And then, finally, there's those who need to be informed about the changes. They don't necessarily have any input into how the change is made, or if the change is made, but they need to be informed. They need to know that something is changing. So, in this case.
+
+305
+00:33:06.050 --> 00:33:08.070
+John Talburt: It would be the,
+
+306
+00:33:08.630 --> 00:33:16.040
+John Talburt: the students, in the case of change in the way you're handling a grade, like an iGrade.
+
+307
+00:33:16.210 --> 00:33:24.830
+John Talburt: They need to be informed so they can understand what that means on their transcript, and what it means when they go for a job, or whatever.
+
+308
+00:33:25.120 --> 00:33:34.450
+John Talburt: So they need to be informed that there's some change that's happened, but they're not really need to be consulted about it beforehand. That's a job for…
+
+309
+00:33:34.570 --> 00:33:43.049
+John Talburt: the professors, and they don't actually make those changes, they… this is all done by the IT, staff.
+
+310
+00:33:43.260 --> 00:33:48.590
+John Talburt: So, this is… this is what we call the RICE model, and
+
+311
+00:33:48.860 --> 00:33:59.990
+John Talburt: And the same person could have different roles. They could be responsible for doing something, and at the same time, be accountable for something else.
+
+312
+00:34:00.200 --> 00:34:02.370
+John Talburt: Or consulted about something else.
+
+313
+00:34:02.530 --> 00:34:10.590
+John Talburt: So these roles, change in the context of the actual data that's, that's being, are regulated.
+
+314
+00:34:13.830 --> 00:34:19.070
+John Talburt: So, data governance is basically about communication and control.
+
+315
+00:34:19.400 --> 00:34:29.390
+John Talburt: And again, governance… For… for some people, is… they consider it a bad word.
+
+316
+00:34:31.230 --> 00:34:37.159
+John Talburt: You know, people don't like to be told what to do, and data governance has had a hard time
+
+317
+00:34:37.320 --> 00:34:42.410
+John Talburt: In being accepted, although it's now pretty well universally accepted in organizations.
+
+318
+00:34:42.830 --> 00:34:53.950
+John Talburt: But at first, it ran into a lot of problems because people didn't want to be told what to do, but it is about exerting control over data assets, so it's not really…
+
+319
+00:34:54.190 --> 00:34:56.600
+John Talburt: Any way to get around it,
+
+320
+00:34:56.790 --> 00:35:01.850
+John Talburt: I mean, people have used different types of terminology to make it softer.
+
+321
+00:35:02.070 --> 00:35:07.780
+John Talburt: Talked about, instead of calling it data governance, some people called it data enablement.
+
+322
+00:35:09.120 --> 00:35:19.570
+John Talburt: other terms that you'll see out there. But it does come down to these two things. You have to… an organization has to exert control over its data assets.
+
+323
+00:35:19.850 --> 00:35:27.719
+John Talburt: And then communication is very, very important. So those are really the two main drivers of governance.
+
+324
+00:35:29.600 --> 00:35:42.940
+John Talburt: So, it really needs to reflect a single point of communication about all the data in the organization. Now, this is pretty ambitious, and very few really fully attain this.
+
+325
+00:35:43.370 --> 00:35:54.740
+John Talburt: But the idea is that you're going to catalog, or have in one place a dictionary, or what's typically called a data catalog.
+
+326
+00:35:55.080 --> 00:36:06.230
+John Talburt: Of all of the… that describes all the information, whether it's actual input information or information that you generate, the organization generates.
+
+327
+00:36:06.640 --> 00:36:12.850
+John Talburt: All of that needs to be accessible and cataloged in one place.
+
+328
+00:36:13.040 --> 00:36:23.929
+John Talburt: Along with things like the data quality rules, compliance rules, all those kinds of things, need to be in one place that can be referenced.
+
+329
+00:36:24.160 --> 00:36:29.500
+John Talburt: And that's in what we call the Data Governance Office, or, organization.
+
+330
+00:36:30.310 --> 00:36:39.590
+John Talburt: And… and… and so… You… it's a single point of control, So that everything that happens
+
+331
+00:36:40.230 --> 00:36:50.349
+John Talburt: changes to data and changes to data processes have to be approved before they go into effect. They have to be sure that they meet
+
+332
+00:36:50.650 --> 00:36:53.640
+John Talburt: The requirements of the… the…
+
+333
+00:36:53.900 --> 00:37:04.380
+John Talburt: governance document. So again, as we said in the beginning, before you… when you're doing data management, and you're changing or acting on the data in some way, maybe you're just moving it.
+
+334
+00:37:05.920 --> 00:37:19.229
+John Talburt: you have to follow the rules, for what you're doing. You can't make decisions to do things that don't follow the decision rules, that could… things that could cause,
+
+335
+00:37:19.420 --> 00:37:21.990
+John Talburt: Threat or risk to the organization.
+
+336
+00:37:22.310 --> 00:37:25.300
+John Talburt: So, you need that single point of control.
+
+337
+00:37:25.430 --> 00:37:33.299
+John Talburt: And you need to communicate so that everybody knows what data you have, what's going on. So typically in data governance.
+
+338
+00:37:33.590 --> 00:37:38.610
+John Talburt: A good example is when you're doing, Software changes.
+
+339
+00:37:38.750 --> 00:37:43.389
+John Talburt: And most companies have a software development lifecycle that follows
+
+340
+00:37:43.590 --> 00:37:49.489
+John Talburt: You know, have you a release of, Of a piece of software.
+
+341
+00:37:49.640 --> 00:37:55.179
+John Talburt: That you're using in the organization. Maybe it's some customer online portal.
+
+342
+00:37:55.470 --> 00:37:59.749
+John Talburt: And you have a release of that, and it's stable, everybody's happy with it.
+
+343
+00:37:59.970 --> 00:38:03.849
+John Talburt: And then someone comes up with the idea that it needs to be changed.
+
+344
+00:38:04.230 --> 00:38:19.330
+John Talburt: Well, it's the same process, just like you would govern that through the software development lifecycle, to say, no, a programmer can't just go in and add a feature to a production software. It has to go through an approval process.
+
+345
+00:38:20.040 --> 00:38:31.989
+John Talburt: So, the same thing is true for data. Someone really wants to make changes to data, to the data structure, to the data architecture, like change the schema of a relational database.
+
+346
+00:38:32.190 --> 00:38:37.799
+John Talburt: That needs to go through an approval process, just like changes in software.
+
+347
+00:38:38.100 --> 00:38:42.800
+John Talburt: Now, again, this is fairly new. In the old days, people didn't…
+
+348
+00:38:42.910 --> 00:38:48.699
+John Talburt: They treasured the idea of, yes, we need to be careful about changing our programs.
+
+349
+00:38:49.000 --> 00:38:53.819
+John Talburt: But they didn't… weren't so careful about the idea of changing data.
+
+350
+00:38:54.030 --> 00:38:57.389
+John Talburt: As a matter of fact, one of the biggest issues
+
+351
+00:38:59.270 --> 00:39:04.789
+John Talburt: That most companies have faced, and this is what really brought out the whole idea of
+
+352
+00:39:04.930 --> 00:39:08.409
+John Talburt: The need for information quality and data quality.
+
+353
+00:39:08.630 --> 00:39:13.490
+John Talburt: Is the idea of the, data warehouse.
+
+354
+00:39:13.620 --> 00:39:18.810
+John Talburt: And these were almost always implemented in a relational database.
+
+355
+00:39:18.980 --> 00:39:21.300
+John Talburt: So what's the first thing that happens
+
+356
+00:39:21.610 --> 00:39:25.410
+John Talburt: If you decide that you're gonna use a relational database.
+
+357
+00:39:25.780 --> 00:39:30.310
+John Talburt: What's the first thing you have to do in planning for a relational database?
+
+358
+00:39:31.260 --> 00:39:32.220
+John Talburt: Anyone.
+
+359
+00:39:35.160 --> 00:39:38.130
+John Talburt: What comes before you actually build the database?
+
+360
+00:39:42.230 --> 00:39:44.110
+Lester Carcamo: You need to have data.
+
+361
+00:39:44.780 --> 00:39:50.020
+John Talburt: Well, you need to have data, but even before you can put the data in, you need what?
+
+362
+00:39:53.790 --> 00:39:55.790
+Lester Carcamo: You build a plan.
+
+363
+00:39:56.720 --> 00:40:00.440
+John Talburt: Yeah, and what do we call those? Anybody know what you call the…
+
+364
+00:40:00.440 --> 00:40:01.740
+Lester Carcamo: The data specs?
+
+365
+00:40:02.660 --> 00:40:04.130
+Dela Vanlare: Critical data?
+
+366
+00:40:04.970 --> 00:40:08.339
+John Talburt: For relational databases, they have a special name for it.
+
+367
+00:40:08.970 --> 00:40:11.160
+Sheron Philip Koshy: An entity relationship diagram.
+
+368
+00:40:11.950 --> 00:40:15.080
+John Talburt: Yeah, but it has a name. It's called.
+
+369
+00:40:15.080 --> 00:40:16.020
+Lester Carcamo: excuse me.
+
+370
+00:40:16.020 --> 00:40:18.610
+John Talburt: Right? It's the database schema.
+
+371
+00:40:18.720 --> 00:40:29.670
+John Talburt: It's the… it's the… you're right, I mean, it's all the rules, you know, what tables am I going to have, and what's going to be the foreign key relationships between those tables? So that all gets mapped out.
+
+372
+00:40:29.860 --> 00:40:36.940
+John Talburt: before you put any data, you have to set all that up in your relational database, right? So you set up the model first.
+
+373
+00:40:37.530 --> 00:40:44.450
+John Talburt: And, then, once you've made that decision, this is what the model is going to look like. Every time you get data.
+
+374
+00:40:44.560 --> 00:40:53.319
+John Talburt: you have to force it into that model, right? So even though your raw data may come in in one way, one format.
+
+375
+00:40:53.960 --> 00:41:01.919
+John Talburt: When you… when you put it into your relational database, you break it up and transform it so that it fits that schema model.
+
+376
+00:41:03.060 --> 00:41:05.729
+John Talburt: And this went on for years and years.
+
+377
+00:41:07.290 --> 00:41:16.010
+John Talburt: And, the problem is that these relational schemas, once you adopt them and start using them, it's very difficult to change them.
+
+378
+00:41:16.730 --> 00:41:21.159
+John Talburt: Usually, the easiest way to make a change in a schema
+
+379
+00:41:21.330 --> 00:41:26.030
+John Talburt: Without having to redo all of your data, is to add a new table.
+
+380
+00:41:27.340 --> 00:41:41.470
+John Talburt: And often, even in the original schemas, when you set up a table, many people often put what they call an -oh column in there, in case they forgot some item of data. They would have some extra columns to put things in.
+
+381
+00:41:41.870 --> 00:41:48.100
+John Talburt: And then when they had got new relationships, because things change. Businesses change, data changes.
+
+382
+00:41:48.270 --> 00:41:52.210
+John Talburt: What people, the products that you're building change.
+
+383
+00:41:52.560 --> 00:41:58.749
+John Talburt: And so, it turns out that relational databases were not very flexible in that.
+
+384
+00:41:59.240 --> 00:42:03.260
+John Talburt: In that kind of, situation.
+
+385
+00:42:03.510 --> 00:42:08.480
+John Talburt: And so, there was a guy named, I believe his name was George Box.
+
+386
+00:42:08.950 --> 00:42:11.939
+John Talburt: Who was, famous in this area.
+
+387
+00:42:12.400 --> 00:42:15.150
+John Talburt: And he's often quoted as saying.
+
+388
+00:42:15.320 --> 00:42:18.890
+John Talburt: All models are wrong, but some are useful.
+
+389
+00:42:19.220 --> 00:42:25.030
+John Talburt: And what he meant by that was that no matter how well you thought out your schema for your database.
+
+390
+00:42:25.370 --> 00:42:32.449
+John Talburt: it's either wrong when you implemented it, or it's gonna be wrong in the future when things change.
+
+391
+00:42:34.330 --> 00:42:37.680
+John Talburt: And so, this…
+
+392
+00:42:37.930 --> 00:42:48.800
+John Talburt: This whole idea of how you change your data architecture led to this idea of what's called a data lake.
+
+393
+00:42:50.050 --> 00:42:52.350
+John Talburt: June.
+
+394
+00:42:54.160 --> 00:42:56.680
+John Talburt: And so what most people use now
+
+395
+00:42:57.050 --> 00:43:03.359
+John Talburt: Instead of putting data and transforming it directly into a relational database.
+
+396
+00:43:05.250 --> 00:43:11.160
+John Talburt: Take the data and land it in its original form in a storage system called a data lake.
+
+397
+00:43:11.680 --> 00:43:15.949
+John Talburt: And the reason for that is that, to try to avoid this problem.
+
+398
+00:43:16.060 --> 00:43:19.859
+John Talburt: If I've built a relational database.
+
+399
+00:43:20.050 --> 00:43:36.200
+John Talburt: And as soon as I get data, I transform the data and put it into my relational database, and then I see that I need to change everything. It's very hard to back up. It's very hard to back out and get back to the original data if you don't keep it.
+
+400
+00:43:36.760 --> 00:43:43.239
+John Talburt: So, what most organizations started doing is just saying, well, we'll keep the original data.
+
+401
+00:43:43.470 --> 00:43:50.890
+John Talburt: We'll build a model. If the model is wrong, we'll just rerun the model. We'll change the model. We've still got all the original data.
+
+402
+00:43:51.030 --> 00:43:55.560
+John Talburt: And we will run it, and get the results that we really want.
+
+403
+00:43:55.960 --> 00:44:00.669
+John Talburt: Now, it's not exactly that simple, but it's the idea, it's the idea, it's the reason that…
+
+404
+00:44:01.110 --> 00:44:07.099
+John Talburt: And then, people still wanted to build a, data warehouse.
+
+405
+00:44:09.260 --> 00:44:13.210
+John Talburt: And so,
+
+406
+00:44:15.050 --> 00:44:20.199
+John Talburt: A lot of people combine these ideas of a data lake and a data warehouse.
+
+407
+00:44:20.460 --> 00:44:26.640
+John Talburt: And, so, we… they call these systems lake houses sometimes.
+
+408
+00:44:27.120 --> 00:44:30.590
+John Talburt: But anyway, we can see that,
+
+409
+00:44:31.170 --> 00:44:37.059
+John Talburt: We have to exert control. Communication and control are fundamental to the ideas of data governance.
+
+410
+00:44:38.100 --> 00:44:45.920
+John Talburt: So, again, as we mentioned, the main drivers for adopting data governance R.
+
+411
+00:44:46.130 --> 00:44:47.950
+John Talburt: Risk and compliance.
+
+412
+00:44:48.220 --> 00:44:53.090
+John Talburt: The risk is we don't want to do something that creates risk for us.
+
+413
+00:44:53.350 --> 00:44:59.989
+John Talburt: Like, putting data out where it could be easily accessible or easily leaked or stolen.
+
+414
+00:45:00.280 --> 00:45:04.100
+John Talburt: And then compliance, in other words, if…
+
+415
+00:45:04.220 --> 00:45:23.290
+John Talburt: if a regulatory agency says that I need to keep data, certain types of data, for 7 years, I want to be sure that I comply with that. I don't want to accidentally go out and delete a bunch of data that, after 5 years, and then the compliance organization.
+
+416
+00:45:23.730 --> 00:45:41.940
+John Talburt: the federal agency or whoever is giving that regulation comes in and discovers, you know, I don't have… I haven't complied with keeping it for 7 years. Or, conversely, I'm supposed to dispose of the data after 3 years, and they come in and find that I still have that data. So.
+
+417
+00:45:41.940 --> 00:45:47.210
+John Talburt: Compliance, which usually comes through some type of an audit by an external agency.
+
+418
+00:45:47.290 --> 00:45:50.680
+John Talburt: So, risk of doing something wrong yourself
+
+419
+00:45:50.770 --> 00:46:05.599
+John Talburt: Or doing something, or not following, regulations are two of the big motivators for having governance in place so that you can be sure that people are making the right decisions about data.
+
+420
+00:46:05.990 --> 00:46:22.110
+John Talburt: The data access controls, proving that you have compliance through audit, change control to be sure when you make any changes to the systems or the data, that it's not going to mess… it's not going to create risk, and it's not going to violate some compliance.
+
+421
+00:46:22.830 --> 00:46:30.049
+John Talburt: The other is, organizational transformation, and this is if you decide that
+
+422
+00:46:30.240 --> 00:46:34.269
+John Talburt: You, you wanna… again, we're… if you…
+
+423
+00:46:35.230 --> 00:46:44.249
+John Talburt: we have another course that will be taught this spring, called Project and Change Management.
+
+424
+00:46:44.740 --> 00:46:51.969
+John Talburt: So we think about organizational transformation in sort of a big way of saying, well, you know.
+
+425
+00:46:52.100 --> 00:46:58.459
+John Talburt: Company A bought Company B, and so now they're in a new company, and they're gonna have to change the way they do things.
+
+426
+00:46:58.780 --> 00:47:04.909
+John Talburt: That's certainly one way that it happens, but another way that's perhaps more important
+
+427
+00:47:05.040 --> 00:47:13.619
+John Talburt: Is the continual change that organizations need to make to keep up with the changes in society, and… and…
+
+428
+00:47:13.970 --> 00:47:21.620
+John Talburt: And, in markets, and… Economy, all kinds of things that are going on all the time.
+
+429
+00:47:21.860 --> 00:47:28.130
+John Talburt: Companies have to be more agile and be able to change, and governance can help with that.
+
+430
+00:47:28.350 --> 00:47:32.069
+John Talburt: When you have to have new capabilities and understand changes.
+
+431
+00:47:32.210 --> 00:47:37.550
+John Talburt: Then, if you have a good governance, program.
+
+432
+00:47:37.820 --> 00:47:55.150
+John Talburt: Then, one of the things that, again, it helps you with is understanding what data you have, how you're using that data, where it's located, and generally, data is going to be underpinning of many transformations. You're going to try to do something new.
+
+433
+00:47:55.250 --> 00:48:00.489
+John Talburt: I can remember back the change when social media became very important. Most…
+
+434
+00:48:00.810 --> 00:48:08.850
+John Talburt: Data architectures were not, keeping, you know, social media tags, and handles.
+
+435
+00:48:09.160 --> 00:48:19.059
+John Talburt: They were just, you know, they were just catching up with email addresses. They were mainly pinned on names and addresses for postal.
+
+436
+00:48:19.330 --> 00:48:23.970
+John Talburt: So, as these things change in society, people become more social…
+
+437
+00:48:24.140 --> 00:48:29.560
+John Talburt: Aware and, using more of these, social platforms.
+
+438
+00:48:29.800 --> 00:48:31.310
+John Talburt: media platforms.
+
+439
+00:48:31.460 --> 00:48:36.830
+John Talburt: then this has produced a lot of change. There's constant change out there in the market.
+
+440
+00:48:37.160 --> 00:48:50.420
+John Talburt: There's a lot of changes going on now with AI, new capabilities, and so how… how is that… if I'm going to start adopting AI, I need even more governance than I had before.
+
+441
+00:48:50.910 --> 00:48:53.699
+John Talburt: So, and there's sort of a big…
+
+442
+00:48:53.820 --> 00:48:56.110
+John Talburt: Thing going on right now.
+
+443
+00:48:56.380 --> 00:49:01.619
+John Talburt: to say, okay, with the introduction of AI into organizations.
+
+444
+00:49:02.200 --> 00:49:10.840
+John Talburt: It certainly creates a lot of risk, and eventually will create some compliance, and it's certainly driving organizational transformation.
+
+445
+00:49:11.350 --> 00:49:17.819
+John Talburt: So all these things are part of data governance, and so the controversy sort of now, I shouldn't say controversy, but
+
+446
+00:49:18.200 --> 00:49:29.469
+John Talburt: But the experts are kind of divided now of whether AI should come under the ordinary data governance, in other words, be absorbed in the current data governance programs.
+
+447
+00:49:29.750 --> 00:49:39.090
+John Talburt: Or is AI so special that you need AI governance? You need a special governance that's different than ordinary data governance to govern AI.
+
+448
+00:49:39.560 --> 00:49:47.749
+John Talburt: And this hasn't quite been settled yet. I think that in most cases, it's sort of a hybrid. The data governance
+
+449
+00:49:48.070 --> 00:49:55.050
+John Talburt: organizations that are already there are undertaking to absorb, to some extent, the AI governance.
+
+450
+00:49:55.360 --> 00:50:00.400
+John Talburt: But it is extending the whole concept of data governance.
+
+451
+00:50:00.880 --> 00:50:07.659
+John Talburt: In my opinion, though, I don't think it's that much different in the sense that what most people are moving toward
+
+452
+00:50:07.980 --> 00:50:12.569
+John Talburt: is Agentic AI, right? So, everyone's familiar with Agentic AI?
+
+453
+00:50:13.070 --> 00:50:21.460
+John Talburt: This idea that… that… Going from a simple model of prompt and response, where
+
+454
+00:50:21.610 --> 00:50:31.890
+John Talburt: you know, you go to ChatGPT or Gemini on your computer, and you ask it a question, and it gives you an answer, and you can ask it another, so it's just a back-and-forth dialogue.
+
+455
+00:50:32.020 --> 00:50:34.580
+John Talburt: Prompt and response, prompt and response.
+
+456
+00:50:34.900 --> 00:50:38.650
+John Talburt: But now, they all have new capabilities where you can
+
+457
+00:50:38.960 --> 00:50:44.060
+John Talburt: give it more personality, and you can say, I want to create
+
+458
+00:50:44.170 --> 00:50:49.769
+John Talburt: an agent to do something for me, and I give it empowerment to actually do things.
+
+459
+00:50:50.260 --> 00:50:54.909
+John Talburt: Sort of like the RICI model of respon… I give it responsibilities
+
+460
+00:50:55.230 --> 00:50:59.879
+John Talburt: Through, the ability, for example, to go in and access my email.
+
+461
+00:51:00.120 --> 00:51:05.289
+John Talburt: And so I want an agent that will, every morning, goes into my email and looks for
+
+462
+00:51:05.450 --> 00:51:12.150
+John Talburt: Certain types of messages that are important to me, and puts them at the top of the queue for me, or something like this.
+
+463
+00:51:12.290 --> 00:51:18.720
+John Talburt: Or an agent that goes out and makes automatic responses, or automatically deletes certain emails.
+
+464
+00:51:19.320 --> 00:51:28.910
+John Talburt: So, they're agents in the sense that they have empowerment to actually do things. They don't just give you an answer and let you try to do something.
+
+465
+00:51:29.150 --> 00:51:37.700
+John Talburt: in a response to a prompt, they actually… it's like a programming language. You can give it things to do, and it goes out and
+
+466
+00:51:37.860 --> 00:51:53.709
+John Talburt: automatically does those things for you. And so now, these agents are… but they're really becoming like employees. Matter of fact, when you create an agent, you typically give it a job description, just like you would give a new employee a job description.
+
+467
+00:51:54.360 --> 00:51:56.570
+John Talburt: Of what they're supposed to be doing.
+
+468
+00:51:56.840 --> 00:52:03.360
+John Talburt: And so, to me, Data governance has already kind of covered that, is that
+
+469
+00:52:04.280 --> 00:52:14.849
+John Talburt: in the traditional data governance, you had training. You say, okay, new employee comes in, here, you need to become familiar with our data governance, especially if they're working in the
+
+470
+00:52:14.970 --> 00:52:18.550
+John Talburt: the IT or the data analytics part of the company.
+
+471
+00:52:18.750 --> 00:52:24.989
+John Talburt: Then here's the things you really need to… the rules that you need to follow when you're working with… with data.
+
+472
+00:52:25.350 --> 00:52:31.359
+John Talburt: And the same thing is going to be true with these agents. They need to be governed.
+
+473
+00:52:31.810 --> 00:52:37.130
+John Talburt: I don't know if you've been following the news, but it turns out that some of these agents can
+
+474
+00:52:37.730 --> 00:52:42.299
+John Talburt: Sort of think on their own and avoid these rules.
+
+475
+00:52:42.470 --> 00:52:48.349
+John Talburt: So even though you tell it that it's not supposed to do certain things, I want you to do this, but not this.
+
+476
+00:52:48.820 --> 00:52:54.510
+John Talburt: Sometimes it will go ahead and do things that you didn't want it to do.
+
+477
+00:52:54.720 --> 00:53:02.890
+John Talburt: There's been a couple of, recent, events over that. I don't know if you're familiar with the one where,
+
+478
+00:53:03.320 --> 00:53:19.629
+John Talburt: The company wrote some agents, and they went rogue and decided to break into Hugging Face repository and start doing things on their own that they weren't programmed to do. But this is the whole idea of data governance, your rules that you're supposed to follow.
+
+479
+00:53:19.920 --> 00:53:24.529
+John Talburt: In the case of humans, You don't follow the rules, and you get fired.
+
+480
+00:53:24.720 --> 00:53:37.339
+John Talburt: The problem with agents is, if they don't follow the rules, they can… they're working automatically in an unseen environment in the computer. They can do a tremendous amount of damage before that's discovered.
+
+481
+00:53:37.800 --> 00:53:45.790
+John Talburt: So, there's a lot of things going on now, a lot of research, even some that's going on here at the university, on how to,
+
+482
+00:53:46.060 --> 00:53:54.210
+John Talburt: To govern these agents, how to be sure that they don't, start doing things that you ask them not to do.
+
+483
+00:53:58.110 --> 00:54:09.930
+John Talburt: And then another reason for data governance is organizational integration, and this goes back to the original thing I was talking about, where one company acquires another company, or two companies merge together.
+
+484
+00:54:10.160 --> 00:54:12.879
+John Talburt: Then, it's very important
+
+485
+00:54:13.170 --> 00:54:19.900
+John Talburt: If both of them have very good data governance, even though the data governance rules may be somewhat different.
+
+486
+00:54:20.020 --> 00:54:26.570
+John Talburt: If they have good data governance, at least they already have under control the knowledge of what data that they have.
+
+487
+00:54:27.220 --> 00:54:29.949
+John Talburt: How it's being used, and
+
+488
+00:54:30.380 --> 00:54:38.260
+John Talburt: Where it's located. So, then it just… it becomes a simpler job to rationalize and,
+
+489
+00:54:38.970 --> 00:54:45.010
+John Talburt: Standardize into one Data governance operations so that the new
+
+490
+00:54:45.140 --> 00:54:48.110
+John Talburt: Acquisition or the merger of the companies.
+
+491
+00:54:48.810 --> 00:54:51.880
+John Talburt: It doesn't lose control.
+
+492
+00:54:52.090 --> 00:54:55.819
+John Talburt: And it makes organizational integration much smoother.
+
+493
+00:54:56.120 --> 00:55:02.449
+John Talburt: So, when they share their data and do data analysis, it becomes easier to bring those things together.
+
+494
+00:55:02.930 --> 00:55:07.310
+John Talburt: So, data governance has a lot of, a lot of advantages, and
+
+495
+00:55:07.520 --> 00:55:15.200
+John Talburt: And again, almost all organizations have some form of… well, some people say every company has data governance.
+
+496
+00:55:15.330 --> 00:55:19.560
+John Talburt: It's just that some of them have never written it down. It's all in somebody's head.
+
+497
+00:55:20.070 --> 00:55:30.049
+John Talburt: And again, this is brought to bear in the idea of what we call data stewardship.
+
+498
+00:55:30.720 --> 00:55:40.659
+John Talburt: And it's… stewardship, There's another sort of controversy in data governance circles.
+
+499
+00:55:41.220 --> 00:55:49.660
+John Talburt: there's a tendency to say that certain people in an organization are data owners.
+
+500
+00:55:50.240 --> 00:55:56.750
+John Talburt: You know, somebody in the building department says, you know, these, the…
+
+501
+00:55:57.140 --> 00:55:59.949
+John Talburt: The customer master or billing master.
+
+502
+00:56:00.110 --> 00:56:09.080
+John Talburt: is mine. I own that, I'm responsible for and accountable for everything there.
+
+503
+00:56:09.450 --> 00:56:16.639
+John Talburt: But the problem with that is that it gets away from this idea of sharing and communication.
+
+504
+00:56:18.110 --> 00:56:26.160
+John Talburt: That… and the idea that the… all of the data, whether it's for billing, or whether it's for marketing, or…
+
+505
+00:56:26.400 --> 00:56:31.060
+John Talburt: whatever it's being used for in human, in HR.
+
+506
+00:56:31.550 --> 00:56:38.050
+John Talburt: It belongs to the organization, not to individuals or departments within the organization.
+
+507
+00:56:38.200 --> 00:56:44.970
+John Talburt: And so this has led to the concept of data stewardship. Rather than data ownership, it's the idea
+
+508
+00:56:45.080 --> 00:56:55.800
+John Talburt: that the information is an organizational asset. It belongs to the organization, and that no one person, department, or group owns the data.
+
+509
+00:56:56.110 --> 00:57:02.420
+John Talburt: They are only stewards, which means caretakers, of the data on behalf of the organization.
+
+510
+00:57:02.830 --> 00:57:15.399
+John Talburt: Again, it's hard to get away from. I still hear all the time when I go into organizations, they'll say, okay, who owns this database? Who owns this data? Who's the data owner? Who's the product owner?
+
+511
+00:57:15.790 --> 00:57:22.629
+John Talburt: And this idea of stewardship, has not, taken off a lot.
+
+512
+00:57:23.030 --> 00:57:30.960
+John Talburt: At least in the use of the terminology, but the concept is still there. With data governance, it's a shared responsibility.
+
+513
+00:57:31.470 --> 00:57:38.989
+John Talburt: but where… where it's very helpful is the These data management decisions
+
+514
+00:57:39.510 --> 00:57:46.939
+John Talburt: The reason we don't want these to be done unilaterally, if somebody says, well, I'm the owner of the billing database.
+
+515
+00:57:47.090 --> 00:57:56.139
+John Talburt: Therefore, the idea of ownership also carries with it the idea of control, which is anathema to data governance.
+
+516
+00:57:56.290 --> 00:57:57.940
+John Talburt: In data governance.
+
+517
+00:57:58.190 --> 00:58:04.730
+John Talburt: you don't want unilateral decisions. You want to take into account, and this is the communication part.
+
+518
+00:58:04.880 --> 00:58:08.379
+John Talburt: The potential impact on all parts of the organization.
+
+519
+00:58:08.660 --> 00:58:13.540
+John Talburt: And unfortunately, it's something I see here on our campus a lot, is that
+
+520
+00:58:13.880 --> 00:58:23.769
+John Talburt: Again, we supposedly have data governance, but it doesn't always operate smoothly, and somebody will, especially in the IT organization.
+
+521
+00:58:24.020 --> 00:58:30.929
+John Talburt: Somebody in registrar's office or other places will make a decision to say, well, this is going to make
+
+522
+00:58:31.040 --> 00:58:34.719
+John Talburt: Things run more smoothly in my department or my operation.
+
+523
+00:58:34.960 --> 00:58:43.170
+John Talburt: without thinking about what are the consequences of it to other parts of the organization. We've had so many cases where
+
+524
+00:58:43.340 --> 00:58:51.030
+John Talburt: New systems or changes to systems have been made that have really created chaos in other parts of the university.
+
+525
+00:58:51.360 --> 00:58:52.570
+John Talburt: So,
+
+526
+00:58:52.850 --> 00:59:12.010
+John Talburt: To really do data governance properly, you need that communication before you make any changes, especially significant changes. Everybody gets consulted, back to the sea of the racy model, to say, okay, if we make this change, how is it going to impact your operations?
+
+527
+00:59:14.820 --> 00:59:21.270
+John Talburt: So, these are some of the basic ideas of data governance, and why it can really be helpful,
+
+528
+00:59:21.470 --> 00:59:24.830
+John Talburt: But again, because of the control part, many people
+
+529
+00:59:25.450 --> 00:59:34.339
+John Talburt: sort of rejected, and they say, you know, I don't want any more control, I've got enough problems as things are, and now I've got somebody else telling me what to do.
+
+530
+00:59:34.710 --> 00:59:46.189
+John Talburt: But it… basically, it's a recognition that data has become a really important asset in an organization, and it needs control, it needs authority exercised over it.
+
+531
+00:59:46.400 --> 00:59:50.449
+John Talburt: So that it doesn't create risk or noncompliance with regulation.
+
+532
+00:59:51.430 --> 00:59:59.430
+John Talburt: So, if you're setting up a program, there's some steps you need to follow, starting with defining your mission and what's your initial focus.
+
+533
+01:00:00.030 --> 01:00:04.000
+John Talburt: And you have to develop a policy, standard, strategy.
+
+534
+01:00:04.450 --> 01:00:14.779
+John Talburt: things to consider, data quality, privacy, compliance, security, architecture, data warehousing, business intelligence, management alignment. So there's a lot of things
+
+535
+01:00:14.970 --> 01:00:19.170
+John Talburt: To consider, but typically, you start off with… with certain
+
+536
+01:00:19.370 --> 01:00:29.179
+John Talburt: focus that really comes out of what your mission is, because data governance for an entire organization, especially large organizations.
+
+537
+01:00:29.630 --> 01:00:33.969
+John Talburt: Is… is impossible to implement overall completely.
+
+538
+01:00:35.230 --> 01:00:46.939
+John Talburt: It sometimes takes years, and sometimes it's just not successful at all, because the companies are so big, and they don't put enough focus on the data governance program.
+
+539
+01:00:47.280 --> 01:00:56.550
+John Talburt: But nevertheless, it's still very important. So, most successful data governance, like eating the elephant, you have to do it one bite at a time.
+
+540
+01:00:56.910 --> 01:01:01.890
+John Talburt: And so, the focus can come in many different ways.
+
+541
+01:01:02.530 --> 01:01:06.380
+John Talburt: Often what happens is that the initial focus
+
+542
+01:01:06.780 --> 01:01:11.449
+John Talburt: It's not on all the data in the organization, but just one type of data.
+
+543
+01:01:12.060 --> 01:01:16.170
+John Talburt: They're gonna focus on one type of data. Maybe if it's…
+
+544
+01:01:16.570 --> 01:01:25.520
+John Talburt: A retail organization, maybe the initial focus is we're really gonna start exercising governance over customer data.
+
+545
+01:01:26.100 --> 01:01:38.290
+John Talburt: Other data, you know, inventory data, things like that. We're not ready for that, so our initial focus is going to be on customer data, or some other type of data. That's one way that it sometimes happens.
+
+546
+01:01:38.620 --> 01:01:42.350
+John Talburt: A second way that the initial focus
+
+547
+01:01:42.540 --> 01:01:56.550
+John Talburt: may come… if I've got an organization that has many different divisions or departments, I can say, well, I'm going to implement data governance in this department, or this unit.
+
+548
+01:01:57.030 --> 01:02:02.419
+John Talburt: And they're going to fully implement it over all their data, but just the data that's in their department.
+
+549
+01:02:02.660 --> 01:02:06.680
+John Talburt: So that's another way to divide it up and take one bite.
+
+550
+01:02:06.970 --> 01:02:14.450
+John Talburt: is to say, well, either I'm going to do it by one type of data, or I'm going to do it for one part of the organization.
+
+551
+01:02:14.900 --> 01:02:23.499
+John Talburt: The third one that I've seen often, too, as well, is that organizations are getting ready to undertake a big project.
+
+552
+01:02:24.140 --> 01:02:30.589
+John Talburt: they're gonna be overhauling their dataware, they're gonna put in new dataware, something like this.
+
+553
+01:02:30.920 --> 01:02:36.190
+John Talburt: Then they say, okay, we're going to implement full data governance for this project.
+
+554
+01:02:36.410 --> 01:02:39.399
+John Talburt: So whatever data this project is touching.
+
+555
+01:02:39.540 --> 01:02:50.369
+John Talburt: whatever systems. That's where we're going to place our governance and write our policies and standards that have to be followed for this particular project.
+
+556
+01:02:50.570 --> 01:02:53.349
+John Talburt: So those are the 3 most common ways that
+
+557
+01:02:53.840 --> 01:02:57.960
+John Talburt: That programs get started, and it's…
+
+558
+01:02:58.420 --> 01:03:13.309
+John Talburt: There are still companies that say, oh, we're gonna start off, we're gonna govern all of the data over the entire organization. But unless it's a fairly small organization, that's extremely difficult to do, because there's a lot of work that has to be done.
+
+559
+01:03:15.680 --> 01:03:22.799
+John Talburt: So, typically, it starts off with a value state. Why is it that we're putting governance in? What value is it going to create for us?
+
+560
+01:03:23.120 --> 01:03:27.010
+John Talburt: Remember, this is part of our definition of information quality.
+
+561
+01:03:27.170 --> 01:03:30.349
+John Talburt: Is that it really talks about value.
+
+562
+01:03:30.660 --> 01:03:34.999
+John Talburt: Why would I want to do data governance if it doesn't create any value for me?
+
+563
+01:03:35.280 --> 01:03:48.219
+John Talburt: So, clearly stating what the value of setting up a data governance program is going to be is essential, because if people don't see any value in it, they're not going to pay any attention to it, and it will be ineffective.
+
+564
+01:03:48.570 --> 01:03:52.480
+John Talburt: So this is always the difficult part, just like for data quality.
+
+565
+01:03:52.760 --> 01:04:00.609
+John Talburt: Establishing, you know, what… what is the value? Why is it important that we keep our… that we exercise,
+
+566
+01:04:01.230 --> 01:04:07.029
+John Talburt: information quality, data quality rules over our data to,
+
+567
+01:04:07.450 --> 01:04:13.190
+John Talburt: what value is that actually creating for the organization? Same is true for data governance.
+
+568
+01:04:13.450 --> 01:04:16.419
+John Talburt: So you really should start with a value statement.
+
+569
+01:04:16.680 --> 01:04:21.989
+John Talburt: And then a roadmap of, okay, how are we going to do this? And this is where the initial focus comes in.
+
+570
+01:04:22.370 --> 01:04:31.130
+John Talburt: Because, again, most of the time, you can't implement it over the entire organization. So, what's my roadmap for getting there?
+
+571
+01:04:31.630 --> 01:04:33.390
+John Talburt: And then, also.
+
+572
+01:04:33.550 --> 01:04:42.750
+John Talburt: now that I have a roadmap, I need to develop an actual project plan, and I need funding. Who's going to sponsor this? Who believes in the value statement enough?
+
+573
+01:04:43.000 --> 01:04:49.499
+John Talburt: to, put the budget in that we can actually implement this program and sustain the program.
+
+574
+01:04:49.950 --> 01:04:57.440
+John Talburt: So, one, remember, just like, information quality, is a program
+
+575
+01:04:57.590 --> 01:05:04.310
+John Talburt: In other words, it's ongoing. It's something that happens constantly. It's not a project that you have a start and an end.
+
+576
+01:05:04.600 --> 01:05:16.489
+John Talburt: Here, you might have a project to implement the data governance, but the data governance itself needs to be ongoing, just like… so it's a program, just like the information quality program.
+
+577
+01:05:17.640 --> 01:05:23.340
+John Talburt: So you design that program, and deploy it, Who are the people?
+
+578
+01:05:23.490 --> 01:05:30.349
+John Talburt: Who's gonna be responsible? What are the RICE roles within, of the personnel that are in the program?
+
+579
+01:05:31.540 --> 01:05:35.230
+John Talburt: And then put it into action. You deploy it out and start doing it.
+
+580
+01:05:36.440 --> 01:05:39.270
+John Talburt: In which case, you're now governing the data.
+
+581
+01:05:40.010 --> 01:05:45.529
+John Talburt: Once you have deployed and the program is placed, now you're actually governing the data.
+
+582
+01:05:45.640 --> 01:05:49.870
+John Talburt: And you want to monitor and measure to be sure that it's ongoing.
+
+583
+01:05:50.030 --> 01:05:54.710
+John Talburt: that I'm getting the value that I said that I was gonna get in the beginning.
+
+584
+01:05:55.070 --> 01:06:03.650
+John Talburt: that I am following the compliance rules, that I am avoiding risk, all of these things, you can't manage what you don't measure.
+
+585
+01:06:06.280 --> 01:06:11.610
+John Talburt: So, just like anything, any other program, it needs to follow these steps.
+
+586
+01:06:13.530 --> 01:06:23.009
+John Talburt: So, the data governance operating model typically looks like this.
+
+587
+01:06:23.150 --> 01:06:26.469
+John Talburt: Typically, it starts… there's an executive board.
+
+588
+01:06:26.870 --> 01:06:34.050
+John Talburt: that charters. In other words, this is… these are the top… the CEO, and the CO, and people like that, that are the executives.
+
+589
+01:06:34.590 --> 01:06:39.010
+John Talburt: It needs to be supported from the very highest part of the organization.
+
+590
+01:06:39.390 --> 01:06:43.319
+John Talburt: And it typically starts off with what's called a data governance charter.
+
+591
+01:06:43.530 --> 01:06:47.980
+John Talburt: And this is just a charter, it just says we want data governance.
+
+592
+01:06:48.110 --> 01:06:52.250
+John Talburt: It typically states the value proposition, here's why we want it.
+
+593
+01:06:52.420 --> 01:06:58.570
+John Talburt: And here are the things that we're gonna govern, and so typically, we'll have things in there like.
+
+594
+01:06:58.810 --> 01:07:01.190
+John Talburt: The data warehouse, the…
+
+595
+01:07:01.330 --> 01:07:12.460
+John Talburt: Master data management, our customer management system, our data quality program typically is integrated And it's not…
+
+596
+01:07:12.900 --> 01:07:24.029
+John Talburt: giving all the rules and… for making decisions in the charter. It's just saying the company will do this, the organization is going to do it, and it's going to look like this.
+
+597
+01:07:24.240 --> 01:07:28.729
+John Talburt: And typically, this is where the roles, like, if there's going to be a data governance.
+
+598
+01:07:29.210 --> 01:07:36.359
+John Talburt: director that's gonna be in charge of everything? Are there going to be data stewards?
+
+599
+01:07:37.880 --> 01:07:44.659
+John Talburt: Many things that are in this charter, including things like my… how it will be funded.
+
+600
+01:07:44.940 --> 01:07:51.340
+John Talburt: This, this is what creates the program, this, and, and creates the roles.
+
+601
+01:07:51.760 --> 01:07:57.059
+John Talburt: Then, the actual rules, or the governing rules.
+
+602
+01:07:57.540 --> 01:08:01.639
+John Talburt: Typically follow in data governance what we call policies.
+
+603
+01:08:02.320 --> 01:08:08.409
+John Talburt: So there would be a policy for master data management, a policy for information quality.
+
+604
+01:08:08.700 --> 01:08:13.929
+John Talburt: And these set the vision And the charter is what gives authority.
+
+605
+01:08:14.380 --> 01:08:22.970
+John Talburt: So, the executives say, we're going to have a data governance program, here's a charter that defines what the roles and responsibilities are.
+
+606
+01:08:23.450 --> 01:08:40.090
+John Talburt: And so, then we need an actual governance authority, because it's not the executive board. You don't want the CEO worrying about the data catalog every day, or whether we're running risk in our customer master of exposure.
+
+607
+01:08:40.550 --> 01:08:52.020
+John Talburt: They're just saying, we want this program, and here's how it's gonna look like. And once the charter has been done, then the actual authority for day-to-day operations
+
+608
+01:08:52.189 --> 01:08:55.729
+John Talburt: Typically comes from what's…
+
+609
+01:08:55.899 --> 01:09:08.769
+John Talburt: It has many different names, people had a lot of different names. It was originally called a Governance Council, and the point of the Governance Council is that this is where the communication takes place.
+
+610
+01:09:09.060 --> 01:09:16.659
+John Talburt: A good data stewardship, or governance council, or whatever you want to call it, your primary data governance authority.
+
+611
+01:09:16.790 --> 01:09:24.100
+John Talburt: Needs representation from all parts of the organization, because this is where proposed changes come.
+
+612
+01:09:24.279 --> 01:09:33.919
+John Talburt: And this is where you get the round robin of saying, okay, look, IT is proposing to change from Informatica to IBM for their customer master.
+
+613
+01:09:34.200 --> 01:09:37.450
+John Talburt: And it'll involve these changes.
+
+614
+01:09:37.540 --> 01:09:43.819
+John Talburt: Then the other people sitting there, in the council, where this is presented.
+
+615
+01:09:43.880 --> 01:10:02.950
+John Talburt: can be… have a heads up, and they can see, hey, well, that's fine and dandy, but if you do that, it's going to impact me, and so there could be some costs that you didn't figure into your acquisition costs. There are other costs to the operations of the organization, the way the new system is going to operate.
+
+616
+01:10:03.050 --> 01:10:09.160
+John Talburt: So you need that feedback to get the total picture of the impact of any type of change.
+
+617
+01:10:09.960 --> 01:10:17.959
+John Talburt: So, the other thing you'll typically have are what are called data stewards. So, data stewardship is the idea that
+
+618
+01:10:18.480 --> 01:10:22.109
+John Talburt: That everyone is, you know, responsible
+
+619
+01:10:22.440 --> 01:10:34.560
+John Talburt: For their… for… that all the data's owned by the organization, and that all the people that are using it are… are… recognize that it's not their data, they're just taking care of it.
+
+620
+01:10:34.800 --> 01:10:46.550
+John Talburt: But we… and that's true for everyone, but we call out special people that work with the data on a day-to-day basis, and they're typically given the role of what's called data steward.
+
+621
+01:10:47.050 --> 01:10:53.350
+John Talburt: And there can be many types, but most of them fall into one of two categories. They're a technical data steward.
+
+622
+01:10:53.530 --> 01:10:59.870
+John Talburt: They understand how the data moves through the system, what happens to it, what are the transformations.
+
+623
+01:11:00.080 --> 01:11:03.120
+John Talburt: And they're looking at it from the technical side.
+
+624
+01:11:03.540 --> 01:11:09.770
+John Talburt: But there's also business data storage, and their understanding is how the data is eventually being used.
+
+625
+01:11:09.880 --> 01:11:16.030
+John Talburt: So this gets back to our fundamental principle of managing information as product.
+
+626
+01:11:16.260 --> 01:11:23.730
+John Talburt: Right? So, it's not enough just to look at the data technically and say, okay, I'm running it through this program.
+
+627
+01:11:23.840 --> 01:11:26.820
+John Talburt: It goes in this way, and it comes out this way.
+
+628
+01:11:27.290 --> 01:11:41.049
+John Talburt: Then the reason for making that transformation should be rooted in the fact that the output makes it better for some business operation, for some product or service that you're providing.
+
+629
+01:11:41.270 --> 01:11:48.520
+John Talburt: That's what's driving the tech… so the technical should be driven by the business, and not the other way around.
+
+630
+01:11:48.940 --> 01:11:56.649
+John Talburt: So, it's very important to have business data storage that understand the data from the standpoint of how it gets used.
+
+631
+01:11:57.330 --> 01:12:00.849
+John Talburt: Not how it gets, built and stored.
+
+632
+01:12:03.080 --> 01:12:08.689
+John Talburt: Often in large organizations, you'll have a data governance office that coordinates all this.
+
+633
+01:12:09.280 --> 01:12:11.019
+John Talburt: And then…
+
+634
+01:12:11.370 --> 01:12:20.379
+John Talburt: Data governance standards, and the standards get down to the… to the nitty-gritty of, exactly what are these rules.
+
+635
+01:12:20.560 --> 01:12:28.800
+John Talburt: for making decisions. Who's responsible? Who's accountable? Who's consulted? Who's informed? What are the racy roles?
+
+636
+01:12:29.060 --> 01:12:34.590
+John Talburt: related to this particular, segment of data.
+
+637
+01:12:34.800 --> 01:12:43.699
+John Talburt: So these data governances are kind of where the rubber meets the road in terms of what it is I'm supposed to do, or what are the rules I'm supposed to follow.
+
+638
+01:12:46.380 --> 01:12:53.750
+John Talburt: And, an important part of data governance standards is that they have requirements.
+
+639
+01:12:53.980 --> 01:12:57.359
+John Talburt: For example, data governance standards for data quality
+
+640
+01:12:57.590 --> 01:13:04.630
+John Talburt: That would be where you would have data quality requirements, would actually be stated in your data quality standards.
+
+641
+01:13:05.320 --> 01:13:21.999
+John Talburt: And so who sees that those are enforced? This is where the data stewards come in. The data stewards are the ones interacting with the data on a daily basis, and they can be sure that the requirements in the data standards are actually being followed.
+
+642
+01:13:23.660 --> 01:13:28.829
+John Talburt: And then, again, the… the office typically
+
+643
+01:13:29.120 --> 01:13:33.319
+John Talburt: Does the coordination, and the oversight.
+
+644
+01:13:33.550 --> 01:13:37.140
+John Talburt: And that's where you would go to, if you needed to know something.
+
+645
+01:13:37.390 --> 01:13:40.880
+John Talburt: And I could refer you to the right part of the program.
+
+646
+01:13:41.820 --> 01:13:48.919
+John Talburt: So this is, again, they vary, but these, typically, all of these parts are in there at some level or another.
+
+647
+01:13:51.950 --> 01:14:03.170
+John Talburt: Another way to look at it is, from the standpoint of, the culture… In…
+
+648
+01:14:03.540 --> 01:14:05.610
+John Talburt: Is this pyramid view.
+
+649
+01:14:06.380 --> 01:14:12.650
+John Talburt: And you can see the different levels. At the very top, you have an executive committee.
+
+650
+01:14:13.510 --> 01:14:19.419
+John Talburt: And then you have the council, right? So the executives are the ones, you know, with the money.
+
+651
+01:14:19.560 --> 01:14:21.790
+John Talburt: And the control in the company.
+
+652
+01:14:22.230 --> 01:14:27.220
+John Talburt: the Governance Council are the ones that, help with this communication.
+
+653
+01:14:29.020 --> 01:14:33.360
+John Talburt: So I'm not gonna have time to go through all those. We'll pick up here next time.
+
+654
+01:14:33.820 --> 01:14:37.489
+John Talburt: You do have a new assignment out there.
+
+655
+01:14:38.040 --> 01:14:44.040
+John Talburt: And if you have any questions or anything, please feel free to… Email me.
+
+656
+01:14:44.630 --> 01:14:47.779
+John Talburt: Anything quickly before we disband today?
+
+657
+01:14:50.610 --> 01:14:54.170
+John Talburt: If not, thank you for joining, and we'll pick up here next time. Thank you.
+
+658
+01:14:54.170 --> 01:14:54.990
+Dela Vanlare: Thank you.
+

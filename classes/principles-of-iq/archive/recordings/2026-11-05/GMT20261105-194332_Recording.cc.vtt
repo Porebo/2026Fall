@@ -1,0 +1,1955 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+All right, so I'm going to start the recording for sure this time
+
+00:00:03.000 --> 00:00:11.000
+All right, so again, some of you may have already heard this, but for those of you who haven't, I'm going to go back through
+
+00:00:11.000 --> 00:00:19.000
+The module that we had on controlling information product quality
+
+00:00:19.000 --> 00:00:24.000
+So
+
+00:00:24.000 --> 00:00:35.000
+There again, as I said last time, that most of data quality processes that we use, the methodologies
+
+00:00:35.000 --> 00:00:39.000
+We inherited from manufacturing from the Total Quality Management
+
+00:00:39.000 --> 00:00:54.000
+And so a lot of what I'm talking about on controlling quality is from the TQM manufacturing side. But again, it applies directly to data quality management. And so we've adapted those tools
+
+00:00:54.000 --> 00:01:00.000
+And again, I wanted to emphasize the difference between quality assurance
+
+00:01:00.000 --> 00:01:09.000
+and quality control. And again, it goes back to the same principle that we need to think about everything in terms of producing
+
+00:01:09.000 --> 00:01:23.000
+An information product or service the same way that a manufacturer would produce a manufactured product. When we're working with data, our goal is always to produce some kind of usable information product
+
+00:01:23.000 --> 00:01:27.000
+Or a service, information service
+
+00:01:27.000 --> 00:01:29.000
+And so
+
+00:01:29.000 --> 00:01:33.000
+Quality assurance is being sure that we meet
+
+00:01:33.000 --> 00:01:38.000
+the needs of the users of that product or service
+
+00:01:38.000 --> 00:01:49.000
+So those requirements, though, we think of in terms of value rather than dimensions like timeliness and accuracy. All those things are important, but
+
+00:01:49.000 --> 00:01:52.000
+They're only important if what we're building
+
+00:01:52.000 --> 00:01:58.000
+creates value for that user. It's valuable to them. There's some reason they want to use it
+
+00:01:58.000 --> 00:02:04.000
+And those may be part of the contributing factors. They may want to use it because
+
+00:02:04.000 --> 00:02:18.000
+You know, they realize that it's very accurate, more accurate than other options, but then they might want to use it because it's… it'll cost less. So there's a lot of things about it. They might want it because of the interface
+
+00:02:18.000 --> 00:02:35.000
+So all of those are going to be quality assurance requirements, things that say we built something of quality that people value and want to use. So quality assurance then is checking the final product
+
+00:02:35.000 --> 00:02:39.000
+And so it's
+
+00:02:39.000 --> 00:02:42.000
+I just said that exactly
+
+00:02:42.000 --> 00:02:45.000
+I was thinking about quality control.
+
+00:02:45.000 --> 00:02:55.000
+But this slide is on quality assurance, so I'm sorry. So quality assurance. So let me, I'm going to reverse these slides
+
+00:02:55.000 --> 00:03:05.000
+So quality controls, as I just said, is that we want to evaluate the product or service that we're building to be sure that it creates value for the user
+
+00:03:05.000 --> 00:03:09.000
+So we can only do quality control after the product is produced
+
+00:03:09.000 --> 00:03:17.000
+And again, those requirements are not always like those 16 dimensions
+
+00:03:17.000 --> 00:03:28.000
+that we talked about of timeliness, completeness, accuracy. Those may be contributing. Those also may be quality control requirements
+
+00:03:28.000 --> 00:03:33.000
+But often there's something more, like I said, it might be that
+
+00:03:33.000 --> 00:03:45.000
+It's because of the interface to the product, or the use of it, it's easy to use, or cost less than competing products, and so forth. But whatever those requirements are for the user
+
+00:03:45.000 --> 00:03:49.000
+to get value, that's what quality control checks.
+
+00:03:49.000 --> 00:03:55.000
+So let me go back. So how do we get to quality control is through quality assurance
+
+00:03:55.000 --> 00:04:04.000
+So, quality assurance of the checks that we do before we build the product, before it's finished, to be sure that when it is finished
+
+00:04:04.000 --> 00:04:08.000
+that it will meet those quality control requirements
+
+00:04:08.000 --> 00:04:22.000
+So it focuses on the processes and procedures necessary to produce a quality product or service. And unfortunately, people confuse these terms. And when you talk about data quality to people, they often think about
+
+00:04:22.000 --> 00:04:27.000
+Yes, it's about cleaning up data to get it ready to go into the system
+
+00:04:27.000 --> 00:04:32.000
+Well, that's a quality assurance process, but it's not a quality control process
+
+00:04:32.000 --> 00:04:38.000
+You only have policy control when you get to the end product
+
+00:04:38.000 --> 00:04:47.000
+So quality assurance, quality control. So in quality control, oftentimes when we're building
+
+00:04:47.000 --> 00:04:55.000
+Whether it's a physical product or a data product, an information product
+
+00:04:55.000 --> 00:05:00.000
+It may be that it's just one thing that we're building. You know, we're going to build the
+
+00:05:00.000 --> 00:05:16.000
+So the product we're building is the financial report for the month, and so we're only going to do that one time. We build one report, and for quality control, then we would inspect that report, or put it through different paces
+
+00:05:16.000 --> 00:05:23.000
+Be sure that the numbers balance and all that sort of thing. So in that case, we were able to actually
+
+00:05:23.000 --> 00:05:31.000
+inspect the final product. It's only one product. Or if there's only a few products that we're building, maybe we're only building
+
+00:05:31.000 --> 00:05:35.000
+You know, we've got orders for
+
+00:05:35.000 --> 00:05:51.000
+Some three reports that we need to write, sorry, to produce for the executives. And so, you know, there wouldn't be any problem if we had three. But as the number grows
+
+00:05:51.000 --> 00:06:00.000
+And we're producing more and more things. And it's like it's the same in manufacturing and it's also the same in information quality
+
+00:06:00.000 --> 00:06:06.000
+We get to a point that we can't do quality control on everything that we produce
+
+00:06:06.000 --> 00:06:09.000
+And so we were faced with a dilemma
+
+00:06:09.000 --> 00:06:15.000
+Unfortunately, one option is just, well, forget about it and hope for the best
+
+00:06:15.000 --> 00:06:19.000
+And I've actually visited some companies where that happens
+
+00:06:19.000 --> 00:06:22.000
+Where they're producing a lot of reports
+
+00:06:22.000 --> 00:06:24.000
+And
+
+00:06:24.000 --> 00:06:32.000
+They just don't check them, because their theory is this, if the data going into the process is very, very clean
+
+00:06:32.000 --> 00:06:36.000
+They've done a lot of quality assurance on that data
+
+00:06:36.000 --> 00:06:46.000
+And they are very confident in their software. They think their software is running properly. They've tested it. They don't have any bugs that they know of in the software
+
+00:06:46.000 --> 00:06:48.000
+And so many companies
+
+00:06:48.000 --> 00:06:58.000
+Or at least some of the companies I've visited say that's enough. If I put good data into a good process, I'm bound to get a good output. So there's no need
+
+00:06:58.000 --> 00:07:02.000
+to do quality control on what I'm outputting
+
+00:07:02.000 --> 00:07:08.000
+Despite the fact that in the particular instance I'm thinking about where they're producing credit reports
+
+00:07:08.000 --> 00:07:15.000
+They were getting back hundreds of complaints from the users of those credit reports that they weren't right
+
+00:07:15.000 --> 00:07:16.000
+But anyway.
+
+00:07:16.000 --> 00:07:24.000
+So what we have to do is if we're producing too many things to actually inspect every one of them, we're going to have to do sampling
+
+00:07:24.000 --> 00:07:32.000
+And so this is called acceptance sampling. We're only going to check a sample of the output
+
+00:07:32.000 --> 00:07:33.000
+And
+
+00:07:33.000 --> 00:07:42.000
+So if that sample meets the requirements, then we're going to accept all of it, whether we've inspected them or not.
+
+00:07:42.000 --> 00:07:58.000
+And so generally though, we don't necessarily, well, it depends. In some cases it may be that everything in the sample has to be correct and good, or it may be that only a certain number of them have to meet the criteria
+
+00:07:58.000 --> 00:08:08.000
+So it still raises the question then, if you're going to do sampling, what do you sample where and how much do you actually inspect?
+
+00:08:08.000 --> 00:08:13.000
+And we talked about this before when we were talking about
+
+00:08:13.000 --> 00:08:16.000
+Statistics
+
+00:08:16.000 --> 00:08:19.000
+The four methods of random sampling
+
+00:08:19.000 --> 00:08:24.000
+There's pure random sampling, systematic
+
+00:08:24.000 --> 00:08:29.000
+sampling. Stratified sampling and clustered sampling
+
+00:08:29.000 --> 00:08:32.000
+We've talked about this a couple of times
+
+00:08:32.000 --> 00:08:34.000
+And
+
+00:08:34.000 --> 00:08:40.000
+The problem with pure sampling, which would be the best
+
+00:08:40.000 --> 00:08:50.000
+that's purely random. The problem with that is you have to be able to label or assign a number to every one of your outputs
+
+00:08:50.000 --> 00:08:52.000
+So even though you're producing
+
+00:08:52.000 --> 00:08:57.000
+I'll show you the idea is you're producing paper clips
+
+00:08:57.000 --> 00:09:03.000
+And you're producing hundreds of thousands of these paperclips every day, and putting them in little boxes
+
+00:09:03.000 --> 00:09:09.000
+That they sell at home, Office Depot
+
+00:09:09.000 --> 00:09:10.000
+then
+
+00:09:10.000 --> 00:09:14.000
+To do pure random sampling
+
+00:09:14.000 --> 00:09:30.000
+You would have to figure out a way to assign a number, if not to every one of those paper clips, at least to every one of the boxes of paperclips that you produce. And then you would have to have a random number generator
+
+00:09:30.000 --> 00:09:36.000
+That produced a random set of however many you're going to inspect, you're going to inspect 10 of these
+
+00:09:36.000 --> 00:09:38.000
+Boxes
+
+00:09:38.000 --> 00:09:50.000
+You would have to have your random number generator produce 10 random numbers that correspond to numbers on those boxes, and then you would go find those boxes
+
+00:09:50.000 --> 00:09:55.000
+And then you would inspect every paperclip that was in that box.
+
+00:09:55.000 --> 00:10:00.000
+So there's a lot of issues around trying to do pure random sampling
+
+00:10:00.000 --> 00:10:07.000
+The labeling issue is the big one, plus being able to generate random numbers
+
+00:10:07.000 --> 00:10:13.000
+So what most people do instead is they either do a systematic or stratified
+
+00:10:13.000 --> 00:10:20.000
+In a systematic, you would say, okay, I've got these paper clips coming off the line, I put them in these boxes
+
+00:10:20.000 --> 00:10:25.000
+So I'm going to take every 20th box
+
+00:10:25.000 --> 00:10:35.000
+I'm going to count there's 1, 2, 3, and I get to 19. When I get to 20, I pull that box off the line and hand it over to an inspector
+
+00:10:35.000 --> 00:10:42.000
+The inspector opens up the box, takes out every one of the paper clips to look and be sure that they're all properly formed
+
+00:10:42.000 --> 00:10:46.000
+So that would be systematic sampling. It's sometimes called NTHING
+
+00:10:46.000 --> 00:10:50.000
+Where you take every nth thing, in that case, every 20th thing
+
+00:10:50.000 --> 00:10:54.000
+And you go through and use it
+
+00:10:54.000 --> 00:10:58.000
+To see if it meets the quality control requirements
+
+00:10:58.000 --> 00:11:05.000
+And that would probably be what you would use in the case of the paper clips
+
+00:11:05.000 --> 00:11:08.000
+Maybe it's something that you might use
+
+00:11:08.000 --> 00:11:10.000
+If you're producing
+
+00:11:10.000 --> 00:11:20.000
+take an information product example where you're producing reports and you're going to give out
+
+00:11:20.000 --> 00:11:22.000
+Several hundred of these
+
+00:11:22.000 --> 00:11:34.000
+reports or flyers to people. And so again, it would be too many to look and be sure every flyer is properly printed and it's not smeared or the ink hasn't run out
+
+00:11:34.000 --> 00:11:48.000
+So again, probably what you would do is take every nth of one of those, maybe every hundredth flyer or every hundredth report and look at that report, read it, be sure it was correct
+
+00:11:48.000 --> 00:11:52.000
+And that would be, again, doing systematic sampling
+
+00:11:52.000 --> 00:12:00.000
+But in other cases, especially in information products, stratified sampling is really a better approach
+
+00:12:00.000 --> 00:12:08.000
+Because in stratified sampling, what you're going to do is you're not going to take all of the things that are produced and treat them equally
+
+00:12:08.000 --> 00:12:12.000
+You're going to identify some characteristic
+
+00:12:12.000 --> 00:12:18.000
+that you think is associated with potentially poor quality
+
+00:12:18.000 --> 00:12:24.000
+And so I gave the example last time of people producing credit reports
+
+00:12:24.000 --> 00:12:27.000
+And I know from experience
+
+00:12:27.000 --> 00:12:33.000
+that credit reports where there's more than one last name, like a person has changed their name
+
+00:12:33.000 --> 00:12:39.000
+Or that there's more than one Social Security number, maybe it's because it's misreported or mistyped
+
+00:12:39.000 --> 00:12:44.000
+Those reports tended to
+
+00:12:44.000 --> 00:12:51.000
+have more problems associated with it. They got more complaints about those reports that if they didn't
+
+00:12:51.000 --> 00:12:57.000
+So in a stratified sampling, what you would do, your strategy would be
+
+00:12:57.000 --> 00:13:01.000
+To take your outputs and put them into these four groups
+
+00:13:01.000 --> 00:13:05.000
+One group is where they don't have either of those conditions
+
+00:13:05.000 --> 00:13:12.000
+One group is they have multiple names, but they don't have any multiple social security numbers
+
+00:13:12.000 --> 00:13:18.000
+And the other group would be they have different social security numbers in the report, but they don't have any different names
+
+00:13:18.000 --> 00:13:23.000
+And then the fourth category would be those that have both of those conditions.
+
+00:13:23.000 --> 00:13:28.000
+So you'd have four pools of reports and they wouldn't be of equal size.
+
+00:13:28.000 --> 00:13:40.000
+The one, at least in the case that I'm thinking about, the largest one was, in most cases, there wasn't multiple social security numbers, and there weren't multiple names
+
+00:13:40.000 --> 00:13:44.000
+So, the vast majority of the reports fell into that one big group
+
+00:13:44.000 --> 00:13:47.000
+But they still sample from it
+
+00:13:47.000 --> 00:13:55.000
+So you sample from all four groups, but the difference is that if my sampling say I'm only going to sample 10
+
+00:13:55.000 --> 00:13:58.000
+then now I'm only sampling 40
+
+00:13:58.000 --> 00:14:02.000
+of these reports, 10 out of each one of those groups
+
+00:14:02.000 --> 00:14:08.000
+But the big group may have had several thousand in it, but still, I'm only going to sample 10
+
+00:14:08.000 --> 00:14:18.000
+Because I think those are less likely to have a problem. And so I still want to sample them, but my sample ratio is very small.
+
+00:14:18.000 --> 00:14:29.000
+I'm sampling 10 out of maybe several thousand, but the others are probably smaller and that's good. So a sample of 10 out of maybe 100 or 200
+
+00:14:29.000 --> 00:14:35.000
+stands a much better chance of giving you an idea of what the real error rate is in those groups.
+
+00:14:35.000 --> 00:14:41.000
+So stratified sampling is highly recommended when we're
+
+00:14:41.000 --> 00:14:45.000
+sampling of information products
+
+00:14:45.000 --> 00:14:52.000
+And as I said last time, cluster really mainly applies to people and populations of people
+
+00:14:52.000 --> 00:14:54.000
+And the idea of clustered is that
+
+00:14:54.000 --> 00:14:59.000
+If you have a population that lives in clusters
+
+00:14:59.000 --> 00:15:04.000
+Which, for example, here in the United States, people live in cities
+
+00:15:04.000 --> 00:15:09.000
+Right? And so suppose you're doing some kind of survey in Arkansas
+
+00:15:09.000 --> 00:15:12.000
+Then what you would probably do, then.
+
+00:15:12.000 --> 00:15:18.000
+choose certain cities or certain areas that you think are representative of, say, for example.
+
+00:15:18.000 --> 00:15:33.000
+What city would be representative of rural Delta land? So you might go over to Wynn, Arkansas and say that this is a typical city in the Arkansas Delta. And then what about a metropolitan area? Well, I go to Bentonville
+
+00:15:33.000 --> 00:15:48.000
+We're up in Northwest Arkansas where Walmart is and that's a more sophisticated urban area. And so I'll pick that and I'll say that's typical of all the main urban areas in Arkansas, the central Arkansas
+
+00:15:48.000 --> 00:16:05.000
+The Fort Smith area and the West Memphis area. And then so the idea is, and there's a lot of judgment involved, that you're only going to sample out of certain clusters that you think are representative of other clusters that you're not going to sample
+
+00:16:05.000 --> 00:16:10.000
+And this is typically comes out of polling that we've just gone through with
+
+00:16:10.000 --> 00:16:13.000
+These recent midterm elections
+
+00:16:13.000 --> 00:16:21.000
+And so it could apply to other types of data, but typically it applies
+
+00:16:21.000 --> 00:16:24.000
+people and populations
+
+00:16:24.000 --> 00:16:28.000
+So what do you inspect once you do your sample?
+
+00:16:28.000 --> 00:16:35.000
+Well, so again, just like you're sampling of the products
+
+00:16:35.000 --> 00:16:43.000
+Your products may have many, many features and you might not be able to inspect every one of the features of that product
+
+00:16:43.000 --> 00:16:47.000
+And just to give you an example again, if we use the credit report idea
+
+00:16:47.000 --> 00:16:55.000
+If you have very large credit report, there could be many, many aspects of that report that could potentially have a problem
+
+00:16:55.000 --> 00:17:00.000
+But you may not be able to or want to inspect every one of them
+
+00:17:00.000 --> 00:17:04.000
+So again, just like you sampled out of the population
+
+00:17:04.000 --> 00:17:09.000
+You sometimes have to sample out of the features that you're checking for
+
+00:17:09.000 --> 00:17:14.000
+And again, you'd probably want to check the ones that are most critical
+
+00:17:14.000 --> 00:17:22.000
+We're in a credit report, you would want to check the credit score, which is what most people are very interested in when they get a credit report
+
+00:17:22.000 --> 00:17:28.000
+But there may be other features of it you want to check for as well.
+
+00:17:28.000 --> 00:17:32.000
+So, again, you have to understand what
+
+00:17:32.000 --> 00:17:41.000
+And again, you typically want to go after the most critical, so again, what are the quality defects that would significantly impair the product performance
+
+00:17:41.000 --> 00:17:51.000
+And so again, like for a credit report, what most people want to boil it down to a credit score. So you'd want to be sure that was calculated correctly in that report
+
+00:17:51.000 --> 00:17:55.000
+And, you know, for
+
+00:17:55.000 --> 00:18:13.000
+manufactured products for a car, you know, they check a lot of things, but they want to certainly want to be sure that it runs and operates correctly. And there may be other small things that they don't really test or they test on a sampling basis
+
+00:18:13.000 --> 00:18:24.000
+And where, and so again, we're thinking of this mostly as we have some kind of output, a final output. So we're checking things when at the finished product level
+
+00:18:24.000 --> 00:18:31.000
+But for quality assurance especially, while you're in the creating process
+
+00:18:31.000 --> 00:18:38.000
+You may want to inspect in the actual flow of where you're building the product or service.
+
+00:18:38.000 --> 00:18:43.000
+And how does that data flow through the system
+
+00:18:43.000 --> 00:18:50.000
+And the points that we know are likely to have problems
+
+00:18:50.000 --> 00:18:55.000
+Or when data is passing from one system to another
+
+00:18:55.000 --> 00:19:05.000
+Maybe it's within the same system, but it's passing from one program to another program, another process within that system
+
+00:19:05.000 --> 00:19:08.000
+And then again
+
+00:19:08.000 --> 00:19:11.000
+It may be going across systems
+
+00:19:11.000 --> 00:19:22.000
+And even worse, sometimes the data, or I shouldn't say worse, but sometimes it will cross organizational boundaries. So those are places that you
+
+00:19:22.000 --> 00:19:28.000
+Things can often go wrong when you're between teams, and I don't know if you remember the
+
+00:19:28.000 --> 00:19:34.000
+It's been many years ago now. NASA lost the Mars Explorer
+
+00:19:34.000 --> 00:19:36.000
+And
+
+00:19:36.000 --> 00:19:49.000
+It was several hundred million dollars, the probe that they were sending to Mars, and it crashed into the surface. So they did an investigation of what did that Mars
+
+00:19:49.000 --> 00:19:52.000
+Explorer crash into the surface
+
+00:19:52.000 --> 00:19:57.000
+And they found out because the, you know, they were using many engineering teams
+
+00:19:57.000 --> 00:20:09.000
+I found out that one engineering team was doing all of its measurements and metrics, and the other was using all of its measurements in Imperial, you know, inches and feet
+
+00:20:09.000 --> 00:20:19.000
+And I didn't realize that, and so they were exchanging data with each other, but they had the wrong unit values on it.
+
+00:20:19.000 --> 00:20:20.000
+And so
+
+00:20:20.000 --> 00:20:32.000
+When they put everything together and launched the Explorer, then, you know, it didn't work, which was obviously crack. So there were several hundred million dollars lost on that
+
+00:20:32.000 --> 00:20:39.000
+Again, because data was moving across boundaries, and so that's
+
+00:20:39.000 --> 00:20:44.000
+In that case, between teams or engineering teams
+
+00:20:44.000 --> 00:20:47.000
+And then how much to inspect?
+
+00:20:47.000 --> 00:20:51.000
+And this is where we get into the economics of policy control
+
+00:20:51.000 --> 00:21:08.000
+Because inspection can be costly. It can take a lot of time if you take one of these financial reports, it might take quite a bit of time for someone to go through it thoroughly to look for problems in the report. Maybe you have to use a calculator to check numbers
+
+00:21:08.000 --> 00:21:21.000
+So again, ideally we would like to check every product that we build to be sure that every one of them meets all the conditions with our quality control requirements
+
+00:21:21.000 --> 00:21:29.000
+But again, it's not possible, so we want to sample and we'd like to sample as many as we could, but we're bounded by
+
+00:21:29.000 --> 00:21:35.000
+The amount of effort and time, and especially how much expense that's going to take
+
+00:21:35.000 --> 00:21:42.000
+So larger sample sizes are more satisfying that we're finding more of the problems
+
+00:21:42.000 --> 00:21:43.000
+But
+
+00:21:43.000 --> 00:21:51.000
+It makes it more expensive the larger the sample, so it's like so many things in life, it's a trade-off
+
+00:21:51.000 --> 00:21:53.000
+Now
+
+00:21:53.000 --> 00:22:02.000
+And again, this is where stratified sampling can help, especially when we know that there's not going to be very many defects
+
+00:22:02.000 --> 00:22:09.000
+If we know there's not going to be very many defects, what we need to try to determine is there something
+
+00:22:09.000 --> 00:22:12.000
+that about the product
+
+00:22:12.000 --> 00:22:22.000
+That would give us an indicator that it's more likely to be defective than not, and if that's true, if we can identify some characteristic
+
+00:22:22.000 --> 00:22:26.000
+Then we can sample on those characteristics, divide up the
+
+00:22:26.000 --> 00:22:39.000
+And that sort of concentrates our problems, our error rates into that stratified layer. Not always, but it helps
+
+00:22:39.000 --> 00:22:46.000
+And so the trade-offs are the advantage, obviously, it's less expensive to do sampling
+
+00:22:46.000 --> 00:22:50.000
+than it is to inspect everything
+
+00:22:50.000 --> 00:22:57.000
+And it reduces the fatigue of the people that are doing the inspection
+
+00:22:57.000 --> 00:23:08.000
+And again, as we said, most of the time this only happens when, I mean, if you're able to inspect everything, especially if you're in some complicated or expensive machine like a car
+
+00:23:08.000 --> 00:23:13.000
+It may be that you do some inspection on every one of them
+
+00:23:13.000 --> 00:23:23.000
+Building one of these big manufacturing machine, big caterpillar tractor or something. They're not going to build that many each day. And since they're super expensive
+
+00:23:23.000 --> 00:23:28.000
+It's probably worthwhile to really inspect every one of them
+
+00:23:28.000 --> 00:23:36.000
+But in many cases, it's just not possible to do that. Sometimes even the inspection requires destroying the product
+
+00:23:36.000 --> 00:23:44.000
+I think I gave the example of producing candy, right? You're producing marshmallow rabbits for Easter. Then you
+
+00:23:44.000 --> 00:23:55.000
+I mean, you could eat all of them, but it would hurt your profits a lot. So you would only want to check some of them because checking it probably makes it unusable to sell
+
+00:23:55.000 --> 00:23:59.000
+And of course, the disadvantages that
+
+00:23:59.000 --> 00:24:09.000
+You're only doing samples, so the defective products that turn out not to be in your sample are still going to go out to the consumers.
+
+00:24:09.000 --> 00:24:14.000
+And it doesn't prevent poor quality, it just finds it
+
+00:24:14.000 --> 00:24:20.000
+And, of course, the feedback is, if you're starting to find large numbers of defective products
+
+00:24:20.000 --> 00:24:23.000
+then you want to try to
+
+00:24:23.000 --> 00:24:27.000
+They have the
+
+00:24:27.000 --> 00:24:32.000
+You want to try to
+
+00:24:32.000 --> 00:24:45.000
+Find a root cause so that you can go back and try to prevent those errors from happening. But again, the inspection itself doesn't prevent the quality or correct the quality, it only detects it
+
+00:24:45.000 --> 00:24:52.000
+So, and it's an overhead act and it's a cost, it's an expense
+
+00:24:52.000 --> 00:24:58.000
+And we talked about last time these activities that lead to improved quality
+
+00:24:58.000 --> 00:25:10.000
+Design of experiments, Pareto diagrams, control charts, and Six Sigma. And I think we ended the control charts, but we're going to go back through it again
+
+00:25:10.000 --> 00:25:14.000
+So designing experiments
+
+00:25:14.000 --> 00:25:17.000
+For information products
+
+00:25:17.000 --> 00:25:32.000
+Then we can design it to probe the sensitivity of output to fluctuations in the quality of the raw data input. And so, again, this is where we're kind of connecting quality control with quality assurance
+
+00:25:32.000 --> 00:25:35.000
+So if we're seeing
+
+00:25:35.000 --> 00:25:46.000
+outputs changing and we're seeing some type of errors or defects, then we want to trace it back to what's happening in the process of building it
+
+00:25:46.000 --> 00:25:55.000
+Is it is it raw data? Is it problems in the data that's going in? Or is it a process that's not working properly?
+
+00:25:55.000 --> 00:26:04.000
+Usually it's a combination. There's something unexpected in the input data that you didn't anticipate in the programs that are processing the data
+
+00:26:04.000 --> 00:26:10.000
+And so these things get passed through the system and show up as flaws in the information product.
+
+00:26:10.000 --> 00:26:15.000
+And that's happened a lot in my experience
+
+00:26:15.000 --> 00:26:18.000
+Especially when you're doing marketing
+
+00:26:18.000 --> 00:26:23.000
+And when I worked at Axiom quite a bit, we had a lot of problems with this in that
+
+00:26:23.000 --> 00:26:29.000
+We had to constantly monitor monitor their data suppliers because sometimes they would
+
+00:26:29.000 --> 00:26:41.000
+For example, change the layout of their file without really telling us or putting it in some paper that came with the input that we didn't see or got lost
+
+00:26:41.000 --> 00:26:53.000
+And so you have to be very careful that you didn't just say, okay, I've got this data from vendor A, I've already processed it, I already have the program for it, I'll just throw it in and let the program run
+
+00:26:53.000 --> 00:26:56.000
+But if the data
+
+00:26:56.000 --> 00:27:02.000
+The actual structure of the data, the architecture of the data has changed. That can lead to all kinds of problems.
+
+00:27:02.000 --> 00:27:15.000
+It pretty much catastrophic, it's actually better, because it would stop the system and say, hey, this something's really badly wrong. The ones that hurt the most are the subtle change. Maybe they only changed one feel
+
+00:27:15.000 --> 00:27:20.000
+They made it longer than they had it before. And so now when you put it into your system, it gets cut off
+
+00:27:20.000 --> 00:27:23.000
+and shortened, or vice versa
+
+00:27:23.000 --> 00:27:27.000
+So again
+
+00:27:27.000 --> 00:27:31.000
+Oftentimes, we wanted to check to see what's going on
+
+00:27:31.000 --> 00:27:33.000
+And here's
+
+00:27:33.000 --> 00:27:38.000
+simple experiment that I've been doing lately with data
+
+00:27:38.000 --> 00:27:41.000
+where I'm trying to do record matching
+
+00:27:41.000 --> 00:27:47.000
+And so what I'm doing is I've got these records, the X on the left side and the Y on the right side
+
+00:27:47.000 --> 00:27:50.000
+And I'm comparing those pairs of records
+
+00:27:50.000 --> 00:27:58.000
+To see how similar they are and I'm using similarity. This is something new. I'm trying to use similarity based on
+
+00:27:58.000 --> 00:28:01.000
+large language models
+
+00:28:01.000 --> 00:28:04.000
+And the way it works is that
+
+00:28:04.000 --> 00:28:07.000
+We're using embedding models
+
+00:28:07.000 --> 00:28:12.000
+When you put a string in like the John Smith in the top left
+
+00:28:12.000 --> 00:28:19.000
+It takes that string, puts it into the model, to the language model, and produces a vector
+
+00:28:19.000 --> 00:28:25.000
+And these are long vectors, high-dimensional vectors, like 500 or 1,000 dimensions
+
+00:28:25.000 --> 00:28:30.000
+And those vectors, the advantage of that is that you can
+
+00:28:30.000 --> 00:28:36.000
+when you're doing… working with language models, and you give it text, like in a prompt
+
+00:28:36.000 --> 00:28:42.000
+Can I ask it to, for example, say those first two records that compare these two records and tell me
+
+00:28:42.000 --> 00:28:51.000
+you know, how do they compare with each other? Then it has to go into a thinking mode and it might only take a second or two, but still
+
+00:28:51.000 --> 00:28:55.000
+That can be expensive when you're doing millions of pairs
+
+00:28:55.000 --> 00:28:58.000
+And it might be even impractical
+
+00:28:58.000 --> 00:29:11.000
+And so the advantage of turning them into vectors, these are numerical vectors, and then you can use traditional Python or C++ programs or Spark or whatever you're using
+
+00:29:11.000 --> 00:29:13.000
+to process those vectors
+
+00:29:13.000 --> 00:29:20.000
+And the claim is that the vectors embody all the information that was in the original string.
+
+00:29:20.000 --> 00:29:26.000
+So, this is some experiments that we're using to sort of test that theory
+
+00:29:26.000 --> 00:29:32.000
+So we do some experiments when we're doing, in information quality
+
+00:29:32.000 --> 00:29:37.000
+Pareto charts are also very helpful as well because again, we're trying to
+
+00:29:37.000 --> 00:29:48.000
+Minimize the amount of effort that we spend. So what we're trying to do, just like with stratification, we're trying to isolate our problems, or round them up into one place
+
+00:29:48.000 --> 00:29:50.000
+So that we
+
+00:29:50.000 --> 00:29:56.000
+Can be more effective in our correction efforts
+
+00:29:56.000 --> 00:30:02.000
+So in a Pareto chart, I just need to know the frequency of things
+
+00:30:02.000 --> 00:30:07.000
+And I arranged them from highest to lowest frequency. And I say, okay
+
+00:30:07.000 --> 00:30:11.000
+What is giving me 80 cents, 80% of my problems
+
+00:30:11.000 --> 00:30:14.000
+And then
+
+00:30:14.000 --> 00:30:25.000
+What he states is that's often only because of 20% of the causes. Obviously, this is not always true, but it is a general rule, and probably you all have used it yourself
+
+00:30:25.000 --> 00:30:30.000
+To say that, you know, 80% of the problems are coming from 20% of
+
+00:30:30.000 --> 00:30:34.000
+I have 20… or calls about 20% things
+
+00:30:34.000 --> 00:30:39.000
+So, this is just simply a systematic way of coming up with that
+
+00:30:39.000 --> 00:30:46.000
+So we put it in a chart where we have a y-axis that tracks the frequency
+
+00:30:46.000 --> 00:30:48.000
+And then
+
+00:30:48.000 --> 00:30:54.000
+We can also track the cumulative frequency, usually on the other right-hand vertical axis
+
+00:30:54.000 --> 00:31:02.000
+And so what we do is that we superimpose this cumulative percentage
+
+00:31:02.000 --> 00:31:08.000
+over the raw frequency bars, and what we're looking for is when do we get to 80%?
+
+00:31:08.000 --> 00:31:09.000
+So
+
+00:31:09.000 --> 00:31:12.000
+This is some sample data
+
+00:31:12.000 --> 00:31:23.000
+If I'm finding in my outputs, I'm finding these types of errors, accuracy and completeness, timeless, those kinds of problems in the data
+
+00:31:23.000 --> 00:31:30.000
+I need to sort those in descending order, so 86, 64, 59
+
+00:31:30.000 --> 00:31:39.000
+And then I look at the percentage, but I'm not interested in the individual percentage as much as I'm interested in the cumulative percentage
+
+00:31:39.000 --> 00:31:43.000
+And I see that when I get down to 48
+
+00:31:43.000 --> 00:31:46.000
+Which is associated with consistency
+
+00:31:46.000 --> 00:31:50.000
+I'm right at 80%, 0.79
+
+00:31:50.000 --> 00:31:56.000
+So what I've been able to do is say, okay, I'm just going to focus on those four, first four
+
+00:31:56.000 --> 00:32:07.000
+Problems, completeness, timeliness, relevance, and consistency, because if I can solve those, I've solved 80% of my problems without having to look at the other three.
+
+00:32:07.000 --> 00:32:12.000
+So again.
+
+00:32:12.000 --> 00:32:18.000
+Put it put it in a chart
+
+00:32:18.000 --> 00:32:20.000
+Sorry.
+
+00:32:20.000 --> 00:32:24.000
+And here, and I put it into a chart
+
+00:32:24.000 --> 00:32:27.000
+And it looks like this. So my completeness
+
+00:32:27.000 --> 00:32:32.000
+the frequency there was 20-something, so I see that blue dot down there
+
+00:32:32.000 --> 00:32:34.000
+And then
+
+00:32:34.000 --> 00:32:38.000
+Next is the
+
+00:32:38.000 --> 00:32:44.000
+The timeliness and so forth, and you can see then, when I get up to consistency
+
+00:32:44.000 --> 00:32:56.000
+That, now at 80% cumulative error rate of 80%, so that helps me isolate and say, what I really want to focus on now are those first
+
+00:32:56.000 --> 00:33:00.000
+dimensions of completeness, timeless, relevance, and consistency
+
+00:33:00.000 --> 00:33:04.000
+Even though actually is really important, it's not causing that much of a problem
+
+00:33:04.000 --> 00:33:08.000
+As is accessibility and objectivity
+
+00:33:08.000 --> 00:33:12.000
+So Pareto just helps us focus
+
+00:33:12.000 --> 00:33:16.000
+Do the best trade-off in time.
+
+00:33:16.000 --> 00:33:21.000
+And then, finally, we got to control charts. And so control chart
+
+00:33:21.000 --> 00:33:28.000
+Is when we're doing some kind of repetitive process, and again, this could apply to lots of things
+
+00:33:28.000 --> 00:33:33.000
+Both in manufacturing, but also in information quality as well.
+
+00:33:33.000 --> 00:33:39.000
+For example, we're often producing reports on a regular basis. It's repetitive, right?
+
+00:33:39.000 --> 00:33:47.000
+So every month we produce a financial report or every week we produce a sales report, those kinds of things
+
+00:33:47.000 --> 00:33:54.000
+So, the primary tool in this case is what we call statistical process control, or SPC
+
+00:33:54.000 --> 00:34:00.000
+And it should properly be called a Schuhart chart. Remember, we talked about Walter Schuhart
+
+00:34:00.000 --> 00:34:06.000
+who worked at Bell Labs and he's the one who really actually came up with this idea
+
+00:34:06.000 --> 00:34:13.000
+Deming adopted it and promoted it a lot, but he didn't actually invent it. It was Shuhart that invented it.
+
+00:34:13.000 --> 00:34:16.000
+So the idea of control charts is
+
+00:34:16.000 --> 00:34:20.000
+We're looking at variation
+
+00:34:20.000 --> 00:34:23.000
+So no matter what we do
+
+00:34:23.000 --> 00:34:30.000
+They're… we're producing some kind of an output. There's always variation in it
+
+00:34:30.000 --> 00:34:32.000
+When we speak, when we write
+
+00:34:32.000 --> 00:34:36.000
+When we produce reports, whatever we're doing
+
+00:34:36.000 --> 00:34:40.000
+There will always be some variation associated with it
+
+00:34:40.000 --> 00:34:42.000
+And so
+
+00:34:42.000 --> 00:34:46.000
+So what we're trying to do is if we have a goal
+
+00:34:46.000 --> 00:34:51.000
+That we're trying to obtain in terms of quality
+
+00:34:51.000 --> 00:34:57.000
+It might be 100%, but often it's not, depending on what we're building.
+
+00:34:57.000 --> 00:35:00.000
+are producing
+
+00:35:00.000 --> 00:35:09.000
+We have a goal, and so what we're trying to do is monitor to be sure that we're staying on that goal, that we're not wandering off.
+
+00:35:09.000 --> 00:35:11.000
+And so
+
+00:35:11.000 --> 00:35:16.000
+The idea, if we think of a control chart, there's two components
+
+00:35:16.000 --> 00:35:19.000
+A variation in quality
+
+00:35:19.000 --> 00:35:27.000
+And so the theory of control charts is that there's always going to be variance in anything you produce
+
+00:35:27.000 --> 00:35:29.000
+But the question is
+
+00:35:29.000 --> 00:35:33.000
+What kind of variants? And they classify two kinds of variants
+
+00:35:33.000 --> 00:35:41.000
+One is called assignable cause or special cause
+
+00:35:41.000 --> 00:35:49.000
+And that means we know what's making that thing vary, and so we could stop it if we knew what it was.
+
+00:35:49.000 --> 00:35:51.000
+On the other hand
+
+00:35:51.000 --> 00:35:55.000
+There's what's called common cause variation
+
+00:35:55.000 --> 00:36:00.000
+It's variation due to chance. In other words, it's a random variation that we can't
+
+00:36:00.000 --> 00:36:09.000
+really control and it's not all that bad. It kind of goes up and down or whatever, but it's not by large amounts
+
+00:36:09.000 --> 00:36:16.000
+And so, we're able to tolerate a certain amount of variation in our product
+
+00:36:16.000 --> 00:36:19.000
+So, the question becomes then
+
+00:36:19.000 --> 00:36:29.000
+When we see variation, is it variation that has a special cause or an assignable cause, or is it just variation that's natural?
+
+00:36:29.000 --> 00:36:31.000
+So
+
+00:36:31.000 --> 00:36:37.000
+Variances that we can't trace back to a particular cause
+
+00:36:37.000 --> 00:36:42.000
+are assumed to be just chance, or random variation
+
+00:36:42.000 --> 00:36:48.000
+And so our process, even though there's variation in what we're producing
+
+00:36:48.000 --> 00:36:50.000
+As long as it's not
+
+00:36:50.000 --> 00:36:56.000
+As long as it's this random variation that doesn't seem to have a particular cause to it
+
+00:36:56.000 --> 00:36:59.000
+Then
+
+00:36:59.000 --> 00:37:10.000
+It's only due to chance or common cause. We say that the process is in control. So even though the process is producing some things that have variation in them
+
+00:37:10.000 --> 00:37:24.000
+We recognize that that's just natural variation that's caused by chance, and there's not really anything we can do about it. And so we simply accept it and we say the process is in control
+
+00:37:24.000 --> 00:37:39.000
+An out-of-control process, obviously, is the opposite where we know that there's something changing in the product, something that's different, and we know we can trace it back to what's something that's causing it
+
+00:37:39.000 --> 00:37:48.000
+And so variation that exceeds the threshold of what we will accept or expected from chance or normal variation
+
+00:37:48.000 --> 00:37:51.000
+Then that process is said to be out of control
+
+00:37:51.000 --> 00:37:59.000
+So an in-control process can have variation in it, but it's just that it's random variation
+
+00:37:59.000 --> 00:38:06.000
+The idea then is if it only has random variation, it's an in-control process
+
+00:38:06.000 --> 00:38:12.000
+If it starts going out of the bounds, the thresholds of what we think is acceptable
+
+00:38:12.000 --> 00:38:17.000
+something is causing that, and it's said to be an out-of-control process.
+
+00:38:17.000 --> 00:38:27.000
+So we generally chart these things in what we call control chart
+
+00:38:27.000 --> 00:38:38.000
+So we have some kind of measurement. The measurement is something to do is the measurement of the acceptability of our product that we're building.
+
+00:38:38.000 --> 00:38:45.000
+Maybe it's the number of errors or maybe it's
+
+00:38:45.000 --> 00:38:47.000
+Depending on what we're producing
+
+00:38:47.000 --> 00:38:51.000
+Say we're producing some kind of report
+
+00:38:51.000 --> 00:38:56.000
+And maybe we're looking for, you know, or does it have the right number
+
+00:38:56.000 --> 00:39:08.000
+of pages, or have we split a table across two pages? Things that maybe are formatting issues, maybe they're actual error issues, something was miscomputed.
+
+00:39:08.000 --> 00:39:09.000
+So
+
+00:39:09.000 --> 00:39:12.000
+In any case, we have a measurement
+
+00:39:12.000 --> 00:39:19.000
+And then what we're doing is, since we're producing many of these over time, the application
+
+00:39:19.000 --> 00:39:25.000
+Control charge means that we're producing multiple outputs, multiple products
+
+00:39:25.000 --> 00:39:42.000
+So we're taking samples because we're again back assuming that this is a process that produces so many outputs that it's impractical or impossible to inspect every one of them. So we're taking samples over time as our process run
+
+00:39:42.000 --> 00:39:47.000
+And so this is what we… our expected amount of
+
+00:39:47.000 --> 00:39:51.000
+The measurement that's acceptable
+
+00:39:51.000 --> 00:39:56.000
+But we can accept some variation over that
+
+00:39:56.000 --> 00:39:59.000
+And of course, obviously, we can accept some that's under that
+
+00:39:59.000 --> 00:40:05.000
+Depending on what we're talking about here. So if we're talking about something physical
+
+00:40:05.000 --> 00:40:16.000
+you know, being under sized could be just as bad as being oversized. If this was, say, the size of a ball bearing or the size of a diameter of a tube
+
+00:40:16.000 --> 00:40:20.000
+Then we're trying to hit a certain point here
+
+00:40:20.000 --> 00:40:25.000
+The center line, in other words, we're trying to make an inside diameter quarter inch pipe
+
+00:40:25.000 --> 00:40:31.000
+And we measure that, we take samples of the pipe we're producing it periodically
+
+00:40:31.000 --> 00:40:38.000
+And we measure the act take maybe take five measurements along the pipe to see how close
+
+00:40:38.000 --> 00:40:41.000
+Whatever I said, quarter of an inch it is
+
+00:40:41.000 --> 00:40:47.000
+And then, but it's always going to be maybe a little bit over or a little bit under
+
+00:40:47.000 --> 00:40:51.000
+And so, but there's an acceptable amount of variation that
+
+00:40:51.000 --> 00:40:53.000
+Can have
+
+00:40:53.000 --> 00:40:57.000
+So if we plot these along
+
+00:40:57.000 --> 00:41:02.000
+Then, we can see then that at the first time interval
+
+00:41:02.000 --> 00:41:07.000
+We're a little bit below where we are, but it's still within an acceptable limit
+
+00:41:07.000 --> 00:41:11.000
+It gets a little lower the next time, but then the next time
+
+00:41:11.000 --> 00:41:14.000
+Maybe somebody's adjusted the machine or something has happened.
+
+00:41:14.000 --> 00:41:23.000
+And the… it goes over what we were looking for. The pipe is a little, maybe a few micrometers
+
+00:41:23.000 --> 00:41:29.000
+more in diameter than a quarter of an inch, but it's okay, it's not that much
+
+00:41:29.000 --> 00:41:34.000
+And then in the next sample, it's very close to our expected amount.
+
+00:41:34.000 --> 00:41:37.000
+But then we see a trend. It says going down
+
+00:41:37.000 --> 00:41:47.000
+And consistently going down until finally it goes down to below an acceptable limit. The pipe is getting too narrow for us to accept
+
+00:41:47.000 --> 00:41:59.000
+And so this keeps happening, then this is what we're looking for with the control chart. What we're trying to do is be sure that these dots, these samples that we're taking
+
+00:41:59.000 --> 00:42:04.000
+whatever defects or errors that we're finding, whatever variation that we're finding
+
+00:42:04.000 --> 00:42:08.000
+is within the limits, acceptable limits
+
+00:42:08.000 --> 00:42:20.000
+And we're looking for signals where, like this, where we say things will keep going down. We sort of expect, like in the beginning, that sometimes it's over, sometimes it's under, if it's really random
+
+00:42:20.000 --> 00:42:27.000
+But it doesn't seem random when it keeps going down all the time and all these later measurements.
+
+00:42:27.000 --> 00:42:32.000
+So what we have to develop when we're doing statistical process control
+
+00:42:32.000 --> 00:42:38.000
+is come up with, based on our experience and whatever kind of product we're building
+
+00:42:38.000 --> 00:42:45.000
+A rule to say when this happens, we're going to stop everything. It seems to be out of control
+
+00:42:45.000 --> 00:42:48.000
+So, for example, here
+
+00:42:48.000 --> 00:42:49.000
+If
+
+00:42:49.000 --> 00:42:57.000
+If the measurement keeps coming up above what we're expecting for eight consecutive times
+
+00:42:57.000 --> 00:43:02.000
+In other words, here, if these dots, there's
+
+00:43:02.000 --> 00:43:11.000
+Well, there's actually Adam. If every one of those dots there were above the center line, or every one of them was below the center line
+
+00:43:11.000 --> 00:43:15.000
+We'd say something is off, it's not calibrated properly
+
+00:43:15.000 --> 00:43:26.000
+Another is we just saw, is that there's consecutive measurements that are constantly increasing or decreasing, what we call monotonic
+
+00:43:26.000 --> 00:43:30.000
+Monotonically just means that without pause, it just
+
+00:43:30.000 --> 00:43:37.000
+Every measurement is smaller than the last one, smaller than the last one, or larger, either way.
+
+00:43:37.000 --> 00:43:45.000
+And then we may have cases, and again, this depends on what we're trying to control
+
+00:43:45.000 --> 00:43:49.000
+It may be that it's okay to go out of those limits
+
+00:43:49.000 --> 00:43:52.000
+for a while. Here we're talking about remember
+
+00:43:52.000 --> 00:43:55.000
+SGMA stands for the standard deviation
+
+00:43:55.000 --> 00:44:04.000
+So if we see, for example, two out of three consecutive measurements go above two standard deviations
+
+00:44:04.000 --> 00:44:09.000
+Below two standard deviations, maybe that indicates a big problem
+
+00:44:09.000 --> 00:44:12.000
+All these rules kind of have to be developed
+
+00:44:12.000 --> 00:44:16.000
+In conjunction with the experts that know
+
+00:44:16.000 --> 00:44:20.000
+So for example, maybe we extended say, well, we could have
+
+00:44:20.000 --> 00:44:27.000
+4 out of five that four out of five go above even one standard deviation
+
+00:44:27.000 --> 00:44:34.000
+or below one standard deviation. Maybe that's a real problem and we should stop the process.
+
+00:44:34.000 --> 00:44:37.000
+So again.
+
+00:44:37.000 --> 00:44:44.000
+In control chart decisions, if the chart says that everything is under control, in control
+
+00:44:44.000 --> 00:44:50.000
+And everything that… all the variation is being caused by
+
+00:44:50.000 --> 00:45:02.000
+random normal variation or common cause, then the system is giving us a correct signal. It's signaling that it's in control and when we look at the variation
+
+00:45:02.000 --> 00:45:08.000
+It's all random, so that's the correct decision. That's a true positive decision.
+
+00:45:08.000 --> 00:45:10.000
+I'm sorry, true negative decision.
+
+00:45:10.000 --> 00:45:14.000
+The system's in control, there's no
+
+00:45:14.000 --> 00:45:17.000
+There's no flag or alarm that we're raising
+
+00:45:17.000 --> 00:45:19.000
+But if
+
+00:45:19.000 --> 00:45:22.000
+The
+
+00:45:22.000 --> 00:45:39.000
+And so that would be a true negative, the correct decision. It's in control and all the variations caused by common, then there's no output signal of a problem, no alarm. That's a true negative
+
+00:45:39.000 --> 00:45:54.000
+But on the right-hand side, if we have a special cause, in other words, there's something really driving these variations that would be fixable, but yet the chart is saying, no, according to our rule, we're still in control
+
+00:45:54.000 --> 00:46:04.000
+then that would be a false negative. In other words, we're not getting an alarm because the chart's saying that our process is in control, but in reality, it's not.
+
+00:46:04.000 --> 00:46:15.000
+there's some assignable cause or special cause and the same thing in the last row, if I'm getting an alarm or signal, a positive signal that says, hey, you're out of control
+
+00:46:15.000 --> 00:46:21.000
+But it's really not because all the variation is just normal random variation
+
+00:46:21.000 --> 00:46:26.000
+Then I've raised a false alarm, which would be a false positive.
+
+00:46:26.000 --> 00:46:40.000
+But on the other hand, if it says I'm out of control and there really is some special cause causing it to go out of control, then the alarm is working properly and that would be a true positive
+
+00:46:40.000 --> 00:46:48.000
+So this is, I think when we kind of got to the end last time, but I'm going to go ahead and try to finish all this today.
+
+00:46:48.000 --> 00:46:57.000
+Is that there's two main categories. There's variable charts where we're talking about actual measurements of continuous values
+
+00:46:57.000 --> 00:47:05.000
+And individual measurements like counting, I'm sorry, individual measurements
+
+00:47:05.000 --> 00:47:09.000
+sample parameters like the mean or the sample range
+
+00:47:09.000 --> 00:47:12.000
+The other type is attributes chart
+
+00:47:12.000 --> 00:47:24.000
+And an attribute chart, we're counting things. It's a qualitative characteristic, discrete values. In other words, we found five defects or we found three defects
+
+00:47:24.000 --> 00:47:30.000
+In this box of paperclips, you know, 10% of them
+
+00:47:30.000 --> 00:47:33.000
+were poorly formed.
+
+00:47:33.000 --> 00:47:38.000
+So it could be a proportion or percentage or an actual count
+
+00:47:38.000 --> 00:47:42.000
+And so we call those attribute charts
+
+00:47:42.000 --> 00:47:45.000
+Then there are
+
+00:47:45.000 --> 00:47:51.000
+names for all these, and I'm not going to expect you to remember all these, but just to show you that there's a whole science
+
+00:47:51.000 --> 00:47:54.000
+A statistical process control
+
+00:47:54.000 --> 00:47:59.000
+So one type of charge called an X-bar chart, where we're plotting sample means
+
+00:47:59.000 --> 00:48:06.000
+Then there's an R chart where we're plotting sample ranges
+
+00:48:06.000 --> 00:48:09.000
+And then
+
+00:48:09.000 --> 00:48:12.000
+an S square or a small S
+
+00:48:12.000 --> 00:48:17.000
+His sample variances or standard deviations are plotted
+
+00:48:17.000 --> 00:48:24.000
+From the sample. So instead of
+
+00:48:24.000 --> 00:48:29.000
+The mean or the range we're just we're computing
+
+00:48:29.000 --> 00:48:34.000
+The variance, or standard deviations out of the sample
+
+00:48:34.000 --> 00:48:40.000
+And then an X chart is where we're actually charting the individual values
+
+00:48:40.000 --> 00:48:48.000
+In other words, we're not taking account or proportion, we're just counting, we're just saying yes or no
+
+00:48:48.000 --> 00:48:50.000
+And then
+
+00:48:50.000 --> 00:48:59.000
+MR represents a moving range. So instead of just taking a sample and taking a measurement of that sample
+
+00:48:59.000 --> 00:49:12.000
+We're taking, for example, our moving range may be 3 every 3, so we take and measure one, measure the next one, measure the next one, so that we take those three and take an average of those three
+
+00:49:12.000 --> 00:49:21.000
+And then when we add another, we drop off the first one, we add a fourth one, we take the… so that's called a moving average
+
+00:49:21.000 --> 00:49:30.000
+And so these are variables charts where we're calculating some kind of a continuous value like a mean
+
+00:49:30.000 --> 00:49:34.000
+But here in the attributes chart
+
+00:49:34.000 --> 00:49:40.000
+We're working with discrete numbers or proportions, so an NP chart
+
+00:49:40.000 --> 00:49:52.000
+is where the data is the number of defectives and the way we would analyze that is with a binomial distribution function that we talked about
+
+00:49:52.000 --> 00:50:05.000
+Then the P chart is a proportion of defectives. In other words, I take a sample and I find, like I said, 10% of them, then my p-value is 0.1
+
+00:50:05.000 --> 00:50:13.000
+And I would typically want to do that if I'm not always taking the same size sample. I'm taking some scoop and I'm scooping it out
+
+00:50:13.000 --> 00:50:16.000
+And I may get
+
+00:50:16.000 --> 00:50:23.000
+you know, 20 or 25, or 15 or whatever, so I'm not always getting the same size sample
+
+00:50:23.000 --> 00:50:36.000
+So there, instead of doing an actual count, instead of doing NP, where I count how many defectives, since the samples are of different sizes, I can't compare apples to oranges
+
+00:50:36.000 --> 00:50:40.000
+What I would do is say, okay, I found so many
+
+00:50:40.000 --> 00:50:42.000
+defective
+
+00:50:42.000 --> 00:50:45.000
+outputs
+
+00:50:45.000 --> 00:50:50.000
+And I would take the proportion out. So the sample size was 15
+
+00:50:50.000 --> 00:50:57.000
+And I found 3 defective, so I take 3 15ths or 1 5th, or 20%, so I'd use .
+
+00:50:57.000 --> 00:51:13.000
+is my proportion, rather than the actual count of 3, because I might take a larger sample of 20, and if I found 3 in there, that's not as bad as finding 3 out of 15, so it's better to take the proportion rather than the actual count.
+
+00:51:13.000 --> 00:51:18.000
+And then the number of defective per unit
+
+00:51:18.000 --> 00:51:22.000
+And then the rate of defectives per unit
+
+00:51:22.000 --> 00:51:26.000
+So these are all different ways that I can
+
+00:51:26.000 --> 00:51:30.000
+Again, there's a whole science
+
+00:51:30.000 --> 00:51:35.000
+For example, deciding what type of chart am I using continuous data
+
+00:51:35.000 --> 00:51:42.000
+If so, are the observations greater than 1? I've got more than one thing. Are they less than 10
+
+00:51:42.000 --> 00:51:48.000
+then if they're less than 10, I would use an X bar chart
+
+00:51:48.000 --> 00:51:51.000
+Or an S chart
+
+00:51:51.000 --> 00:51:57.000
+But if they're greater than 10, I would use an X bar with an R
+
+00:51:57.000 --> 00:51:59.000
+And then
+
+00:51:59.000 --> 00:52:06.000
+If the observation are not greater than one, I would just use an X chart
+
+00:52:06.000 --> 00:52:09.000
+If I'm working with discrete data
+
+00:52:09.000 --> 00:52:13.000
+Then count or
+
+00:52:13.000 --> 00:52:15.000
+can occur or non-occur
+
+00:52:15.000 --> 00:52:20.000
+Then
+
+00:52:20.000 --> 00:52:34.000
+You can see that it ends up with all these different charts that we looked at. So there's a whole decision tree about what kind of chart, depending on what kind of data that I'm looking at.
+
+00:52:34.000 --> 00:52:38.000
+So here's an example
+
+00:52:38.000 --> 00:52:42.000
+Where we're actually computing the centerline and limits for a number
+
+00:52:42.000 --> 00:52:48.000
+a non-conforming, in other words, a number of defectives in NP chart
+
+00:52:48.000 --> 00:52:55.000
+So we're taking K samples that are all the same size. So this is a fixed size sampling of n
+
+00:52:55.000 --> 00:53:01.000
+And X represents the number of nonconforming items in the sample.
+
+00:53:01.000 --> 00:53:05.000
+So what I'm going to do to get a center line
+
+00:53:05.000 --> 00:53:11.000
+For this chart, I'm going to add up all of the defects that I found
+
+00:53:11.000 --> 00:53:13.000
+from these
+
+00:53:13.000 --> 00:53:16.000
+samples, there's K samples
+
+00:53:16.000 --> 00:53:22.000
+And each one is the size N, so I've got K samples, so all that formula means is
+
+00:53:22.000 --> 00:53:27.000
+that NP is going to be the sum of all the defects that I found
+
+00:53:27.000 --> 00:53:29.000
+divided by
+
+00:53:29.000 --> 00:53:30.000
+The
+
+00:53:30.000 --> 00:53:33.000
+The number of samples that I had
+
+00:53:33.000 --> 00:53:36.000
+So that's my expected
+
+00:53:36.000 --> 00:53:43.000
+If it's proportion of defectives, it would be NP divided by n because n is the size of my sample
+
+00:53:43.000 --> 00:53:55.000
+So I'm expecting so many defectives at NP, but out of a sample size of N, that would tell me what I expect is my average defect rate.
+
+00:53:55.000 --> 00:54:02.000
+And then I can use this because again, this would be part of a formula or chart that I would look up
+
+00:54:02.000 --> 00:54:12.000
+To say that my control limits above and below would be plus or minus three times NP times 1 minus P
+
+00:54:12.000 --> 00:54:17.000
+To give me the control size
+
+00:54:17.000 --> 00:54:22.000
+So if I apply that formula to this, so now I've got
+
+00:54:22.000 --> 00:54:24.000
+Taking seven samples
+
+00:54:24.000 --> 00:54:33.000
+And these are the defects that I'm finding. Say these are some kind of financial report. That would be bad, but some kind of report
+
+00:54:33.000 --> 00:54:42.000
+And so, in the first report, in the first sample, I found four defects. The second 3 defects, and so forth
+
+00:54:42.000 --> 00:54:46.000
+Now, I'm taking samples of size 10
+
+00:54:46.000 --> 00:54:51.000
+Over these seven days
+
+00:54:51.000 --> 00:54:58.000
+So I'm inspecting, looking for some kind of defect. I'm not sure what we would be looking for, but maybe it would be
+
+00:54:58.000 --> 00:55:01.000
+You know, split tables, it would be
+
+00:55:01.000 --> 00:55:04.000
+poor inking, it wasn't
+
+00:55:04.000 --> 00:55:09.000
+Or it could be actual problems with the numbers that are in the report
+
+00:55:09.000 --> 00:55:17.000
+So, to get the center line, remember I added up all the defects that I found, 4, 3, 3, so forth, and divide by the number of samples
+
+00:55:17.000 --> 00:55:21.000
+So that would be 3.2857
+
+00:55:21.000 --> 00:55:29.000
+And if I want to turn that into a proportion, in other words, overall, I'm finding 3.2878
+
+00:55:29.000 --> 00:55:43.000
+5-7 defects per sample, and if the sample sizes are 10, then overall, in general, I'm finding about a 32% defect rate in the samples.
+
+00:55:43.000 --> 00:55:48.000
+So now I want to set the control limits, I applied the formula appropriate for this kind of charge
+
+00:55:48.000 --> 00:55:54.000
+And what I do is then I find the upper limit is 7.7
+
+00:55:54.000 --> 00:55:58.000
+The lower limit is going to be zero because
+
+00:55:58.000 --> 00:56:04.000
+When I subtract that amount, it goes below zero, and I can't go below zero defect, so
+
+00:56:04.000 --> 00:56:10.000
+So the lower limit just hits the bottom and becomes zero. So now look at it like this.
+
+00:56:10.000 --> 00:56:12.000
+There are my defects
+
+00:56:12.000 --> 00:56:19.000
+And here are the seven days of sampling. This is my center line that I said, 3.2857
+
+00:56:19.000 --> 00:56:23.000
+And that's my upper limit of problems
+
+00:56:23.000 --> 00:56:27.000
+that I can find, it becomes unacceptable above that
+
+00:56:27.000 --> 00:56:32.000
+And then I don't have a lower one because when I subtract that amount
+
+00:56:32.000 --> 00:56:38.000
+Which is about 4.2, I'm sorry, about 4.
+
+00:56:38.000 --> 00:56:42.000
+from the three, then I get below zero
+
+00:56:42.000 --> 00:56:44.000
+So
+
+00:56:44.000 --> 00:56:50.000
+So, yeah, that's 4.456 is the amount of stretch
+
+00:56:50.000 --> 00:56:55.000
+So, if I plot those in there, I see, okay, the first day I get four
+
+00:56:55.000 --> 00:57:01.000
+That's acceptable. It's above the what I'm expecting
+
+00:57:01.000 --> 00:57:08.000
+And then the next day, it falls below
+
+00:57:08.000 --> 00:57:10.000
+Almost three
+
+00:57:10.000 --> 00:57:21.000
+And I keep doing this, and I can see, obviously, what's happened here is that on day 7, I went out of bounds with my control limits
+
+00:57:21.000 --> 00:57:23.000
+So.
+
+00:57:23.000 --> 00:57:28.000
+This is the way that we use a chart, and what we're trying to do
+
+00:57:28.000 --> 00:57:37.000
+is anticipate that something may be going wrong, and so when we see that signal of something's going wrong in our chart
+
+00:57:37.000 --> 00:57:45.000
+Then we can stop our process and try to find what's the root cause that's driving this
+
+00:57:45.000 --> 00:57:50.000
+And we've talked about this before and this is Six Sigma. So
+
+00:57:50.000 --> 00:57:55.000
+You remember when we talked about in Sigma, remember represents standard deviation
+
+00:57:55.000 --> 00:57:58.000
+And when we talked about these
+
+00:57:58.000 --> 00:58:05.000
+Normal curves or these bell curves, which are really Gaussian distribution functions
+
+00:58:05.000 --> 00:58:07.000
+I had that bell shape to it
+
+00:58:07.000 --> 00:58:09.000
+And
+
+00:58:09.000 --> 00:58:12.000
+Remember, we said that
+
+00:58:12.000 --> 00:58:19.000
+When we go out and it's centered right on the mean, and if we move out
+
+00:58:19.000 --> 00:58:29.000
+the left and the right of the mean by one sigma, one standard deviation, and we look at the area under the curve, we would expect
+
+00:58:29.000 --> 00:58:35.000
+About 67% of the measurements to fall in that range.
+
+00:58:35.000 --> 00:58:43.000
+Because that's how much areas under the curve for one sigma each way. But then, remember, when we go to two sigma
+
+00:58:43.000 --> 00:58:46.000
+We get almost 90%
+
+00:58:46.000 --> 00:58:59.000
+And then if we go 3 sigma, we get even more. And so even when we're at 3 sigma, we're almost up to 99% of
+
+00:58:59.000 --> 00:59:05.000
+We expect all the values to fall within three sigma of the mean
+
+00:59:05.000 --> 00:59:10.000
+So the meaning of Six Sigma as a process, as
+
+00:59:10.000 --> 00:59:17.000
+The quality process means that we want to have the process so correct and so good
+
+00:59:17.000 --> 00:59:21.000
+that the likelihood of having an error
+
+00:59:21.000 --> 00:59:25.000
+Falls Six Sigmas away from the mean
+
+00:59:25.000 --> 00:59:35.000
+So that means that there's tiny, minuscule chance, if you do the actual calculation, that there could be a defect if that's our target for quality
+
+00:59:35.000 --> 00:59:41.000
+So Six Sigma really is basically saying we have a super high standard for quality
+
+00:59:41.000 --> 00:59:51.000
+In other words, the probability of a defect in this process is six standard deviations on either side of the beam
+
+00:59:51.000 --> 00:59:57.000
+So here's an example of Six Sigmas applied to misspelling
+
+00:59:57.000 --> 01:00:00.000
+And to give you an idea of how
+
+01:00:00.000 --> 01:00:03.000
+How high a standard it is
+
+01:00:03.000 --> 01:00:06.000
+So
+
+01:00:06.000 --> 01:00:14.000
+If we said that our standard was one sigma, one standard deviation
+
+01:00:14.000 --> 01:00:23.000
+Then what we would say is we could interpret this in terms of say a book or a library
+
+01:00:23.000 --> 01:00:25.000
+That
+
+01:00:25.000 --> 01:00:33.000
+We could have 170 misspelled words per page. That would be pretty bad. It'd be hard to read a book like that.
+
+01:00:33.000 --> 01:00:36.000
+On the other hand
+
+01:00:36.000 --> 01:00:39.000
+If we say that we want
+
+01:00:39.000 --> 01:00:46.000
+quality of 2 sigma. We don't… we want errors… errors in these books to fall outside of
+
+01:00:46.000 --> 01:00:52.000
+Two Sigma in probability
+
+01:00:52.000 --> 01:00:58.000
+But even at 2 Sigma, I could still have 25 misspelled words per page
+
+01:00:58.000 --> 01:01:01.000
+When I get to 3 sigma
+
+01:01:01.000 --> 01:01:07.000
+Now I'm up to hire a much higher closer to in the 90s
+
+01:01:07.000 --> 01:01:09.000
+Then
+
+01:01:09.000 --> 01:01:13.000
+But even for Three Sigma, I could expect
+
+01:01:13.000 --> 01:01:19.000
+There could be maybe around one or two words per page that are misspelled.
+
+01:01:19.000 --> 01:01:22.000
+But now when I get to 4 sigma
+
+01:01:22.000 --> 01:01:33.000
+I would say, well, to be at 4 Sigma, I could only have one word for every 30 pages about a chapter. I could have a misspelling, and I would still be within 4 sigma
+
+01:01:33.000 --> 01:01:35.000
+At Phi Sigma
+
+01:01:35.000 --> 01:01:49.000
+No, that's really strict. I would say I couldn't have but one misspelled word and a whole set of encyclopedias, for those of you who don't remember encyclopedias. It's a whole set of books from A to Z about knowledge
+
+01:01:49.000 --> 01:01:57.000
+But Six Sigma would demand this. Six Sigma would say, if I'm going to attain a quality of Six Sigma
+
+01:01:57.000 --> 01:02:00.000
+And I'm applying this to Ms. Spellings and books
+
+01:02:00.000 --> 01:02:09.000
+I could expect maybe one misspelled word in all the books in a small library. So that's a very, very high standard. Six Sigma
+
+01:02:09.000 --> 01:02:14.000
+It's a nice thing to accede to, but
+
+01:02:14.000 --> 01:02:17.000
+Very, very hard to attain
+
+01:02:17.000 --> 01:02:19.000
+Now
+
+01:02:19.000 --> 01:02:24.000
+If you remember when we talked about the TDQM process
+
+01:02:24.000 --> 01:02:30.000
+We said that it was a four-part cycle TDQM was, I'm going to define
+
+01:02:30.000 --> 01:02:35.000
+measure, analyze, and then implement
+
+01:02:35.000 --> 01:02:40.000
+To or make improvements, implement improvements
+
+01:02:40.000 --> 01:02:43.000
+And so
+
+01:02:43.000 --> 01:02:52.000
+The Six Sigma adopted the TDQM, but they added one on the end, which is kind of relevant to today's lecture
+
+01:02:52.000 --> 01:02:58.000
+And the thing that they added was
+
+01:02:58.000 --> 01:03:06.000
+Which is a control or a monitor on the process. So it's the starts off the same D stands for define the goal
+
+01:03:06.000 --> 01:03:09.000
+M measured the current situation
+
+01:03:09.000 --> 01:03:11.000
+They analyze
+
+01:03:11.000 --> 01:03:13.000
+The problems
+
+01:03:13.000 --> 01:03:21.000
+And then, it adds on, and while it may make improvement, but it adds on to control the process or monitor
+
+01:03:21.000 --> 01:03:26.000
+So Six Sigma owes a lot of its
+
+01:03:26.000 --> 01:03:31.000
+well-being to the MIT TDQM process
+
+01:03:31.000 --> 01:03:39.000
+So, finally, this time we reached it to the end, and hopefully we'll have a complete recording today.
+
+01:03:39.000 --> 01:03:44.000
+With that, are there any questions or comments about
+
+01:03:44.000 --> 01:03:46.000
+That's what we've covered
+
+01:03:46.000 --> 01:03:53.000
+Has anybody been able to get to their correct answers yet?
+
+01:03:53.000 --> 01:03:57.000
+I don't exist
+
+01:03:57.000 --> 01:03:59.000
+Is it a yes or no?
+
+01:03:59.000 --> 01:04:01.000
+I haven't tried
+
+01:04:01.000 --> 01:04:02.000
+Nope.
+
+01:04:02.000 --> 01:04:06.000
+Well, I turned it over to the Blackboard people. I couldn't solve
+
+01:04:06.000 --> 01:04:14.000
+And the Blackboard people are working on it. I haven't gotten anything back to say what's the problem
+
+01:04:14.000 --> 01:04:20.000
+If nothing else, I can just give you
+
+01:04:20.000 --> 01:04:21.000
+I don't know
+
+01:04:21.000 --> 01:04:24.000
+I'd like to give you the entire exam
+
+01:04:24.000 --> 01:04:30.000
+But I'll do something that can help you find your problems.
+
+01:04:30.000 --> 01:04:33.000
+And you give it away and it's going to be on the internet. You know that?
+
+01:04:33.000 --> 01:04:37.000
+Yeah, sure
+
+01:04:37.000 --> 01:04:39.000
+Everything, Dr.
+
+01:04:39.000 --> 01:04:41.000
+Yep.
+
+01:04:41.000 --> 01:04:47.000
+Yeah, I'm a little reluctant to do that. But anyway.
+
+01:04:47.000 --> 01:04:51.000
+Any questions about today?
+
+01:04:51.000 --> 01:04:52.000
+Nope.
+
+01:04:52.000 --> 01:04:58.000
+All right. If not, we'll pick up. Sabir, did you have something
+
+01:04:58.000 --> 01:04:59.000
+Thank you.
+
+01:04:59.000 --> 01:05:00.000
+Oh, no, okay
+
+01:05:00.000 --> 01:05:01.000
+Okay.
+
+01:05:01.000 --> 01:05:05.000
+All right, well thanks everybody for joining today. And we'll stop the recording, I think
+
+01:05:05.000 --> 01:05:07.000
+Thank you
+
+01:05:07.000 --> 01:05:10.000
+Thank you.
+

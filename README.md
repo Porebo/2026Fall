@@ -71,6 +71,18 @@ Principles of IQ uses `data/principles-of-iq-lectures.json` with the same shared
 | Research Methods (INFQ 72203) | `classes/research-methods/` | `home-research-methods.html` |
 | Master Thesis | `classes/master-thesis/` | `home-master-thesis.html` |
 
+## Search index
+
+`/search.html` is a client-side full-text search over class note pages (by section), vocabulary terms, Zoom transcripts (1-minute chunks), and lecture slide PDFs (per page, when `pdftotext` is installed). Every page gets a header search box and a Search icon in the activity bar via `scripts/site-nav.js`; press `/` to focus it.
+
+The index is a generated file, `scripts/search-index.js`. Rerun the build after adding or editing pages, transcripts, or slides:
+
+```powershell
+python scripts/build-search-index.py
+```
+
+It skips `archive/raw/`, `templates/`, `classes/Books/`, `classes/master-thesis/jarvis/`, and anything git ignores.
+
 ## Conventions
 
 - Meeting pages use `YYYY-MM-DD.html` where possible (e.g. `2026-08-25.html`) and live inside that week's folder (`w01/`, `w02/`, etc.) alongside any assignment/lab files for that week.

@@ -1,0 +1,1638 @@
+WEBVTT
+
+1
+00:00:02.250 --> 00:00:03.350
+John Talburt: Thank you.
+
+2
+00:00:04.590 --> 00:00:10.670
+John Talburt: And try to pick up pretty much where we left off, although,
+
+3
+00:00:11.380 --> 00:00:19.420
+John Talburt: I'm gonna back up slightly, but before I do that, I just want to let everybody know that you should have access to the correct answers
+
+4
+00:00:19.790 --> 00:00:23.029
+John Talburt: For the retake of the, midterm.
+
+5
+00:00:23.320 --> 00:00:25.380
+John Talburt: I don't know if any of you have tried that yet.
+
+6
+00:00:26.730 --> 00:00:29.989
+John Talburt: But I made that option available.
+
+7
+00:00:34.640 --> 00:00:41.530
+John Talburt: So, and also, You'll need these, the lectures today…
+
+8
+00:00:42.280 --> 00:00:47.500
+John Talburt: to help finish your homework assignment that I believe is due next Tuesday.
+
+9
+00:00:48.660 --> 00:00:52.950
+John Talburt: Excuse me, I believe there are a few questions on there about
+
+10
+00:00:54.260 --> 00:00:57.610
+John Talburt: Confidence intervals and, hypothesis testing.
+
+11
+00:00:57.760 --> 00:00:59.720
+John Talburt: That I wanted to cover today.
+
+12
+00:01:00.820 --> 00:01:03.349
+John Talburt: So with that, let's go ahead and get started.
+
+13
+00:01:04.150 --> 00:01:12.000
+John Talburt: I want to back up to the central limit there. I want to… want you to be sure you understand that, because it's such a powerful tool.
+
+14
+00:01:13.210 --> 00:01:17.630
+John Talburt: For statistics in general, and also for information and data quality.
+
+15
+00:01:18.570 --> 00:01:24.800
+John Talburt: And so, it makes this claim, and it gives us a way to calculate it. It says this.
+
+16
+00:01:25.160 --> 00:01:29.270
+John Talburt: Okay, if I've got a population of things.
+
+17
+00:01:30.140 --> 00:01:35.050
+John Talburt: that I believe are normally distributed. So, the example that we used last time
+
+18
+00:01:35.390 --> 00:01:38.840
+John Talburt: Was completion time for a data quality project.
+
+19
+00:01:39.240 --> 00:01:46.369
+John Talburt: So, I've figured out that this data quality, by doing an analysis of the task and so forth.
+
+20
+00:01:46.860 --> 00:01:54.359
+John Talburt: And following the critical path through the project, That if all goes well.
+
+21
+00:01:54.480 --> 00:01:59.660
+John Talburt: It should end… the project should be able to complete it in 10 days.
+
+22
+00:02:00.310 --> 00:02:05.680
+John Talburt: However, obviously, that's not an exact thing, because
+
+23
+00:02:05.830 --> 00:02:13.399
+John Talburt: things happen, right? Some tests take longer than they should have, some actually get done beforehand, and so…
+
+24
+00:02:13.650 --> 00:02:22.889
+John Talburt: But again, remember the example of the dartboard? It's like, well, we really expect it to be 10 days. That was our calculation.
+
+25
+00:02:23.010 --> 00:02:28.749
+John Talburt: And so, most of the… and if we repeated this project over and over many times.
+
+26
+00:02:29.080 --> 00:02:45.090
+John Talburt: Then we would expect that most of the completion times would come fairly close to 10 days, but occasionally, maybe they, you know, are way off, or they're 12 days, or 13 days, or 8 days, something like that.
+
+27
+00:02:45.300 --> 00:02:50.179
+John Talburt: So we can reasonably assume that this fits the qualification of
+
+28
+00:02:50.570 --> 00:02:55.829
+John Talburt: being normally distributed. In other words, we have a target that we're shooting for.
+
+29
+00:02:57.190 --> 00:03:06.510
+John Talburt: And we know we expect that there'll be some variation, but we expect most of the time that we get around what our expected completion time is, 10 days.
+
+30
+00:03:06.760 --> 00:03:10.979
+John Talburt: So that's the first part of the central limits. I need to be dealing with something
+
+31
+00:03:11.560 --> 00:03:14.010
+John Talburt: That I believe is normally distributed.
+
+32
+00:03:14.610 --> 00:03:15.490
+John Talburt: No.
+
+33
+00:03:16.190 --> 00:03:23.090
+John Talburt: If… if that's… if I'm willing to accept that assumption, then…
+
+34
+00:03:23.840 --> 00:03:26.949
+John Talburt: then how can I find out
+
+35
+00:03:27.390 --> 00:03:34.559
+John Talburt: These things with, about my normally distributed population by taking samples.
+
+36
+00:03:34.950 --> 00:03:42.930
+John Talburt: And so what? So in, what the central theorem says, Lemon theorem is that
+
+37
+00:03:43.510 --> 00:03:48.679
+John Talburt: That the… my estimates of population parameters
+
+38
+00:03:49.880 --> 00:03:52.229
+John Talburt: And this is what makes it so powerful.
+
+39
+00:03:52.900 --> 00:03:56.299
+John Talburt: It's not dependent on the size of the population.
+
+40
+00:03:59.930 --> 00:04:06.130
+John Talburt: It's dependent on the size of the sample.
+
+41
+00:04:07.190 --> 00:04:15.699
+John Talburt: And so this is something that misleads a lot of people. They say, oh, I'm… I'm trying to find out something about voter preferences.
+
+42
+00:04:16.200 --> 00:04:19.670
+John Talburt: For, you know, the country, 100 million people.
+
+43
+00:04:20.170 --> 00:04:26.659
+John Talburt: wow, if my population's 100 million, I need to take sample sizes of, you know, thousands.
+
+44
+00:04:26.850 --> 00:04:28.419
+John Talburt: But that's not true.
+
+45
+00:04:28.990 --> 00:04:31.380
+John Talburt: What's true is that
+
+46
+00:04:31.970 --> 00:04:39.360
+John Talburt: the error that I expect between what I find in a sample and what is in the population
+
+47
+00:04:40.860 --> 00:04:43.889
+John Talburt: Varies by the size of the sample.
+
+48
+00:04:44.560 --> 00:04:53.469
+John Talburt: And here's the formula. The formula is I need the standard deviation of the population, and I divide it by the square root of the sample size.
+
+49
+00:04:53.930 --> 00:04:58.019
+John Talburt: And what that gives me is a way to measure
+
+50
+00:04:58.170 --> 00:05:06.889
+John Talburt: the difference between what I find in the sample and what is out in the population. And so it didn't depend at all on the size of the population.
+
+51
+00:05:07.290 --> 00:05:13.639
+John Talburt: It only depended on the size of the sample. So that's what makes the central limit theorem so powerful.
+
+52
+00:05:14.530 --> 00:05:20.659
+John Talburt: So, in pictorial form, it looks like this. I've got some normally distributed population.
+
+53
+00:05:21.740 --> 00:05:29.830
+John Talburt: say, these voters that I'm trying to poll, And so, I've got,
+
+54
+00:05:30.210 --> 00:05:36.430
+John Talburt: Normally distributed population that has a certain standard deviation, certain spread to it.
+
+55
+00:05:37.650 --> 00:05:46.620
+John Talburt: And then, what happens is, if I start taking samples, then I get this.
+
+56
+00:05:47.530 --> 00:05:56.520
+John Talburt: So what the central limit theorem says is, I've got a normally distributed population with a certain, spread to it, a certain standard deviation.
+
+57
+00:05:56.980 --> 00:06:03.319
+John Talburt: then… when I start taking samples, the samples…
+
+58
+00:06:04.110 --> 00:06:11.510
+John Talburt: form… the statistic, the sample statistics, in this case, say, the mean. The mean of the samples
+
+59
+00:06:11.680 --> 00:06:15.210
+John Talburt: that I take of a certain size, a fixed size.
+
+60
+00:06:15.500 --> 00:06:22.789
+John Talburt: will also form a normal distribution. But what I find is that that normal distribution
+
+61
+00:06:22.930 --> 00:06:25.619
+John Talburt: is less dispersed. In other words.
+
+62
+00:06:25.750 --> 00:06:33.559
+John Talburt: The… the dispersion, that is, the standard deviation of the sample distribution.
+
+63
+00:06:34.150 --> 00:06:42.349
+John Talburt: Is smaller than… the standard deviation of the full population. And how much smaller is it?
+
+64
+00:06:42.550 --> 00:06:49.949
+John Talburt: Well, it's smaller by… Dividing by the square root of the, the sample size.
+
+65
+00:06:50.080 --> 00:06:56.740
+John Talburt: So to make it easy, suppose that I'm, taking sample sizes of 100,
+
+66
+00:06:57.470 --> 00:07:01.059
+John Talburt: So that square root of 100 is going to be 10.
+
+67
+00:07:01.410 --> 00:07:07.220
+John Talburt: So, what it tells me is that if I go out in this normally distributed population.
+
+68
+00:07:07.390 --> 00:07:13.130
+John Talburt: And I pulled a sample at random, of size 100, then…
+
+69
+00:07:13.520 --> 00:07:19.380
+John Talburt: What I can expect is that the… the standard deviation
+
+70
+00:07:21.230 --> 00:07:29.290
+John Talburt: that I get from, of… for the sample distribution, It's gonna be the…
+
+71
+00:07:30.270 --> 00:07:44.430
+John Talburt: the standard deviation of the full population divided by 10, or 1 tenth of that. So that makes my sampling normal distribution very slim and narrow like that. So how do I use that? Well.
+
+72
+00:07:44.730 --> 00:07:49.370
+John Talburt: Remember, what, what, let me skip this for a second.
+
+73
+00:07:51.010 --> 00:07:55.719
+John Talburt: And remember, For a… for a normal distribution.
+
+74
+00:07:56.160 --> 00:08:03.720
+John Talburt: then I can… what it's telling me is the area under the curve for a certain interval tells me the probabilities.
+
+75
+00:08:04.430 --> 00:08:09.190
+John Talburt: And so, without doing any adjustment at all.
+
+76
+00:08:09.720 --> 00:08:14.140
+John Talburt: If I look at a standard… I'm sorry, at a normal distribution.
+
+77
+00:08:14.410 --> 00:08:26.150
+John Talburt: and I look and take a standard deviation of one, in other words, one full standard deviation on either side. I take an interval that's…
+
+78
+00:08:26.520 --> 00:08:38.289
+John Talburt: that's the negative of the standard deviation, and an interval that's the plus of one standard. In other words, I'm looking at whole number products of the standard deviation.
+
+79
+00:08:38.530 --> 00:08:42.980
+John Talburt: If I go one deviation… standard deviation on either side of the mean.
+
+80
+00:08:43.490 --> 00:08:48.620
+John Talburt: Then, by definition, by the way the formula for normal distribution works.
+
+81
+00:08:48.940 --> 00:08:57.670
+John Talburt: Then that probability, the probability of being within one standard deviation of the mean, It's 68.27%.
+
+82
+00:08:59.260 --> 00:09:02.710
+John Talburt: If I go to two standard deviations from the mean.
+
+83
+00:09:03.060 --> 00:09:10.670
+John Talburt: Then the area under that curve, the probability there of that interval, the falling in that interval.
+
+84
+00:09:11.110 --> 00:09:16.080
+John Talburt: is a little over 95%. It's 95.45%.
+
+85
+00:09:16.490 --> 00:09:19.230
+John Talburt: And if I go 3 standard deviations.
+
+86
+00:09:19.550 --> 00:09:29.049
+John Talburt: then the probability, that I've enclosed, the probability of 99.73%. So, what that means is that
+
+87
+00:09:29.230 --> 00:09:32.269
+John Talburt: The tails that go out to the right and the left.
+
+88
+00:09:32.420 --> 00:09:36.040
+John Talburt: are very small, very, very close to the x-axis.
+
+89
+00:09:36.450 --> 00:09:43.420
+John Talburt: So, that interval, if I took a sample,
+
+90
+00:09:43.630 --> 00:09:52.379
+John Talburt: that had that standard deviation, in other words, the standard deviation of the population divided by the square root of N, the size of my sample.
+
+91
+00:09:52.800 --> 00:10:01.450
+John Talburt: and I took the mean of that, then I can be, you know, 99.73% confident.
+
+92
+00:10:01.570 --> 00:10:04.849
+John Talburt: That the mean of that sample is,
+
+93
+00:10:05.060 --> 00:10:12.110
+John Talburt: That the mean of the population is in that… is in that, that spread of the sample.
+
+94
+00:10:12.960 --> 00:10:15.710
+John Talburt: So… What do I mean by that?
+
+95
+00:10:16.080 --> 00:10:18.140
+John Talburt: Well, so first of all.
+
+96
+00:10:18.320 --> 00:10:34.929
+John Talburt: when I'm doing analysis, I don't like to use these. In other words, I don't like to use these odd number percentages, 68.2795. I want to use… instead of round numbers for the standard deviation, 2 standard deviations, 3 standard deviations.
+
+97
+00:10:35.110 --> 00:10:40.560
+John Talburt: What I would rather do is change the multiplier of the standard deviation
+
+98
+00:10:40.760 --> 00:10:48.310
+John Talburt: So that the shaded area, the probabilities fall on even numbers, like 90, 95%, 99%.
+
+99
+00:10:48.410 --> 00:10:55.940
+John Talburt: So I adjust them a little bit. So, for example, one that I really like, or would like to have, is 90%.
+
+100
+00:10:56.070 --> 00:11:07.699
+John Talburt: Well, I can see that 90% is going to fall somewhere between 1 and 2 times the standard deviation. 2 times the standard deviation gives me 95%,
+
+101
+00:11:07.940 --> 00:11:26.089
+John Talburt: And that's too high. And one standard deviation gives me 68%, which is too low. So I need a number between 1 and 2 that gives me… the interval under there would be exactly 90%. And so here's what they are. So these are kind of magic numbers that you need to remember.
+
+102
+00:11:26.560 --> 00:11:29.139
+John Talburt: So we've already seen, if I go,
+
+103
+00:11:29.430 --> 00:11:40.309
+John Talburt: one standard deviation, and now we're calling them, for reasons I'll talk about later, we'll call these interval coefficients. In other words, they're forming an interval around the mean.
+
+104
+00:11:41.900 --> 00:11:50.329
+John Talburt: So if I go one standard deviation either side of the mean, that encloses 68.27%. So here's the number I'm looking for.
+
+105
+00:11:50.550 --> 00:11:54.270
+John Talburt: The number I'm looking for is 1.645.
+
+106
+00:11:54.560 --> 00:12:10.229
+John Talburt: If I… if I multiply the standard deviation of that sample distribution by 1.645, the area under the curve that I get is exactly 90%. So you can see it falls between 1 and 2.
+
+107
+00:12:10.470 --> 00:12:23.379
+John Talburt: I was already close to 95%, but a little over when I had 2. So I just need to back off of 2 a little bit to get exactly 95%. And the number is 1.96.
+
+108
+00:12:23.850 --> 00:12:29.639
+John Talburt: And, similarly, I was very close to 99% already at 3.
+
+109
+00:12:31.140 --> 00:12:39.639
+John Talburt: But I was quite a bit over… well, somewhat over, so I need to back down to 2.5A to get a 99%.
+
+110
+00:12:39.740 --> 00:12:43.680
+John Talburt: An interval that then closes 99% of the probability.
+
+111
+00:12:44.000 --> 00:12:47.090
+John Talburt: So those numbers, we need to remember.
+
+112
+00:12:47.230 --> 00:12:56.060
+John Talburt: 1.645 for 90%, 1.96 for 95%, and 2.58 for 99%.
+
+113
+00:12:57.640 --> 00:13:00.410
+John Talburt: So, so all we're saying here is this.
+
+114
+00:13:01.580 --> 00:13:07.400
+John Talburt: that if I take samples,
+
+115
+00:13:08.340 --> 00:13:12.900
+John Talburt: And… and I'm trying to figure out, from the samples.
+
+116
+00:13:13.120 --> 00:13:15.880
+John Talburt: What is the mean of my population?
+
+117
+00:13:17.320 --> 00:13:24.829
+John Talburt: Then, if my sample's size, I calculate this interval coefficient.
+
+118
+00:13:25.080 --> 00:13:30.270
+John Talburt: And we're calling it SE, or the standard error. In other words, how much off
+
+119
+00:13:30.480 --> 00:13:37.649
+John Talburt: For a given sample size, is the sample statistic from what I'm looking for in the population.
+
+120
+00:13:38.210 --> 00:13:50.660
+John Talburt: And so… so I form an interval that's… that's, in this case, I want to use an interval that's 1.96, because that gives me 95% confidence.
+
+121
+00:13:50.930 --> 00:14:01.950
+John Talburt: So, the way to look at it pictorially is, if I take these samples over and over again, you can see that most of the time, actually 95% of the time.
+
+122
+00:14:02.420 --> 00:14:08.159
+John Talburt: The… the mean of the sample Is within that interval.
+
+123
+00:14:08.950 --> 00:14:12.409
+John Talburt: In other words, that dotted red line is the…
+
+124
+00:14:12.690 --> 00:14:16.589
+John Talburt: is the mean… the true mean of the population, which I don't know.
+
+125
+00:14:16.860 --> 00:14:20.890
+John Talburt: But what I do know is that 95% of the time.
+
+126
+00:14:21.090 --> 00:14:28.729
+John Talburt: the mean of the population will be within that interval. It won't necessarily be the mean of that sample, but it'll be the…
+
+127
+00:14:29.040 --> 00:14:33.450
+John Talburt: Within that… the value will be within that range.
+
+128
+00:14:33.660 --> 00:14:38.629
+John Talburt: That, is on either side of the sample mean.
+
+129
+00:14:39.040 --> 00:14:41.149
+John Talburt: I know that it's gonna be in there.
+
+130
+00:14:41.530 --> 00:14:46.079
+John Talburt: So, only 5% of the time would I draw a sample
+
+131
+00:14:46.460 --> 00:14:50.159
+John Talburt: Where its mean is not within that interval.
+
+132
+00:14:52.920 --> 00:14:59.900
+John Talburt: So, that's what gives me the… that I use, and this is what allows me to build confidence intervals.
+
+133
+00:15:00.800 --> 00:15:07.760
+John Talburt: So, so in… so what we're trying to do is estimate the population parameter
+
+134
+00:15:08.190 --> 00:15:12.020
+John Talburt: Given by two numbers, an upper bound and a lower bound.
+
+135
+00:15:12.180 --> 00:15:20.650
+John Talburt: Which… in which we believe that the population parameter lies, so we can't… Again, for large populations.
+
+136
+00:15:21.100 --> 00:15:36.429
+John Talburt: We don't know what the actual mean is for that population, but I can capture it and know that most of the time, and by most, I mean my choice, 90%, 95, or 99% of the time.
+
+137
+00:15:36.550 --> 00:15:41.869
+John Talburt: that even though I don't know exactly what it is, I know what its upper and lower bound is.
+
+138
+00:15:42.120 --> 00:15:50.999
+John Talburt: I know that it can't… that most… that 95% of the time, it won't be below that lower bound, and it won't be above the upper bound.
+
+139
+00:15:51.780 --> 00:15:58.989
+John Talburt: So there's two variabilities here. Again, the population parameter is unknown. Say, we're talking about the mean.
+
+140
+00:15:59.690 --> 00:16:01.260
+John Talburt: then,
+
+141
+00:16:01.990 --> 00:16:09.950
+John Talburt: there's two variables here. I can say that… I can't say exactly what it is, but I can say that it's within a range
+
+142
+00:16:10.210 --> 00:16:13.330
+John Talburt: But I can only say that it's within that range.
+
+143
+00:16:13.790 --> 00:16:18.119
+John Talburt: Certain percent of the time, 90, 95, or 99% of the time.
+
+144
+00:16:19.020 --> 00:16:22.210
+John Talburt: So, so confidence intervals are very helpful.
+
+145
+00:16:23.880 --> 00:16:31.090
+John Talburt: And they're kind of like tolerance limits in data quality, right? We have certain tolerance… we want a certain percentage of
+
+146
+00:16:31.350 --> 00:16:36.200
+John Talburt: Not to exceed a certain percentage of missing values or inconsistent values.
+
+147
+00:16:36.870 --> 00:16:43.680
+John Talburt: So, again, 95% confidence implies that
+
+148
+00:16:43.810 --> 00:16:47.400
+John Talburt: 95% of the time, I'm… I will catch
+
+149
+00:16:47.660 --> 00:16:51.459
+John Talburt: the parameter I'm looking for in my, interval.
+
+150
+00:16:53.190 --> 00:17:07.139
+John Talburt: So, it's pretty easy to calculate them. All I do is, the interval that I'm looking for is the estimate that I get from the sample. So, say I'm taking a sample, and I'm interested in the mean of the population, which I don't know.
+
+151
+00:17:07.569 --> 00:17:11.209
+John Talburt: Then I look at the mean of the sample.
+
+152
+00:17:11.670 --> 00:17:17.840
+John Talburt: And again, I know that mean is not exactly the same as the mean of the population, but…
+
+153
+00:17:18.010 --> 00:17:20.820
+John Talburt: I can say with a certain confidence.
+
+154
+00:17:20.990 --> 00:17:24.709
+John Talburt: That it's on… it's within… it's within…
+
+155
+00:17:25.069 --> 00:17:35.799
+John Talburt: that interval that I formed by adding the standard error times this interval coefficient, and subtracting the interval coefficient times that error.
+
+156
+00:17:35.900 --> 00:17:46.209
+John Talburt: And so, so, mathematically, it looks like that, but it's really very simple. Remember that… that the,
+
+157
+00:17:46.390 --> 00:17:58.480
+John Talburt: Sigma is the standard deviation, n is the sample size, and the interval coefficient, I see as the interval coefficient, is one of those magic numbers, so it depends on what confidence I want.
+
+158
+00:17:58.770 --> 00:18:03.060
+John Talburt: If I want, 90%, I'm gonna use 1.56.
+
+159
+00:18:03.370 --> 00:18:12.479
+John Talburt: No, 1.58. And then, if it's the 99% that I want, it'll be 1.96, and so forth.
+
+160
+00:18:12.650 --> 00:18:16.650
+John Talburt: So the interval coefficient is what confidence that I want?
+
+161
+00:18:17.210 --> 00:18:20.399
+John Talburt: The sigma divided by the square root of n
+
+162
+00:18:20.530 --> 00:18:24.550
+John Talburt: Is the error, the interval,
+
+163
+00:18:25.130 --> 00:18:34.760
+John Talburt: the error associated with that size of a sample, and I subtract it from the sample. Remember, X bar is the sample mean.
+
+164
+00:18:35.370 --> 00:18:41.470
+John Talburt: So, I subtract that number from the sample mean and add it to the sample mean, that gives me an interval.
+
+165
+00:18:42.000 --> 00:18:48.400
+John Talburt: So the interval coefficient is… I choose depends on what confidence level that I want.
+
+166
+00:18:48.630 --> 00:18:51.370
+John Talburt: And you can see, it's a trade-off, right?
+
+167
+00:18:51.650 --> 00:18:56.690
+John Talburt: Because if I want more confidence that the mean is in that interval.
+
+168
+00:18:56.860 --> 00:19:00.589
+John Talburt: Say I want to go with, 99%,
+
+169
+00:19:02.410 --> 00:19:09.790
+John Talburt: the interval coefficient for 99% is much bigger, right? It's 2.5A, and…
+
+170
+00:19:10.380 --> 00:19:19.270
+John Talburt: That means the interval is wider, so to have more confidence that the population mean is within my interval sample interval.
+
+171
+00:19:19.870 --> 00:19:28.409
+John Talburt: I have to spread the interval out farther, which means there's more uncertainty about what the exact value of the population mean is.
+
+172
+00:19:29.350 --> 00:19:36.250
+John Talburt: the lower the confidence, then I can, you know, have a shorter interval. So, again, like everything, it's a trade-off.
+
+173
+00:19:37.540 --> 00:19:45.449
+John Talburt: Now, here's the other big thing. In all of these, we've been saying, well, the error of the sampling
+
+174
+00:19:45.740 --> 00:19:52.940
+John Talburt: is found by taking the standard deviation of the population divided by the square root of the sample size. But again.
+
+175
+00:19:53.120 --> 00:19:58.809
+John Talburt: We don't know what the standard deviation of this population is. We don't…
+
+176
+00:19:58.960 --> 00:20:03.850
+John Talburt: If we knew that, we would be… And Clover, because
+
+177
+00:20:04.060 --> 00:20:09.490
+John Talburt: What we're looking for are those population parameters, which we don't know.
+
+178
+00:20:09.740 --> 00:20:14.300
+John Talburt: So, really, in realistic terms, instead, what we do
+
+179
+00:20:14.600 --> 00:20:18.859
+John Talburt: Is that we estimate the standard deviation of the population
+
+180
+00:20:18.970 --> 00:20:26.380
+John Talburt: by using the standard deviation of the sample. So, the sample is really all we know and all we can calculate with.
+
+181
+00:20:26.590 --> 00:20:33.499
+John Talburt: However, the caveat is that we need to be sure that our sample size is greater than 30.
+
+182
+00:20:33.870 --> 00:20:41.550
+John Talburt: To make this assumption, That the sample standard deviation is very close to the population standard deviation.
+
+183
+00:20:43.840 --> 00:20:45.970
+John Talburt: So in this case, really then.
+
+184
+00:20:46.530 --> 00:20:49.709
+John Talburt: The standard error of the sample
+
+185
+00:20:49.940 --> 00:20:55.099
+John Talburt: Is the sample standard deviation divided by the square root of the sample size.
+
+186
+00:20:55.780 --> 00:21:04.549
+John Talburt: So… so we, again, we don't really know what the standard deviation of the population is, so this is, what we do in practice.
+
+187
+00:21:06.170 --> 00:21:13.350
+John Talburt: Alright, and then, we've talked about z-score before, And so,
+
+188
+00:21:14.560 --> 00:21:20.530
+John Talburt: Again, if we're working with a sample size that's 30 or greater,
+
+189
+00:21:20.710 --> 00:21:23.759
+John Talburt: And then the population standard deviation
+
+190
+00:21:23.890 --> 00:21:27.599
+John Talburt: Can be estimated by the sample standard deviation.
+
+191
+00:21:28.260 --> 00:21:33.630
+John Talburt: And the sampling distribution of this statistic is approximately normal.
+
+192
+00:21:35.770 --> 00:21:43.150
+John Talburt: then the interval coefficient is the z-score, Of the standard deviation units.
+
+193
+00:21:43.760 --> 00:21:48.559
+John Talburt: And again, it depends on the confidence level. And so again, let me go back to that.
+
+194
+00:21:51.930 --> 00:21:52.990
+John Talburt: table.
+
+195
+00:21:53.260 --> 00:21:54.820
+John Talburt: The magic numbers.
+
+196
+00:21:58.470 --> 00:22:05.110
+John Talburt: These are the magic numbers. For 90%, my interval coefficient needs to be 1.645.
+
+197
+00:22:05.260 --> 00:22:08.100
+John Talburt: For 95%, 1.96.
+
+198
+00:22:08.230 --> 00:22:11.200
+John Talburt: And for 99%, 2.58.
+
+199
+00:22:13.860 --> 00:22:16.599
+John Talburt: Okay, so let's look at an example here.
+
+200
+00:22:20.470 --> 00:22:27.329
+John Talburt: So, time required to complete a quality check is normally distributed with a standard deviation of 2 minutes.
+
+201
+00:22:28.730 --> 00:22:33.570
+John Talburt: If a sample of 100 checks has a mean of 10.5 minutes.
+
+202
+00:22:34.030 --> 00:22:40.530
+John Talburt: then what would be a 95% confidence interval? So what are we asking here? We're saying if we take
+
+203
+00:22:41.360 --> 00:22:44.180
+John Talburt: Sample of size 100.
+
+204
+00:22:45.970 --> 00:22:48.990
+John Talburt: And we find that its mean is 10.5.
+
+205
+00:22:49.830 --> 00:22:52.600
+John Talburt: Then, what we really want to know is.
+
+206
+00:22:53.160 --> 00:22:57.839
+John Talburt: what interval around 10.5? In other words, that's the mean of the sample.
+
+207
+00:22:58.760 --> 00:23:06.309
+John Talburt: has a 95% chance of containing the mean of the population. We don't know the mean of the population.
+
+208
+00:23:06.750 --> 00:23:10.109
+John Talburt: So how do we… we just calculate that interval.
+
+209
+00:23:10.410 --> 00:23:16.220
+John Talburt: So, the mean of the interval is 10.5, again…
+
+210
+00:23:17.380 --> 00:23:25.789
+John Talburt: the sigma here really represents the standard deviation population, but we don't know that. Let's just say that that's the standard deviation of the sample.
+
+211
+00:23:26.330 --> 00:23:32.070
+John Talburt: We know that the 95% interval confidence, I mean.
+
+212
+00:23:32.820 --> 00:23:43.250
+John Talburt: To have 95% confidence in the interval, we need to use the interval coefficient of 1.96. So we just take the mean, 10.5,
+
+213
+00:23:43.930 --> 00:23:52.560
+John Talburt: Well, first of all, we calculate the standard error. So we take the standard deviation divided by the square root of the sample size.
+
+214
+00:23:52.970 --> 00:23:56.629
+John Talburt: Which is, gonna give us 0.2 because of the…
+
+215
+00:23:56.780 --> 00:24:02.369
+John Talburt: Sample square root of 100 would be 10, so we have 2 divided by 10, which is 2 tenths.
+
+216
+00:24:03.310 --> 00:24:08.209
+John Talburt: Then, we multiply that by our interval coefficient.
+
+217
+00:24:08.540 --> 00:24:13.109
+John Talburt: So our interval coefficient for 95% is 1.96.
+
+218
+00:24:13.620 --> 00:24:27.369
+John Talburt: So we take 0.2, we multiply it by 1.96, we get 0.392. Now, what we want to do is build our interval on either side of the sample mean. So the sample mean was 10.5.
+
+219
+00:24:27.770 --> 00:24:34.009
+John Talburt: So we subtract 3.392 from the sample mean, and we add it
+
+220
+00:24:34.190 --> 00:24:39.510
+John Talburt: And that gives us the interval. So the interval is 10.108.
+
+221
+00:24:39.740 --> 00:24:42.430
+John Talburt: To 10.892.
+
+222
+00:24:42.670 --> 00:24:44.270
+John Talburt: So what does that tell us?
+
+223
+00:24:45.390 --> 00:24:50.959
+John Talburt: All it tells us is that for this population of quality checks.
+
+224
+00:24:51.440 --> 00:25:00.790
+John Talburt: the mean, the average time for the entire population. We don't know exactly what it is, but we do know that 95% of the time.
+
+225
+00:25:01.150 --> 00:25:07.799
+John Talburt: The mean of that population will fall between 10.108 and 10.892.
+
+226
+00:25:08.950 --> 00:25:15.990
+John Talburt: So that's one reason we call it a confidence interval. It has a confidence value, 95% associated with it.
+
+227
+00:25:16.170 --> 00:25:23.100
+John Talburt: And again, we know that the popula… mu, which stands for the mean of the entire population.
+
+228
+00:25:23.460 --> 00:25:28.989
+John Talburt: We don't know exactly what it is, but we know roughly what it is, and it's within that interval.
+
+229
+00:25:29.250 --> 00:25:31.859
+John Talburt: 95% of the time, meaning
+
+230
+00:25:32.130 --> 00:25:46.669
+John Talburt: that 5% of the time, we could be wrong. It could be outside of that, but 95%. So again, when we're dealing with probability and statistics, we can only have a certain probability or confidence. We can't know for certain.
+
+231
+00:25:48.280 --> 00:25:50.990
+John Talburt: And, by the way, you can,
+
+232
+00:25:51.510 --> 00:25:59.330
+John Talburt: get this confidence value by, again, using Excel. There's a function called confidence.
+
+233
+00:25:59.580 --> 00:26:03.389
+John Talburt: And you put in, and something you'll notice about this.
+
+234
+00:26:05.520 --> 00:26:10.360
+John Talburt: Again, statistics is kind of weird. They have their own ways of doing things, like…
+
+235
+00:26:10.680 --> 00:26:16.610
+John Talburt: You know, using Greek letters for population parameters and Latin letters for sample statistics.
+
+236
+00:26:17.910 --> 00:26:23.489
+John Talburt: Another thing they do is, when you're talking about For the confidence intervals.
+
+237
+00:26:24.550 --> 00:26:34.320
+John Talburt: The interval coefficients That we get for certain… that we talk about the confidence values in…
+
+238
+00:26:34.420 --> 00:26:38.229
+John Talburt: 95% of being right.
+
+239
+00:26:38.380 --> 00:26:46.690
+John Talburt: In other words… In this example, we have a 95% confidence that we would be correct
+
+240
+00:26:47.080 --> 00:26:50.980
+John Talburt: To say that, the main…
+
+241
+00:26:51.910 --> 00:26:55.049
+John Talburt: the population mean falls in that interval, so…
+
+242
+00:26:56.160 --> 00:27:00.979
+John Talburt: So, at confidence intervals, we express the confidence, and confidence in being correct.
+
+243
+00:27:01.790 --> 00:27:09.760
+John Talburt: But when we… Talk about, and what you're gonna talk about later, hypothesis testing, which we use a lot.
+
+244
+00:27:10.760 --> 00:27:18.320
+John Talburt: There, instead of talking about the percentage that we would be right, we talk about what's the percentage that we could be wrong.
+
+245
+00:27:18.960 --> 00:27:26.140
+John Talburt: So that comes into play in this Excel function. So instead of putting 95.95 in the function.
+
+246
+00:27:26.570 --> 00:27:34.659
+John Talburt: We put, .05, which… 95% chance we'd be correct, 5% chance we're wrong.
+
+247
+00:27:35.790 --> 00:27:39.250
+John Talburt: And then we put in our standard deviation and our sample size.
+
+248
+00:27:39.730 --> 00:27:43.340
+John Talburt: And that should give us our number, 0.392.
+
+249
+00:27:43.530 --> 00:27:49.520
+John Talburt: Which is the interval Value that we need to add and subtract from the sample mean.
+
+250
+00:27:52.720 --> 00:27:58.499
+John Talburt: So, that's how we form a confidence interval. We take a sample, we know what size the sample is.
+
+251
+00:27:59.210 --> 00:28:11.269
+John Talburt: And then we calculate the standard error. The standard error is the standard deviation, but we're gonna have to use, unless we're given the standard deviation of the population, which we…
+
+252
+00:28:11.410 --> 00:28:12.990
+John Talburt: Generally don't know.
+
+253
+00:28:13.460 --> 00:28:17.339
+John Talburt: Instead, we should use… sigma should be the,
+
+254
+00:28:18.040 --> 00:28:25.529
+John Talburt: the standard deviation of the sample. But in any case, we take that standard deviation, we divide it by the square root of the sample size.
+
+255
+00:28:25.850 --> 00:28:27.879
+John Talburt: And that's our standard error.
+
+256
+00:28:28.010 --> 00:28:34.360
+John Talburt: Then, to get our confidence value, we take the standard error and multiply it by one of these magic numbers.
+
+257
+00:28:34.510 --> 00:28:38.710
+John Talburt: If we want 95%, the magic number is 1.96.
+
+258
+00:28:38.930 --> 00:28:43.560
+John Talburt: If we want 99%, it would be 2.58, and so forth.
+
+259
+00:28:44.420 --> 00:28:53.250
+John Talburt: So, then we add and subtract that number, From the mean of the Sample.
+
+260
+00:28:53.570 --> 00:29:00.470
+John Talburt: And we can say, then, with whatever confidence we used in our coefficients, like in this case, 95%,
+
+261
+00:29:00.770 --> 00:29:05.639
+John Talburt: We can say that the population mean is between those two numbers.
+
+262
+00:29:05.910 --> 00:29:09.750
+John Talburt: 95% of the time. We can be 95% confident
+
+263
+00:29:09.910 --> 00:29:14.350
+John Talburt: We know the range of the sample mean.
+
+264
+00:29:16.720 --> 00:29:25.490
+John Talburt: Now, hypothesis testing, we actually saw, an example of this when we first started this, about the candles.
+
+265
+00:29:25.640 --> 00:29:32.120
+John Talburt: And this is where it's used most. For example, if you're doing medical, Trials where you're testing
+
+266
+00:29:32.610 --> 00:29:40.490
+John Talburt: Some new drug, and you want to know how effective it is, and you have a certain sample of patients, or at least participants.
+
+267
+00:29:40.750 --> 00:29:46.440
+John Talburt: That are taking this drug, and you have some that are taking the drug, and some that are taking a placebo.
+
+268
+00:29:46.940 --> 00:29:49.960
+John Talburt: Then this is where hypothesis testing comes in.
+
+269
+00:29:50.100 --> 00:29:54.870
+John Talburt: Because here, Generally, we're trying to make a claim
+
+270
+00:29:54.990 --> 00:30:02.419
+John Talburt: And then we're taking a sample out of a population to try to support that claim, or deny that claim.
+
+271
+00:30:02.960 --> 00:30:07.129
+John Talburt: So, for example, in the medical example, it would be… the claim is.
+
+272
+00:30:07.370 --> 00:30:13.560
+John Talburt: That this drug that we're testing significantly
+
+273
+00:30:13.980 --> 00:30:20.720
+John Talburt: Helps relieve a certain condition, or a certain disease, or a certain problem that people have.
+
+274
+00:30:21.550 --> 00:30:27.660
+John Talburt: And so our claim is that, you know, this, this, This drug is helping.
+
+275
+00:30:27.800 --> 00:30:32.890
+John Talburt: And… but the counterclaim would be that, no, it's just…
+
+276
+00:30:33.000 --> 00:30:36.930
+John Talburt: Would be falling within the range of normal variation.
+
+277
+00:30:37.300 --> 00:30:45.000
+John Talburt: So, is the variation that we see in the outcomes for patients in this trial Significant enough that
+
+278
+00:30:45.300 --> 00:30:56.909
+John Talburt: We can say, and so, so again, we can't know for sure, but typically for, like, things like a drug, we would want to be, 99%.
+
+279
+00:30:57.440 --> 00:31:03.500
+John Talburt: We would… our… our… we… we would want to know that
+
+280
+00:31:04.270 --> 00:31:13.079
+John Talburt: That the test results, the mean value that we get from a sample, the sample of patients that we're testing.
+
+281
+00:31:13.670 --> 00:31:23.720
+John Talburt: the, that, that we have 99% confidence that, it's, it's helping.
+
+282
+00:31:24.360 --> 00:31:34.889
+John Talburt: So, the null hypothesis is a hypothesis or a claim that's being tested, and then there's an alternate hypothesis that it's not the null hypothesis, that it's not what we want.
+
+283
+00:31:35.160 --> 00:31:40.299
+John Talburt: So let's look at an example. This might be more… this is more of a financial example.
+
+284
+00:31:41.350 --> 00:31:43.619
+John Talburt: So, we've got an auditor.
+
+285
+00:31:43.990 --> 00:31:54.689
+John Talburt: And so, hypothesis testing starts off with the claim. Like, in this case, the claim is the average accounts receivable balance for this company is $500.
+
+286
+00:31:55.980 --> 00:32:03.819
+John Talburt: But here, what we're saying is that since he's an auditor, he doesn't have time to go out and collect all the accounts receivable
+
+287
+00:32:04.190 --> 00:32:09.360
+John Talburt: For so many years, Or whatever, and go in and do a calculation.
+
+288
+00:32:09.520 --> 00:32:12.780
+John Talburt: So he's gonna do it based on a sample.
+
+289
+00:32:13.890 --> 00:32:15.330
+John Talburt: So,
+
+290
+00:32:16.040 --> 00:32:26.000
+John Talburt: The, and again, this is kind of artificial, the standard deviation is known to be $50, but again, generally, we don't know that. We use it from the sample.
+
+291
+00:32:26.640 --> 00:32:31.440
+John Talburt: And so now, the significance of the test should be 5%.
+
+292
+00:32:31.650 --> 00:32:40.829
+John Talburt: In other words, only a… there's only a 5% chance that we're wrong, which would be another way of saying that it's a 95%
+
+293
+00:32:40.940 --> 00:32:44.139
+John Talburt: chance that we're right. Our estimate…
+
+294
+00:32:44.270 --> 00:32:50.709
+John Talburt: In other words, we want to be 95% confident that our estimate of $500 is right.
+
+295
+00:32:50.850 --> 00:32:52.610
+John Talburt: And only a 500.
+
+296
+00:32:52.720 --> 00:32:56.460
+John Talburt: I'm sorry, only 5% probability that it would be wrong.
+
+297
+00:32:56.650 --> 00:33:06.380
+John Talburt: So how do we do So our hypothesis is that population mean is Mu is $500.
+
+298
+00:33:06.530 --> 00:33:08.640
+John Talburt: The alternate is that it's not.
+
+299
+00:33:09.530 --> 00:33:11.070
+John Talburt: So we do a test.
+
+300
+00:33:11.420 --> 00:33:14.290
+John Talburt: So we're gonna pull out 49 accounts.
+
+301
+00:33:14.420 --> 00:33:18.639
+John Talburt: So our sample size is greater than 30, so we're going to pull 49
+
+302
+00:33:18.770 --> 00:33:22.610
+John Talburt: Of these randomly, accounts receivable.
+
+303
+00:33:22.920 --> 00:33:30.070
+John Talburt: And when we pull that sample of 49, we see that the sample mean It's $475.
+
+304
+00:33:30.610 --> 00:33:34.260
+John Talburt: Well… That's close to…
+
+305
+00:33:34.520 --> 00:33:44.210
+John Talburt: 500, but we need to put a mathematical, test to it. And so what we want to do is we take that sample mean.
+
+306
+00:33:44.530 --> 00:33:48.310
+John Talburt: And we're gonna build a 95% confidence interval.
+
+307
+00:33:48.660 --> 00:33:50.060
+John Talburt: Around it.
+
+308
+00:33:51.620 --> 00:33:58.529
+John Talburt: but around our hypothesis… here's the difference here. When we're hypothesis testing.
+
+309
+00:33:58.710 --> 00:34:02.049
+John Talburt: We take the hypothesis, which was 500,
+
+310
+00:34:02.860 --> 00:34:09.780
+John Talburt: And we build the… we do take a sample. In this case, we took a sample of 49 accounts.
+
+311
+00:34:10.219 --> 00:34:16.539
+John Talburt: But the difference now is that instead of building the interval around the sample mean.
+
+312
+00:34:17.900 --> 00:34:23.850
+John Talburt: We're going to build the interval around the hypothesis. So the hypothesis was 500.
+
+313
+00:34:24.550 --> 00:34:35.529
+John Talburt: So now we need to go to our sample. Our sample size was 49, that means the square root of 49 is 7, so our standard error is 7.14. But.
+
+314
+00:34:35.820 --> 00:34:41.660
+John Talburt: Again, we want 95% confidence, so we have to multiply it by our magic number.
+
+315
+00:34:41.889 --> 00:34:44.259
+John Talburt: Which is 1.96.
+
+316
+00:34:45.210 --> 00:34:48.729
+John Talburt: So, we take the hypothesis mean.
+
+317
+00:34:48.860 --> 00:34:52.480
+John Talburt: I'm sorry, the hypothesis, which is 500,
+
+318
+00:34:53.040 --> 00:35:11.489
+John Talburt: And, we add 1.96 times 7.14 and subtract that number. Add and subtract that value. And that gives us a range, or an interval, of 486.01 up to 513.99.
+
+319
+00:35:11.720 --> 00:35:13.660
+John Talburt: Now, here's the test.
+
+320
+00:35:14.260 --> 00:35:22.700
+John Talburt: The test is… Does the sample mean… we'll go back to the sample now… Fall into that interval.
+
+321
+00:35:23.500 --> 00:35:25.430
+John Talburt: And the answer is no.
+
+322
+00:35:27.210 --> 00:35:35.329
+John Talburt: So we… it's below the lower bound of that interval. And so, the result of our hypothesis is that
+
+323
+00:35:35.690 --> 00:35:41.330
+John Talburt: We can say with 95% confidence That that estimate is wrong.
+
+324
+00:35:42.190 --> 00:35:48.949
+John Talburt: So again, if we apply it to, like, the medical example, we can, we would say, okay, well.
+
+325
+00:35:49.270 --> 00:35:54.750
+John Talburt: The drug is not effective because we can reject the hypothesis that,
+
+326
+00:35:55.100 --> 00:36:01.570
+John Talburt: That, that the mean that it's… that we have is, shows significant improvement.
+
+327
+00:36:02.870 --> 00:36:14.389
+John Talburt: So, so this is how hypothesis testing works. The only difference in… Confidence interval and hypothesis testing.
+
+328
+00:36:14.510 --> 00:36:15.700
+John Talburt: is this.
+
+329
+00:36:16.100 --> 00:36:24.709
+John Talburt: We… we… the interval that we build, in a confidence interval, we build the confidence interval around the sample mean.
+
+330
+00:36:27.230 --> 00:36:34.480
+John Talburt: In hypothesis testing, we build the interval around the hypothesis value.
+
+331
+00:36:34.880 --> 00:36:40.629
+John Talburt: And then test it to see if the mean from the sample falls within that.
+
+332
+00:36:42.370 --> 00:36:46.500
+John Talburt: So, they're very similar, but they have a different purpose.
+
+333
+00:36:46.650 --> 00:36:50.749
+John Talburt: So you can see here, we're gonna reject the hypothesis
+
+334
+00:36:51.290 --> 00:36:57.540
+John Talburt: Because there's only a 5% chance that the real mean
+
+335
+00:36:57.970 --> 00:37:06.839
+John Talburt: That we would take a sample of size 49 and get a mean that that was far… that was that far off of 500.
+
+336
+00:37:07.720 --> 00:37:12.219
+John Talburt: In other words, The 500 is in the middle of this interval here.
+
+337
+00:37:12.340 --> 00:37:19.280
+John Talburt: And the lower bound is 486.01, and the upper bound is 513.99.
+
+338
+00:37:19.940 --> 00:37:23.739
+John Talburt: There's only a 5% chance that we could draw
+
+339
+00:37:24.240 --> 00:37:29.010
+John Talburt: A sample of 49 out of that population and come up
+
+340
+00:37:29.440 --> 00:37:32.849
+John Talburt: With a number that's outside of there, and we did, so…
+
+341
+00:37:33.210 --> 00:37:38.769
+John Talburt: So what we're saying is, then, There's not a 95%
+
+342
+00:37:39.020 --> 00:37:41.559
+John Talburt: chance. We're not… we're not even…
+
+343
+00:37:42.380 --> 00:37:47.640
+John Talburt: We're 95% confident that that is wrong.
+
+344
+00:37:47.750 --> 00:37:48.790
+John Talburt: Because…
+
+345
+00:37:49.350 --> 00:37:56.680
+John Talburt: There's only a 5% chance that by taking that sample of size 49, that it would fall outside of that range.
+
+346
+00:37:57.640 --> 00:38:01.720
+John Talburt: So, so that's hypothesis testing.
+
+347
+00:38:01.960 --> 00:38:14.309
+John Talburt: And the only thing that's different is that we have a number that's given, which is a hypothesis, and we build our interval around that hypothesis, rather than around the mean of the sample.
+
+348
+00:38:17.760 --> 00:38:29.129
+John Talburt: So we've been talking about mean for all of these, but there are others, and I won't go in, I don't think there's any questions about this, but another thing you could have is a proportion.
+
+349
+00:38:29.650 --> 00:38:35.309
+John Talburt: And then you could, what you're often doing is, let's go back to the medical thing.
+
+350
+00:38:35.660 --> 00:38:41.999
+John Talburt: You sometimes have two populations, right? So, in the medical example.
+
+351
+00:38:42.330 --> 00:38:50.930
+John Talburt: that we would really be working with two samples. One sample are the people that don't have… are not getting the drug.
+
+352
+00:38:51.030 --> 00:38:58.560
+John Talburt: And the other would be the ones that are getting, right? The ones that are getting placebo versus the ones that are getting the real drug. So I've got two populations.
+
+353
+00:38:58.820 --> 00:39:01.540
+John Talburt: And I want to compare their outcomes
+
+354
+00:39:02.270 --> 00:39:06.450
+John Talburt: To see if they're significantly different, right? In other words.
+
+355
+00:39:06.710 --> 00:39:14.399
+John Talburt: If the significance is… is 99% is generally what you want when you're talking about medical.
+
+356
+00:39:14.580 --> 00:39:18.620
+John Talburt: Is there a… there's only a 1% chance
+
+357
+00:39:18.750 --> 00:39:22.110
+John Talburt: That the improvement that we saw in the drug
+
+358
+00:39:22.270 --> 00:39:26.750
+John Talburt: Was due to chance, and not due to the actual impact of the drug.
+
+359
+00:39:27.590 --> 00:39:34.399
+John Talburt: So, so these are the things we often talk about. Let's look at one example of proportion.
+
+360
+00:39:34.630 --> 00:39:36.420
+John Talburt: So sometimes we know this.
+
+361
+00:39:36.860 --> 00:39:42.869
+John Talburt: So we think, well, the proportion of defects in a population is a… is 10%.
+
+362
+00:39:43.270 --> 00:39:44.579
+John Talburt: Pretty big defect.
+
+363
+00:39:46.700 --> 00:39:52.309
+John Talburt: So, we're gonna take random samples of size 15, I'm sorry, size 50,
+
+364
+00:39:52.870 --> 00:39:55.439
+John Talburt: So our standard error for 50
+
+365
+00:39:55.970 --> 00:40:04.420
+John Talburt: And… and when… again, we're talking about proportions, so we need to use a different formula. Our formula here
+
+366
+00:40:04.620 --> 00:40:07.980
+John Talburt: For the standard error, when we're talking about proportions.
+
+367
+00:40:08.290 --> 00:40:14.029
+John Talburt: is the square root of the proportion times 1 minus proportion divided by n.
+
+368
+00:40:14.570 --> 00:40:25.319
+John Talburt: So in this case, if my proportion is .1, I take .1 times 1 minus .1 divided by 50, and that gives me .04.
+
+369
+00:40:25.660 --> 00:40:31.110
+John Talburt: I take the square root of that by that fraction is .04.
+
+370
+00:40:31.930 --> 00:40:38.299
+John Talburt: So, an inter… again, I don't know why we're dropping back to 2, but remember, if you go 2…
+
+371
+00:40:40.370 --> 00:40:49.700
+John Talburt: standard deviations, we're back to 95.45%. We have to go to 1.96 to get exactly 95. But anyway, we'll use 2.
+
+372
+00:40:50.900 --> 00:40:58.380
+John Talburt: So, 2 times the standard, error, which was .04, is .08.
+
+373
+00:40:59.050 --> 00:41:01.629
+John Talburt: So, what we would expect, then.
+
+374
+00:41:01.900 --> 00:41:11.180
+John Talburt: It is that 95% of the time, the proportion of defects that we find in a random sample of 50 items would be within this range.
+
+375
+00:41:11.520 --> 00:41:19.200
+John Talburt: In other words, our hypothesis is that the population His, point… has…
+
+376
+00:41:19.320 --> 00:41:27.079
+John Talburt: 10% defects in it. So if we take 10% and we subtract the .08 and add the .08,
+
+377
+00:41:27.300 --> 00:41:32.079
+John Talburt: Then, our expectation is that sampling would support that.
+
+378
+00:41:32.340 --> 00:41:38.169
+John Talburt: In other words, 95% of the time, when we pull a sample of 50, it would fall in that range.
+
+379
+00:41:40.200 --> 00:41:47.889
+John Talburt: So… That would, be how we would implement this for proportion.
+
+380
+00:41:49.400 --> 00:41:55.900
+John Talburt: So I hope this is going to be helpful for you in working on your problems. You'll have these slides that you can refer back to.
+
+381
+00:41:56.190 --> 00:42:00.960
+John Talburt: But this is an important part, statistics is an important part of data quality analysis.
+
+382
+00:42:03.540 --> 00:42:06.620
+John Talburt: Any questions or comments before we move on?
+
+383
+00:42:11.460 --> 00:42:14.610
+Dela Vanlare: Dr. Talburt, you mentioned you can use Excel, right? So…
+
+384
+00:42:14.610 --> 00:42:16.250
+John Talburt: Oh, yeah.
+
+385
+00:42:16.250 --> 00:42:16.700
+Dela Vanlare: think.
+
+386
+00:42:17.510 --> 00:42:20.570
+Dela Vanlare: So, yeah, so should we use Excel to do this, or just…
+
+387
+00:42:20.570 --> 00:42:27.659
+John Talburt: Yeah, no, it's too difficult. Yeah, just use Excel, or, you know, some of you may have
+
+388
+00:42:27.820 --> 00:42:31.569
+John Talburt: more sophisticated calculators, but Excel's very handy.
+
+389
+00:42:32.070 --> 00:42:32.640
+Dela Vanlare: Okay.
+
+390
+00:42:32.900 --> 00:42:33.870
+Dela Vanlare: Thank you.
+
+391
+00:42:34.060 --> 00:42:34.960
+John Talburt: Yes.
+
+392
+00:42:37.440 --> 00:42:39.250
+John Talburt: Any other questions?
+
+393
+00:42:40.840 --> 00:42:53.270
+John Talburt: And again, if you weren't here earlier, I've released the correct answers for the takeover, the retake of the midterm. You should be able to see those now if you go into your exam.
+
+394
+00:42:59.200 --> 00:43:02.679
+Lester Carcamo: I like that, you are presenting this.
+
+395
+00:43:02.920 --> 00:43:07.930
+Lester Carcamo: And it's perfect timing, because I'm doing my, graduation project.
+
+396
+00:43:08.510 --> 00:43:11.779
+Lester Carcamo: And there are some numbers that I am presenting in there.
+
+397
+00:43:12.020 --> 00:43:15.940
+Lester Carcamo: And… now that I see the inferential statistics.
+
+398
+00:43:16.750 --> 00:43:19.279
+Lester Carcamo: It's poking holes in my research.
+
+399
+00:43:20.910 --> 00:43:23.929
+Lester Carcamo: Yes! The district can do that.
+
+400
+00:43:26.280 --> 00:43:34.259
+Lester Carcamo: So, it's prompting me to think in that way, you know, before I make a statement, I should have the numbers to back it out.
+
+401
+00:43:34.260 --> 00:43:34.940
+John Talburt: Yeah.
+
+402
+00:43:36.070 --> 00:43:36.670
+Lester Carcamo: Yep.
+
+403
+00:43:36.910 --> 00:43:39.160
+John Talburt: Yeah, that's especially important in research.
+
+404
+00:43:40.320 --> 00:43:45.170
+Lester Carcamo: Absolutely, so I appreciate very much that you're touching into these topics.
+
+405
+00:43:45.170 --> 00:43:45.660
+John Talburt: Yeah.
+
+406
+00:43:45.660 --> 00:43:47.219
+Lester Carcamo: With this level of detail.
+
+407
+00:43:49.070 --> 00:43:53.250
+Lester Carcamo: It's very important at this moment. Wow, it's very important.
+
+408
+00:43:55.410 --> 00:43:57.539
+John Talburt: Any other questions or comments?
+
+409
+00:43:59.580 --> 00:44:05.000
+John Talburt: Okay, then I'm gonna go ahead and, we'll end it here. Let me stop the recording.
+

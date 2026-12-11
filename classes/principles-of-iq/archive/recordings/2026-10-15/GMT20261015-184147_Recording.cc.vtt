@@ -1,0 +1,1811 @@
+WEBVTT
+
+00:00:03.000 --> 00:00:11.000
+Okay, thanks everyone for joining today, and I'm really happy that we have a special guest speaker today.
+
+00:00:11.000 --> 00:00:20.000
+Peter Benson, who's the founder and executive director of the Electronic Commerce Code Management Association, better known as ECMA
+
+00:00:20.000 --> 00:00:24.000
+But for our purposes, more importantly
+
+00:00:24.000 --> 00:00:34.000
+Peter is the project leader for the ISO 8000 data quality and ISO 25500 supply chain interoperability
+
+00:00:34.000 --> 00:00:37.000
+and integration standards
+
+00:00:37.000 --> 00:00:42.000
+So we're really pleased to have you here today, Peter.
+
+00:00:42.000 --> 00:00:47.000
+And so, with that, I'm actually just going to turn it over to you and let you get started.
+
+00:00:47.000 --> 00:00:54.000
+Thank you, John. And thank you, guys, for being with us today and bearing with me as I take you on this journey
+
+00:00:54.000 --> 00:01:00.000
+As John said, I'm the project leader for ISO 8000
+
+00:01:00.000 --> 00:01:07.000
+And for ISO 25500 over my last 25 years, I've developed over
+
+00:01:07.000 --> 00:01:09.000
+ISO standards
+
+00:01:09.000 --> 00:01:14.000
+And they're very focused in the area of data quality and information quality
+
+00:01:14.000 --> 00:01:24.000
+So my presentation today, I have a large collection of slides. I do that on purpose so that those of you can use them as reference
+
+00:01:24.000 --> 00:01:40.000
+And I'm not going to go through them all, and I'm also going to cover some very quickly, so bear with me. I am going to leave time for questions at the end, so please try to make a note of your questions, and we can take them at the end. I'll try to end at
+
+00:01:40.000 --> 00:01:45.000
+3:30 and we'll take questions after that.
+
+00:01:45.000 --> 00:02:00.000
+So let me get started. I was just making to one of my colleagues that I wrote this book almost 14 years ago, and you're going to the first chapter is quite a fun one is to do with beware of the unintended consequences
+
+00:02:00.000 --> 00:02:02.000
+of data
+
+00:02:02.000 --> 00:02:19.000
+Talking about, you know, case studies where we thought we were doing a great idea, a great job improving the quality of data and the information, only to find that it was being misused, or we seriously upset somebody who would rather that the information was not available
+
+00:02:19.000 --> 00:02:29.000
+I remember talking about standards particularly. If you look on this slide, you'll see under the title, there's a date and a time
+
+00:02:29.000 --> 00:02:36.000
+And I hope at the end of this you'll realize that that is, in fact, the international standard representation of date and time.
+
+00:02:36.000 --> 00:02:45.000
+But if you're ever going to have a meeting, you send somebody the date and time you want to have the meeting in this format
+
+00:02:45.000 --> 00:02:49.000
+I will guarantee you they will not be late, they will not miss your meeting
+
+00:02:49.000 --> 00:02:52.000
+So it's year, month, day
+
+00:02:52.000 --> 00:02:59.000
+T stands for time, 1840 and Z says Zulu time, which is UTC
+
+00:02:59.000 --> 00:03:01.000
+Uniform coordinated time
+
+00:03:01.000 --> 00:03:04.000
+I don't care how good your AI is
+
+00:03:04.000 --> 00:03:07.000
+If I give you a date of 2026
+
+00:03:07.000 --> 00:03:17.000
+1005, you can know exactly what it is. But if I say it's 05/10-2026
+
+00:03:17.000 --> 00:03:19.000
+You don't know
+
+00:03:19.000 --> 00:03:24.000
+It's a 5th of October or the 10th of May
+
+00:03:24.000 --> 00:03:31.000
+And neither does AI. So I'm going to show you how we've developed some of the standards to help resolve that question.
+
+00:03:31.000 --> 00:03:39.000
+I'm going to go through standards. I'm going to talk about data and information. I'm going to talk about NATO, which is the origin of ISO 8000, why we did that
+
+00:03:39.000 --> 00:03:41.000
+How do we define quality?
+
+00:03:41.000 --> 00:03:47.000
+What role did a portability plays in quality? I'm going to talk about concept dictionaries
+
+00:03:47.000 --> 00:03:54.000
+And then I'm going to take you to the next generation of the industrial Internet, what's happening in that
+
+00:03:54.000 --> 00:04:00.000
+And some of the wires becoming very important, particularly in the supply chain
+
+00:04:00.000 --> 00:04:05.000
+And how we are using contracts for data.
+
+00:04:05.000 --> 00:04:07.000
+So start with standards.
+
+00:04:07.000 --> 00:04:12.000
+Standards are actually in some respects, they're like laws
+
+00:04:12.000 --> 00:04:30.000
+But they're voluntary. You don't have to comply with them. It's not like law if you're speeding, go too fast, policeman stops you, you broke a law, right? Well, they have to prove it, but still you broke a law. Bad things happen. You break a law and standards, you don't comply with the standards
+
+00:04:30.000 --> 00:04:41.000
+So what? Nothing happens, right? Well, actually, yes, it does, because standards, as we're going to see, are designed to be in contracts. They are specifications that you agree to comply with
+
+00:04:41.000 --> 00:04:47.000
+So yes, if I buy 100,000 memory sticks from you
+
+00:04:47.000 --> 00:04:51.000
+And you send them, and I plug one in, and it fails
+
+00:04:51.000 --> 00:04:53.000
+I'm going to want my money back
+
+00:04:53.000 --> 00:04:56.000
+And you're going to tell me, no, they're fine.
+
+00:04:56.000 --> 00:05:01.000
+So I say they're not okay. You say they are okay. How do we solve that?
+
+00:05:01.000 --> 00:05:03.000
+Well, they're based on a standard
+
+00:05:03.000 --> 00:05:07.000
+We get a third party to come in and tell us
+
+00:05:07.000 --> 00:05:15.000
+between the two of us, who's right and who's wrong? So all those standards are voluntary. They can be verified
+
+00:05:15.000 --> 00:05:24.000
+Standards come in many different forms. There's a couple of organizations at the top of the standards world. ISO is one of them. IUC is another
+
+00:05:24.000 --> 00:05:31.000
+Right? But ISO is a group of countries. Every country has one vote
+
+00:05:31.000 --> 00:05:34.000
+Equal, one vote per country
+
+00:05:34.000 --> 00:05:49.000
+And in each country, there's a group that represents the community at the ISO level. In the US, it's ANSI. In France it's AFNOR, in Germany, it's DIN. You probably recognize a lot of these. And then in your own country, you probably recognize
+
+00:05:49.000 --> 00:05:56.000
+The standards body that actually is a member of ISO.
+
+00:05:56.000 --> 00:05:59.000
+ISO standards are not very complicated
+
+00:05:59.000 --> 00:06:10.000
+But they're typically… they're documents, right? Whether electronic or paper makes no difference. But basically, they're… the main thing to look at a standard is the standard
+
+00:06:10.000 --> 00:06:13.000
+It's broken into parts
+
+00:06:13.000 --> 00:06:16.000
+We call them clauses. So the first
+
+00:06:16.000 --> 00:06:28.000
+And all standards define the scope. Okay, you can read it. It tells you what the standards must cover, but the ones you got to pay attention to are the normative references and normative texts
+
+00:06:28.000 --> 00:06:33.000
+Because when you say you are compliant with the standard
+
+00:06:33.000 --> 00:06:36.000
+You are actually stating that you're compliant
+
+00:06:36.000 --> 00:06:53.000
+With not just a normative text, the conformance clauses of that standard, but there may be other standards that are linked to it as well. So you have to be careful with that. But the purpose of a standard is to be referenced in a contract
+
+00:06:53.000 --> 00:06:57.000
+I love this slide. It's pretty old
+
+00:06:57.000 --> 00:07:03.000
+Because we all think our pyramid of wisdom, knowledge, information, and data is reasonably new
+
+00:07:03.000 --> 00:07:08.000
+Actually, it dates back to 1934 of a poem
+
+00:07:08.000 --> 00:07:20.000
+called The Rock by T.S. Eliot. At that stage, he didn't even get to data. Data as a concept was not something in 1934 that was very common
+
+00:07:20.000 --> 00:07:30.000
+Now, the definition of data, as you see there, a datum is the destruction in a continuum is a fun definition. It's a good trivia question
+
+00:07:30.000 --> 00:07:36.000
+Basically, and it's good to use when you ask somebody for a definition of a datum
+
+00:07:36.000 --> 00:07:40.000
+The singular data, of course
+
+00:07:40.000 --> 00:07:46.000
+Think of a disruption continuum. We are human beings. We notice disruptions. If I put a
+
+00:07:46.000 --> 00:07:51.000
+dot, a black dot on a piece of paper, you notice it.
+
+00:07:51.000 --> 00:07:58.000
+That could actually be a hole in the paper, and you're looking at a black sky, in which case the disruption is the white.
+
+00:07:58.000 --> 00:08:17.000
+But what we do as humans, we're able to notice disruptions in a continuum. That's how we communicate, that's how we transfer information. And of course, in a computer sense, it gets even worse, because all of our computers know how great they are, it's ones and zeros, ons and offs
+
+00:08:17.000 --> 00:08:28.000
+So let's talk about data a little bit and differentiating data information. I'm sure all of you would have been well aware of this and be able to differentiate it, but it took us two years
+
+00:08:28.000 --> 00:08:33.000
+In the standards community to differentiate data and information
+
+00:08:33.000 --> 00:08:37.000
+In fact, a well-known author at the time since past
+
+00:08:37.000 --> 00:08:42.000
+took the view that data and information were synonymous
+
+00:08:42.000 --> 00:08:44.000
+And
+
+00:08:44.000 --> 00:08:51.000
+To prove the point, well, to prove the argument and to explain to us, he sent a document to us
+
+00:08:51.000 --> 00:08:53.000
+And I had nothing to do with it
+
+00:08:53.000 --> 00:08:58.000
+But that document arrived in everybody's email box
+
+00:08:58.000 --> 00:09:01.000
+As a .pdx
+
+00:09:01.000 --> 00:09:05.000
+I don't know if you ever tried, but your software is not going to open
+
+00:09:05.000 --> 00:09:10.000
+A file name with an extension .pdx
+
+00:09:10.000 --> 00:09:18.000
+Now, of course, you look at you, oh, that's easy. You go and change the file name to .pdf and oof, it opens. Beautiful.
+
+00:09:18.000 --> 00:09:20.000
+But PDX doesn't
+
+00:09:20.000 --> 00:09:25.000
+Because it's an invalid declaration of syntax
+
+00:09:25.000 --> 00:09:32.000
+But I was able to explain and say, hey, thank you. You just proved there's a difference between information and data
+
+00:09:32.000 --> 00:09:35.000
+I don't even have to open your document
+
+00:09:35.000 --> 00:09:41.000
+Thank you for what you've done because your document may be great information
+
+00:09:41.000 --> 00:09:44.000
+But you failed the data quality test
+
+00:09:44.000 --> 00:09:47.000
+You didn't have a valid declaration of syntax
+
+00:09:47.000 --> 00:09:54.000
+But when people ask me about differing information from data, I fall back on copyright
+
+00:09:54.000 --> 00:10:00.000
+You can stand in a room and dance and sing and I can film you
+
+00:10:00.000 --> 00:10:01.000
+All right
+
+00:10:01.000 --> 00:10:05.000
+As soon as I convert your performance
+
+00:10:05.000 --> 00:10:08.000
+to hard copy
+
+00:10:08.000 --> 00:10:10.000
+That becomes copyrightable
+
+00:10:10.000 --> 00:10:20.000
+If I write down, if I could, of course, I can't, I don't write music, but assuming I could write music, and I write down your melody
+
+00:10:20.000 --> 00:10:24.000
+What I've written is copyright. Your performance is not
+
+00:10:24.000 --> 00:10:28.000
+Think of it, copyright only exists
+
+00:10:28.000 --> 00:10:31.000
+When you transform it into fixed form
+
+00:10:31.000 --> 00:10:34.000
+That means you're translating information
+
+00:10:34.000 --> 00:10:38.000
+into data. You can only copyright data
+
+00:10:38.000 --> 00:10:50.000
+Now, ISO, we actually, after two years of arguing about data information, somebody discovered that there was already some pretty good definitions of data and information.
+
+00:10:50.000 --> 00:10:53.000
+So information is knowledge concerning objects
+
+00:10:53.000 --> 00:10:57.000
+Data is reinterpretable representation
+
+00:10:57.000 --> 00:11:00.000
+That's the piece that's important
+
+00:11:00.000 --> 00:11:07.000
+This is a taxonomy of data that I use a lot when I try to figure out where things are fit into it
+
+00:11:07.000 --> 00:11:10.000
+Of course, we have a dictionaries, a very
+
+00:11:10.000 --> 00:11:26.000
+type of data. It's our metadata and our reference data. The data typically we can split into transaction data and master data. Transaction data is really data about events, something that's happened, something
+
+00:11:26.000 --> 00:11:41.000
+Whereas master data is a collections instead of being. Think of finance, you have a balance sheet and a profit loss account. Your balance sheet is your master data, profit and loss account is your transaction data. And of course, master data
+
+00:11:41.000 --> 00:11:45.000
+is about identifying and describing things
+
+00:11:45.000 --> 00:12:01.000
+And we provide classifications as well. And when we describe things, we're either talking about performance characteristics or physical characteristics. Anyway, this is it. I find this useful, and I'm trying to talk about where things fit in the data world
+
+00:12:01.000 --> 00:12:05.000
+Here's one that I'd like you to think about
+
+00:12:05.000 --> 00:12:10.000
+I use this a lot, and people sort of criticize it, and rightly so, of course.
+
+00:12:10.000 --> 00:12:13.000
+But I look upon information as power
+
+00:12:13.000 --> 00:12:18.000
+The key characteristics of information is it's timely
+
+00:12:18.000 --> 00:12:20.000
+And it's relevant
+
+00:12:20.000 --> 00:12:30.000
+If you won the lottery, right, knowing yesterday's lottery number is not helpful unless, of course, that was your number and you won. But
+
+00:12:30.000 --> 00:12:35.000
+Timely is important. Time is really important. Relevance is important information.
+
+00:12:35.000 --> 00:12:37.000
+Data
+
+00:12:37.000 --> 00:12:42.000
+I like the thought that data is the truth. If I have enough data
+
+00:12:42.000 --> 00:12:45.000
+I can decide what is true and not true
+
+00:12:45.000 --> 00:12:48.000
+Data needs to be unambiguous
+
+00:12:48.000 --> 00:12:50.000
+but also needs to be attributable
+
+00:12:50.000 --> 00:12:59.000
+were suffering that at the moment with AI where we don't know where this is coming from. We're trying to figure out what it's telling us is true or not true.
+
+00:12:59.000 --> 00:13:07.000
+So, getting to the authoritative source of data is important, but data is truth
+
+00:13:07.000 --> 00:13:11.000
+Data doesn't really know how it's being used
+
+00:13:11.000 --> 00:13:16.000
+So I could have quality data
+
+00:13:16.000 --> 00:13:18.000
+But it's of no value.
+
+00:13:18.000 --> 00:13:21.000
+It has no value. It's not information.
+
+00:13:21.000 --> 00:13:29.000
+Information typically has to be based on quality data, not always, but in most cases
+
+00:13:29.000 --> 00:13:31.000
+Okay
+
+00:13:31.000 --> 00:13:36.000
+Where did we come from? How do we get into this and where does this all start?
+
+00:13:36.000 --> 00:13:46.000
+I was actually working on developing a classification system called the UNSPSE, United Nations Standard Park and Service Classification
+
+00:13:46.000 --> 00:13:58.000
+A very fun classification that I got two very unusual bedfellows to work together. One was done in Bradstreet, the Ultimus capitalist
+
+00:13:58.000 --> 00:14:07.000
+And the other was United Nations. Think of getting those two groups to work together, and that's actually where the UNSPC came from
+
+00:14:07.000 --> 00:14:17.000
+And I was actually at a meeting of ISO, one of my very first meetings at ISO in San Francisco, and I was asked to present about the UNSPSE
+
+00:14:17.000 --> 00:14:26.000
+to a group of standards developers who are looking at electronic catalogs, looking at the new e-commerce, which e-commerce had just started
+
+00:14:26.000 --> 00:14:29.000
+And everybody in the room
+
+00:14:29.000 --> 00:14:45.000
+was telling us they're mainly software developers and all telling us how great their product was and how fantastic it was and you know the last thing you could ever need. So I said before anybody tells me any more about how great their product is, I want two numbers
+
+00:14:45.000 --> 00:14:48.000
+I want you to tell me
+
+00:14:48.000 --> 00:14:50.000
+How many records
+
+00:14:50.000 --> 00:14:53.000
+is… are in your database
+
+00:14:53.000 --> 00:15:00.000
+And from how many sources have you obtained that data? So again, we're thinking about catalogs
+
+00:15:00.000 --> 00:15:04.000
+It wasn't actually in those days called Master Data
+
+00:15:04.000 --> 00:15:18.000
+So I knew at that time because I'd actually been paid to go around and talk to companies who are building databases. And the companies that had the largest databases at that time were the telephone companies
+
+00:15:18.000 --> 00:15:32.000
+And they really thought they were going to dominate the world and they were going to dominate e-commerce and everything you bought or sold would go through the telephone company because they had the connection. Oh, they're pretty clever at the time.
+
+00:15:32.000 --> 00:15:40.000
+So as I went around the room, there was this great, okay, how many records do you have in your database? And from how many sources
+
+00:15:40.000 --> 00:15:49.000
+And the biggest one there was 5,000 records from 12 sources. Wow, that was great. And so one guy put his hand up
+
+00:15:49.000 --> 00:15:52.000
+So, I think we have what you're looking for
+
+00:15:52.000 --> 00:15:57.000
+I said, okay, what are my two numbers? How many records? 36 million.
+
+00:15:57.000 --> 00:16:00.000
+Okay, that's a big number
+
+00:16:00.000 --> 00:16:02.000
+And from how many sources
+
+00:16:02.000 --> 00:16:04.000
+A million
+
+00:16:04.000 --> 00:16:06.000
+I go, no, no, no, no.
+
+00:16:06.000 --> 00:16:09.000
+If you're telling me you have a database
+
+00:16:09.000 --> 00:16:15.000
+I've described items, records that describe items. You have 36 million
+
+00:16:15.000 --> 00:16:22.000
+And you have obtain that data from over a million different companies
+
+00:16:22.000 --> 00:16:29.000
+The cost of collecting that data and curating that data would be in the tens of millions of dollars
+
+00:16:29.000 --> 00:16:34.000
+So I don't think we're talking about the same thing. I said, yeah, we are.
+
+00:16:34.000 --> 00:16:37.000
+I said, okay, who are you
+
+00:16:37.000 --> 00:16:42.000
+U.S. Department of Defense, your tax dollars at work
+
+00:16:42.000 --> 00:16:43.000
+I said, oh, okay.
+
+00:16:43.000 --> 00:16:50.000
+You probably have well enough. So they invited me to their headquarters in Battle Creek, Michigan
+
+00:16:50.000 --> 00:16:59.000
+Where the defense logistics information service had actually their main offices, they'd taken over
+
+00:16:59.000 --> 00:17:11.000
+Kellogg's Sanatorium, where Kellogg's Corn Flakes, where Dr. Kellogg's kept his patients, but he, you know, figured out how to get them healthy on corn flakes
+
+00:17:11.000 --> 00:17:12.000
+Anyway
+
+00:17:12.000 --> 00:17:22.000
+In that room, when I met with them, there was a big cafeteria, and all these tables, and I'm listening to the conversations, and all these people are arguing
+
+00:17:22.000 --> 00:17:25.000
+about how to describe things
+
+00:17:25.000 --> 00:17:28.000
+And they're not young, these are
+
+00:17:28.000 --> 00:17:30.000
+No, they're older than I was
+
+00:17:30.000 --> 00:17:35.000
+And they're all heavy discussion about how to describe everything.
+
+00:17:35.000 --> 00:17:42.000
+And that was my first introduction to the NATO codification system, also called the NATO Cataloging system
+
+00:17:42.000 --> 00:17:47.000
+And what I learned, and I met with the colonel in charge
+
+00:17:47.000 --> 00:17:52.000
+the commander of the base. And I said, you know, how's it possible
+
+00:17:52.000 --> 00:18:01.000
+that in all my travels and working on electronic commerce, looking for databases that describe products and services, I've never come across you
+
+00:18:01.000 --> 00:18:05.000
+Never heard of what you guys do. Said, well, Mr. Benson
+
+00:18:05.000 --> 00:18:08.000
+No, PR is not our 14
+
+00:18:08.000 --> 00:18:10.000
+That's not what we do
+
+00:18:10.000 --> 00:18:13.000
+So I've gone very well with them
+
+00:18:13.000 --> 00:18:21.000
+And I learned how the system worked, and it was actually amazing. So here you have literally
+
+00:18:21.000 --> 00:18:24.000
+61 countries
+
+00:18:24.000 --> 00:18:26.000
+sharing data
+
+00:18:26.000 --> 00:18:34.000
+Moving data around, there's huge database of 36 million items, commonly purchased items
+
+00:18:34.000 --> 00:18:38.000
+In at least 18 languages
+
+00:18:38.000 --> 00:18:45.000
+And everybody working together. It was amazing. And that is the NATO codification system
+
+00:18:45.000 --> 00:18:57.000
+And it's still used today, still exists today, you've still got copies of it today. Common language: how do you achieve a common language? It's about interoperability, things we dream of in data
+
+00:18:57.000 --> 00:19:00.000
+So what is it? Well.
+
+00:19:00.000 --> 00:19:10.000
+This light bulb exists is made by, well, they don't make these anymore. Well, actually do, but they're expensive. They're made from many different manufacturers
+
+00:19:10.000 --> 00:19:14.000
+They have all these different part numbers
+
+00:19:14.000 --> 00:19:19.000
+But under NATO system, they all have a common stock number
+
+00:19:19.000 --> 00:19:28.000
+And it turns out that every major retailer, supplier, supermarket does exactly the same thing
+
+00:19:28.000 --> 00:19:36.000
+They have a skew, a stock number under which they sell it, but they may be buying these things from different places.
+
+00:19:36.000 --> 00:19:38.000
+So what did they do
+
+00:19:38.000 --> 00:19:41.000
+They had a common language, right?
+
+00:19:41.000 --> 00:19:44.000
+In fact, that little washer in the middle
+
+00:19:44.000 --> 00:19:56.000
+You can actually ask somebody in the military what it's called, and the name they give it will tell you what branch of the military they come from. Is it a washer, a spacer
+
+00:19:56.000 --> 00:20:02.000
+Or something else. It depends which branch of the military they're from
+
+00:20:02.000 --> 00:20:08.000
+Well, as we started working with them, they looked at us and said
+
+00:20:08.000 --> 00:20:14.000
+We would like to find a way to get better quality data from industry
+
+00:20:14.000 --> 00:20:17.000
+At the time we started working with them
+
+00:20:17.000 --> 00:20:25.000
+It was pretty easy. Every item that they cataloged cost around $45.
+
+00:20:25.000 --> 00:20:30.000
+Remember, 36 million items times $45.
+
+00:20:30.000 --> 00:20:31.000
+That's not cheap.
+
+00:20:31.000 --> 00:20:37.000
+So what they're trying to do is how do we reduce the cost of cataloging
+
+00:20:37.000 --> 00:20:45.000
+The use of cost of cataloging, and their idea was by reaching out to industry and asking them for better data.
+
+00:20:45.000 --> 00:20:51.000
+And the reason they start talking to us is they realized, in fact, a consultant group realized it
+
+00:20:51.000 --> 00:21:03.000
+that they weren't speaking the same language. How do we get the military and industry to talk the same language? How do we bridge interoperability?
+
+00:21:03.000 --> 00:21:11.000
+So they had an NCS NATO cataloging system or codification system architecture is really simple
+
+00:21:11.000 --> 00:21:17.000
+They have a stock number, NATO stock number, that's their master data file
+
+00:21:17.000 --> 00:21:23.000
+They have a dictionary that contained classes and attributes
+
+00:21:23.000 --> 00:21:26.000
+And of course, had an identification scheme
+
+00:21:26.000 --> 00:21:39.000
+A schema to go with it, and then between the two, they have what's called identification guides, and those identification guides told them, for this class of item, this is a bearing
+
+00:21:39.000 --> 00:21:42.000
+These are the five
+
+00:21:42.000 --> 00:21:49.000
+attributes, properties, characteristics that you need to differentiate the members of the class
+
+00:21:49.000 --> 00:21:55.000
+So that identification guide told you how to… that's why it's called the identification guide
+
+00:21:55.000 --> 00:21:59.000
+how to identify items
+
+00:21:59.000 --> 00:22:10.000
+So what we did is we took that and we turned it into an ISO standard. ISO 22745, which is the foundation standard
+
+00:22:10.000 --> 00:22:15.000
+And still today, a critical standard
+
+00:22:15.000 --> 00:22:23.000
+Sure, it has a schema, 227513, has a dictionary now called an open technical dictionary, and I'm going to explain why.
+
+00:22:23.000 --> 00:22:27.000
+master data and data requirements
+
+00:22:27.000 --> 00:22:29.000
+And this is brilliant
+
+00:22:29.000 --> 00:22:35.000
+The data requirement is a form fill. It tells you what data is required
+
+00:22:35.000 --> 00:22:40.000
+To meet the requirements, what data do you need to do your job
+
+00:22:40.000 --> 00:22:50.000
+So if you want to describe an item, what are the characteristics do I need to know to differentiate members of the group?
+
+00:22:50.000 --> 00:22:52.000
+It was brilliant
+
+00:22:52.000 --> 00:22:56.000
+And the motivation for this was pretty simple
+
+00:22:56.000 --> 00:23:08.000
+Right? You think of a F-15 as a complicated piece of equipment from a logistics point of view, it's really just 171,000 parts flying in very close formation
+
+00:23:08.000 --> 00:23:18.000
+Now, in practice, you want a couple of the parts to leave when you push the button, but you'd rather most of the things stayed together in one piece.
+
+00:23:18.000 --> 00:23:23.000
+Now, in July 1952, a long time ago
+
+00:23:23.000 --> 00:23:31.000
+At the end of the Second World War, they did an analysis of, okay, we won, but yeah, that was close.
+
+00:23:31.000 --> 00:23:34.000
+What was the biggest weakness
+
+00:23:34.000 --> 00:23:37.000
+In the whole thing, the biggest weakness
+
+00:23:37.000 --> 00:23:44.000
+was the fact that different branches of the military were calling things by different names
+
+00:23:44.000 --> 00:23:53.000
+So 1 branch of the military was looking for something, but they would never know that somebody else has it because they're not speaking the same language.
+
+00:23:53.000 --> 00:23:56.000
+So 1952, they passed a law
+
+00:23:56.000 --> 00:24:01.000
+It's called the Cataloging Standardization Act. It's public law
+
+00:24:01.000 --> 00:24:10.000
+It says everything that the military purchases, this United States, but applies to all other countries as well, everything they purchase, well
+
+00:24:10.000 --> 00:24:14.000
+Gotta define that. Everything
+
+00:24:14.000 --> 00:24:20.000
+Right? Inventory or regularly purchased assigned as more than once in three months
+
+00:24:20.000 --> 00:24:31.000
+must be catalogued in a consistent manner. That's why you have 36 million items from a million suppliers
+
+00:24:31.000 --> 00:24:38.000
+So the motivation from their perspective was reducing inventory, controlling cost
+
+00:24:38.000 --> 00:24:51.000
+And if you look at this picture, the right-hand side is the Boeing plant. Actually, during the Second World War. And one on the left is a more modern version of it. The same problem
+
+00:24:51.000 --> 00:24:52.000
+existed
+
+00:24:52.000 --> 00:24:56.000
+And still exists today. Well, it turns out, of course.
+
+00:24:56.000 --> 00:24:58.000
+It applies to industry
+
+00:24:58.000 --> 00:25:05.000
+Take it to the commercial industry. Same thing applies. Controlling costs requires better
+
+00:25:05.000 --> 00:25:13.000
+Visibility of the products, the components, of the process, language, we need to understand what we're talking about
+
+00:25:13.000 --> 00:25:17.000
+And we do that through data
+
+00:25:17.000 --> 00:25:25.000
+This is an ERP. Every major manufacturer, producer, buyer or seller has an ERP.
+
+00:25:25.000 --> 00:25:31.000
+Enterprise resource planning, SAP, Oracle, Microsoft Dynamics
+
+00:25:31.000 --> 00:25:40.000
+M4, call it what you want. In that system, they have descriptions of what they're buying. This is real data, by the way
+
+00:25:40.000 --> 00:25:43.000
+So here's our friend at Anglo
+
+00:25:43.000 --> 00:25:51.000
+It's a consortium. They're all part of the same company, but different business units, right? And they're buying tires
+
+00:25:51.000 --> 00:25:55.000
+Well, if you look at the first one, Angle Cole right
+
+00:25:55.000 --> 00:26:00.000
+Basically, an Anglo-based metals, they don't really spell tire the same way
+
+00:26:00.000 --> 00:26:15.000
+So, when you're typing in and searching, I'm searching for a tire, and you type T-I-R-E, you're not going to find the tire of Anglometals. Oh, I look at my friend down there at Bridgetown, at Anglo Platinum. They don't even put the word tire in there.
+
+00:26:15.000 --> 00:26:21.000
+Because everybody knows a Bridgestone 25 inch 435 knot is a tire
+
+00:26:21.000 --> 00:26:32.000
+In fact, if you look today on Sommer paints, a big paint company, I used to use them as an example in their catalog, all they saw was paint
+
+00:26:32.000 --> 00:26:40.000
+But the word paint didn't occur once in their catalog because they're an expert. All they saw was paint. Everybody know they saw paint
+
+00:26:40.000 --> 00:26:50.000
+So the whole basis for ISO 22745 and we'll get to ISO 8000, was to describe things in a consistent manner
+
+00:26:50.000 --> 00:26:53.000
+So I could find things correctly
+
+00:26:53.000 --> 00:26:59.000
+And this is our friend at Boeing. This actually dates back, this slide dates back to 200
+
+00:26:59.000 --> 00:27:06.000
+Alright, so 22745 and EOTDF funding enablers
+
+00:27:06.000 --> 00:27:12.000
+That they need for accurate and effective collaboration across the supply chain
+
+00:27:12.000 --> 00:27:18.000
+So they recognize that if we could describe things correctly, if we could identify things correctly
+
+00:27:18.000 --> 00:27:34.000
+Basically, we can cooperate. We can work together. And that's what's critical in the supply chain, but in any business. Why do we need data? Because we're trying to communicate. We're trying to exchange data to somebody else. If they don't understand it, what's the point?
+
+00:27:34.000 --> 00:27:42.000
+Now, when we developed ISO 22745, we're asking suppliers to give better quality data
+
+00:27:42.000 --> 00:27:46.000
+The suppliers lined up and said, you know what
+
+00:27:46.000 --> 00:27:56.000
+We think it's a great idea, but we need something where we can tell our customers that we have better quality data than our competitors
+
+00:27:56.000 --> 00:28:01.000
+Because we… our parks are compatible, they're similar
+
+00:28:01.000 --> 00:28:03.000
+So with similar products
+
+00:28:03.000 --> 00:28:06.000
+Which is the better company to do business with?
+
+00:28:06.000 --> 00:28:09.000
+A company that can give you quality data
+
+00:28:09.000 --> 00:28:16.000
+So the real driving force behind ISO 8000 was suppliers saying, we want to be able to put something on our
+
+00:28:16.000 --> 00:28:22.000
+On our packaging, something to tell our customers, you can count on us
+
+00:28:22.000 --> 00:28:27.000
+We have quality data. Our competitor has junk
+
+00:28:27.000 --> 00:28:35.000
+And you don't have to reformat, restructure data. We can give you data. You can suck into your ERP system
+
+00:28:35.000 --> 00:28:37.000
+unchanged
+
+00:28:37.000 --> 00:28:41.000
+That's what the motivation was for quality data.
+
+00:28:41.000 --> 00:28:43.000
+Now
+
+00:28:43.000 --> 00:28:46.000
+Quality. I love the word quality
+
+00:28:46.000 --> 00:28:49.000
+Everything is quality. And you know what?
+
+00:28:49.000 --> 00:28:51.000
+That's absolutely true
+
+00:28:51.000 --> 00:28:54.000
+Everything is quality
+
+00:28:54.000 --> 00:28:57.000
+Quality is in the eye
+
+00:28:57.000 --> 00:29:00.000
+of the beholder
+
+00:29:00.000 --> 00:29:11.000
+In this case, I don't know if you know Quality Hotels. I actually gave this presentation at the headquarters of Quality Hotel. I had to remove this logo because if you're looking for a concha service
+
+00:29:11.000 --> 00:29:16.000
+You're looking for restaurants in the hotel, you're looking for, you know.
+
+00:29:16.000 --> 00:29:21.000
+Different quality of pillows, you probably don't want to go to quality hotel
+
+00:29:21.000 --> 00:29:27.000
+And of course, as you can see up on the screen, there's quality in everything, even quality fertilizer.
+
+00:29:27.000 --> 00:29:32.000
+And of course, transcend languages, no matter where you go, the word quality
+
+00:29:32.000 --> 00:29:35.000
+Means absolutely nothing
+
+00:29:35.000 --> 00:29:38.000
+Nothing
+
+00:29:38.000 --> 00:29:40.000
+Well, it does
+
+00:29:40.000 --> 00:29:42.000
+I can explain why.
+
+00:29:42.000 --> 00:29:52.000
+So ISO 9001, which is a new edition just got published, so there's a little bit out of date, but the image, the graphic has never changed
+
+00:29:52.000 --> 00:29:56.000
+Look at it carefully. I put the red on. The red wasn't there originally
+
+00:29:56.000 --> 00:29:58.000
+The whole process
+
+00:29:58.000 --> 00:30:02.000
+I'll continue improvement, quality management
+
+00:30:02.000 --> 00:30:05.000
+Where does the wheel start?
+
+00:30:05.000 --> 00:30:07.000
+What drives this wheel
+
+00:30:07.000 --> 00:30:10.000
+Requirements
+
+00:30:10.000 --> 00:30:20.000
+So what this is telling me is quality is my ability to do what? My ability to meet requirements
+
+00:30:20.000 --> 00:30:25.000
+Requirements are what drive quality
+
+00:30:25.000 --> 00:30:32.000
+So quality, degree to which a set of inherent characteristics fulfills requirements. Cool.
+
+00:30:32.000 --> 00:30:33.000
+All right
+
+00:30:33.000 --> 00:30:38.000
+That's great. In this case, they use the word inherent, which I'm not too happy with, but we'll come to that.
+
+00:30:38.000 --> 00:30:43.000
+So quality is the grade to which it meets
+
+00:30:43.000 --> 00:30:44.000
+Requirements
+
+00:30:44.000 --> 00:30:51.000
+Well, in all those images, the quality hotels and quality of fertilizer, who set the requirements
+
+00:30:51.000 --> 00:30:53.000
+The manufacturer, the owner
+
+00:30:53.000 --> 00:30:59.000
+What they're really saying is, I have a specification of a product, which I think is great
+
+00:30:59.000 --> 00:31:02.000
+So anything that meets my specification is great
+
+00:31:02.000 --> 00:31:08.000
+I'm telling you, I have a great hotel because this is my specification of a hotel.
+
+00:31:08.000 --> 00:31:16.000
+The rain doesn't come in, right? It's not too cold in winter and not too hot in summer. What else do you want
+
+00:31:16.000 --> 00:31:19.000
+It's a quality hotel
+
+00:31:19.000 --> 00:31:27.000
+Requirement, need or expectation is stated, generally applied arbitrary. Look at the word status.
+
+00:31:27.000 --> 00:31:32.000
+Stated is the most important word in that statement
+
+00:31:32.000 --> 00:31:35.000
+So it's all about the requirements
+
+00:31:35.000 --> 00:31:40.000
+Quality data is data that meets requirements
+
+00:31:40.000 --> 00:31:42.000
+Nothing more
+
+00:31:42.000 --> 00:31:44.000
+Nothing less
+
+00:31:44.000 --> 00:31:48.000
+ISO 22745, Part 30
+
+00:31:48.000 --> 00:31:51.000
+Data requirements statement
+
+00:31:51.000 --> 00:31:57.000
+It's an XML format for expressing requirements
+
+00:31:57.000 --> 00:32:04.000
+So I used 22745 Part 30 to express my requirements for data
+
+00:32:04.000 --> 00:32:09.000
+And any data that meets my requirements is quality data.
+
+00:32:09.000 --> 00:32:23.000
+You can think of T2745 Part 30 as a form fill specification. Every form you see on the internet and every form you see in writing, that's a data requirement statement. What data is required
+
+00:32:23.000 --> 00:32:25.000
+to do this job
+
+00:32:25.000 --> 00:32:29.000
+Well, a little bit of exception here
+
+00:32:29.000 --> 00:32:33.000
+But data that meets data requirements is great
+
+00:32:33.000 --> 00:32:37.000
+But it's not quite, doesn't quite meet
+
+00:32:37.000 --> 00:32:40.000
+What we defined in ISO 8000 is quality data
+
+00:32:40.000 --> 00:32:45.000
+A short form of the definition of ISO8000 quality data
+
+00:32:45.000 --> 00:32:50.000
+is portable data that meets stated requirements
+
+00:32:50.000 --> 00:32:55.000
+So, three things there. The data must be portable
+
+00:32:55.000 --> 00:33:00.000
+Must meet requirements, but the requirements must be stated
+
+00:33:00.000 --> 00:33:01.000
+Okay.
+
+00:33:01.000 --> 00:33:06.000
+So I want to talk about data portability
+
+00:33:06.000 --> 00:33:08.000
+Why is it important?
+
+00:33:08.000 --> 00:33:11.000
+You live it every single day
+
+00:33:11.000 --> 00:33:14.000
+Now, I'm old, right
+
+00:33:14.000 --> 00:33:19.000
+I had to work with CPM before we even got the MS-DOS and Windows and everything else.
+
+00:33:19.000 --> 00:33:26.000
+I don't know how many of you ever heard about Bob, but Bob was a genuine Microsoft operating system
+
+00:33:26.000 --> 00:33:32.000
+A crazy one. If you ever want to look up and have a real laugh, go look at Bob
+
+00:33:32.000 --> 00:33:46.000
+It was a very amusing consumer-orientated operating system where your screen came up looking like your home, and there was a kitchen, there was a farming cabinet. It was hilarious.
+
+00:33:46.000 --> 00:33:51.000
+But operating system provide a very, very important function
+
+00:33:51.000 --> 00:33:55.000
+They separate the hardware from the application
+
+00:33:55.000 --> 00:34:05.000
+And I work with computers where there was no operating system or general operating system. I used a Wang computer
+
+00:34:05.000 --> 00:34:15.000
+You could no more take a floppy disk out of that system and plug it into another, it would never work. Everything was proprietary, almost as bad as Apple, but not quite.
+
+00:34:15.000 --> 00:34:16.000
+Anyway.
+
+00:34:16.000 --> 00:34:20.000
+We have users, we have applications, we have operating systems
+
+00:34:20.000 --> 00:34:26.000
+The operating system gets you away from hardware lock-in
+
+00:34:26.000 --> 00:34:27.000
+Well
+
+00:34:27.000 --> 00:34:33.000
+That's the purpose of ISO 8000 and ISO 22745.
+
+00:34:33.000 --> 00:34:35.000
+Is to make the data
+
+00:34:35.000 --> 00:34:39.000
+separable from the application
+
+00:34:39.000 --> 00:34:42.000
+If the data
+
+00:34:42.000 --> 00:34:46.000
+is tied to the application
+
+00:34:46.000 --> 00:34:49.000
+Now, here's something you need to remember
+
+00:34:49.000 --> 00:34:53.000
+If the data is tied into an application
+
+00:34:53.000 --> 00:34:57.000
+Who owns the data?
+
+00:34:57.000 --> 00:34:59.000
+By law.
+
+00:34:59.000 --> 00:35:03.000
+Data belongs to the application provider
+
+00:35:03.000 --> 00:35:15.000
+So companies that think, oh, this is my data. No, maybe not. If you cannot read your data without using this software application
+
+00:35:15.000 --> 00:35:19.000
+Your data is locked into that application
+
+00:35:19.000 --> 00:35:21.000
+And you needed a license
+
+00:35:21.000 --> 00:35:24.000
+To read your own data
+
+00:35:24.000 --> 00:35:27.000
+In many parts of the Middle East
+
+00:35:27.000 --> 00:35:32.000
+In the older areas, you used to have a doorman
+
+00:35:32.000 --> 00:35:34.000
+You did not have a key
+
+00:35:34.000 --> 00:35:37.000
+To your house
+
+00:35:37.000 --> 00:35:44.000
+The doorman had the key, so you come to the door and you ask the doorman to open
+
+00:35:44.000 --> 00:35:45.000
+The lock
+
+00:35:45.000 --> 00:35:48.000
+Which he does
+
+00:35:48.000 --> 00:35:53.000
+Okay? But if he takes that key away, you can't get into your house
+
+00:35:53.000 --> 00:36:01.000
+Because you don't have the key. The doorman has a key. Sure, you're paying him to give you the key to open the door, right?
+
+00:36:01.000 --> 00:36:07.000
+Same as an application. You're licensing an application to access your data
+
+00:36:07.000 --> 00:36:19.000
+You don't own the data. It's actually called the joint work because they can't use the data without your consent, and that's not really important. You can't use the data without their consent.
+
+00:36:19.000 --> 00:36:24.000
+Now, to ISO 22745 allows us to separate
+
+00:36:24.000 --> 00:36:32.000
+The data from the application to create ISO 8000 portable data. And I'm going to show you how we do it.
+
+00:36:32.000 --> 00:36:41.000
+So just to think about how this works, as we go into the cloud and everything else, the application providers
+
+00:36:41.000 --> 00:36:43.000
+They want you captive
+
+00:36:43.000 --> 00:36:56.000
+Right? They want your data in their application. I take it some of you have heard of Facebook. Yes, maybe some of you. Okay. Well, you try removing your data on a Facebook
+
+00:36:56.000 --> 00:37:00.000
+According to their rules of use, you can get your data back
+
+00:37:00.000 --> 00:37:04.000
+But it's not in a format you can use in another application.
+
+00:37:04.000 --> 00:37:13.000
+So the data's not truly portable in the sense I can have another platform, and it can just read all of my data. They will fight you on that one
+
+00:37:13.000 --> 00:37:19.000
+And a good example of data portability and portability in general is your telephone phone numbers
+
+00:37:19.000 --> 00:37:22.000
+In the US and in most countries
+
+00:37:22.000 --> 00:37:30.000
+Phone numbers were based on landlines. So when we got cell phones, right, and now you want to change
+
+00:37:30.000 --> 00:37:34.000
+service providers, you have to change your phone number
+
+00:37:34.000 --> 00:37:45.000
+So the complete, you know, everybody sort of protesting, finally got the politicians got wind of it. Good way to get votes, right? So it became the telephone number portability act
+
+00:37:45.000 --> 00:37:50.000
+And at first, the telephone company said, no, no, no, no, no. Technically, it's impossible
+
+00:37:50.000 --> 00:38:05.000
+Those phone numbers are linked to physical data exchanges, physical networks. That phone number in California is no way you could use it on a cell phone or have a cell phone here in on the East Coast.
+
+00:38:05.000 --> 00:38:16.000
+The answer to that is fix it, guys. That's a hardware problem. Fix it. Well, it's actually not that hard to fix and they do that too. Then they resort to the second thing, which is legal
+
+00:38:16.000 --> 00:38:19.000
+We own these numbers
+
+00:38:19.000 --> 00:38:25.000
+We as telephone service providers, we own these numbers. We don't want other people using them
+
+00:38:25.000 --> 00:38:28.000
+So the politicians came up with a solution
+
+00:38:28.000 --> 00:38:41.000
+Which is called the Telephone number portability act, but it really was much worse than you think, and you're probably not aware of it, but the phone companies love it, because on every phone bill you have, you're paying a few bucks
+
+00:38:41.000 --> 00:38:43.000
+Right? A few dollars
+
+00:38:43.000 --> 00:38:46.000
+For the telephone number portability act
+
+00:38:46.000 --> 00:38:52.000
+So that money that you're paying is now being paid to all phone companies so you can move your number around
+
+00:38:52.000 --> 00:39:07.000
+So the service provider wants you locked in. They want you locked into your application. Of course, what we want to do is we want to use whatever application we want with the data. An example of that is the weather reporting or traffic and things of that nature
+
+00:39:07.000 --> 00:39:23.000
+If you can get whether particularly, they're all reading the same data, although sometimes I wonder because my wife and I use different applications for the weather and she says it's going to be sunny today, and I say it's going to rain. We're both looking at applications that read the exact same data
+
+00:39:23.000 --> 00:39:29.000
+But obviously, they're using different logarithms, come to different conclusions.
+
+00:39:29.000 --> 00:39:32.000
+How do we make data portable
+
+00:39:32.000 --> 00:39:34.000
+Well, we already know
+
+00:39:34.000 --> 00:39:37.000
+When we look at data
+
+00:39:37.000 --> 00:39:51.000
+We have two things. We have metadata and reference data. So if we look at everything's in property value pairs, name value pairs, call it what you want. But essentially we talk about metadata and values, property value pairs
+
+00:39:51.000 --> 00:40:00.000
+If you look at the screen, I'm defining an item, a person, credit card transaction, a law
+
+00:40:00.000 --> 00:40:08.000
+Property value pairs, we can break everything down into structured data as I have here. Not hard, right?
+
+00:40:08.000 --> 00:40:16.000
+Not hard to do, we know how to do it. How do we make this portable? Wow, this is not complicated, but it's important
+
+00:40:16.000 --> 00:40:23.000
+We do it by taking the metadata and reference data and putting it into a dictionary
+
+00:40:23.000 --> 00:40:26.000
+So if you send me data
+
+00:40:26.000 --> 00:40:31.000
+And you do not give me the metadata and the reference data
+
+00:40:31.000 --> 00:40:34.000
+The data is not portable
+
+00:40:34.000 --> 00:40:42.000
+What makes data portable is the fact that the metadata reference data is defined and provided with the data
+
+00:40:42.000 --> 00:40:51.000
+No guessing, I can go look up what you mean by class name. I can look up what you mean by nominal thread diameter
+
+00:40:51.000 --> 00:41:01.000
+That's how I create meaningful data, including all the reference data, inches, dollar, in this case, bolt is actually a class of reference
+
+00:41:01.000 --> 00:41:06.000
+data, because I have a dictionary of different item names.
+
+00:41:06.000 --> 00:41:10.000
+But first name, last name, which, by the way.
+
+00:41:10.000 --> 00:41:19.000
+are crazy anyway. Lots of countries don't have last names, or if you go to Korea or places like that, there's only 6 last names in the whole country. So
+
+00:41:19.000 --> 00:41:25.000
+You know, I always use this name because, you know, wherever you want to call yourself is fine with me
+
+00:41:25.000 --> 00:41:28.000
+And of course, if you look here
+
+00:41:28.000 --> 00:41:41.000
+Last name on the left-hand side, name on the other side. I have a lot of conflict between these things. I'm using the same word name, right, to mean bunch of different things
+
+00:41:41.000 --> 00:41:44.000
+And there's a problem
+
+00:41:44.000 --> 00:41:48.000
+The need for cost of encoding, words
+
+00:41:48.000 --> 00:41:53.000
+are probably the worst metadata you could ever come up with
+
+00:41:53.000 --> 00:41:54.000
+All right
+
+00:41:54.000 --> 00:42:08.000
+I say the word robot, I don't know what comes to your mind, right? Whether it's the little guy, a tiny thing, an industrial robot, and I'll make a bet, unless you come from South Africa, it never occurred to you
+
+00:42:08.000 --> 00:42:12.000
+The traffic light is called a robot. I was
+
+00:42:12.000 --> 00:42:22.000
+Centurion and I asked how long it would take me to get from Johannesburg to Javon they said, well, it depends on the robots. I go, wow.
+
+00:42:22.000 --> 00:42:28.000
+sci-fi convention in town? Why would the robots have anything to do with how long it takes me to get from A to B?
+
+00:42:28.000 --> 00:42:41.000
+Somebody says, oh, yeah, yeah, no, we mean in South Africa traffic, let's call a robot. Now I get it. And today, of course, a robot could be a logarithm, a bunch of code, lots of bots
+
+00:42:41.000 --> 00:42:47.000
+Right? We just got rid of a whole bunch of bots coming out of Russia, but anyway
+
+00:42:47.000 --> 00:42:50.000
+Words are terrible
+
+00:42:50.000 --> 00:42:52.000
+Metadata
+
+00:42:52.000 --> 00:42:56.000
+And the solution stirs in the face
+
+00:42:56.000 --> 00:42:58.000
+Concept encoding
+
+00:42:58.000 --> 00:43:03.000
+If you think it's been around for a long time. Music is concept encoded
+
+00:43:03.000 --> 00:43:08.000
+Great thing about music, it's universal. I can write music here in the US
+
+00:43:08.000 --> 00:43:13.000
+And they can play it in India. They can play it anywhere in the world.
+
+00:43:13.000 --> 00:43:23.000
+Because I'm using symbols. Same thing for engineering. Lots of different professions. We use symbols, not words. A concept dictionary
+
+00:43:23.000 --> 00:43:31.000
+It's like any other dictionary, except each of the concepts has its own number
+
+00:43:31.000 --> 00:43:41.000
+So you take an Oxford English Dictionary or the Webster dictionary and you look at the word CAP, C-A-P, it'll have four or five different
+
+00:43:41.000 --> 00:43:49.000
+concepts defined, the thing you wear on your head, closure to a bottle top, kneecap
+
+00:43:49.000 --> 00:43:50.000
+toothp
+
+00:43:50.000 --> 00:43:54.000
+Yeah, concept dictionary, each of those definitions
+
+00:43:54.000 --> 00:43:59.000
+is given a separate number. It's called a concept identifier
+
+00:43:59.000 --> 00:44:04.000
+So we built what's called the ECMA Open Town Dictionary
+
+00:44:04.000 --> 00:44:07.000
+Based on ISO 22745 Part 20
+
+00:44:07.000 --> 00:44:10.000
+It's a registry of terminology
+
+00:44:10.000 --> 00:44:15.000
+Where all the terminology is given
+
+00:44:15.000 --> 00:44:22.000
+A concept identifier. It's a permanent identifier in the public domain
+
+00:44:22.000 --> 00:44:27.000
+So every concept, think of it as metadata
+
+00:44:27.000 --> 00:44:29.000
+But also code lists
+
+00:44:29.000 --> 00:44:31.000
+There are also concepts
+
+00:44:31.000 --> 00:44:43.000
+So the EOTD is the world's largest dictionary. It has literally billions of concepts to find. It's probably over 10 times the size of the Oxford English Dictionary
+
+00:44:43.000 --> 00:44:52.000
+I had all these concepts defined so that I could do concept mapping. Mapping has not gone away. It's going to be here for some time to come.
+
+00:44:52.000 --> 00:44:57.000
+So we take terminology from all different places
+
+00:44:57.000 --> 00:45:02.000
+We put it into a common repository based on the 22745 model
+
+00:45:02.000 --> 00:45:07.000
+common terminology, terminology is all different
+
+00:45:07.000 --> 00:45:19.000
+But basically has hyperlinks to where it came from, multilingual, which is an easy way to reference stuff. And here's an example of somebody who's using the dictionary SABIC
+
+00:45:19.000 --> 00:45:22.000
+They have a term in the district called Bolt
+
+00:45:22.000 --> 00:45:28.000
+They have an external reference. Their reference is IR237, and they have a definition. Cool
+
+00:45:28.000 --> 00:45:33.000
+Put it inside the OTD, and we give it a 0161 reference.
+
+00:45:33.000 --> 00:45:41.000
+Rockwell has bolts as well. Now, they don't have an internal reference because they actually use the OTD as their reference
+
+00:45:41.000 --> 00:45:46.000
+ASTM has another. They're all using the same thing they're talking about
+
+00:45:46.000 --> 00:45:50.000
+These are all in the dictionary, so we can map them together
+
+00:45:50.000 --> 00:45:56.000
+So if you tell me something, you just tell me your concept identifier, I can go look it up
+
+00:45:56.000 --> 00:46:00.000
+So now you know about concept encoding
+
+00:46:00.000 --> 00:46:05.000
+I'm getting very close to my end time to give you time to ask questions, but let me give you
+
+00:46:05.000 --> 00:46:09.000
+A view of the future. It's called the Industrial Internet
+
+00:46:09.000 --> 00:46:13.000
+Internet is a fantastic place
+
+00:46:13.000 --> 00:46:17.000
+But as we know, it's very crowded, it's very hard to tell who's who and what's up.
+
+00:46:17.000 --> 00:46:20.000
+So we've created a subset
+
+00:46:20.000 --> 00:46:29.000
+of the internet called the Industrial Internet. There's no anonymity, no impersonation, and no viruses. That's our objective
+
+00:46:29.000 --> 00:46:41.000
+It's based on unique identification, verified data, and standard data that we can interchange, all based on ISO 25500.
+
+00:46:41.000 --> 00:46:45.000
+And basically, it allows us to move data back and forth
+
+00:46:45.000 --> 00:47:02.000
+Without ever worrying about it. If you want to use the industrial Internet, you have to make sure you're registered and the registration is tracked to your legal identity. So we always know legally who is the authority source of this query
+
+00:47:02.000 --> 00:47:06.000
+Who replies, and because we're sending
+
+00:47:06.000 --> 00:47:11.000
+data in a structured form, they can't send viruses.
+
+00:47:11.000 --> 00:47:20.000
+So we start with unique identification, who, what, where, those are critical that they're all defined using standards. I'm going to show you what they look like
+
+00:47:20.000 --> 00:47:30.000
+We verify data, we use APIs to verify data, and we basically it's used for sourcing. It's easier to build trust
+
+00:47:30.000 --> 00:47:34.000
+Back into the system using the
+
+00:47:34.000 --> 00:47:36.000
+Dutch Internet
+
+00:47:36.000 --> 00:47:45.000
+So again, I'm going to skip over this quickly, but legal identity, part numbers, authority source is a fantastic place to work.
+
+00:47:45.000 --> 00:47:50.000
+It's designed for fraud prevention, right? No more impersonation
+
+00:47:50.000 --> 00:47:59.000
+They are procurement engines use it interrupted across borders, because we're linked into all the government systems behind it
+
+00:47:59.000 --> 00:48:14.000
+Businesses, governments, consumers. It's all about how do we talk to each other? It's based on quality data, of course. It's designed for AI engines, but the AI engines have to disclose who they're working for
+
+00:48:14.000 --> 00:48:19.000
+I use AI to go search for flights and time things
+
+00:48:19.000 --> 00:48:25.000
+Claude asked me if he has, you know, will I let it use my browser? Of course I'll let it use my browser
+
+00:48:25.000 --> 00:48:32.000
+Unfortunately, when it goes and pretends it's me to collect data, it's not disclosing who I am
+
+00:48:32.000 --> 00:48:39.000
+Not on the industrial Internet goes away. Claude operates fine, but it has to disclose
+
+00:48:39.000 --> 00:48:41.000
+who I am
+
+00:48:41.000 --> 00:48:43.000
+Who is using Claude
+
+00:48:43.000 --> 00:48:49.000
+And when I asked for data, when the data comes back, it always tells me where it came from.
+
+00:48:49.000 --> 00:48:51.000
+So it's
+
+00:48:51.000 --> 00:48:58.000
+It's something worth looking at, and I hope you take time to look at it. The company called BDSAI.net, which is the first
+
+00:48:58.000 --> 00:49:05.000
+industrial internet service provider, and there'll be a lot more, but they're the first ones out there
+
+00:49:05.000 --> 00:49:07.000
+Okay
+
+00:49:07.000 --> 00:49:12.000
+I'm going to close with a couple of very, very, very simple data quality
+
+00:49:12.000 --> 00:49:17.000
+Things you can… you can implement and do.
+
+00:49:17.000 --> 00:49:24.000
+Basically, 25,500 took ISO 8000 and applied it to the supply chain.
+
+00:49:24.000 --> 00:49:30.000
+And the first thing it came up with says we need this ISO8116
+
+00:49:30.000 --> 00:49:36.000
+ISO 2500 takes it a little bit further. It says all references
+
+00:49:36.000 --> 00:49:50.000
+Part numbers, serial numbers, telephone numbers, any reference, you have to put a name in front. A name tells me who issues. In this case, that number 4537
+
+00:49:50.000 --> 00:50:06.000
+Who issued that number? Because the issuer of that number controls that number. They can deprecate it. They can add to it. They know what 4537 means. It's the context. So Corning.ls gives me the context
+
+00:50:06.000 --> 00:50:09.000
+That is an international reference
+
+00:50:09.000 --> 00:50:13.000
+It's a little bit unique and it's verifiable.
+
+00:50:13.000 --> 00:50:18.000
+This is probably a key to it is how do we identify
+
+00:50:18.000 --> 00:50:24.000
+organizations, companies, corporations. We do that using an IBID
+
+00:50:24.000 --> 00:50:27.000
+IBA International Business Identifier
+
+00:50:27.000 --> 00:50:32.000
+This is the International Business Identifier for a company called iFi Services
+
+00:50:32.000 --> 00:50:40.000
+It tells me they're registered in the state of Utah. Their registration in the state of Utah is 7252316.
+
+00:50:40.000 --> 00:50:46.000
+All right, they were incorporated in 2009
+
+00:50:46.000 --> 00:50:48.000
+This
+
+00:50:48.000 --> 00:50:49.000
+string
+
+00:50:49.000 --> 00:50:51.000
+I can send that
+
+00:50:51.000 --> 00:50:55.000
+To Utah, and they will say yes or no
+
+00:50:55.000 --> 00:50:57.000
+Is this correct?
+
+00:50:57.000 --> 00:51:05.000
+I can verify the identity of any corporation anywhere in the world using the International Business Identifier.
+
+00:51:05.000 --> 00:51:12.000
+Not for individuals, although you can use it for individuals, which is primarily designed for corporations
+
+00:51:12.000 --> 00:51:17.000
+This is another important one, a facility, a location
+
+00:51:17.000 --> 00:51:25.000
+Well, how do you identify a location today? Well, address. When's the last time you guys used the US Postal Service for logistics
+
+00:51:25.000 --> 00:51:27.000
+Not often.
+
+00:51:27.000 --> 00:51:31.000
+I need to know physically where something is. GPS
+
+00:51:31.000 --> 00:51:39.000
+GPS is great, except there's five different ways of doing GPS. So just pick one. So there is
+
+00:51:39.000 --> 00:51:52.000
+ICE 8118 that tells you how to convert a GPS, including either elevation or floor in a building, to a string, which is called the natural location identifier.
+
+00:51:52.000 --> 00:51:54.000
+So that's pretty easy to do as well.
+
+00:51:54.000 --> 00:52:06.000
+This is a transaction identifier uses time as the marker, but also tells me who is responsible for that transaction
+
+00:52:06.000 --> 00:52:12.000
+Now, of course, I said these are designed to be used in contracts. This is a generic
+
+00:52:12.000 --> 00:52:21.000
+data formatting contract clause that companies are using to say, if you want to do business with me, we both agree we're going to exchange data
+
+00:52:21.000 --> 00:52:23.000
+in this format
+
+00:52:23.000 --> 00:52:28.000
+And it's actually also called the ISO 25500 Type 1
+
+00:52:28.000 --> 00:52:30.000
+certification
+
+00:52:30.000 --> 00:52:32.000
+I'm going to skip these
+
+00:52:32.000 --> 00:52:47.000
+This is your reference. These are the four standards that I'm involved in, that I study 22745 is the foundation of how we exchange data, defines a notebook technical dictionary. How do you create portable data?
+
+00:52:47.000 --> 00:53:02.000
+Yeah, you don't really have to use that. There's a reason why it's there because other people got offended but didn't want to use 22745. So we gave them a middle way to exchange data that didn't use 2274
+
+00:53:02.000 --> 00:53:06.000
+ISO 8000 is the international standard for data quality
+
+00:53:06.000 --> 00:53:17.000
+An ISO 25500 is international standard for supply chain interoperability integration, and of course supply chain covers everything. So there you go
+
+00:53:17.000 --> 00:53:19.000
+That's it.
+
+00:53:19.000 --> 00:53:22.000
+You know everything I know and more
+
+00:53:22.000 --> 00:53:32.000
+These slides will be sent to Dr. Talbot, so he can actually, Professor Talbot can distribute as well.
+
+00:53:32.000 --> 00:53:38.000
+Up to anybody who has any questions they want to ask, I'm here to help.
+
+00:53:38.000 --> 00:53:39.000
+John, did that cover
+
+00:53:39.000 --> 00:53:49.000
+Peter, thank you so much. Appreciate your presentation and we'll open the floor if there are any questions from students
+
+00:53:49.000 --> 00:53:54.000
+That's the part all the presenters really love when cricket, right?
+
+00:53:54.000 --> 00:54:00.000
+So I was so good that I covered everything under the sun. You have no questions at all
+
+00:54:00.000 --> 00:54:06.000
+Or he said, dare I ask a question and prove I don't know something, right?
+
+00:54:06.000 --> 00:54:09.000
+Anybody, any questions?
+
+00:54:09.000 --> 00:54:10.000
+Go ahead
+
+00:54:10.000 --> 00:54:16.000
+Yes. How does one get in one of those ISO committees
+
+00:54:16.000 --> 00:54:18.000
+How do the committees work?
+
+00:54:18.000 --> 00:54:19.000
+Well
+
+00:54:19.000 --> 00:54:20.000
+Now, how do you get on?
+
+00:54:20.000 --> 00:54:22.000
+How do you get on it
+
+00:54:22.000 --> 00:54:38.000
+Oh, how do you get on it? Okay. Every country has a standards body. So if you're in the US, it's American National Standards Institute, France, AFNOR, etc. Those standards bodies, those national standing bodies
+
+00:54:38.000 --> 00:54:42.000
+have set up what are called mirror committees
+
+00:54:42.000 --> 00:54:46.000
+And those are the committees that actually do the work in ISO.
+
+00:54:46.000 --> 00:55:03.000
+So, if you wanted to join the committees, the ISO committees, ISO, as you see here, ISO TC 184, SC4 is industrial data, or SC5, which interoperability, you would go to your national body and say, I would like to become an expert
+
+00:55:03.000 --> 00:55:07.000
+On the ISO committee for industrial data
+
+00:55:07.000 --> 00:55:17.000
+They would normally put you in touch with the organization that's running that committee, different countries do things differently. Here in the US
+
+00:55:17.000 --> 00:55:25.000
+ECMA is the manager of these committees, so they would put you in touch with ECMA, we would
+
+00:55:25.000 --> 00:55:32.000
+sign you up, you have to, by joining the Mirror committee, also called the Technical Advisories Group
+
+00:55:32.000 --> 00:55:38.000
+There's typically a fee that you have to pay for the administration of that committee and then
+
+00:55:38.000 --> 00:55:42.000
+Once you've joined that country group
+
+00:55:42.000 --> 00:55:49.000
+The manager of that country group applies for a username and password on the ISIL site
+
+00:55:49.000 --> 00:55:57.000
+And that's how you become an expert. Did that answer your question?
+
+00:55:57.000 --> 00:55:59.000
+Yes, thank you very much.
+
+00:55:59.000 --> 00:56:14.000
+Okay, so if you're from the US or work for the US company, you would contact us at ECMA and we would help you get up. But if it's any other country you want to work with, we know who the
+
+00:56:14.000 --> 00:56:20.000
+committees are, and we can help you find the right place to go
+
+00:56:20.000 --> 00:56:22.000
+Fantastic. Thank you.
+
+00:56:22.000 --> 00:56:33.000
+And working on an ISO committee, it's very, it's like in some cases watching paint dry. In others it's
+
+00:56:33.000 --> 00:56:35.000
+politicians, because
+
+00:56:35.000 --> 00:56:40.000
+Whenever you go into a standards meetings, there's three groups of people in that meeting
+
+00:56:40.000 --> 00:56:49.000
+You have a third who are there because they want to change something. They're trying to develop something new, they want to change the status quo
+
+00:56:49.000 --> 00:57:01.000
+The other third are there to make sure nothing changes. They have invested money and time in implementing the status quo and they really do not want something to change.
+
+00:57:01.000 --> 00:57:02.000
+Okay
+
+00:57:02.000 --> 00:57:07.000
+But the remaining third that holds a balance of the vote
+
+00:57:07.000 --> 00:57:09.000
+They have no idea why they're there
+
+00:57:09.000 --> 00:57:21.000
+They're totally confused. It's probably the first time they're there, and they don't know which side to go with. So, all the times the votes and ballots come out pretty much random because of that process.
+
+00:57:21.000 --> 00:57:31.000
+It's fine. It's interesting. And you meet a lot of interesting people when you work in standards.
+
+00:57:31.000 --> 00:57:39.000
+Any other question?
+
+00:57:39.000 --> 00:57:42.000
+Anyone
+
+00:57:42.000 --> 00:57:43.000
+Good.
+
+00:57:43.000 --> 00:57:45.000
+Well, it looks like you did cover it really well, Peter. And
+
+00:57:45.000 --> 00:57:51.000
+Hey, that's the idea. And of course, anybody has any
+
+00:57:51.000 --> 00:58:03.000
+Any questions in terms of, you know, do you want more detailed questions, or you want, have a question answered, by all means, the first slide has my email address in it
+
+00:58:03.000 --> 00:58:14.000
+What should do, yes, it does. Peter.bons at ecma.net. You can find me on LinkedIn as well. We're always here and happy to help, and happy to tell you, if you need anything
+
+00:58:14.000 --> 00:58:16.000
+How to work with us
+
+00:58:16.000 --> 00:58:23.000
+John, thanks for inviting me and I will send you the presentation for you to distribute
+
+00:58:23.000 --> 00:58:24.000
+Tesla.
+
+00:58:24.000 --> 00:58:28.000
+Thank you, Peter. And we really appreciate you taking the time. I know you're very busy
+
+00:58:28.000 --> 00:58:30.000
+But we appreciate this talk
+
+00:58:30.000 --> 00:58:31.000
+We're having fun
+
+00:58:31.000 --> 00:58:32.000
+All right
+
+00:58:32.000 --> 00:58:33.000
+Thank you, everybody.
+
+00:58:33.000 --> 00:58:34.000
+Thank you.
+
+00:58:34.000 --> 00:58:37.000
+Thank you.
+

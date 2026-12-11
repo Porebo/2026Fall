@@ -1,0 +1,1446 @@
+WEBVTT
+
+1
+00:00:02.930 --> 00:00:03.810
+John Talburt: Thank you.
+
+2
+00:00:05.280 --> 00:00:12.750
+John Talburt: All right, so we had been talking about measuring and controlling information quality.
+
+3
+00:00:13.450 --> 00:00:21.160
+John Talburt: And covered quite a few things about some of the processes, the standardization, some of the things, the dimensions.
+
+4
+00:00:21.900 --> 00:00:27.989
+John Talburt: I want to finish that up today, try to, talking about metrics and monitoring.
+
+5
+00:00:28.840 --> 00:00:30.300
+John Talburt: So,
+
+6
+00:00:31.640 --> 00:00:41.009
+John Talburt: I think we mentioned last time that if you look at the TDQM methodology, where you define, measure.
+
+7
+00:00:41.230 --> 00:00:43.970
+John Talburt: Assess and improve.
+
+8
+00:00:44.120 --> 00:00:49.710
+John Talburt: the… the Six Sigma added one more thing, they added a C, they call it DMIC.
+
+9
+00:00:50.450 --> 00:00:52.140
+John Talburt: And that is…
+
+10
+00:00:52.260 --> 00:00:59.830
+John Talburt: controlling. In other words, being sure that, when you've made improvements to quality, that you sustain those. It continues.
+
+11
+00:01:00.470 --> 00:01:01.930
+John Talburt: So,
+
+12
+00:01:03.090 --> 00:01:14.039
+John Talburt: And another thing that's often overlooked, and we sort of started this last time, is subjective and objective measures. As a matter of fact, I just had an interesting conversation with,
+
+13
+00:01:14.350 --> 00:01:17.689
+John Talburt: one of the leaders of the ISO data quality
+
+14
+00:01:18.100 --> 00:01:22.060
+John Talburt: And we had a little bit of a disagreement about
+
+15
+00:01:22.190 --> 00:01:30.640
+John Talburt: Not all the dimensions of data quality can be measured objectively, that is, by a program automatically.
+
+16
+00:01:31.020 --> 00:01:36.589
+John Talburt: Because there are subjective measures, and one of my students that wrote a dissertation about this.
+
+17
+00:01:36.700 --> 00:01:53.190
+John Talburt: made a distinction of saying that these are more semantic measures than the syntactic, like, validity, you measure that all of the state's codes and your addresses meet the ISO standard, so that all the Arkansas
+
+18
+00:01:53.340 --> 00:01:56.970
+John Talburt: references to Arkansas are capital A, capital R.
+
+19
+00:01:57.220 --> 00:02:00.609
+John Talburt: And so that's something that's quiet,
+
+20
+00:02:00.860 --> 00:02:09.540
+John Talburt: objective, and you can write a program to go through and do all of that. But there are some suggestive, subjective measures
+
+21
+00:02:09.660 --> 00:02:17.999
+John Talburt: That you can't measure that way with programs. You have to use things like surveys and interviews and anecdotes or stories
+
+22
+00:02:18.450 --> 00:02:30.950
+John Talburt: The objective measures, you can create metrics for those, and scorecards, so we're going to talk about that. So always keep in mind that don't be too narrow in your thinking about data quality.
+
+23
+00:02:31.120 --> 00:02:38.619
+John Talburt: Think more on the information quality of all of those dimensions that, include those that users would have.
+
+24
+00:02:39.380 --> 00:02:50.810
+John Talburt: So, one of the things that you might find very useful is this information quality assessment survey that was developed by the MIT TDQM program.
+
+25
+00:02:52.530 --> 00:03:03.690
+John Talburt: back many years ago, and it's been made public. And actually, all of this is in the textbook that I provided to you. Journey to Data Quality. Matter of fact, I'll probably give you an assignment on that.
+
+26
+00:03:04.050 --> 00:03:06.220
+John Talburt: and…
+
+27
+00:03:06.470 --> 00:03:14.920
+John Talburt: So this, this whole idea of the survey is… and it's based on, of course, Dr. Wong and Diane Strong.
+
+28
+00:03:15.100 --> 00:03:26.280
+John Talburt: developed this, when… when Dr. Richard Wong was at MIT, and it's based on some real research. So many of the dimensional
+
+29
+00:03:26.420 --> 00:03:32.520
+John Talburt: Frameworks that you see are just sort of… consultants have developed those, or companies have developed them.
+
+30
+00:03:32.650 --> 00:03:39.030
+John Talburt: But the 16-dimensional Wangstrong Is based on some really rigorous research.
+
+31
+00:03:39.350 --> 00:03:40.760
+John Talburt: And,
+
+32
+00:03:40.890 --> 00:03:58.480
+John Talburt: So the assessment is… measure stakeholder perception of information quality, and again, I think we went a little bit over this. There are 8 sections to it. So the 8 sections of the information quality assessment are characteristics of the information, and we'll talk about each of these, the
+
+33
+00:03:58.650 --> 00:04:13.989
+John Talburt: Information quality, the dimensional assessment, that's the 16 dimensions, the context assessment, background, information collection, information storage, and information use. And these are more logistical parts of it.
+
+34
+00:04:15.250 --> 00:04:23.579
+John Talburt: And then finally, there's an importance rating, how people write the importance of dimensions for their particular application of the information.
+
+35
+00:04:24.680 --> 00:04:32.009
+John Talburt: So let's focus mainly on the assessment part, the Section 2, Information Quality Assessment.
+
+36
+00:04:32.370 --> 00:04:48.649
+John Talburt: And again, this is to try to determine stakeholders' assessment of the… of how they perceive the 16 dimensions of data quality. And so you may say, well, perception is not always necessarily fact, but it is for the people that are using the data.
+
+37
+00:04:48.740 --> 00:04:58.529
+John Talburt: So it can be just as important if people perceive the data as being very accurate, when in fact, it's not very accurate, can lead to a lot of issues, so…
+
+38
+00:04:58.720 --> 00:05:04.400
+John Talburt: that's the… the idea of the survey, is that…
+
+39
+00:05:04.560 --> 00:05:13.570
+John Talburt: It collects all of that and gives you a more global view of the information quality in a particular system or organization.
+
+40
+00:05:14.360 --> 00:05:21.520
+John Talburt: And so, it's a survey, and in a good survey, then you ask the same question more than once.
+
+41
+00:05:21.910 --> 00:05:25.420
+John Talburt: And also ask questions in opposition to each other.
+
+42
+00:05:25.820 --> 00:05:31.249
+John Talburt: You know, I mean, in one part of the survey, you could say, do you believe that
+
+43
+00:05:31.600 --> 00:05:35.029
+John Talburt: The, you know, the data is timely enough.
+
+44
+00:05:35.350 --> 00:05:42.649
+John Talburt: In another part, you could say, you know, I think that the data is not delivered in time.
+
+45
+00:05:43.000 --> 00:05:45.429
+John Talburt: So that you can confirm
+
+46
+00:05:46.100 --> 00:05:57.280
+John Talburt: the validity of your survey by saying, you know, do I get the correct… are those questions answered consistently? If they answered one yes, the other should be no.
+
+47
+00:05:57.550 --> 00:06:05.390
+John Talburt: And then asking the same question over again in a slightly different form gives you redundancy. And those are all good survey techniques.
+
+48
+00:06:06.070 --> 00:06:22.489
+John Talburt: For example, the information is not sufficiently timely, this information is sufficiently up-to-date for our work. So that's really asking the same thing, one in a negative way, and one in a positive way. And you should get comparable answers.
+
+49
+00:06:23.550 --> 00:06:25.000
+John Talburt: So,
+
+50
+00:06:25.380 --> 00:06:35.870
+John Talburt: The importance of these dimensions is another really important part of the survey, so the eighth section is, again, we're focusing on these dimensions.
+
+51
+00:06:36.530 --> 00:06:40.959
+John Talburt: in an organization, and… and I mean by organization, the…
+
+52
+00:06:41.280 --> 00:06:52.650
+John Talburt: The larger, broader context where you've got suppliers that may not be in your organization, they're supplying data, you've got people that are using the data in the organization and managing it.
+
+53
+00:06:52.660 --> 00:07:01.919
+John Talburt: And then you're giving that data out as information, information products and services to users that may or may not be in your organization.
+
+54
+00:07:02.340 --> 00:07:15.849
+John Talburt: So, again, when we talk about the audience for this, we're talking about a broad spectrum of people that both the suppliers, the managers, and the users of the information.
+
+55
+00:07:18.130 --> 00:07:25.559
+John Talburt: And so what we want them to do is rate the importance of each dimension, and we may get different answers for different cohorts.
+
+56
+00:07:25.730 --> 00:07:41.240
+John Talburt: Right? So the people that are using the information, as I said, they may think, wow, this is really accurate data, we're really happy with it, whereas the people that are actually producing the data realize that, you know, I think, you know, our sources are really not that good.
+
+57
+00:07:41.410 --> 00:07:50.069
+John Talburt: And so you can get differences in the way people rate the importance or the, accuracy… I'm sorry, the,
+
+58
+00:07:50.380 --> 00:08:04.880
+John Talburt: the validity of the, of the information, depending on which… which group you're talking to. And that can be important information input, we'll see, as a way… as a… as a technique for measuring, information quality.
+
+59
+00:08:05.760 --> 00:08:17.619
+John Talburt: So, again, here's the 16, this is in the Journey to Data Quality, and again, this is the one we use in our program, because this is based on some pretty rigorous research that was done at MIT.
+
+60
+00:08:18.190 --> 00:08:20.800
+John Talburt: So, there's 16 dimensions.
+
+61
+00:08:21.140 --> 00:08:29.839
+John Talburt: That are into four categories. So there's the intrinsic dimensions of accuracy, believability, objectivity, and reputation.
+
+62
+00:08:29.940 --> 00:08:33.759
+John Talburt: And those are the ones… remember we said that accuracy
+
+63
+00:08:33.950 --> 00:08:40.499
+John Talburt: It's one of the hardest to measure, and the one that's usually not really measured, even though people claim it.
+
+64
+00:08:40.740 --> 00:08:48.820
+John Talburt: So people always claim they're measuring the accuracy, when really what they're doing, they're just measuring the validity of the data.
+
+65
+00:08:49.210 --> 00:08:58.499
+John Talburt: And… Also, these ideas of believability and objectivity and reputation are not ones that you can program.
+
+66
+00:08:58.730 --> 00:09:12.909
+John Talburt: This is where you really need the survey to get people's opinion. Are you really believing the data? Do you think it was objectively obtained? Has it always been a respected source of information?
+
+67
+00:09:13.590 --> 00:09:16.550
+John Talburt: Then there are contextual dimensions.
+
+68
+00:09:17.540 --> 00:09:31.679
+John Talburt: is this adding value to what I'm trying to build, the product or service? Is it really relevant? And these are extremely important dimensions when we're talking about AI models. If we're training an AI model.
+
+69
+00:09:31.840 --> 00:09:38.639
+John Talburt: Then we want to put information in that's really relevant to what we're going to use the model for, and add value to it.
+
+70
+00:09:38.830 --> 00:09:53.399
+John Talburt: And timely, right? So, I remember the Frontier models initially were trained on old data, and if you ask it questions that predated the cutoff time, it couldn't give you a good answer. They mostly overcome that now.
+
+71
+00:09:53.960 --> 00:09:59.980
+John Talburt: And then the completeness of the data, you know, and the amount of information. These are different. Completeness…
+
+72
+00:10:00.130 --> 00:10:15.979
+John Talburt: it measures against some population of information, how much of it, what percentage of it do I have? The amount of information is more, is this enough information to do what I want, or is it so much information I can't even process all of it?
+
+73
+00:10:17.060 --> 00:10:32.869
+John Talburt: And then there are representational dimensions. Is it interpretable? When I see the data, and somebody… if I look at it, can I tell what it's about? Can I… is it easy to understand, what the data are trying to tell me?
+
+74
+00:10:33.200 --> 00:10:46.519
+John Talburt: And, is it representationally consistent? Am I always… when I see a value of the data, is it always representing what I think it does? And if I want it to represent something, am I always using that value?
+
+75
+00:10:46.850 --> 00:10:51.949
+John Talburt: In other words, do my semantics and my syntax aligned with each other?
+
+76
+00:10:52.590 --> 00:10:54.530
+John Talburt: Excuse me, and then…
+
+77
+00:10:55.630 --> 00:11:07.560
+John Talburt: conciseness of representation that's not so complicated that I can't comprehend it, and then I can use it. And once I get it, I can manipulate it, I can put it in a spreadsheet, I can do what I want to with it.
+
+78
+00:11:08.090 --> 00:11:22.580
+John Talburt: And then accessibility. Do I have access? Do the right people have access to it? And do the wrong people not have access? Do I have security, so that I don't have data leakage that I don't want to have?
+
+79
+00:11:22.700 --> 00:11:29.019
+John Talburt: So these are the 16 dimensions in the Wong-Strong framework, and these are all covered in this,
+
+80
+00:11:29.270 --> 00:11:32.240
+John Talburt: Information Quality Assessment Survey.
+
+81
+00:11:32.430 --> 00:11:43.109
+John Talburt: So, here's the kind of things that you can do. So, for example, here, you can compare, if you're looking to see if information quality has improved over time.
+
+82
+00:11:43.340 --> 00:11:50.410
+John Talburt: So here's an example that, you know, they did the survey in 2002, now they're gonna do it again in 2004.
+
+83
+00:11:50.520 --> 00:11:52.389
+John Talburt: And compare the results.
+
+84
+00:11:52.610 --> 00:11:55.910
+John Talburt: So, it looks like, you know,
+
+85
+00:11:56.090 --> 00:12:09.770
+John Talburt: accuracy, the red is the older one, and the blue is the newer one. Looks like people's opinion about accuracy has dropped, but not significantly. So often what you're looking for are significant changes. So, for example.
+
+86
+00:12:10.020 --> 00:12:12.389
+John Talburt: Over here, we see that
+
+87
+00:12:12.700 --> 00:12:19.119
+John Talburt: Consistency has, I'm sorry, the conciseness has dropped significantly.
+
+88
+00:12:19.300 --> 00:12:28.559
+John Talburt: And so, you know, that may be something that you want to look into. There's also a big difference in consistency of the information, so…
+
+89
+00:12:28.740 --> 00:12:30.330
+John Talburt: Again, these…
+
+90
+00:12:30.630 --> 00:12:39.759
+John Talburt: help you get more of a global view, and where to focus, right? So the ones where things have not changed much, and remain high.
+
+91
+00:12:40.110 --> 00:12:47.610
+John Talburt: Like, here, the believability and the reputation are high, and they remain high. They may have dropped a little bit.
+
+92
+00:12:47.910 --> 00:13:07.909
+John Talburt: But we're really interested in places where it remains low, and where there's some big gap, that there's been a change. We want to know if it was not a change for the good, then we want to know why it changed for the bad. So, for example, the conciseness and consistency and the access have dropped considerably
+
+93
+00:13:08.040 --> 00:13:12.549
+John Talburt: between the two time periods. And so, again, this is how it can help us
+
+94
+00:13:12.670 --> 00:13:17.880
+John Talburt: Understand where to focus our attention in assessing the information quality.
+
+95
+00:13:18.860 --> 00:13:21.870
+John Talburt: Excuse me, and here's another one.
+
+96
+00:13:22.290 --> 00:13:29.600
+John Talburt: Rather than doing it over time, time difference, we can do it in the, the role difference that we talked about.
+
+97
+00:13:29.860 --> 00:13:34.510
+John Talburt: And so here, We've got, 3…
+
+98
+00:13:35.410 --> 00:13:38.189
+John Talburt: Groups of the organization that we're looking at.
+
+99
+00:13:38.340 --> 00:13:44.339
+John Talburt: Blue represents the consumers, the people that are actually using the information, product, or service.
+
+100
+00:13:45.480 --> 00:13:52.439
+John Talburt: The blue… the green represents custodian. That's within the company, the people, like the data stewards who are managing the data.
+
+101
+00:13:52.680 --> 00:13:56.070
+John Talburt: And then the red represents the collectors of the information.
+
+102
+00:13:56.490 --> 00:14:15.379
+John Talburt: the people that are providing the information, who may or may not be in the organization, doesn't matter, but we can group them by their role. Are they producing information and are collecting it? Are they managing it? Are they custodians of it? Or are they actually using it? Are they the consumers of it?
+
+103
+00:14:15.510 --> 00:14:22.020
+John Talburt: And you can see, then, you get quite a bit different results from your survey when you ask them about these different dimensions.
+
+104
+00:14:22.800 --> 00:14:25.520
+John Talburt: So, for example, we see here.
+
+105
+00:14:26.860 --> 00:14:35.389
+John Talburt: that for objectivity, the consumers, the users, have a very high opinion of the objectivity of the data. They think it's unbiased.
+
+106
+00:14:35.830 --> 00:14:51.350
+John Talburt: Whereas, the custodians and the collectors of the information don't have quite as… they're closer to it, and maybe they understand that there's some issues that might cause bias in the data, and it's not as objective as the users might think.
+
+107
+00:14:51.760 --> 00:14:55.700
+John Talburt: And so we see other places where the custodians have a lower
+
+108
+00:14:55.860 --> 00:15:01.920
+John Talburt: Again, they kind of go along with each other. The objectivity, believability, and reputation
+
+109
+00:15:02.080 --> 00:15:09.650
+John Talburt: Have a fairly low rating, relatively low rating from the custodians, the people that are managing the data.
+
+110
+00:15:09.880 --> 00:15:18.809
+John Talburt: Whereas the collectors, you know, have a much higher, for example, there on believability, the collectors think this is really believable data.
+
+111
+00:15:19.040 --> 00:15:27.989
+John Talburt: Whereas the, managers, not so sure about that. So again, what we're looking for are where we need to concentrate, where there are gaps.
+
+112
+00:15:28.090 --> 00:15:39.069
+John Talburt: Were there big differences? So, the whole idea here is that this survey, which is… you can use, it's directly in the Journey to Data Quality. There's compiled a set of questions.
+
+113
+00:15:39.710 --> 00:15:44.709
+John Talburt: Are made available, publicly available in that book, so there's no copyright or…
+
+114
+00:15:45.320 --> 00:15:50.819
+John Talburt: Protection of that survey, and you're welcome to use it in your organization.
+
+115
+00:15:51.220 --> 00:15:55.250
+John Talburt: And of course, you can add to it, or you can make your own as well.
+
+116
+00:15:55.360 --> 00:16:02.690
+John Talburt: So these are a couple of ways, then, that you can use the survey, and it's very important. I mean, some of these you can measure directly.
+
+117
+00:16:02.840 --> 00:16:10.889
+John Talburt: Objectivity, like the completeness, you can measure your missing values, and like the exercise that we did earlier.
+
+118
+00:16:11.270 --> 00:16:17.640
+John Talburt: But the others, like the objectivity, the believability, reputation, things like that, value added.
+
+119
+00:16:17.840 --> 00:16:24.260
+John Talburt: Or something that you really need a survey or an interview, to try to understand.
+
+120
+00:16:26.750 --> 00:16:35.289
+John Talburt: So that gets us to writing metrics. So, metrics, there's a lot of ways to measure things and scales that you want to use.
+
+121
+00:16:35.490 --> 00:16:40.149
+John Talburt: But what we like to use in information and data quality is what we call a rating.
+
+122
+00:16:40.680 --> 00:16:50.649
+John Talburt: And it's a metric where the rating always produces a value between 0 and 1 that we can think of as a ratio, or think of it as a percentage.
+
+123
+00:16:51.420 --> 00:16:58.970
+John Talburt: We're… we orient it in a way that 1 represents the highest quality, and 0 represents the lowest quality.
+
+124
+00:16:59.490 --> 00:17:07.220
+John Talburt: And so, the most basic measure, the one you're going to use 90% of the time, is a basic linear rating
+
+125
+00:17:07.329 --> 00:17:08.760
+John Talburt: That looks like this.
+
+126
+00:17:09.310 --> 00:17:13.259
+John Talburt: my rating is 1 minus X over T, where
+
+127
+00:17:13.849 --> 00:17:30.479
+John Talburt: The R is the rating value. X is the number of defective items, and this doesn't matter what you're talking about. If you're talking about a missing value, an inconsistent value, an untimely value, it's defective in some way, it doesn't meet requirements.
+
+128
+00:17:31.220 --> 00:17:35.909
+John Talburt: But you need to understand your population. What's the total number of items?
+
+129
+00:17:36.270 --> 00:17:41.030
+John Talburt: Now, this can be a little problematic sometimes. For example.
+
+130
+00:17:41.300 --> 00:17:47.559
+John Talburt: When… if you're looking at records, say you're looking at customer records, maybe customer sales records.
+
+131
+00:17:47.940 --> 00:17:51.590
+John Talburt: If you find more than one defect in a record.
+
+132
+00:17:51.890 --> 00:17:57.249
+John Talburt: Then it's a little harder if you're trying to count every defect individually.
+
+133
+00:17:57.460 --> 00:18:06.939
+John Talburt: to know what's the total possibilities of things that could be defective, that could be defective in many ways. So, often the way this is applied is.
+
+134
+00:18:07.140 --> 00:18:13.829
+John Talburt: that if I'm, say, looking at a customer record, and I find two feet defects in it, I just say that's a defective record.
+
+135
+00:18:13.950 --> 00:18:29.559
+John Talburt: Because I know easily what the total number of records are, so that I can make this work. It's not quite so easy to know the total number of possible defects that I could have, because there are many ways records and information could be defective.
+
+136
+00:18:29.760 --> 00:18:35.960
+John Talburt: But in any case, let's just say that we're looking at our total number of items as total records.
+
+137
+00:18:36.320 --> 00:18:42.210
+John Talburt: Then the way we make this calculation is we take the… the defects…
+
+138
+00:18:42.360 --> 00:18:50.800
+John Talburt: divided by the total number of records. And X represents not total defects, but total defective records.
+
+139
+00:18:52.050 --> 00:19:00.649
+John Talburt: Because if I let X get larger than T, in other words, my total number of records, and I start counting 2, 3 defects in each record.
+
+140
+00:19:00.920 --> 00:19:04.010
+John Talburt: Then this formula's not gonna work.
+
+141
+00:19:04.140 --> 00:19:16.639
+John Talburt: Because now X could be greater than T, which means then that that ratio is greater than 1, and when I subtract it from 1, I get a negative value. And I want my rating to always be between 0 and 1.
+
+142
+00:19:17.270 --> 00:19:23.709
+John Talburt: So, I need to be careful. The T really represents the total possibilities of defects that I'm measuring.
+
+143
+00:19:24.420 --> 00:19:25.810
+John Talburt: So,
+
+144
+00:19:26.070 --> 00:19:33.340
+John Talburt: For example, if defects are missing values, then R is a completeness rating, so I could apply it to many different types of dimensions.
+
+145
+00:19:34.330 --> 00:19:38.359
+John Talburt: And this is the most basic one, and the one that we probably use the most.
+
+146
+00:19:38.470 --> 00:19:43.909
+John Talburt: Now, in the book, they go over some of the others, here's an example, I guess.
+
+147
+00:19:44.270 --> 00:19:51.830
+John Talburt: If I have 1,200, I'm sorry, 12,500 records, and 325 were defective.
+
+148
+00:19:52.090 --> 00:20:01.130
+John Talburt: then I take the ratio 325 to 12500, which is 2.6% or 0.026.
+
+149
+00:20:01.290 --> 00:20:10.090
+John Talburt: subtract it from 1, because I want, in other words, if everything was defective, I want it to be 0, that's the lowest rating, and so…
+
+150
+00:20:10.430 --> 00:20:19.499
+John Talburt: That's the reason I subtract my ratio from 1 to make it go on a scale from 0 to 1, where 0 represents worst case.
+
+151
+00:20:19.870 --> 00:20:30.749
+John Talburt: And, of course, if I found no defects, then that fraction, X over T, would be 0, but I subtract 0 from 1 gives me 1, and that would be the highest rating.
+
+152
+00:20:30.870 --> 00:20:39.569
+John Talburt: So that's the reason for subtracting from 1. So in this case, we would have 97.4% or 0.974 rating.
+
+153
+00:20:39.880 --> 00:20:41.620
+John Talburt: for, completeness.
+
+154
+00:20:45.390 --> 00:21:01.210
+John Talburt: Now, that's linear, right? Each time I get a defect, it counts the same each time, until if the defects are the total amount, then my rating… that ratio becomes 1, and my rating becomes 0.
+
+155
+00:21:01.700 --> 00:21:03.919
+John Talburt: But it can have nonlinear.
+
+156
+00:21:04.080 --> 00:21:09.680
+John Talburt: So here's an example here. We've got, sorry.
+
+157
+00:21:12.110 --> 00:21:18.730
+John Talburt: the amount of data, so this is one of the dimensions. Do we have the right amount of data?
+
+158
+00:21:18.860 --> 00:21:21.769
+John Talburt: So, for example, we might say, well, you know.
+
+159
+00:21:21.910 --> 00:21:30.990
+John Talburt: We've got data units that were provided and data units that are needed to accomplish some particular,
+
+160
+00:21:31.110 --> 00:21:32.100
+John Talburt: task.
+
+161
+00:21:32.620 --> 00:21:34.329
+John Talburt: And so,
+
+162
+00:21:34.530 --> 00:21:44.729
+John Talburt: In this case, it could go either way, right? So the number of units provided could be larger than the number of units that I really need. I've got an excess.
+
+163
+00:21:44.840 --> 00:21:51.990
+John Talburt: But on the other hand, I look at the other fraction, and I can say, well, I've got the number of data units that I need.
+
+164
+00:21:52.110 --> 00:22:05.229
+John Talburt: And I'm dividing that by the number that were provided. So, if these are unbalanced, which typically they would be, then I'll get two fractions. But one of them will be greater than 1, and the other will be less than 1.
+
+165
+00:22:05.230 --> 00:22:12.369
+John Talburt: So to make it into a rating, I would say, well, I'm going to take the smaller number of those, the smaller of those ratios.
+
+166
+00:22:12.690 --> 00:22:18.140
+John Talburt: So, for example, if the units provided is less than what I need.
+
+167
+00:22:18.390 --> 00:22:27.150
+John Talburt: then that first fraction would be less than 1, and that's the one that I want. That's telling me the rating, that's where things are out of whack.
+
+168
+00:22:27.420 --> 00:22:34.640
+John Talburt: So if I'm only getting half the units provided that I really need, then that first fraction would be 0.1.
+
+169
+00:22:34.900 --> 00:22:44.979
+John Talburt: But, on the other hand, if I'm getting more than I need than what was… I mean, the ones I needed are more than what was provided.
+
+170
+00:22:45.210 --> 00:22:51.269
+John Talburt: Then that would be… that fraction would be greater than 1, and so I take the minimum rating to get that
+
+171
+00:22:51.410 --> 00:22:55.660
+John Talburt: To become a rating from 0 to 1.
+
+172
+00:22:56.550 --> 00:22:57.949
+John Talburt: So here's an example.
+
+173
+00:22:58.400 --> 00:23:03.149
+John Talburt: The… and again, this could apply to many of those dimensions.
+
+174
+00:23:03.390 --> 00:23:06.999
+John Talburt: I've been provided 12 data units.
+
+175
+00:23:07.310 --> 00:23:09.640
+John Talburt: Maybe these are stock quotes or something.
+
+176
+00:23:09.820 --> 00:23:12.549
+John Talburt: And… but I only needed 3.
+
+177
+00:23:12.900 --> 00:23:31.599
+John Talburt: then my rating is the minimum of either 12 divided by 3, or 3 divided by 12, and you can see where one fraction gives me 4 and the other gives me .25. It's the .25 that I want, because that's where the mis…
+
+178
+00:23:31.740 --> 00:23:34.810
+John Talburt: The, the misalignment is.
+
+179
+00:23:35.010 --> 00:23:51.090
+John Talburt: It's in that I needed 3, but I'm only getting 12, and so that's the lack of quality is .25 as my rating. So that's one type of a nonlinear that doesn't follow that original scheme.
+
+180
+00:23:51.410 --> 00:23:56.490
+John Talburt: And they can get more complicated than that. Here's one where,
+
+181
+00:23:56.770 --> 00:24:05.110
+John Talburt: again, taking the minimum, where I have other ratings, so I've got a believability rating, I've got,
+
+182
+00:24:06.140 --> 00:24:13.620
+John Talburt: Believability of the source, the believability, compared to an internal standard that I have.
+
+183
+00:24:13.740 --> 00:24:30.209
+John Talburt: or believability based on the age of the data. And each of those is itself a rating. I've developed a rating for the believability of the source, somehow. I've developed a rating for believability, compared to an internal benchmark.
+
+184
+00:24:30.270 --> 00:24:38.570
+John Talburt: And I've got a rating already that I'm based on the age of the data, so one way to combine or aggregate these is to say, well.
+
+185
+00:24:38.630 --> 00:24:52.729
+John Talburt: you know, the weakest link is… or change only as strong as the weakest link, I can say I want the minimum one. Overall, I believe my believability rating overall is the least of those other ratings.
+
+186
+00:24:52.870 --> 00:24:56.629
+John Talburt: So this is a way of combining ratings, or aggregating ratings.
+
+187
+00:24:59.430 --> 00:25:05.089
+John Talburt: Now, it gets even more complicated than that in another nonlinear example.
+
+188
+00:25:05.440 --> 00:25:09.960
+John Talburt: is, where timeliness. So, timeliness,
+
+189
+00:25:10.450 --> 00:25:22.929
+John Talburt: you can see that internally, it looks a lot like the initial one. You can see in the middle of that formula, I've got 1 minus C divided by V, where C is the current age of the data.
+
+190
+00:25:23.160 --> 00:25:29.620
+John Talburt: And V is the volatility, meaning that's… the data is only good that… for that amount of time.
+
+191
+00:25:29.940 --> 00:25:32.650
+John Talburt: So, say that V is 10 days.
+
+192
+00:25:32.880 --> 00:25:46.130
+John Talburt: then my… what I'm measuring is how old is it within that range of 10 days? In other words, current day, it's only 1 day old, or it's 2 days old. Now, here's the problem that we run into, and the reason for this formula.
+
+193
+00:25:46.370 --> 00:25:52.420
+John Talburt: If the data is only good for 10 days, and now I'm already 12 days.
+
+194
+00:25:52.730 --> 00:25:59.520
+John Talburt: Then, you can see what happens here is that I've got,
+
+195
+00:26:00.150 --> 00:26:08.799
+John Talburt: it's allowing C, the current age of data, to exceed the useful age, or the volatility of the data.
+
+196
+00:26:08.960 --> 00:26:24.299
+John Talburt: So, if the volatility or the usefulness of the data is only 10 days, and now it's already 12 days old, then 12 divided by 10 will be 1.2. I subtract it from 1, and now I get a negative number, which I don't want to have.
+
+197
+00:26:24.480 --> 00:26:44.189
+John Talburt: So, I'd say, well, it's going to be the maximum of the 1 minus C divided by V, or 0, and what that does is it keeps it from going below zero, because if C gets very large, and that 1 minus C divided by V becomes negative.
+
+198
+00:26:44.320 --> 00:26:51.530
+John Talburt: then it's gonna fall below zero, and that's as far as I want it to go, and so I just say it's the maximum of that calculated value, or zero.
+
+199
+00:26:51.980 --> 00:26:57.430
+John Talburt: Now, there's one other factor you can see there's also
+
+200
+00:26:57.680 --> 00:27:02.550
+John Talburt: the sensitivity factor, and so this… I add to that to say, well.
+
+201
+00:27:02.860 --> 00:27:05.460
+John Talburt: if I leave the S off.
+
+202
+00:27:05.670 --> 00:27:14.679
+John Talburt: then what I really have is just a scale that goes from 1 to 0 over V, the distance V.
+
+203
+00:27:15.040 --> 00:27:19.240
+John Talburt: But I can add a scalability. So let's look at an example here.
+
+204
+00:27:19.660 --> 00:27:24.710
+John Talburt: So, suppose the data is only good for 4 hours.
+
+205
+00:27:25.940 --> 00:27:31.979
+John Talburt: And I'm already 3 hours in, so what's the timeliness of the data if I receive it 3 hours after
+
+206
+00:27:32.100 --> 00:27:34.879
+John Talburt: If its lifetime is 4 hours.
+
+207
+00:27:35.380 --> 00:27:37.580
+John Talburt: And let's ignore the S for a minute.
+
+208
+00:27:37.680 --> 00:27:47.109
+John Talburt: So I do the calculations internally, so 1 minus C over V is going to be 1 minus .75, which is 3 divided by 4.
+
+209
+00:27:47.390 --> 00:27:51.190
+John Talburt: So that gives me that internal value of .25.
+
+210
+00:27:51.580 --> 00:27:59.630
+John Talburt: But now I can say, well, okay, but I want to apply a factor to it. I'm going to take the exponent as .5,
+
+211
+00:27:59.750 --> 00:28:02.759
+John Talburt: And of course, I don't know if you remember from your mathematics.
+
+212
+00:28:02.930 --> 00:28:07.789
+John Talburt: A fractional exponent like this, 0.5, would actually represent the square root.
+
+213
+00:28:08.100 --> 00:28:18.880
+John Talburt: So the square root of .25 is larger than .25. It's .5 because if I multiply .5 times itself, I get .25.
+
+214
+00:28:19.250 --> 00:28:21.419
+John Talburt: So how, how's this working?
+
+215
+00:28:21.730 --> 00:28:25.849
+John Talburt: So here is the way it's working. If I only look…
+
+216
+00:28:26.240 --> 00:28:44.499
+John Talburt: at that middle part, the maximum of 1 minus C over V and 0, then that red line represents what I get, and so, again, it cuts off at V. In other words, if time goes on, the current value, C, at the bottom, as it moves from 0 to V,
+
+217
+00:28:44.810 --> 00:28:55.660
+John Talburt: then the value is that red line. The value keeps dropping from 1 to 0, which is what I want, and then it cuts off at V because
+
+218
+00:28:55.790 --> 00:29:01.440
+John Talburt: Remember, I'm taking the max of 1 over, 1 minus C over V,
+
+219
+00:29:01.810 --> 00:29:20.150
+John Talburt: I'm taking the maximum of that with 0, which means then when I reach V, when C reaches the value Z, V, it doesn't drop anymore. That dotted means that I don't… that's where it would have gone, but it doesn't go there, because now it's just following flat 0 from the rest of the time. I've run out of time.
+
+220
+00:29:20.330 --> 00:29:29.649
+John Talburt: the data was only good for 4 days, and then once I get past 4 days, then it's always 0, 5 days, 6 days, whatever. The value, the…
+
+221
+00:29:29.800 --> 00:29:31.720
+John Talburt: The quality value is zero.
+
+222
+00:29:32.260 --> 00:29:37.560
+John Talburt: So that would give me a straight line, so it is linear on that interval from 0 to V.
+
+223
+00:29:38.490 --> 00:29:45.860
+John Talburt: However, if I add the S factor, if you will, not the X factor, but the S factor…
+
+224
+00:29:46.390 --> 00:29:51.689
+John Talburt: Then it will move… it will… it will change, it won't be linear, it'll be a curve.
+
+225
+00:29:52.050 --> 00:29:54.820
+John Talburt: And so, for example, here, if I use…
+
+226
+00:29:55.100 --> 00:30:02.219
+John Talburt: A sensitivity factor that's smaller than zero, like in the previous example where it was 0.5, or the square root.
+
+227
+00:30:02.780 --> 00:30:07.950
+John Talburt: Then this… this becomes nonlinear on that interval from 0 to 1.
+
+228
+00:30:09.250 --> 00:30:12.240
+John Talburt: Because, what happens now is.
+
+229
+00:30:12.370 --> 00:30:18.769
+John Talburt: that it doesn't drop as fast. In other words, as the data gets older, the seas gets larger and larger.
+
+230
+00:30:18.960 --> 00:30:21.079
+John Talburt: Blue era moving to the right.
+
+231
+00:30:22.030 --> 00:30:23.350
+John Talburt: Then, because…
+
+232
+00:30:24.130 --> 00:30:34.169
+John Talburt: the value internally is on that black line, but now I'm taking the square root of the value, which raises it up, or I'm taking a…
+
+233
+00:30:35.350 --> 00:30:42.700
+John Talburt: I'm taking the exponent which is less than 1, doesn't necessarily have to be the square root, it could be 0.3 or 0.5 or whatever.
+
+234
+00:30:43.380 --> 00:30:48.839
+John Talburt: But that raises the value, so you can see, for example, when I get halfway through.
+
+235
+00:30:49.420 --> 00:30:51.670
+John Talburt: The time of the…
+
+236
+00:30:51.800 --> 00:30:59.890
+John Talburt: the effective time of the data. In other words, V represents how long the data is relevant or good.
+
+237
+00:31:00.280 --> 00:31:07.400
+John Talburt: When I get halfway there, when C gets to V over 2, In the linear model, my…
+
+238
+00:31:08.080 --> 00:31:15.970
+John Talburt: my data… my rating is .5. In other words, I'm halfway through the life of the data, V over 2.
+
+239
+00:31:16.130 --> 00:31:21.419
+John Talburt: And so I'm halfway through the rating. The rating has dropped to .5.
+
+240
+00:31:22.210 --> 00:31:40.619
+John Talburt: So, but now, if I add the sensitivity factor, in other words, the sensitivity is less than 1, when I get halfway through the life of the data, I'm not halfway… my rating hasn't dropped to 0.5, it's some value in between. But it's greater than .5.
+
+241
+00:31:41.160 --> 00:31:43.690
+John Talburt: In other words, it's not falling as quickly.
+
+242
+00:31:44.520 --> 00:31:48.749
+John Talburt: And I can just adjust how quickly it falls, or how much it falls.
+
+243
+00:31:48.920 --> 00:31:52.429
+John Talburt: By adjusting that value of S.
+
+244
+00:31:52.850 --> 00:31:56.479
+John Talburt: And the opposite is true. If S is greater than 1,
+
+245
+00:31:56.740 --> 00:32:06.410
+John Talburt: then that means, then, that the quality falls faster over time. So now, here, when I use an exponent that's greater than 1,
+
+246
+00:32:06.530 --> 00:32:13.630
+John Talburt: then that value that… between 0 and 1, which is 1 minus C over V, becomes smaller.
+
+247
+00:32:13.900 --> 00:32:18.950
+John Talburt: And so, on that interval from,
+
+248
+00:32:19.550 --> 00:32:24.750
+John Talburt: the… when I reach half of the life of the data, V over 2,
+
+249
+00:32:25.080 --> 00:32:31.520
+John Talburt: the quality of it now has dropped below 0.5. In other words, I'm having it drop faster.
+
+250
+00:32:31.700 --> 00:32:37.630
+John Talburt: So… Again, there's a lot of things that you can do in these metrics.
+
+251
+00:32:37.950 --> 00:32:41.690
+John Talburt: And this is just illustrating some of the metrics that are possible.
+
+252
+00:32:41.840 --> 00:32:47.599
+John Talburt: For measuring quality on the… as a writing from 0 to 1.
+
+253
+00:32:48.960 --> 00:33:00.790
+John Talburt: Then you run into what we've already seen earlier, this idea of, okay, there are many, many ways that I can measure quality, and maybe I've got, you know, 25 ratings of
+
+254
+00:33:01.100 --> 00:33:06.719
+John Talburt: And so that's hard to digest. I've got a whole bunch of ratings here, M1, M2, up to MN.
+
+255
+00:33:07.400 --> 00:33:15.630
+John Talburt: And I… and I could say, well, I want to look at each one of those, but if you're an executive, you probably want it boiled down to something that's,
+
+256
+00:33:16.170 --> 00:33:25.360
+John Talburt: That's more digestible, fewer things than 20 or 25 writings that somebody's giving to you becomes too complicated.
+
+257
+00:33:29.210 --> 00:33:46.950
+John Talburt: So, how do we boil it down? So, one way we've seen already is you can just say, well, again, this idea of change only as strong as its weakest link. I could say, well, I'm only interested… my overall rating is the minimum of all these other ratings, these 25 or 30 ratings that I have.
+
+258
+00:33:47.840 --> 00:33:51.990
+John Talburt: One that's a little more sophisticated is a weighted rating.
+
+259
+00:33:52.210 --> 00:33:57.999
+John Talburt: And that would be where, I have all of these ratings, M1 through MN.
+
+260
+00:33:58.350 --> 00:34:03.749
+John Talburt: And… but I assign a weight, so I think some of these metrics are more important than others.
+
+261
+00:34:04.150 --> 00:34:09.349
+John Talburt: And so, I come up with a weighting scheme. I say, well, you know.
+
+262
+00:34:09.610 --> 00:34:16.230
+John Talburt: Metric 2, rating number 2, is really one of the most important. I'm going to give it a 40%.
+
+263
+00:34:16.469 --> 00:34:23.119
+John Talburt: Whereas metric 1, I don't think it's quite as important. I'm only going to give it a 10%,
+
+264
+00:34:23.380 --> 00:34:24.449
+John Talburt: value.
+
+265
+00:34:24.580 --> 00:34:29.269
+John Talburt: And so, I can use these weights. However, I have to be sure
+
+266
+00:34:29.590 --> 00:34:35.099
+John Talburt: that, first of all, if I want the overall M to be a rating from 0 to 1,
+
+267
+00:34:35.210 --> 00:34:50.930
+John Talburt: And I know that each one of the M1, M2, and so forth is a rating from 0 to 1. In order to keep M to be a rating from 0 to 1, I have to be sure of two things. One, that all of those weights are between 0 and 1.
+
+268
+00:34:51.290 --> 00:34:54.230
+John Talburt: And, they all add up to 1.
+
+269
+00:34:54.550 --> 00:35:02.110
+John Talburt: If that's true, then mathematically, this formula will always give me another rating from 0 to 1.
+
+270
+00:35:02.480 --> 00:35:07.939
+John Talburt: So I can take multiple ratings that go from 0 to 1, like M1, M2, M3,
+
+271
+00:35:08.130 --> 00:35:20.620
+John Talburt: and I can apply weights and add the product of the weights times each of those ratings, the end result will also be a rating from 0 to 1, provided those two conditions are met.
+
+272
+00:35:20.930 --> 00:35:26.579
+John Talburt: Each weight is a value between 0 and 1, and all the weights add up to 1.
+
+273
+00:35:28.190 --> 00:35:32.539
+John Talburt: So here's an example. Suppose that I've got, 3 metrics.
+
+274
+00:35:32.830 --> 00:35:37.959
+John Talburt: And the first met… the first rating is .974.
+
+275
+00:35:38.180 --> 00:35:42.789
+John Talburt: The second rating is .5, and the third rating is .25.
+
+276
+00:35:42.910 --> 00:35:49.830
+John Talburt: But I've assigned weights. I think that the… that the, third rating.
+
+277
+00:35:51.390 --> 00:36:01.179
+John Talburt: I'm sorry, I didn't say that right. The first… the first rating, M1, is .974, but its weight is 50%. In other words, that's…
+
+278
+00:36:01.790 --> 00:36:06.229
+John Talburt: one of the more important, metrics
+
+279
+00:36:06.900 --> 00:36:15.260
+John Talburt: The second metric, which has a value of 0.25, is not quite as important, so I only give it a weight of 20%.
+
+280
+00:36:15.600 --> 00:36:24.629
+John Talburt: And then the third metric, which has a value of 0.5, is sort of in between. I give it a weight of 30%.
+
+281
+00:36:24.850 --> 00:36:34.910
+John Talburt: So, if I look at my weights, they're all between 0 and 1, and they add up to 1, right? 0.5 plus .2 plus .3, that adds up to 1.
+
+282
+00:36:35.130 --> 00:36:39.729
+John Talburt: So when I apply those weights, multiply them times the actual metric value.
+
+283
+00:36:39.880 --> 00:36:46.059
+John Talburt: Then the overall metric that I get, the aggregate value, is .687.
+
+284
+00:36:47.420 --> 00:36:59.490
+John Talburt: So, this is another way that you can aggregate ratings to boil down several ratings into one rating, depending on what you're trying to measure. So, the minimum or a weighted rating.
+
+285
+00:37:01.500 --> 00:37:04.409
+John Talburt: So, these are weighting calculations.
+
+286
+00:37:04.750 --> 00:37:12.220
+John Talburt: we… how do you… how do you get to those, right? So again, that's another question. We'll talk about that here in the rest of it.
+
+287
+00:37:12.860 --> 00:37:18.830
+John Talburt: Any questions about the rating calculations, metric calculations?
+
+288
+00:37:21.410 --> 00:37:22.380
+John Talburt: Okay.
+
+289
+00:37:22.710 --> 00:37:31.319
+John Talburt: So, now, once you have those, again, numbers, people, you know, I don't know, maybe all of you have already taken your information visualization course.
+
+290
+00:37:31.810 --> 00:37:37.450
+John Talburt: But one of the reasons we offer that course is that most people are visual in their understanding, right?
+
+291
+00:37:37.880 --> 00:37:41.890
+John Talburt: So, it's harder to understand a set of numbers
+
+292
+00:37:42.180 --> 00:37:48.080
+John Talburt: As we saw in the very beginning when we were talking about plotting these values.
+
+293
+00:37:48.600 --> 00:37:52.890
+John Talburt: Than it is to see some visual representation, some kind of a chart, right?
+
+294
+00:37:53.200 --> 00:37:58.059
+John Talburt: So, again, very simple way to do it would just be that,
+
+295
+00:37:59.580 --> 00:38:02.960
+John Talburt: We do a line chart or a bar chart,
+
+296
+00:38:03.260 --> 00:38:07.359
+John Talburt: And so, for example, here, over time, we're tracking the…
+
+297
+00:38:07.900 --> 00:38:11.909
+John Talburt: The unique state codes that we have in a database.
+
+298
+00:38:12.300 --> 00:38:19.530
+John Talburt: And we can say, well, yeah, 50 codes, well, there are 50 states, that sounds right. And 52 codes, well, that could be right, because
+
+299
+00:38:19.660 --> 00:38:28.520
+John Talburt: You know, not only is it the 50 states, there's the protectorates like Puerto Rico and Guam and things like that, the Washington, D.C,
+
+300
+00:38:28.740 --> 00:38:34.089
+John Talburt: But then, we, we knew something has happened, right? We shouldn't have 85.
+
+301
+00:38:34.200 --> 00:38:38.049
+John Talburt: 85 signals that there's some anomaly that we need to look at.
+
+302
+00:38:38.760 --> 00:38:46.020
+John Talburt: 49, maybe that's believable. 60? Hmm, I'm not sure about that one, that's a lot of extra codes.
+
+303
+00:38:46.410 --> 00:38:51.300
+John Talburt: So again, it gives us an easier way to visualize these things.
+
+304
+00:38:52.130 --> 00:38:58.380
+John Talburt: Now, there are a lot of clever things that people are working on, and you can use AI to generate all these, by the way.
+
+305
+00:38:58.650 --> 00:39:06.390
+John Talburt: And so, you know, there's things like dials, that you can use, like speedometers.
+
+306
+00:39:06.810 --> 00:39:11.519
+John Talburt: And then you can put all these together in a scoreboard.
+
+307
+00:39:13.190 --> 00:39:20.869
+John Talburt: And then, oftentimes, you want to translate these using colors, although you have to be careful about using colors.
+
+308
+00:39:21.280 --> 00:39:28.170
+John Talburt: Because, many times people like myself, who are a little bit colorblind, have trouble distinguishing certain colors.
+
+309
+00:39:28.890 --> 00:39:30.290
+John Talburt: So,
+
+310
+00:39:31.080 --> 00:39:38.490
+John Talburt: So you… but you run into all young people who can come… these… just one I picked off the internet, and they use different things, like there's a…
+
+311
+00:39:38.680 --> 00:39:44.320
+John Talburt: A 3D bar chart, and then there's a dial, and then there's a pie chart, two pie charts.
+
+312
+00:39:44.640 --> 00:39:48.279
+John Talburt: And then another kind of, horizontal bar.
+
+313
+00:39:49.230 --> 00:39:53.690
+John Talburt: This is one of my favorites, though, and the reason for this,
+
+314
+00:39:53.900 --> 00:39:59.359
+John Talburt: And these are sometimes called radar charts, or spiderweb charts, there's lots of names for these.
+
+315
+00:40:01.170 --> 00:40:16.140
+John Talburt: But the nice thing about it is you can represent a lot more information, and it's still very digestible, because you can put many of these around on the perimeter of the circle, represent different dimensions. So you can put, for example, all kind of
+
+316
+00:40:16.760 --> 00:40:20.160
+John Talburt: This one is some kind of clinical measurement.
+
+317
+00:40:20.410 --> 00:40:28.390
+John Talburt: But, thinking about the way we're doing it, you can have 16 rays here, 16 of these, each representing a dimension.
+
+318
+00:40:28.670 --> 00:40:35.319
+John Talburt: And then, internally, you put the rating along the radius of that dimension.
+
+319
+00:40:35.690 --> 00:40:52.100
+John Talburt: And if it goes all the way out to the edge, it's 1, and if it's in the middle, it's 0, and so then you have… the rating is showing somewhere between 0 and 1, but you can have multiple measurements represented in the same chart.
+
+320
+00:40:52.410 --> 00:41:05.519
+John Talburt: You can have, you know, what it was at one time, and then the time period, too, you can show what it is, and that way, it easily shows you where the differences are, where are the highs and lows, and where are the big differences between the two.
+
+321
+00:41:05.740 --> 00:41:10.829
+John Talburt: So that's one reason I really like these kind of charts, I think especially for data quality.
+
+322
+00:41:13.280 --> 00:41:20.269
+John Talburt: So, we talked about metrics and measuring, but then we need to think about monitoring over the long term.
+
+323
+00:41:20.790 --> 00:41:28.899
+John Talburt: And so, again, periodic measurement is monitoring, where we keep measuring over time, like we did with,
+
+324
+00:41:29.060 --> 00:41:31.730
+John Talburt: The statistical process control.
+
+325
+00:41:32.340 --> 00:41:37.829
+John Talburt: And it's a key component of strategic data quality management versus this tactical.
+
+326
+00:41:38.250 --> 00:41:49.120
+John Talburt: Data quality is improvement, it's not a thing you want to do one time. It's something you want to raise the level of quality, but then you want to be assured that it continues
+
+327
+00:41:49.170 --> 00:42:04.270
+John Talburt: to remain at that level. So the failure to continue to monitor after you've done improvement projects, things can fall back down. Again, you need to monitor and always be looking for signals that something has maybe gone wrong.
+
+328
+00:42:05.360 --> 00:42:06.740
+John Talburt: So.
+
+329
+00:42:07.450 --> 00:42:14.510
+John Talburt: So, data auditing is the practice of periodically reviewing data to identify and correct bad data as quickly as possible.
+
+330
+00:42:14.620 --> 00:42:21.160
+John Talburt: And again, this goes back to the saw that I said at the very beginning, is we want to always look at the data.
+
+331
+00:42:21.810 --> 00:42:34.119
+John Talburt: And not just look at what we think the data should be. Not look at the requirements and say, you know, we require this field to always be complete. That's a nice thing to do, but is it complete?
+
+332
+00:42:34.500 --> 00:42:39.090
+John Talburt: So we can't know until we actually measure and look at it.
+
+333
+00:42:40.100 --> 00:42:47.110
+John Talburt: So, auditing versus monitoring. So, auditing is where a person reviews the data, try to discover new problems.
+
+334
+00:42:47.450 --> 00:42:52.250
+John Talburt: This is a big, thing. I don't know if you're familiar, but, Tom Redman.
+
+335
+00:42:52.470 --> 00:42:58.070
+John Talburt: Who's one of the leading figures, and we talked about him in the history of data quality.
+
+336
+00:42:58.370 --> 00:43:05.540
+John Talburt: Is a very well-respected, data quality Consultant and analyst.
+
+337
+00:43:05.930 --> 00:43:10.899
+John Talburt: And he has what he calls the, Friday afternoon, audit.
+
+338
+00:43:11.390 --> 00:43:13.189
+John Talburt: Or, the fam.
+
+339
+00:43:13.610 --> 00:43:15.780
+John Talburt: Friday afternoon measurement.
+
+340
+00:43:16.120 --> 00:43:22.260
+John Talburt: And where he takes a group of people in a company, that are familiar with the data.
+
+341
+00:43:22.560 --> 00:43:31.029
+John Talburt: And has them print out about 100 records out of their database for whatever thing they might be interested in.
+
+342
+00:43:31.440 --> 00:43:47.040
+John Talburt: And has each one of them look at it and take a red pencil and go through, and anytime they find a defect, they measure… I mean, they circle it. And then they use that basic formula that we just saw, and they say, well, there's 100 records, and they found 20 that had defects.
+
+343
+00:43:47.360 --> 00:43:55.610
+John Talburt: Then the, the quality is, 80… you know, the rating is .8 or 80%.
+
+344
+00:43:55.880 --> 00:44:07.269
+John Talburt: And it can be very revealing, and so that's an example of auditing, where you take some of the data, you review it, and what you're trying to do is discover new problems that haven't been detected before.
+
+345
+00:44:08.020 --> 00:44:13.210
+John Talburt: Because, again, you want to continuously improve your process.
+
+346
+00:44:14.730 --> 00:44:18.850
+John Talburt: It leads to new ways of checking and measurement that weren't used before.
+
+347
+00:44:19.110 --> 00:44:24.310
+John Talburt: Monitoring is once you've established some kind of a check, an automated check.
+
+348
+00:44:24.800 --> 00:44:30.050
+John Talburt: It's an automated process that monitors these previously discovered problems
+
+349
+00:44:30.560 --> 00:44:36.600
+John Talburt: And signals when you have an out-of-control process. So this is part of the statistical process control.
+
+350
+00:44:36.830 --> 00:44:39.110
+John Talburt: That we talked about earlier.
+
+351
+00:44:40.420 --> 00:44:42.690
+John Talburt: Excuse me just a second here.
+
+352
+00:44:44.260 --> 00:44:44.990
+John Talburt: Okay.
+
+353
+00:44:45.160 --> 00:44:46.040
+John Talburt: Alright.
+
+354
+00:44:46.530 --> 00:44:55.719
+John Talburt: So, with that, any questions or comments about the, Monitoring and control.
+
+355
+00:45:01.310 --> 00:45:07.289
+John Talburt: All right, well, that's really all that I wanted to try to cover today. I know we're not quite through to the end.
+
+356
+00:45:07.770 --> 00:45:16.989
+John Talburt: So, I'm going to be traveling next week, so probably what we will do next week is I'll probably leave recordings for you to listen to.
+
+357
+00:45:17.160 --> 00:45:21.049
+John Talburt: As I probably will not be able to, present live.
+
+358
+00:45:21.540 --> 00:45:26.040
+John Talburt: And I'll also be giving you some homework to be working on next week as well.
+
+359
+00:45:27.360 --> 00:45:31.370
+John Talburt: So, any questions or comments before we close today?
+
+360
+00:45:34.760 --> 00:45:41.450
+John Talburt: If not, I thank you for attending, and, appreciate, The work you're doing.
+
+361
+00:45:42.570 --> 00:45:46.000
+John Talburt: I'm going to turn off the… Recording.
+

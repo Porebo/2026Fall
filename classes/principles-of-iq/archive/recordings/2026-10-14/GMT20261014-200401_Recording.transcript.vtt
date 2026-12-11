@@ -1,0 +1,2942 @@
+WEBVTT
+
+1
+00:00:03.670 --> 00:00:05.879
+John Talburt: Well, hello everyone.
+
+2
+00:00:06.270 --> 00:00:13.540
+John Talburt: Again, this is another lost recording makeup, so, I'm gonna go back over the lecture.
+
+3
+00:00:13.810 --> 00:00:18.440
+John Talburt: That I gave, on Tuesday, October the 13th.
+
+4
+00:00:20.480 --> 00:00:25.580
+John Talburt: But before I do that, I also made two announcements in that class.
+
+5
+00:00:25.990 --> 00:00:31.929
+John Talburt: The first one is I was a little disappointed with what happened on the midterm exam.
+
+6
+00:00:32.800 --> 00:00:36.050
+John Talburt: So, what I've decided to do is,
+
+7
+00:00:36.560 --> 00:00:40.790
+John Talburt: Let anyone who wants to retake that exam next week.
+
+8
+00:00:41.380 --> 00:00:49.140
+John Talburt: And I will say more in our class, this Thursday, October the… 15.
+
+9
+00:00:51.780 --> 00:00:59.840
+John Talburt: But anyway, so you'll have a chance to retake it if you're not happy with how you did on the first go-around.
+
+10
+00:01:00.740 --> 00:01:04.830
+John Talburt: So that's the first announcement. The second one is that,
+
+11
+00:01:05.860 --> 00:01:09.050
+John Talburt: We'll have a special guest speaker this Thursday.
+
+12
+00:01:09.590 --> 00:01:16.329
+John Talburt: October 15th. It'll be, peter Benson, who is the,
+
+13
+00:01:16.480 --> 00:01:23.730
+John Talburt: President and Director of the, Electronic Commerce Code Management Association.
+
+14
+00:01:24.100 --> 00:01:29.659
+John Talburt: And they're very much involved with the ISO data quality standards.
+
+15
+00:01:29.980 --> 00:01:33.340
+John Talburt: And he's going to be speaking to us about those standards.
+
+16
+00:01:34.780 --> 00:01:37.539
+John Talburt: And I think you'll find this very interesting.
+
+17
+00:01:37.670 --> 00:01:43.590
+John Talburt: So I hope you'll either be able to attend or hear the recording.
+
+18
+00:01:43.750 --> 00:01:45.790
+John Talburt: Assuming I can get it recorded.
+
+19
+00:01:46.660 --> 00:02:04.599
+John Talburt: Okay, so with that, let me go ahead and launch into the lecture I gave and try to recreate it best I can. So we're starting on a new set of lectures on statistics. We've got three or four lectures on that.
+
+20
+00:02:05.080 --> 00:02:10.389
+John Talburt: Broadly speaking, it's divided into two areas.
+
+21
+00:02:10.660 --> 00:02:13.929
+John Talburt: Today, we're going to talk about descriptive statistics.
+
+22
+00:02:14.130 --> 00:02:16.940
+John Talburt: So let me go ahead and get started with that.
+
+23
+00:02:17.820 --> 00:02:21.279
+John Talburt: As opposed to inferential statistics.
+
+24
+00:02:21.820 --> 00:02:29.210
+John Talburt: So, when we collect data, especially when we have a lot of data,
+
+25
+00:02:29.530 --> 00:02:36.870
+John Talburt: Then it's very difficult to for us, maybe not so much for AI and computers. But
+
+26
+00:02:37.020 --> 00:02:42.479
+John Talburt: To really look and get a lot of information out of that much detail that we've got.
+
+27
+00:02:42.740 --> 00:02:46.639
+John Talburt: Hundreds of thousands of data points or records to look at.
+
+28
+00:02:47.010 --> 00:02:51.389
+John Talburt: So we need ways of sort of summarizing and organizing.
+
+29
+00:02:51.940 --> 00:02:55.799
+John Talburt: And that's called descriptive statistics. When we summarize
+
+30
+00:02:55.980 --> 00:03:00.780
+John Talburt: Collected data, and we, we, looked at some kind of overall measurements.
+
+31
+00:03:00.930 --> 00:03:03.690
+John Talburt: And that's what we're going to talk about in this recording.
+
+32
+00:03:04.860 --> 00:03:15.729
+John Talburt: That's opposed to inferential statistics where what is the data telling us? Can we reach any conclusions beyond what we see?
+
+33
+00:03:16.020 --> 00:03:20.510
+John Talburt: In this large group of or that large data set.
+
+34
+00:03:21.260 --> 00:03:23.520
+John Talburt: So we're going to start with descriptives.
+
+35
+00:03:23.970 --> 00:03:27.409
+John Talburt: In other words, inferential is, what are the data really telling me?
+
+36
+00:03:28.350 --> 00:03:32.499
+John Talburt: Now, there's some important concepts and terminology that we're going to use.
+
+37
+00:03:32.800 --> 00:03:34.740
+John Talburt: So, population…
+
+38
+00:03:34.960 --> 00:03:43.979
+John Talburt: Is simply all the things that we're considering in any particular context or for any particular problem that we're analyzing.
+
+39
+00:03:44.610 --> 00:03:50.660
+John Talburt: It's the totality of everything that we're considering and then we call that the population.
+
+40
+00:03:50.970 --> 00:04:00.699
+John Talburt: Of course, we get that sort of from the idea of person population, but it really doesn't matter. It can just be data points or readings or records.
+
+41
+00:04:00.870 --> 00:04:07.469
+John Talburt: But anyway, it's everything that we're talking about. And, for example.
+
+42
+00:04:07.630 --> 00:04:11.700
+John Talburt: You know, oftentimes, we're… especially when we're talking about
+
+43
+00:04:12.040 --> 00:04:20.710
+John Talburt: The elections coming up, we're interested in citizens, maybe voting citizens or people who are registered to vote. That's a very large population.
+
+44
+00:04:21.120 --> 00:04:30.230
+John Talburt: Several hundred million, I'm not sure exactly how big the registered voting population is, but I'm sure it's greater than 200 million.
+
+45
+00:04:31.080 --> 00:04:37.609
+John Talburt: But it could be just data. It could be customer sales records for a particular time period.
+
+46
+00:04:38.180 --> 00:04:42.120
+John Talburt: It could be all a particular type of student.
+
+47
+00:04:42.280 --> 00:04:46.839
+John Talburt: At the, at a certain university, like here, or some other.
+
+48
+00:04:47.360 --> 00:04:58.779
+John Talburt: So the main thing about a population, it needs to be clear exactly who's in it and who's not or what is in it and what's not in it. In other words, it's well-defined.
+
+49
+00:05:01.230 --> 00:05:02.100
+John Talburt: I know.
+
+50
+00:05:02.520 --> 00:05:06.010
+John Talburt: The whole idea is that populations are very large.
+
+51
+00:05:06.270 --> 00:05:11.860
+John Talburt: And it's very hard to get anything but overall summarization.
+
+52
+00:05:12.300 --> 00:05:17.000
+John Talburt: And if we really want to make particular calculations.
+
+53
+00:05:17.120 --> 00:05:19.279
+John Talburt: about that population.
+
+54
+00:05:19.630 --> 00:05:22.369
+John Talburt: We often have to resort to sampling.
+
+55
+00:05:22.650 --> 00:05:26.980
+John Talburt: So we we take some sample of the population, some selected portion.
+
+56
+00:05:27.560 --> 00:05:33.190
+John Talburt: And, and the reason for doing that is that it often is just not possible.
+
+57
+00:05:33.390 --> 00:05:39.880
+John Talburt: Or it's certainly impractical to reach every member of the population, we don't.
+
+58
+00:05:40.120 --> 00:05:44.620
+John Talburt: We can't necessarily… examine every,
+
+59
+00:05:45.190 --> 00:05:54.829
+John Talburt: every item of the population. So what we try to do is to understand the characteristics of the overall population by looking at samples.
+
+60
+00:05:55.480 --> 00:05:56.360
+John Talburt: Oh.
+
+61
+00:05:56.620 --> 00:05:59.159
+John Talburt: And so the whole idea of sampling is.
+
+62
+00:05:59.420 --> 00:06:02.789
+John Talburt: Is to overcome this issue that we can't.
+
+63
+00:06:03.050 --> 00:06:13.710
+John Talburt: get to, for example, take the voter, the US citizen registered voter example, right? Say there's several hundred million
+
+64
+00:06:14.120 --> 00:06:18.469
+John Talburt: Or at least a couple hundred million of registered voters.
+
+65
+00:06:18.600 --> 00:06:22.059
+John Talburt: In the US, so it would be impossible to interview all of them.
+
+66
+00:06:22.200 --> 00:06:29.820
+John Talburt: to get their voting prediction of their preference for who they were going to vote for, so forth.
+
+67
+00:06:30.100 --> 00:06:41.359
+John Talburt: So what we try to do then is take some sample of that population and then extract our statistic from that sample.
+
+68
+00:06:41.610 --> 00:06:50.029
+John Talburt: With the hope that the statistic of the sample is representative of the whole population. And that's really the goal of sampling.
+
+69
+00:06:50.290 --> 00:06:53.500
+John Talburt: The goal of sampling is to minimize the difference.
+
+70
+00:06:53.640 --> 00:06:56.349
+John Talburt: Between the characteristics of the sample.
+
+71
+00:06:56.470 --> 00:06:59.420
+John Talburt: And the population that we took the sample from.
+
+72
+00:07:00.050 --> 00:07:11.770
+John Talburt: So again, if we're trying to predict how, all registered voters are gonna vote in this midterm election, are they gonna vote Republican or Democrat or independent?
+
+73
+00:07:12.110 --> 00:07:15.530
+John Talburt: or some other… Canada.
+
+74
+00:07:16.100 --> 00:07:17.050
+John Talburt: or party.
+
+75
+00:07:17.220 --> 00:07:18.700
+John Talburt: Then,
+
+76
+00:07:19.080 --> 00:07:27.100
+John Talburt: We would take a sample and we would say, okay, within this sample, you know, 42% plan to vote this way.
+
+77
+00:07:27.400 --> 00:07:30.650
+John Talburt: 53% this way, and
+
+78
+00:07:31.130 --> 00:07:33.780
+John Talburt: 2% another way, and so forth.
+
+79
+00:07:34.240 --> 00:07:46.379
+John Talburt: Now the question is, that's the way the sample, what the sample told us, but how do we know that that's what's really in the population? So this is everything that we want to talk about tonight.
+
+80
+00:07:46.590 --> 00:07:52.040
+John Talburt: Is, how… how can we measure Now…
+
+81
+00:07:53.060 --> 00:07:57.389
+John Talburt: Again, there's some nomenclature that we need to be clear about.
+
+82
+00:07:57.640 --> 00:08:02.059
+John Talburt: So, this is the idea of a parameter versus a sample statistic.
+
+83
+00:08:02.570 --> 00:08:06.460
+John Talburt: So, when we talk about a parameter of the population.
+
+84
+00:08:06.790 --> 00:08:09.119
+John Talburt: We mean that at some measure.
+
+85
+00:08:09.330 --> 00:08:14.779
+John Talburt: That describes a characteristic over the entire population.
+
+86
+00:08:15.420 --> 00:08:17.650
+John Talburt: In our example of the voters.
+
+87
+00:08:17.830 --> 00:08:25.059
+John Talburt: What we really want to know is the parameter of voting preference in this whole population of voters.
+
+88
+00:08:25.670 --> 00:08:29.099
+John Talburt: Which way are they going to vote?
+
+89
+00:08:29.610 --> 00:08:30.420
+John Talburt: Oh.
+
+90
+00:08:31.090 --> 00:08:39.350
+John Talburt: And so we use the word parameter, and also symbolically, we typically use Greek letters for that. This is just tradition and statistics.
+
+91
+00:08:40.640 --> 00:08:45.549
+John Talburt: So, back to our Some of our examples.
+
+92
+00:08:46.000 --> 00:08:48.040
+John Talburt: Excuse me.
+
+93
+00:08:48.180 --> 00:08:49.620
+John Talburt: Hmm.
+
+94
+00:08:50.660 --> 00:08:55.960
+John Talburt: If we wanted to know the average height of all the female students at a particular state university.
+
+95
+00:08:56.440 --> 00:08:58.630
+John Talburt: That could be our goal.
+
+96
+00:08:58.830 --> 00:09:02.350
+John Talburt: But it might not be feasible or practical.
+
+97
+00:09:02.480 --> 00:09:08.600
+John Talburt: To, interview each one of those students and ask them and get permission to take their hide.
+
+98
+00:09:09.420 --> 00:09:14.960
+John Talburt: in order to calculate the overall average, the average overall of the female student.
+
+99
+00:09:15.250 --> 00:09:17.369
+John Talburt: So, a sample statistic
+
+100
+00:09:17.770 --> 00:09:31.440
+John Talburt: is a statistic that we derive from the sample that we took from the population. So parameter means it's a measure over the entire population. Sample statistic means it's a measure just over the sample.
+
+101
+00:09:33.460 --> 00:09:43.660
+John Talburt: And again, traditionally, the sample statistics, we use regular Latin letters or ordinary letters of the alphabet.
+
+102
+00:09:44.030 --> 00:09:47.259
+John Talburt: Versus for parameters using Greek letters.
+
+103
+00:09:47.960 --> 00:09:51.090
+John Talburt: And so, in this case, or this example.
+
+104
+00:09:51.430 --> 00:09:57.210
+John Talburt: We're our if our sample is a particular course like intro to information quality.
+
+105
+00:09:57.400 --> 00:10:00.710
+John Talburt: And we think there's no reason why,
+
+106
+00:10:00.990 --> 00:10:07.990
+John Talburt: Particularly tall or short female students would be taking this class, we could say, well, it seems like a fair sample.
+
+107
+00:10:08.140 --> 00:10:24.549
+John Talburt: So we'll measure all of the students in this class consented to have their height measured. So we'll measure their height, take the average, and we'll say, okay, based on our sample, if the average height was 5.6, 5 feet, 6 inches.
+
+108
+00:10:24.760 --> 00:10:33.149
+John Talburt: Then we would say, okay, then that's our best estimate of the overall population of students.
+
+109
+00:10:33.280 --> 00:10:40.110
+John Talburt: At Big State University… our female students at Big State University, Again, we're trying to,
+
+110
+00:10:40.670 --> 00:10:51.920
+John Talburt: To take the sample as a way to calculate the parameter that we're interested in, which is the average height of all the students at the… female students at the university.
+
+111
+00:10:52.730 --> 00:11:04.950
+John Talburt: So this leads to the idea of what we call a sampling error. And so that's the difference between the number that we get from a sample and the actual number for the population.
+
+112
+00:11:04.990 --> 00:11:13.999
+John Talburt: So back to our average height example, right? What we're really after is the average height of all the female students at that university.
+
+113
+00:11:14.130 --> 00:11:24.090
+John Talburt: But what we have is the average height of a sample of those students, all the female students that were taking the IQ Principles course.
+
+114
+00:11:24.720 --> 00:11:26.459
+John Talburt: So, the question is.
+
+115
+00:11:27.180 --> 00:11:33.289
+John Talburt: And there will always be some difference between what we find in the sample and what we find in the population.
+
+116
+00:11:33.470 --> 00:11:38.239
+John Talburt: But what we're really after is how can we control that error, minimize that.
+
+117
+00:11:38.350 --> 00:11:43.640
+John Talburt: So that when we do take a statistic from the sample.
+
+118
+00:11:43.850 --> 00:11:47.960
+John Talburt: It's very close to the actual parameter of that population.
+
+119
+00:11:48.910 --> 00:12:00.930
+John Talburt: And of course, if we knew the true value of the population parameter, then we wouldn't need a sample to estimate it, right? There wouldn't be any point in all the statistics. So really, all this only applies.
+
+120
+00:12:01.090 --> 00:12:06.949
+John Talburt: When it's not possible to interact with every member of the population.
+
+121
+00:12:12.230 --> 00:12:21.329
+John Talburt: Now, the traditional way that we try to assure that the sample statistic is close to the value of the population parameter.
+
+122
+00:12:21.480 --> 00:12:27.340
+John Talburt: Is to create the sample in some way that it's it's random, that a random sample.
+
+123
+00:12:27.780 --> 00:12:31.250
+John Talburt: There's some, that there's no bias or prejudice.
+
+124
+00:12:31.510 --> 00:12:36.100
+John Talburt: And so, you know, I guess it's debatable.
+
+125
+00:12:36.210 --> 00:12:40.820
+John Talburt: If we're at a university, and we have The class, and we say.
+
+126
+00:12:40.930 --> 00:12:44.159
+John Talburt: You know, is that class a random sample?
+
+127
+00:12:44.990 --> 00:12:49.260
+John Talburt: Of the… of the female students at the university,
+
+128
+00:12:49.510 --> 00:12:53.740
+John Talburt: And, you know, it depends, right? Like so many things.
+
+129
+00:12:53.960 --> 00:12:57.900
+John Talburt: There is certainly a bias in it as far as
+
+130
+00:12:58.090 --> 00:13:06.969
+John Talburt: you know, what their major is. They wouldn't be taking an information quality course if their major didn't require it. So we're already biased in the sense that
+
+131
+00:13:07.330 --> 00:13:11.620
+John Talburt: We know that we're only getting students for a certain
+
+132
+00:13:11.930 --> 00:13:20.070
+John Talburt: Program of study, but the question becomes, is that really a bias in what we're trying to measure, which is their height?
+
+133
+00:13:20.240 --> 00:13:24.349
+John Talburt: So we could argue then that there's no particular bias there because
+
+134
+00:13:24.580 --> 00:13:30.739
+John Talburt: People who are taller or shorter or no more, less or
+
+135
+00:13:30.930 --> 00:13:39.279
+John Talburt: More or less inclined to major in topics or programs that require that particular course.
+
+136
+00:13:39.680 --> 00:13:43.940
+John Talburt: So, I think if the sample was fairly large.
+
+137
+00:13:44.580 --> 00:13:49.359
+John Talburt: Then we would say that that's probably a fairly random sample.
+
+138
+00:13:52.510 --> 00:13:58.520
+John Talburt: Now, not all random sampling is the same though typically we use 4 types of random sampling.
+
+139
+00:13:59.230 --> 00:14:04.529
+John Talburt: The one that we think about conceptually, which is one of the harder ones to do.
+
+140
+00:14:04.790 --> 00:14:07.500
+John Talburt: It's simple, or total random sampling.
+
+141
+00:14:07.810 --> 00:14:14.430
+John Talburt: We're, we don't… Where we're, where everything is totally random.
+
+142
+00:14:14.750 --> 00:14:19.540
+John Talburt: That becomes very difficult to do sometimes, especially for a large population.
+
+143
+00:14:19.760 --> 00:14:21.399
+John Talburt: And so,
+
+144
+00:14:21.660 --> 00:14:23.589
+John Talburt: Some of the other methods.
+
+145
+00:14:23.880 --> 00:14:26.289
+John Talburt: Our systematic sampling.
+
+146
+00:14:26.730 --> 00:14:30.050
+John Talburt: Stratified sampling and cluster sampling.
+
+147
+00:14:30.320 --> 00:14:32.950
+John Talburt: So let's talk about each of those four.
+
+148
+00:14:33.740 --> 00:14:38.999
+John Talburt: So simple random sampling is that we have, we need some way.
+
+149
+00:14:39.390 --> 00:14:45.600
+John Talburt: To, assign a number to each member of the population
+
+150
+00:14:46.100 --> 00:14:51.150
+John Talburt: And then we need a way that we can randomly generate numbers in that range.
+
+151
+00:14:52.040 --> 00:15:01.400
+John Talburt: So, if we've got, you know, 100,000 members of the population, And we want to truly,
+
+152
+00:15:01.880 --> 00:15:11.029
+John Talburt: randomly sampled, then we somehow need to assign 100,000 unique identifiers to each member of the population.
+
+153
+00:15:11.310 --> 00:15:22.129
+John Talburt: And then from you know, from one to one hundred thousand, we just we could just assign them a number. And then we need a random number generator.
+
+154
+00:15:22.410 --> 00:15:30.490
+John Talburt: Some way to generate, maybe like they do in bingo, they put, or lottery, they put numbered balls in a cage and swing it around.
+
+155
+00:15:30.900 --> 00:15:34.740
+John Talburt: Typically, we would want to use some kind of computer algorithm to do that.
+
+156
+00:15:35.020 --> 00:15:40.309
+John Talburt: But then we would want to randomly generate numbers from 1 to 100,000.
+
+157
+00:15:40.550 --> 00:15:49.550
+John Talburt: And, you know, if we needed 30 of those, we would generate 30 random numbers in that range, and that would now be our sample.
+
+158
+00:15:49.660 --> 00:15:53.619
+John Talburt: We'd go pull those 30 that we generated numbers for.
+
+159
+00:15:55.060 --> 00:15:59.910
+John Talburt: But assigning these unique numbers to a population is not always practical.
+
+160
+00:16:00.360 --> 00:16:04.130
+John Talburt: And so,
+
+161
+00:16:04.230 --> 00:16:10.129
+John Talburt: Even though it's sort of the purest form of sampling, it can be difficult to do.
+
+162
+00:16:10.810 --> 00:16:15.480
+John Talburt: So, for example, we've got light bulbs coming off an assembly line.
+
+163
+00:16:15.850 --> 00:16:22.940
+John Talburt: You know, how do we… some of them haven't even been manufactured yet. How do we assign them
+
+164
+00:16:23.220 --> 00:16:26.299
+John Talburt: A number, especially if they're coming off.
+
+165
+00:16:26.490 --> 00:16:35.309
+John Talburt: And we want to do this in real time, right? So we've already got a hundred of them built. So yeah, we could say we could number those from one to 100.
+
+166
+00:16:35.580 --> 00:16:44.360
+John Talburt: But then as we use our random sampling generator from 1 to 100, now the next 20 or 30 comes out and the number has increased.
+
+167
+00:16:44.560 --> 00:16:50.849
+John Talburt: So, this is just one of the things we run up against when we try to number the members of the population.
+
+168
+00:16:51.570 --> 00:16:52.330
+John Talburt: Oh.
+
+169
+00:16:53.850 --> 00:16:58.699
+John Talburt: So it would be fine if we already had in a warehouse a certain number of,
+
+170
+00:16:59.120 --> 00:17:02.750
+John Talburt: Of light bulbs that were already built and waiting to be shipped.
+
+171
+00:17:02.900 --> 00:17:10.370
+John Talburt: then potentially we could come up with a good way to number each one of those. Maybe we could number each
+
+172
+00:17:10.500 --> 00:17:13.600
+John Talburt: Carton, and each carton has a fixed amount.
+
+173
+00:17:13.770 --> 00:17:21.199
+John Talburt: We could then build a number that would be unique to each light bulb and all the cartons that are in the warehouse.
+
+174
+00:17:21.380 --> 00:17:24.109
+John Talburt: And then we could pull a random sample.
+
+175
+00:17:24.260 --> 00:17:26.550
+John Talburt: Although it might not be that much fun.
+
+176
+00:17:26.670 --> 00:17:34.160
+John Talburt: And that number would tell us which carton we needed to go in and which light bulb we needed to pull to test.
+
+177
+00:17:34.760 --> 00:17:38.000
+John Talburt: So it has a lot of issues associated with it.
+
+178
+00:17:38.220 --> 00:17:49.399
+John Talburt: So what is often done, and this is what I've mostly done in my work, especially when I was working at Axiom Corporation, this is the way we did sampling. We called it systematic sampling.
+
+179
+00:17:50.610 --> 00:17:56.330
+John Talburt: And what we do is that we just select from the population at preset intervals.
+
+180
+00:17:56.850 --> 00:18:01.170
+John Talburt: And so this would kind of solve the light bulb problem we were talking about a while ago.
+
+181
+00:18:01.660 --> 00:18:12.910
+John Talburt: We could say, well, okay, what we're gonna do, every 50th light bulb that comes off the end of the assembly line, we're gonna pull that over, and we're gonna test it to see
+
+182
+00:18:13.070 --> 00:18:18.169
+John Talburt: If it, lights up, or how long it lasts, whatever our,
+
+183
+00:18:18.580 --> 00:18:22.069
+John Talburt: Quality control requirements are for those light bulbs.
+
+184
+00:18:24.710 --> 00:18:30.799
+John Talburt: And more typically when we're working with data rather than physical products like light bulbs.
+
+185
+00:18:31.210 --> 00:18:36.989
+John Talburt: Then it might be something like we take every hundredth row in a database table.
+
+186
+00:18:37.250 --> 00:18:44.780
+John Talburt: And we pull that row out and examine it for whatever, again, whatever requirement that we have, data quality requirement.
+
+187
+00:18:45.590 --> 00:18:49.810
+John Talburt: And so sometimes we call this method in thing, in other words, we're going to take
+
+188
+00:18:50.070 --> 00:19:00.040
+John Talburt: Each N items will count to N and then take an item. So N is could be like here 50 or 100 or whatever.
+
+189
+00:19:01.060 --> 00:19:01.840
+John Talburt: And.
+
+190
+00:19:02.790 --> 00:19:15.460
+John Talburt: Now, a 1 that's even more relevant to data quality, so certainly this systematic sampling works in data quality and data as well as it does in manufacturing. It's actually
+
+191
+00:19:15.600 --> 00:19:24.280
+John Talburt: First are used in manufacturing and we can use it again. We're following the manufacturing model for our data quality management.
+
+192
+00:19:24.820 --> 00:19:28.299
+John Talburt: So we can use anything in data quality.
+
+193
+00:19:28.480 --> 00:19:36.510
+John Talburt: of… However, the problem with the systematic sampling, even if I have a very large
+
+194
+00:19:37.000 --> 00:19:40.209
+John Talburt: especially when I have a very large data set.
+
+195
+00:19:40.700 --> 00:19:47.599
+John Talburt: And then to get a reasonable size sample, I might have to use a very large number in.
+
+196
+00:19:48.040 --> 00:19:52.069
+John Talburt: And again, what we're… we're assuming here
+
+197
+00:19:52.530 --> 00:20:00.669
+John Talburt: is that… suppose that it's so large that I'm only going to take every thousandth record out of a database.
+
+198
+00:20:00.860 --> 00:20:03.789
+John Talburt: So it's got a million records I'm only going to take.
+
+199
+00:20:04.200 --> 00:20:04.940
+John Talburt: Oh.
+
+200
+00:20:05.340 --> 00:20:06.760
+John Talburt: 1,000.
+
+201
+00:20:07.500 --> 00:20:08.489
+John Talburt: Out of…
+
+202
+00:20:08.840 --> 00:20:17.379
+John Talburt: In other words, I'm going to count to 1,000 take a row, another 1,000 take a row, and so forth. I'm ending by 1,000.
+
+203
+00:20:17.890 --> 00:20:32.800
+John Talburt: So you can see if the data really are uniformly distributed, that's not a big problem. But suppose many of the issues that you're looking for are coming at the front of or the end of this file.
+
+204
+00:20:33.050 --> 00:20:39.759
+John Talburt: And so you might skip over almost all of them or maybe all of them in the first sample.
+
+205
+00:20:40.020 --> 00:20:47.289
+John Talburt: Because you skip over the first thousand records and then only take the next record, the 1,000th record.
+
+206
+00:20:47.630 --> 00:20:51.179
+John Talburt: So, the things that you might be looking for.
+
+207
+00:20:51.390 --> 00:20:57.079
+John Talburt: Are all kind of clustered at the beginning of this file, if it's not uniformly distributed.
+
+208
+00:20:57.670 --> 00:21:04.040
+John Talburt: So, so a better… Method, often, is to do what we call stratified sampling.
+
+209
+00:21:04.510 --> 00:21:06.539
+John Talburt: And in stratified sampling.
+
+210
+00:21:06.720 --> 00:21:14.570
+John Talburt: We're going to divide the population, but instead of dividing it into equal segments of, like, 1,000 or 50 records or whatever.
+
+211
+00:21:15.140 --> 00:21:24.369
+John Talburt: We're going to build groups based on some feature, one or… it could be more than one, but some feature of that population.
+
+212
+00:21:25.100 --> 00:21:31.080
+John Talburt: And, each of those groups is called a stratum.
+
+213
+00:21:31.680 --> 00:21:34.880
+John Talburt: And the groups in general are called strata.
+
+214
+00:21:35.710 --> 00:21:40.770
+John Talburt: And then typically what we do is draw now where the randomness comes in.
+
+215
+00:21:41.190 --> 00:21:49.289
+John Talburt: We these the thing about these strata is they're not all necessarily the same size like we were doing before.
+
+216
+00:21:49.750 --> 00:21:50.770
+John Talburt: So.
+
+217
+00:21:51.170 --> 00:21:54.160
+John Talburt: We have these groups, these strata.
+
+218
+00:21:54.630 --> 00:22:07.590
+John Talburt: And, we're going to pull a sample, a random sample, from each strata, and since the strata are much smaller than the overall population, or presumably smaller than the overall population.
+
+219
+00:22:07.810 --> 00:22:11.490
+John Talburt: Then it's easier to do the random sample.
+
+220
+00:22:11.680 --> 00:22:17.390
+John Talburt: However, the real reason is… That we, we require a little bit.
+
+221
+00:22:18.740 --> 00:22:22.409
+John Talburt: Of a priori knowledge about what we're looking for, right?
+
+222
+00:22:22.730 --> 00:22:30.439
+John Talburt: So, and by the way, the sample statistic has to be weighted
+
+223
+00:22:30.680 --> 00:22:32.639
+John Talburt: By the size of the,
+
+224
+00:22:32.860 --> 00:22:37.130
+John Talburt: stratum relative to the entire population. We'll look at an example of that.
+
+225
+00:22:37.820 --> 00:22:43.080
+John Talburt: But here in stratified sampling, it requires me to be,
+
+226
+00:22:43.350 --> 00:22:46.339
+John Talburt: somewhat knowledgeable about what I'm looking for.
+
+227
+00:22:46.530 --> 00:22:54.499
+John Talburt: And I can give you an example from my own experiences of working with a company that that generated credit reports.
+
+228
+00:22:55.420 --> 00:22:59.379
+John Talburt: And they were generating thousands of these credit reports every day.
+
+229
+00:23:00.020 --> 00:23:08.509
+John Talburt: And they wanted to sample to check and see, you know, what errors or problems might be in these credit reports.
+
+230
+00:23:09.160 --> 00:23:12.499
+John Talburt: However, they knew from their own experience.
+
+231
+00:23:13.090 --> 00:23:24.089
+John Talburt: That the, that the credit reports that were more likely to have some kind of issues were credit reports that had, more than one social security number in it.
+
+232
+00:23:24.290 --> 00:23:26.759
+John Talburt: Or more than one last name in it.
+
+233
+00:23:28.660 --> 00:23:32.519
+John Talburt: Unlike in the case where a woman gets married and changes her last name.
+
+234
+00:23:32.890 --> 00:23:38.440
+John Talburt: That those were the ones that are more likely to have problems where credit records get mixed up.
+
+235
+00:23:39.090 --> 00:23:45.699
+John Talburt: So, this would be an ideal way, then, to do, These…
+
+236
+00:23:48.030 --> 00:24:02.680
+John Talburt: Well, this is what I suggested as a way to do it, is when these credit reports were produced, we would flag them as the ones that had multiple Social Security numbers and/or changes in the last name.
+
+237
+00:24:03.040 --> 00:24:05.580
+John Talburt: And so, those would form groups.
+
+238
+00:24:05.740 --> 00:24:08.780
+John Talburt: And then we would sample from each of those groups.
+
+239
+00:24:08.970 --> 00:24:14.080
+John Talburt: And by targeting those groups, or having groups.
+
+240
+00:24:14.300 --> 00:24:17.879
+John Talburt: Where we knew we were more likely to find things.
+
+241
+00:24:18.080 --> 00:24:25.239
+John Talburt: Then, then that kept us away from this problem that we have in anything is that we might skip over certain things.
+
+242
+00:24:25.690 --> 00:24:29.969
+John Talburt: But again, this requires having some knowledge about the data that you're looking at.
+
+243
+00:24:30.450 --> 00:24:34.790
+John Talburt: And here's another example, and this one's a little very similar.
+
+244
+00:24:35.060 --> 00:24:40.689
+John Talburt: We want to estimate error rate in degree plans, and so instead of errors in the credit report.
+
+245
+00:24:40.850 --> 00:24:45.489
+John Talburt: We're looking to errors in a degree student degree plan at some university.
+
+246
+00:24:46.220 --> 00:24:56.270
+John Talburt: And again, we know we have some knowledge. So historically, we know that errors are more likely in degree plans for students with transfer credits.
+
+247
+00:24:56.410 --> 00:24:59.240
+John Talburt: And for students who have changed in major.
+
+248
+00:24:59.980 --> 00:25:03.089
+John Talburt: Changed their major while they were at the university.
+
+249
+00:25:03.230 --> 00:25:05.180
+John Talburt: So those are two conditions.
+
+250
+00:25:05.320 --> 00:25:08.730
+John Talburt: So that leads us to four types of strata.
+
+251
+00:25:09.200 --> 00:25:20.689
+John Talburt: And we can see in this table, so there are degree plans that don't have transfer and there was no change in major and that's the majority. It's like 4,000 of those.
+
+252
+00:25:21.220 --> 00:25:29.609
+John Talburt: And then there are those that have transfer credits but don't have a change in major, and there's 600 of those, much smaller.
+
+253
+00:25:29.980 --> 00:25:33.869
+John Talburt: And then even smaller are those degree plans.
+
+254
+00:25:34.250 --> 00:25:40.540
+John Talburt: That… where there's no transfer credit, but there was a change in major, and there's 300 of those.
+
+255
+00:25:40.830 --> 00:25:42.440
+John Talburt: And then there are those.
+
+256
+00:25:42.570 --> 00:25:50.199
+John Talburt: The most problematic ones that have both transfer credits and changes in major, but there's not that many, only 100.
+
+257
+00:25:50.870 --> 00:25:54.330
+John Talburt: So, altogether, we have 5,000 degree plans.
+
+258
+00:25:54.720 --> 00:26:01.329
+John Talburt: And this is the distribution of those by count, by the characteristics, the two characteristics.
+
+259
+00:26:01.840 --> 00:26:11.950
+John Talburt: And so we go in and we pull the same size sample out of each one. Maybe it's 30. We pull 30 degree plans out of each one of those four strata.
+
+260
+00:26:12.950 --> 00:26:13.810
+John Talburt: Oh.
+
+261
+00:26:14.070 --> 00:26:21.689
+John Talburt: So when we do that and we examine the sample out of the first stratum, the big one, the 4,000.
+
+262
+00:26:21.910 --> 00:26:25.980
+John Talburt: It turns out we only find 1% of those have errors in them.
+
+263
+00:26:26.750 --> 00:26:29.670
+John Talburt: And then, for the 600, we're…
+
+264
+00:26:29.980 --> 00:26:35.499
+John Talburt: There was transfer, but no change in major. We find 3% error rate there.
+
+265
+00:26:35.690 --> 00:26:40.529
+John Talburt: And then for the ones that didn't have transfer, but they did have a change of major.
+
+266
+00:26:41.020 --> 00:26:44.660
+John Talburt: Other 300 of those, 2% of those had a problem.
+
+267
+00:26:45.250 --> 00:26:55.369
+John Talburt: And then finally, the most problematic, the ones that had both transfer and change in major, but there were only 100, but we found 7% errors in that sample.
+
+268
+00:26:56.350 --> 00:27:01.890
+John Talburt: So we're taking the same size sample, but we're but we're sampling out of the strata.
+
+269
+00:27:02.400 --> 00:27:07.000
+John Talburt: That, that are representative of some feature
+
+270
+00:27:07.270 --> 00:27:11.570
+John Talburt: That we know has an influence on what we're sampling for, or looking for.
+
+271
+00:27:11.990 --> 00:27:16.190
+John Talburt: So again, what we have to do is apply weight, right? So 80%.
+
+272
+00:27:16.840 --> 00:27:22.920
+John Talburt: of the records didn't have any transfer or change in major, 4,000 out of 5,000.
+
+273
+00:27:23.390 --> 00:27:26.319
+John Talburt: So that's the way we apply it to that, so…
+
+274
+00:27:26.450 --> 00:27:34.540
+John Talburt: Even though, well, we found 1% errors in that, we're assigning a weight of 80% to that 1%.
+
+275
+00:27:34.730 --> 00:27:37.730
+John Talburt: So the adjusted error is 0.8.
+
+276
+00:27:37.970 --> 00:27:44.649
+John Talburt: Because that 1% represents 80% of the population, that 1% error.
+
+277
+00:27:45.270 --> 00:27:47.989
+John Talburt: Then we go down to the next stratum.
+
+278
+00:27:48.230 --> 00:27:57.339
+John Talburt: where we had transfer but no change in major, those 600. When we pull a sample out of that, a sample of 30 and examine.
+
+279
+00:27:57.620 --> 00:28:04.090
+John Talburt: It turned out that in that sample, 3% had errors. But again, since 600 only is
+
+280
+00:28:04.240 --> 00:28:11.850
+John Talburt: represents 12% of the overall population. We apply 12% to that,
+
+281
+00:28:12.520 --> 00:28:21.109
+John Talburt: Excuse me, that error rate. And so we keep doing that. We apply 6% weight to the 2% errors that we found.
+
+282
+00:28:21.370 --> 00:28:23.189
+John Talburt: In the third stratum.
+
+283
+00:28:23.830 --> 00:28:30.610
+John Talburt: And then, we apply a 2%, because only 2% of all the degree plans
+
+284
+00:28:30.810 --> 00:28:42.769
+John Talburt: had the two characteristics, both transfer and change in major. So even though we found a lot of errors in this, we can't say, well, 7% of the whole set of degree… 5,000 degree plan.
+
+285
+00:28:43.060 --> 00:28:47.939
+John Talburt: Probably have an error in it, because we chose the ones more likely.
+
+286
+00:28:48.250 --> 00:28:52.750
+John Talburt: We sort of pre-biased our, sampling.
+
+287
+00:28:52.900 --> 00:28:56.130
+John Talburt: By some knowledge that we had of the population.
+
+288
+00:28:57.230 --> 00:29:03.220
+John Talburt: So, that 7% error rate only gets a 2% weight, so when we apply the weights.
+
+289
+00:29:03.750 --> 00:29:07.560
+John Talburt: We see on the right-hand side the adjusted error.
+
+290
+00:29:08.130 --> 00:29:13.520
+John Talburt: Then what we now estimate is the overall error rate for all 5,000.
+
+291
+00:29:13.780 --> 00:29:16.850
+John Talburt: is 1.42%.
+
+292
+00:29:17.130 --> 00:29:23.769
+John Talburt: So only about one and a half percent is our estimate of the overall error rate, even though we're finding
+
+293
+00:29:24.020 --> 00:29:28.300
+John Talburt: 7% and 3% in some of the strata.
+
+294
+00:29:28.900 --> 00:29:33.300
+John Talburt: So this is the idea of, stratified sampling, but…
+
+295
+00:29:33.470 --> 00:29:39.300
+John Talburt: Again, what the issue is that we need to know, have some knowledge about.
+
+296
+00:29:39.540 --> 00:29:40.320
+John Talburt: Oh.
+
+297
+00:29:40.780 --> 00:29:46.280
+John Talburt: That, that would, influence our sampling. So if we want to go back to the
+
+298
+00:29:46.660 --> 00:29:48.880
+John Talburt: Hyatt of the women.
+
+299
+00:29:51.470 --> 00:29:54.119
+John Talburt: The women students at this university.
+
+300
+00:29:54.330 --> 00:30:01.609
+John Talburt: Even though information quality doesn't seem to have any factor, another factor might well be.
+
+301
+00:30:01.710 --> 00:30:12.989
+John Talburt: you know, whether they're athletes, especially if they were, like, on the basketball team or the volleyball team, they might tend to be taller. And so we might think about stratifying
+
+302
+00:30:13.290 --> 00:30:17.710
+John Talburt: The… the students by their major.
+
+303
+00:30:17.830 --> 00:30:21.400
+John Talburt: As a way to do it, those that are in athletic.
+
+304
+00:30:21.590 --> 00:30:32.720
+John Talburt: majors and those that are not. Anyway, just… that's how we might apply the same idea of stratification. But we need to identify some feature
+
+305
+00:30:32.930 --> 00:30:35.650
+John Talburt: That has an influence on what we're looking for.
+
+306
+00:30:36.430 --> 00:30:47.279
+John Talburt: Now the final one is cluster sampling, and it's quite subjective, but it mostly comes out of this voter polling that people do during elections.
+
+307
+00:30:47.660 --> 00:30:51.970
+John Talburt: But the whole idea — and it can be applied to other things as well though.
+
+308
+00:30:52.330 --> 00:30:57.429
+John Talburt: But here, when we have a very dispersed population.
+
+309
+00:30:57.750 --> 00:31:08.250
+John Talburt: And again, we can't visit every member of the population. Here we're mostly talking about people, but it could apply to certain data situations.
+
+310
+00:31:10.680 --> 00:31:12.680
+John Talburt: Then what we do is.
+
+311
+00:31:12.870 --> 00:31:15.999
+John Talburt: The total population is divided into clusters.
+
+312
+00:31:16.410 --> 00:31:22.900
+John Talburt: And it's sort of the opposite of stratified. In stratified, we separate them into groups, or strata.
+
+313
+00:31:23.500 --> 00:31:28.799
+John Talburt: based on Some characteristic that makes them different.
+
+314
+00:31:29.190 --> 00:31:35.989
+John Talburt: Whereas what we're trying to do in cluster sampling, we're trying to divide it into clusters, smaller clusters.
+
+315
+00:31:36.430 --> 00:31:45.940
+John Talburt: where we think the clusters are all representative. In other words, there's nothing special about the clusters. There's no bias in the clusters.
+
+316
+00:31:46.170 --> 00:31:52.280
+John Talburt: It's like where people live or, you know, in cities and towns or certain areas.
+
+317
+00:31:53.760 --> 00:32:05.020
+John Talburt: But again, that's quite subjective to say, you know, we think that this cluster is pretty representative of, you know, like the U.S, if we're thinking about
+
+318
+00:32:05.200 --> 00:32:05.890
+John Talburt: Oh.
+
+319
+00:32:06.580 --> 00:32:12.400
+John Talburt: The selection sorts of things, but again, the idea here is.
+
+320
+00:32:12.680 --> 00:32:20.379
+John Talburt: Is we're trying to get it down to a manageable amount So these clusters the the members of these clusters?
+
+321
+00:32:20.630 --> 00:32:24.989
+John Talburt: It's feasible to go in and pull a sample out of these clusters.
+
+322
+00:32:25.240 --> 00:32:28.399
+John Talburt: So we do random sampling again on the clusters.
+
+323
+00:32:28.600 --> 00:32:40.169
+John Talburt: And, then, but again, we're giving all of these clusters equal weight. It's not like the stratification.
+
+324
+00:32:40.310 --> 00:32:44.220
+John Talburt: Because in stratification, the clusters were built because they had
+
+325
+00:32:44.460 --> 00:32:49.520
+John Talburt: Some characteristic that would influence the parameter that we were trying to estimate.
+
+326
+00:32:49.960 --> 00:33:03.220
+John Talburt: But in this cluster sampling, what we're doing is subjectively saying this segment of the population seems to be just like the overall population. This sample seems like the overall.
+
+327
+00:33:03.760 --> 00:33:07.219
+John Talburt: So, in that way, we can more directly,
+
+328
+00:33:07.420 --> 00:33:12.459
+John Talburt: compute. In another, we would compute the sample statistic.
+
+329
+00:33:12.610 --> 00:33:20.800
+John Talburt: Then we have confidence that that sample statistic is very, tends to be very representative of the population parameter.
+
+330
+00:33:22.330 --> 00:33:36.359
+John Talburt: So, so that, so that's sampling and, and again, the whole idea of what we're trying to do, is understand what is the, sampling error. In other words, how do we pull samples.
+
+331
+00:33:36.490 --> 00:33:40.670
+John Talburt: So that when we extract information from the sample.
+
+332
+00:33:41.030 --> 00:33:47.489
+John Talburt: We know that it's very close to what should be happening in the overall population.
+
+333
+00:33:47.730 --> 00:33:54.630
+John Talburt: Like the average height or voter preference, things like that, errors in the degree plans.
+
+334
+00:33:55.890 --> 00:34:01.160
+John Talburt: Now, so let's talk a little bit about the descriptive. Again, you know.
+
+335
+00:34:01.320 --> 00:34:07.859
+John Talburt: The idea is that descriptive statistics is where we're grouping and summarizing. We're trying to get a big picture.
+
+336
+00:34:08.400 --> 00:34:15.960
+John Talburt: And we're intentionally trying to lose much of the detail that was in there, because there's too much, and we just can't comprehend it.
+
+337
+00:34:16.780 --> 00:34:19.010
+John Talburt: But in exchange.
+
+338
+00:34:19.630 --> 00:34:26.150
+John Talburt: We get a clear overall picture of some of the essential characteristics of the raw data without having to.
+
+339
+00:34:26.370 --> 00:34:32.779
+John Talburt: visually go in and look at all the different data. We can summarize it in different ways.
+
+340
+00:34:33.850 --> 00:34:36.290
+John Talburt: So, just to give you an idea.
+
+341
+00:34:36.870 --> 00:34:45.189
+John Talburt: Suppose that we were looking at a sample of salaries of employees in a company to the nearest thousands of dollars.
+
+342
+00:34:45.560 --> 00:34:47.999
+John Talburt: And we took a sample of 40 values.
+
+343
+00:34:48.610 --> 00:34:57.359
+John Talburt: So, you know, the first one's making $62,000, then $54,000, $75,000, so… and you can see, just looking at these 40,
+
+344
+00:34:57.850 --> 00:35:00.879
+John Talburt: It's pretty hard to tell much about it, I mean…
+
+345
+00:35:01.330 --> 00:35:07.450
+John Talburt: We can see that there's no particularly very high values, or particularly any very low values.
+
+346
+00:35:07.640 --> 00:35:10.380
+John Talburt: But they pretty well scattered around.
+
+347
+00:35:11.050 --> 00:35:16.410
+John Talburt: And so, how do we, how do we take all these 40 values and
+
+348
+00:35:16.580 --> 00:35:25.649
+John Talburt: And treat them in a way that we can make more sense out of it, or more… understand more about what the overall characteristics are.
+
+349
+00:35:26.160 --> 00:35:28.950
+John Talburt: So, one is we could do value frequency.
+
+350
+00:35:29.370 --> 00:35:35.349
+John Talburt: Not really that helpful in this case, so what we're talking about here Is that we're,
+
+351
+00:35:36.260 --> 00:35:43.079
+John Talburt: We've got some repeated values, and so how often are values repeated? And you can see there's not very much.
+
+352
+00:35:43.250 --> 00:35:49.399
+John Talburt: Here, 75 is repeated 4 times, but most of them, it's only 1 or 2 times, so…
+
+353
+00:35:49.550 --> 00:35:53.419
+John Talburt: But it's still one way, and it can be very helpful in certain situations.
+
+354
+00:35:56.200 --> 00:35:59.700
+John Talburt: So we find here there's 23 distinct values.
+
+355
+00:35:59.880 --> 00:36:01.519
+John Talburt: And not too helpful.
+
+356
+00:36:01.720 --> 00:36:05.560
+John Talburt: Now, something that might be a little more is frequency distribution.
+
+357
+00:36:06.050 --> 00:36:14.189
+John Talburt: So here, instead of looking at each individual value, we look at ranges or categories of values, or sometimes called classes.
+
+358
+00:36:15.090 --> 00:36:20.199
+John Talburt: So typically a way to do this is through what we call class frequency.
+
+359
+00:36:20.780 --> 00:36:24.949
+John Talburt: Where the class is a certain range of values.
+
+360
+00:36:26.140 --> 00:36:31.849
+John Talburt: And then we can look at a frequency distribution which puts all these different classes together.
+
+361
+00:36:32.400 --> 00:36:39.419
+John Talburt: So let's, and sometimes we work with what's called cumulative frequency, we'll talk about that.
+
+362
+00:36:41.700 --> 00:36:50.960
+John Talburt: So here's this, again, we're all talking about the same data set that we saw back in the earlier slide, the salaries in a particular organization.
+
+363
+00:36:51.310 --> 00:37:00.019
+John Talburt: So instead of looking at each individual salary, we're looking at ranges of salary. So we've got five classes.
+
+364
+00:37:00.480 --> 00:37:05.289
+John Talburt: The class interval from 50 to 59, 60 to 69, and so on.
+
+365
+00:37:06.090 --> 00:37:11.479
+John Talburt: And then what we do is we count how many of those salaries fall into each one of these intervals.
+
+366
+00:37:12.050 --> 00:37:19.919
+John Talburt: So there's eight in the first interval, 12 in the 60 to 69, 10 in the 70 to 79, and so on.
+
+367
+00:37:20.750 --> 00:37:24.790
+John Talburt: And again, sometimes we're interested in how this accumulates.
+
+368
+00:37:25.360 --> 00:37:35.610
+John Talburt: So in the cumulative frequency, yes, there's only eight in the first, but if we take the first and second together, the eight and the 12, there's 20.
+
+369
+00:37:35.780 --> 00:37:48.459
+John Talburt: And then we go to the next class that has 10. We go now from 20 to 30 overall. And of course, in the end, we get to the full 40, because each one of those has to fall into one of those classes.
+
+370
+00:37:48.600 --> 00:37:51.830
+John Talburt: Because the classes are mutually exclusive.
+
+371
+00:37:52.650 --> 00:37:56.479
+John Talburt: And then the same thing, we can look at relative frequency.
+
+372
+00:37:56.820 --> 00:38:00.470
+John Talburt: Rather than looking at the actual frequency.
+
+373
+00:38:00.590 --> 00:38:08.950
+John Talburt: We look at its percentage of frequency, right? So eight is 20% of the overall 40 values in the sample.
+
+374
+00:38:09.300 --> 00:38:11.390
+John Talburt: 12 is 30%.
+
+375
+00:38:11.860 --> 00:38:14.839
+John Talburt: 10 is 25% and so forth.
+
+376
+00:38:15.700 --> 00:38:22.460
+John Talburt: And then we can also look at the relative frequency for the cumulative as well, right?
+
+377
+00:38:22.740 --> 00:38:26.809
+John Talburt: So, in the first class, it's the same, 20%.
+
+378
+00:38:27.040 --> 00:38:31.230
+John Talburt: Is the cumulative frequency, but when we get to the next class.
+
+379
+00:38:31.420 --> 00:38:33.420
+John Talburt: We're adding those together.
+
+380
+00:38:33.720 --> 00:38:35.880
+John Talburt: So now we've got 50%.
+
+381
+00:38:37.520 --> 00:38:40.879
+John Talburt: Fall in those first two ranges.
+
+382
+00:38:41.160 --> 00:38:44.780
+John Talburt: And then 75% in the first 3 ranges, and so forth.
+
+383
+00:38:45.410 --> 00:38:53.320
+John Talburt: So again, this is another way to look at it. Still not necessarily the best, but it's a good way to organize.
+
+384
+00:38:54.640 --> 00:39:04.390
+John Talburt: And, think about, again, like most people, we like pictures better than numbers. And so, even though we've reduced the numbers down.
+
+385
+00:39:04.660 --> 00:39:08.640
+John Talburt: About looking at frequencies or looking at cumulative frequencies.
+
+386
+00:39:08.930 --> 00:39:09.870
+John Talburt: Oh.
+
+387
+00:39:10.220 --> 00:39:15.500
+John Talburt: We can still go and look at it in a chart form.
+
+388
+00:39:15.700 --> 00:39:19.529
+John Talburt: So a histogram is just a bar chart of the frequency distribution.
+
+389
+00:39:20.710 --> 00:39:22.720
+John Talburt: And a frequency polygon.
+
+390
+00:39:22.830 --> 00:39:28.380
+John Talburt: It's just a line graph of those frequency distributions where we basically connect
+
+391
+00:39:28.670 --> 00:39:31.720
+John Talburt: the top midpoints of each class interval.
+
+392
+00:39:32.300 --> 00:39:37.450
+John Talburt: So here, we can tell a lot more about it here. Again, we're looking at the same 40 numbers.
+
+393
+00:39:38.030 --> 00:39:40.660
+John Talburt: But now it's a much clearer, right, that
+
+394
+00:39:41.040 --> 00:39:48.640
+John Talburt: Most of our, we're kind of weighted down on the lower end. The largest frequency set is the.
+
+395
+00:39:49.170 --> 00:39:52.360
+John Talburt: $60,000 to $69,000 salary.
+
+396
+00:39:53.810 --> 00:40:03.279
+John Talburt: And then, we can tell a little bit more about it, that there's not that many in the high ranking, the 90 to 96,000.
+
+397
+00:40:04.550 --> 00:40:11.480
+John Talburt: about… And then again, we can take a step, personally, I like the bar chart best.
+
+398
+00:40:11.880 --> 00:40:15.849
+John Talburt: But you can take it by, by, you know, turning it into a line graph.
+
+399
+00:40:16.250 --> 00:40:21.809
+John Talburt: by connecting the The midpoints of the tops of those bars.
+
+400
+00:40:22.470 --> 00:40:23.230
+John Talburt: Umm.
+
+401
+00:40:23.470 --> 00:40:25.760
+John Talburt: And again, we see the same sort of
+
+402
+00:40:26.140 --> 00:40:31.970
+John Talburt: thing going on. So we can tell more about it, especially when we get to a pictorial representation.
+
+403
+00:40:33.910 --> 00:40:40.609
+John Talburt: So, so those are ways to sort of summarize the overall, set of numbers.
+
+404
+00:40:40.770 --> 00:40:46.789
+John Talburt: But generally, we're interested in a couple of particular things about the set of numbers.
+
+405
+00:40:47.720 --> 00:40:51.039
+John Talburt: One, we're kind of interested in…
+
+406
+00:40:51.620 --> 00:40:56.539
+John Talburt: Where is the middle? What's the middle of this set of numbers?
+
+407
+00:40:58.240 --> 00:41:02.330
+John Talburt: And we typically use three different methods.
+
+408
+00:41:02.570 --> 00:41:13.920
+John Talburt: Or three different ways of talking about what do we mean by the center, or as the statisticians like to say, central tendency.
+
+409
+00:41:14.580 --> 00:41:21.329
+John Talburt: So, the first one that we
+
+410
+00:41:21.550 --> 00:41:27.170
+John Talburt: generally think about is an average, right? And so the statisticians like to call it a mean.
+
+411
+00:41:27.680 --> 00:41:33.050
+John Talburt: But it's just the average. I add up all the numbers and divide by the number of numbers, and that's the mean.
+
+412
+00:41:33.420 --> 00:41:40.370
+John Talburt: The median is the true middle in terms of if I arranged all of the values in ascending order.
+
+413
+00:41:40.580 --> 00:41:43.440
+John Talburt: Then what is the middle value in that list?
+
+414
+00:41:45.580 --> 00:41:50.259
+John Talburt: And of course, there is a single middle value if there's an odd number, right?
+
+415
+00:41:50.680 --> 00:41:54.940
+John Talburt: But if there's an even number, what we generally do, there's two middle numbers.
+
+416
+00:41:55.080 --> 00:41:57.939
+John Talburt: There's one on the lower side and one on the upper side.
+
+417
+00:41:58.090 --> 00:42:01.310
+John Talburt: Then we take the average of those two as the median.
+
+418
+00:42:02.100 --> 00:42:10.209
+John Talburt: And then another one is probably not the one that's most useful, but it's still used in some cases called the mode.
+
+419
+00:42:10.910 --> 00:42:17.320
+John Talburt: And the mode is just simply the most common value. But the problem there is there's not always the most common value.
+
+420
+00:42:18.320 --> 00:42:23.929
+John Talburt: If you have a data set where none of the values repeat, then anything could be the mode.
+
+421
+00:42:24.890 --> 00:42:35.050
+John Talburt: But if you do have repetitions, you could have 2 or 3 or 4 or more values that have the same amount of repetition. So which one do you select as the mode?
+
+422
+00:42:35.840 --> 00:42:40.129
+John Talburt: So, mode is not as useful. Mean and median can be quite useful.
+
+423
+00:42:40.370 --> 00:42:42.730
+John Talburt: So the mean is just,
+
+424
+00:42:42.910 --> 00:42:52.550
+John Talburt: We add up all the values, so we're using the mathematical notation here, where capital Sigma means sum or add up.
+
+425
+00:42:53.500 --> 00:42:59.109
+John Talburt: And if we have n values, that we're looking at.
+
+426
+00:42:59.430 --> 00:43:04.310
+John Talburt: Then we sum from 1 to N. In other words, this just says add up all the values.
+
+427
+00:43:04.530 --> 00:43:07.799
+John Talburt: And divide that by n, which is the number of values.
+
+428
+00:43:08.080 --> 00:43:10.619
+John Talburt: So, we're all quite familiar with this, I think.
+
+429
+00:43:11.110 --> 00:43:11.980
+John Talburt: Oh.
+
+430
+00:43:12.870 --> 00:43:18.370
+John Talburt: Where this X by all the values that are in our data set and we number them.
+
+431
+00:43:18.620 --> 00:43:20.240
+John Talburt: From 1 to N.
+
+432
+00:43:22.840 --> 00:43:30.679
+John Talburt: So, now… Again, this is where we're going to start running into some issues about.
+
+433
+00:43:30.810 --> 00:43:34.889
+John Talburt: That we mentioned earlier about the way statisticians like to look at things.
+
+434
+00:43:35.240 --> 00:43:41.220
+John Talburt: So now, what if we're talking about the mean of a population that has N members in it, like a million?
+
+435
+00:43:42.140 --> 00:43:47.500
+John Talburt: Then what we say is that mean is represented by mu. So here we are.
+
+436
+00:43:47.810 --> 00:43:52.640
+John Talburt: And instead of using M for the mean, we're using mu because it's a Greek letter.
+
+437
+00:43:52.870 --> 00:43:59.949
+John Talburt: That basically means I'm… But, again, to follow the tradition of the statisticians.
+
+438
+00:44:00.240 --> 00:44:08.409
+John Talburt: The mean of the population is represented by mu. And so again, we just add up all the members of the population and divide by n.
+
+439
+00:44:08.880 --> 00:44:11.589
+John Talburt: And it's the same, the only thing is
+
+440
+00:44:11.760 --> 00:44:18.429
+John Talburt: If we're talking about a sample statistic, or a statistic out of a sample, The sample mean…
+
+441
+00:44:18.710 --> 00:44:24.689
+John Talburt: is… and the sample has N, we're using a lowercase letter for the count.
+
+442
+00:44:25.400 --> 00:44:31.839
+John Talburt: is X bar Boy, I just hate it that statisticians use this.
+
+443
+00:44:32.450 --> 00:44:37.280
+John Talburt: Because it's so hard to type. You either have to go to a formula.
+
+444
+00:44:37.470 --> 00:44:48.219
+John Talburt: Or some, I think word functions have an overbar or something. I forget what they call it. Anyway, it's harder, but, but again, it's a Latin letter just as a special.
+
+445
+00:44:48.400 --> 00:44:49.910
+John Talburt: Action on it.
+
+446
+00:44:50.430 --> 00:44:57.779
+John Talburt: And again, it's calculated exactly the same way. I add up all the values that are in the sample, and divide by the sample size.
+
+447
+00:44:58.750 --> 00:45:16.209
+John Talburt: The only distinction here is what am I talking about? Am I talking about the mean of the overall population, or am I talking about the mean of the sample? And the fact is, really, it doesn't make a lot of sense, because even though we can label the mean of the population as mu.
+
+448
+00:45:16.540 --> 00:45:21.729
+John Talburt: We can't generally go over and calculate it, because if we could calculate it.
+
+449
+00:45:22.170 --> 00:45:36.880
+John Talburt: then we don't need any sampling, right? We can add up all the members of the entire population and divide by the size of the population. We can directly compute mu. But again, most of what we will be doing is estimating mu.
+
+450
+00:45:37.180 --> 00:45:44.339
+John Talburt: Estimating the population, average, by looking at averages in samples.
+
+451
+00:45:45.360 --> 00:45:47.280
+John Talburt: And so again.
+
+452
+00:45:47.650 --> 00:45:57.580
+John Talburt: If the sample, you know, the difference between what we get from the sample and what the actual value of the parameter is, is called the sampling error.
+
+453
+00:45:57.870 --> 00:46:04.719
+John Talburt: But again, we don't usually know mu, so we're… so typically what we do is we estimate
+
+454
+00:46:05.620 --> 00:46:08.540
+John Talburt: When we calculate this sample mean.
+
+455
+00:46:09.990 --> 00:46:14.750
+John Talburt: How much confidence do we have that that sample mean?
+
+456
+00:46:15.220 --> 00:46:20.190
+John Talburt: Is very close to… The actual population mean.
+
+457
+00:46:21.250 --> 00:46:24.099
+John Talburt: That the sampling error is small.
+
+458
+00:46:25.160 --> 00:46:32.540
+John Talburt: And we can't usually count directly calculate the sampling error because again, that would require knowing.
+
+459
+00:46:32.730 --> 00:46:34.179
+John Talburt: What the,
+
+460
+00:46:34.670 --> 00:46:43.510
+John Talburt: the parameter value is for the entire population, which means that we don't have any work to do. We don't need the sample, because we already know what we're looking for.
+
+461
+00:46:43.920 --> 00:46:48.830
+John Talburt: So again, this is sort of the odd thing about… so we work in confidence levels.
+
+462
+00:46:49.220 --> 00:46:57.230
+John Talburt: In other words, What if we need to know, only need to know with 80% confidence that this sample.
+
+463
+00:46:57.500 --> 00:46:58.760
+John Talburt: statistic.
+
+464
+00:46:59.010 --> 00:47:03.610
+John Talburt: Is… It represents the overall population.
+
+465
+00:47:03.980 --> 00:47:05.380
+John Talburt: To some degree.
+
+466
+00:47:06.030 --> 00:47:14.250
+John Talburt: Or what if we need to be 90% confident or 95% confident, or even 99% confident?
+
+467
+00:47:14.820 --> 00:47:17.039
+John Talburt: That what we're seeing in the sample.
+
+468
+00:47:17.860 --> 00:47:21.999
+John Talburt: Excuse me, is the same as what we see in the population.
+
+469
+00:47:22.450 --> 00:47:23.160
+John Talburt: Okay.
+
+470
+00:47:26.930 --> 00:47:31.749
+John Talburt: So again, going back to those 40 numbers that we've been looking at all along.
+
+471
+00:47:32.160 --> 00:47:37.260
+John Talburt: The sample mean for those 40 salary numbers was a little over.
+
+472
+00:47:37.600 --> 00:47:39.170
+John Talburt: 71,000.
+
+473
+00:47:41.600 --> 00:47:47.560
+John Talburt: And again, we have a nice Excel to the rescue function that will calculate averages for us.
+
+474
+00:47:47.940 --> 00:47:51.359
+John Talburt: Now this brings us to the median, which is a little interesting.
+
+475
+00:47:52.080 --> 00:47:54.760
+John Talburt: So, the median of a group of values
+
+476
+00:47:55.220 --> 00:47:58.410
+John Talburt: You first have to arrange them in order.
+
+477
+00:47:58.640 --> 00:48:00.810
+John Talburt: By their size and magnitude.
+
+478
+00:48:01.630 --> 00:48:11.139
+John Talburt: And if you have an odd number of values, the median is that middle value. So there'll always be a middle one if I count out an odd number of things.
+
+479
+00:48:11.590 --> 00:48:18.069
+John Talburt: Then there's going to be a middle number. Now, I don't mean middle number in terms of its,
+
+480
+00:48:18.420 --> 00:48:24.309
+John Talburt: Or greater than or larger. Just that it's in the middle of however, in other words, if
+
+481
+00:48:24.910 --> 00:48:31.080
+John Talburt: If I've got, you know, 101 Values.
+
+482
+00:48:31.260 --> 00:48:32.819
+John Talburt: That's an odd number.
+
+483
+00:48:33.040 --> 00:48:41.020
+John Talburt: And so, the 51st value, if I arrange all those in order, Would be the middle value.
+
+484
+00:48:41.290 --> 00:48:50.130
+John Talburt: But if there's actually an even 100, I would have to take the 50th value and the 51st value. I have two middle values.
+
+485
+00:48:50.890 --> 00:48:51.590
+John Talburt: Oh.
+
+486
+00:48:51.720 --> 00:48:54.109
+John Talburt: And take the average of those two.
+
+487
+00:48:57.810 --> 00:49:03.330
+John Talburt: I just said that. If it's an even number of values, the median is the average of the two middle items.
+
+488
+00:49:03.590 --> 00:49:15.669
+John Talburt: So that's gonna be true for that salary sample, right? Because how many values were in the salary sample? There were 40 and 40 is a,
+
+489
+00:49:15.780 --> 00:49:26.309
+John Talburt: an even number. So what I have to do to calculate the median for those 40 values is take the 40 values and arrange them in order from smallest to largest.
+
+490
+00:49:26.710 --> 00:49:31.259
+John Talburt: count over… To, the 20th value.
+
+491
+00:49:32.660 --> 00:49:40.999
+John Talburt: And take that value and then count, go over to the 21st value, take that value, and take the average of those two values.
+
+492
+00:49:41.270 --> 00:49:50.029
+John Talburt: And so you can see that even though that the median here is 69.5, and that's not one of the numbers in the sample.
+
+493
+00:49:50.350 --> 00:49:52.019
+John Talburt: But that is a median.
+
+494
+00:49:52.450 --> 00:50:00.739
+John Talburt: because it's the the average between the 20th and the 21st value, the 2 middle values of 40.
+
+495
+00:50:03.970 --> 00:50:07.280
+John Talburt: And again, we have a nice median function in Excel.
+
+496
+00:50:08.240 --> 00:50:17.090
+John Talburt: And again, mode is… Problematic, it's easy to define, it's the most frequently occurring value in the data set.
+
+497
+00:50:17.450 --> 00:50:22.089
+John Talburt: And in the… and again, going back to the 40 salary values that we started with.
+
+498
+00:50:22.300 --> 00:50:27.469
+John Talburt: 67 is the most common value in that set is 67.
+
+499
+00:50:28.150 --> 00:50:31.200
+John Talburt: And there's a… there's a mode function, but it's…
+
+500
+00:50:31.300 --> 00:50:34.900
+John Talburt: Again, you have to be really careful about using mode.
+
+501
+00:50:35.420 --> 00:50:42.169
+John Talburt: Because there may not even be a mode. In other words, there may not be any value that occurs more than one time.
+
+502
+00:50:42.750 --> 00:50:49.110
+John Talburt: So, in that case, Either think of… it doesn't have a mode, or every number is the mode.
+
+503
+00:50:49.810 --> 00:50:55.919
+John Talburt: But here's the one that's more problematic, is that you could have more than one mode, in the sense that
+
+504
+00:50:56.600 --> 00:51:16.040
+John Talburt: That, you know, one value occurs five times and another value occurs five times, and all the rest of them occur less than five times. So which one is the mode, right? You've got two modes, you might say, because there's two values that occur five times and everything else occurs less than five times.
+
+505
+00:51:16.480 --> 00:51:22.210
+John Talburt: So which one do you choose? Well, I can tell you right now, Excel just randomly chooses one of them.
+
+506
+00:51:23.580 --> 00:51:28.200
+John Talburt: So here's a, an interesting question that you should be able to do in your head.
+
+507
+00:51:28.350 --> 00:51:30.190
+John Talburt: If I look at this sample.
+
+508
+00:51:30.600 --> 00:51:36.339
+John Talburt: of values. I've got value 3, 4, 4, 8, and 11 are my values.
+
+509
+00:51:37.080 --> 00:51:39.739
+John Talburt: Then we can ask the question, what's the mean?
+
+510
+00:51:39.930 --> 00:51:41.290
+John Talburt: What's the median?
+
+511
+00:51:41.660 --> 00:51:42.969
+John Talburt: And what's the mode?
+
+512
+00:51:43.800 --> 00:51:44.810
+John Talburt: So.
+
+513
+00:51:44.940 --> 00:51:48.860
+John Talburt: The mean means that we have to do a little bit of calculation here, right?
+
+514
+00:51:49.240 --> 00:51:51.440
+John Talburt: Because we need to add all these up.
+
+515
+00:51:52.010 --> 00:51:55.590
+John Talburt: And then divide by five because there's five values there.
+
+516
+00:51:56.110 --> 00:52:02.819
+John Talburt: So, if we add them up, we can see the two 4s give us 8, with the other 8 is 16.
+
+517
+00:52:03.280 --> 00:52:11.149
+John Talburt: plus the 11 would be 27, and then add on the 3, that gives us 30, so that's a nice number. So the total
+
+518
+00:52:11.710 --> 00:52:17.539
+John Talburt: Of those 5 values is 30, but I need to divide by 5, which is how many there are.
+
+519
+00:52:17.710 --> 00:52:20.669
+John Talburt: So 30 divided by 5 gives me 6.
+
+520
+00:52:20.800 --> 00:52:22.979
+John Talburt: So the mean should be 6.
+
+521
+00:52:28.720 --> 00:52:35.530
+John Talburt: What about the median? Well, one nice thing is there's an odd number here, so there is a median value.
+
+522
+00:52:36.150 --> 00:52:39.709
+John Talburt: And it's the middle value, right? So there's 5 values.
+
+523
+00:52:39.950 --> 00:52:43.329
+John Talburt: And the middle is 3, right? There's…
+
+524
+00:52:43.470 --> 00:52:48.000
+John Talburt: Two… two numbers lower than, the third value.
+
+525
+00:52:48.250 --> 00:52:50.290
+John Talburt: And two numbers higher than the…
+
+526
+00:52:51.240 --> 00:52:57.370
+John Talburt: Third bay. Three's in the middle. It has the same number to the left as it does to the right.
+
+527
+00:52:57.560 --> 00:52:59.090
+John Talburt: Same number of items.
+
+528
+00:52:59.470 --> 00:53:03.580
+John Talburt: So, it seems clear, then, that the median here would be 4.
+
+529
+00:53:03.890 --> 00:53:06.879
+John Talburt: It's the middle value of the set of 5 numbers.
+
+530
+00:53:08.070 --> 00:53:09.879
+John Talburt: And then finally,
+
+531
+00:53:10.040 --> 00:53:21.739
+John Talburt: The mode, well, that's pretty easy. In this case, there's only one number that has any frequency of one, that's four. So four has a frequency of two.
+
+532
+00:53:21.880 --> 00:53:24.860
+John Talburt: And it's the largest frequency value.
+
+533
+00:53:25.110 --> 00:53:30.879
+John Talburt: Or value with the largest frequency. So therefore, the mode of this data set would be 4.
+
+534
+00:53:31.820 --> 00:53:36.749
+John Talburt: So, we get the mean is 6, the median is 4, and the mode is 4.
+
+535
+00:53:40.790 --> 00:53:42.369
+John Talburt: Get to the next slide.
+
+536
+00:53:42.690 --> 00:53:50.510
+John Talburt: So, again, the answers are, I think we already know, Get my cursor.
+
+537
+00:53:53.340 --> 00:53:57.270
+John Talburt: The mean is 6, the median is 4, and the mode is 4.
+
+538
+00:53:57.880 --> 00:53:59.859
+John Talburt: Just as we discussed.
+
+539
+00:54:02.480 --> 00:54:05.489
+John Talburt: By the way, that's a great question for an exam.
+
+540
+00:54:06.700 --> 00:54:07.570
+John Talburt: Oh.
+
+541
+00:54:08.640 --> 00:54:12.730
+John Talburt: So now, let's… See how these things help us a little bit.
+
+542
+00:54:13.430 --> 00:54:16.550
+John Talburt: So, we've got, sample data sets.
+
+543
+00:54:17.300 --> 00:54:22.249
+John Talburt: Data set X and data set Y and just looking at them.
+
+544
+00:54:24.050 --> 00:54:31.279
+John Talburt: They seem, you know, fairly homogenous. There's a lot of 300 values, some 200 values in there.
+
+545
+00:54:31.740 --> 00:54:35.659
+John Talburt: And so, again, this is where it's very important to try to summarize.
+
+546
+00:54:35.860 --> 00:54:39.709
+John Talburt: And look for some of these statistics that we can calculate.
+
+547
+00:54:40.590 --> 00:54:45.920
+John Talburt: So we've got X and Y data sets. I'm not sure what they represent. Doesn't matter.
+
+548
+00:54:46.690 --> 00:54:49.989
+John Talburt: And it looks like they're similar values, but it's really hard to tell.
+
+549
+00:54:50.950 --> 00:54:54.230
+John Talburt: So, one of the things that can really help us here is
+
+550
+00:54:54.440 --> 00:54:58.890
+John Talburt: How, how wide, how spread are these numbers, the spread of distribution?
+
+551
+00:54:59.630 --> 00:55:05.490
+John Talburt: And if we look, we see it's pretty dramatic, or I shouldn't say dramatic, but it's pronounced.
+
+552
+00:55:06.290 --> 00:55:10.789
+John Talburt: So, if I do a histogram of the value frequencies.
+
+553
+00:55:11.310 --> 00:55:27.190
+John Talburt: In other words, the number of values from 260 to 269, the number from 270 to, to…
+
+554
+00:55:27.370 --> 00:55:30.000
+John Talburt: 99, and so forth and so on.
+
+555
+00:55:30.470 --> 00:55:32.940
+John Talburt: I put them in these intervals, these groups.
+
+556
+00:55:33.170 --> 00:55:37.750
+John Talburt: Then I can see that the X group of values
+
+557
+00:55:38.160 --> 00:55:43.640
+John Talburt: It's fairly well distributed across the span from 260 to 300.
+
+558
+00:55:43.850 --> 00:55:44.870
+John Talburt: I'm sorry, Duke.
+
+559
+00:55:45.300 --> 00:55:47.820
+John Talburt: To, 400.
+
+560
+00:55:48.840 --> 00:55:49.620
+John Talburt: Oh.
+
+561
+00:55:50.590 --> 00:55:57.510
+John Talburt: However, if I do the same thing with y, it looks quite a bit different, right? So I can see that there's a tendency.
+
+562
+00:55:57.790 --> 00:56:08.410
+John Talburt: for the value in the Y group to be grouped around between 300 and 340. So I'm not getting down into these lower values like the 260s and
+
+563
+00:56:08.740 --> 00:56:11.160
+John Talburt: Even the 300.
+
+564
+00:56:11.620 --> 00:56:19.160
+John Talburt: So, so again, this can be very helpful is to do a frequency distribution or spread of frequencies.
+
+565
+00:56:23.620 --> 00:56:28.209
+John Talburt: And again, here we're going to be calling them dispersion.
+
+566
+00:56:28.340 --> 00:56:30.789
+John Talburt: How dispersed are the values?
+
+567
+00:56:31.750 --> 00:56:37.149
+John Talburt: And, in X it's from 289 to 395, but in Y.
+
+568
+00:56:40.390 --> 00:56:45.240
+John Talburt: It's from 317 to 337, so it's a narrower range.
+
+569
+00:56:52.030 --> 00:56:57.439
+John Talburt: So, so that brings us into how do we measure the spread?
+
+570
+00:56:57.600 --> 00:57:05.520
+John Talburt: We've already talked about how we measure the middle
+
+571
+00:57:06.510 --> 00:57:11.050
+John Talburt: And through either the mean or the median.
+
+572
+00:57:11.440 --> 00:57:18.880
+John Talburt: or the mode, The mean and the median tend to really represent what we mean by the center.
+
+573
+00:57:21.660 --> 00:57:30.119
+John Talburt: But now we're interested, well, like we saw in this example, what we didn't pick up on by just looking at the mean or the median of these.
+
+574
+00:57:30.280 --> 00:57:31.600
+John Talburt: two data sets.
+
+575
+00:57:31.990 --> 00:57:36.070
+John Talburt: is, how widely dispersed are they?
+
+576
+00:57:36.890 --> 00:57:39.750
+John Talburt: So again, we've got three typical measures.
+
+577
+00:57:40.480 --> 00:57:47.740
+John Talburt: And so one way we do it, or what we're really after, is we're trying to calculate these distances
+
+578
+00:57:48.210 --> 00:57:52.530
+John Talburt: Between the points in a distribution.
+
+579
+00:57:53.000 --> 00:57:55.919
+John Talburt: And we can go about it in several different ways.
+
+580
+00:57:56.980 --> 00:58:01.140
+John Talburt: And sort of measure the degree of variability.
+
+581
+00:58:03.070 --> 00:58:09.180
+John Talburt: So, 3 common measures of spread include range, Standard deviation and variance.
+
+582
+00:58:10.370 --> 00:58:14.639
+John Talburt: And so, let's talk about each one of these briefly.
+
+583
+00:58:15.590 --> 00:58:25.780
+John Talburt: Range is by far the easiest and it tells us quite a bit. Range is simply the distance between the highest and lowest value in the set, the data set.
+
+584
+00:58:28.230 --> 00:58:33.380
+John Talburt: We just take the largest value and subtract the smallest value and that's the range.
+
+585
+00:58:35.090 --> 00:58:36.490
+John Talburt: So,
+
+586
+00:58:37.140 --> 00:58:42.869
+John Talburt: If we look at the salary sample that we talked about before, what's the range of the salary sample?
+
+587
+00:58:43.800 --> 00:58:44.520
+John Talburt: the
+
+588
+00:58:44.920 --> 00:58:50.850
+John Talburt: Well, it's not quite so obvious because this hasn't been ordered, but we need to somehow pick up the lowest number
+
+589
+00:58:51.100 --> 00:58:53.239
+John Talburt: And the highest number that's in here.
+
+590
+00:58:54.130 --> 00:59:05.720
+John Talburt: And, let me look… it looks like… The highest number… is maybe… Here.
+
+591
+00:59:06.160 --> 00:59:09.740
+John Talburt: In the third row, 95.
+
+592
+00:59:10.110 --> 00:59:12.340
+John Talburt: I don't see anything bigger than 95.
+
+593
+00:59:13.800 --> 00:59:16.559
+John Talburt: And then the lowest value that I see.
+
+594
+00:59:18.760 --> 00:59:24.120
+John Talburt: is, have a 65 or something.
+
+595
+00:59:24.270 --> 00:59:26.990
+John Talburt: Oh yeah, 52 is much lower.
+
+596
+00:59:27.240 --> 00:59:31.889
+John Talburt: I've got 52… Yes. And
+
+597
+00:59:34.830 --> 00:59:36.930
+John Talburt: That's the lowest one that I see.
+
+598
+00:59:38.070 --> 00:59:44.739
+John Talburt: So the answer is, yeah, so I was right. So, 52 is the smallest one.
+
+599
+00:59:45.030 --> 00:59:54.909
+John Talburt: And 95 is the largest one. So the range is very easy to calculate. I just take 95 minus 52. The range of this data set is 43.
+
+600
+00:59:56.610 --> 01:00:05.179
+John Talburt: Now… Standard deviation… The reason we like that, and want to use that for most things, is that
+
+601
+01:00:05.530 --> 01:00:11.790
+John Talburt: In the range, we're only looking at the very smallest and the very highest value.
+
+602
+01:00:12.750 --> 01:00:14.950
+John Talburt: And that could be very misleading.
+
+603
+01:00:16.440 --> 01:00:21.180
+John Talburt: It's the same reason that we need mean and median, right?
+
+604
+01:00:21.820 --> 01:00:28.799
+John Talburt: Those two values… the median is highly influenced by outlier values. In other words.
+
+605
+01:00:29.060 --> 01:00:32.859
+John Talburt: Suppose we were looking at a median value.
+
+606
+01:00:33.160 --> 01:00:37.420
+John Talburt: trying to find the median value of homes in a neighborhood, right?
+
+607
+01:00:37.820 --> 01:00:40.559
+John Talburt: So, suppose there's a neighborhood of 50 homes.
+
+608
+01:00:41.220 --> 01:00:49.050
+John Talburt: And even though the majority of these, homes are in the $200,000 or $300,000 range.
+
+609
+01:00:49.290 --> 01:00:56.160
+John Talburt: Out near the edge of the neighborhood, there are a couple of houses that are worth more than a million dollars.
+
+610
+01:00:57.720 --> 01:01:05.499
+John Talburt: So, then this can become a big influence on both the median and some degrees.
+
+611
+01:01:05.710 --> 01:01:14.899
+John Talburt: The, the mean But the difference is that again, the median only takes into account
+
+612
+01:01:15.140 --> 01:01:20.670
+John Talburt: The number of values and so, it would actually be a better measure here because
+
+613
+01:01:20.870 --> 01:01:25.140
+John Talburt: Even though the two highest values,
+
+614
+01:01:25.290 --> 01:01:33.890
+John Talburt: are very high, they don't have a big influence on the median, because in the median, I'm just counting through how many values there are and picking the middle value.
+
+615
+01:01:34.400 --> 01:01:38.540
+John Talburt: So, the influence of the $2 million homes is very limited.
+
+616
+01:01:38.790 --> 01:01:42.630
+John Talburt: Sure, they're at the top, but,
+
+617
+01:01:42.790 --> 01:01:46.909
+John Talburt: They don't influence… they don't move the median that much.
+
+618
+01:01:47.490 --> 01:01:50.090
+John Talburt: They're just the two highest values.
+
+619
+01:01:50.440 --> 01:02:08.599
+John Talburt: Whereas with the mean, the average, it's going to make a huge difference, right? If all the other values are relatively smaller, $200,000 and $300,000, and then we add in like $2 million and then divide, then that really pulls up the average quite a bit.
+
+620
+01:02:08.840 --> 01:02:13.789
+John Talburt: But it doesn't represent sort of the overall distribution of values.
+
+621
+01:02:15.260 --> 01:02:17.999
+John Talburt: So we see the same thing with
+
+622
+01:02:18.640 --> 01:02:28.620
+John Talburt: with range and standard deviation. So range is sort of like the median in the sense that it's only interested in the end, so to speak.
+
+623
+01:02:29.040 --> 01:02:29.820
+John Talburt: Oh.
+
+624
+01:02:30.040 --> 01:02:32.290
+John Talburt: The… the… the…
+
+625
+01:02:33.900 --> 01:02:44.140
+John Talburt: The range, we just take the very largest value and subtract the smallest value. But in standard deviation, we're interested in how each number or each value
+
+626
+01:02:44.310 --> 01:02:46.490
+John Talburt: Contributes to the dispersion.
+
+627
+01:02:48.380 --> 01:02:51.150
+John Talburt: And so what we're gonna do is we're gonna take
+
+628
+01:02:51.290 --> 01:02:56.029
+John Talburt: A middle value, but in this case, the middle value is going to be the average, or the mean.
+
+629
+01:02:56.500 --> 01:03:01.020
+John Talburt: And then we're going to measure how far every one of the values.
+
+630
+01:03:01.180 --> 01:03:07.920
+John Talburt: Is, from that mean, to get the dispersion. But now here's the, here's the mathematical problem with that.
+
+631
+01:03:08.380 --> 01:03:15.170
+John Talburt: If I take… A set of values and I calculate the mean of those values.
+
+632
+01:03:15.550 --> 01:03:19.279
+John Talburt: And I subtract the difference from… I take
+
+633
+01:03:19.700 --> 01:03:22.290
+John Talburt: The each value minus the mean.
+
+634
+01:03:22.490 --> 01:03:28.120
+John Talburt: And add all those up, Mathematically, I will always get zero.
+
+635
+01:03:29.280 --> 01:03:30.010
+John Talburt: Oh.
+
+636
+01:03:31.340 --> 01:03:38.989
+John Talburt: So… The way that I overcome that, and still get a reasonable measurement of each value toward the mean.
+
+637
+01:03:39.300 --> 01:03:45.860
+John Talburt: Is to take that difference between the mean and the value and square it because when I square it.
+
+638
+01:03:45.970 --> 01:03:53.869
+John Talburt: It will always be positive, right? So negative times a negative is positive is when a positive times positive is positive.
+
+639
+01:03:54.480 --> 01:03:55.840
+John Talburt: So,
+
+640
+01:03:56.230 --> 01:04:05.890
+John Talburt: So by squaring those differences, I'll always get a positive number, and then I can add them up to something. Otherwise, everything is going to add to zero all the time.
+
+641
+01:04:06.620 --> 01:04:13.130
+John Talburt: So, and we can see that back in our little data set that we looked at, the Remember.
+
+642
+01:04:13.350 --> 01:04:19.489
+John Talburt: The values were, what were the values? 3, 4, 4…
+
+643
+01:04:20.460 --> 01:04:24.380
+John Talburt: 8 and 11, I believe. Let's just go back there real quick.
+
+644
+01:04:30.920 --> 01:04:35.900
+John Talburt: Yeah, 3, 4, 4, 8, and 11. So here's my point.
+
+645
+01:04:36.650 --> 01:04:40.190
+John Talburt: I take each of those values and subtract.
+
+646
+01:04:40.420 --> 01:04:41.689
+John Talburt: 6 from it.
+
+647
+01:04:41.970 --> 01:04:47.079
+John Talburt: Okay, so 3 minus 6… It's going to be minus 3.
+
+648
+01:04:48.430 --> 01:04:52.239
+John Talburt: 4 minus 6 is going to be minus 2.
+
+649
+01:04:52.460 --> 01:04:54.470
+John Talburt: And again, minus 2.
+
+650
+01:04:54.700 --> 01:04:59.139
+John Talburt: But then… 8 minus 6 is going to be plus 2.
+
+651
+01:04:59.450 --> 01:05:02.320
+John Talburt: And 11 minus 6 is gonna be plus 5.
+
+652
+01:05:02.510 --> 01:05:06.039
+John Talburt: If I add up all those differences, it adds to zero.
+
+653
+01:05:06.730 --> 01:05:16.750
+John Talburt: But instead, what I want to do is I want to say, okay, I want to take three minus six, which is minus three, but I want to square it, which would be plus nine.
+
+654
+01:05:17.520 --> 01:05:24.060
+John Talburt: So by squaring the differences between the mean and each value, I get a whole set of
+
+655
+01:05:24.470 --> 01:05:30.459
+John Talburt: A positive base, but the problem is those are bigger bays, right? So I'm, I'm, I'm.
+
+656
+01:05:30.920 --> 01:05:40.079
+John Talburt: Squaring a number times itself gives me a much… gives me a larger number. So I need to compensate by taking the square root of it.
+
+657
+01:05:40.730 --> 01:05:43.630
+John Talburt: So let's go back to the definition.
+
+658
+01:05:46.290 --> 01:05:54.370
+John Talburt: So, whereas the range only considers 2 values.
+
+659
+01:05:54.520 --> 01:06:01.000
+John Talburt: Standard deviation measures the distance of every data element with respect to the middle or the mean value.
+
+660
+01:06:02.010 --> 01:06:09.969
+John Talburt: And so we can see if the data are tightly grouped together, there's low dispersion, the standard deviation will be smaller.
+
+661
+01:06:10.210 --> 01:06:12.649
+John Talburt: Whereas, if it's highly dispersed.
+
+662
+01:06:13.030 --> 01:06:21.299
+John Talburt: Widely dispersed, the standard deviation would be large. So, in some ways, it's a better measure of the dispersion than the range.
+
+663
+01:06:22.530 --> 01:06:23.470
+John Talburt: Oh.
+
+664
+01:06:23.880 --> 01:06:33.650
+John Talburt: Now, here's where it really makes a big difference, whether we're talking about a population parameter, or we're talking about a sample statistic.
+
+665
+01:06:34.570 --> 01:06:39.040
+John Talburt: So listen carefully, so the standard deviation of the population.
+
+666
+01:06:39.590 --> 01:06:42.150
+John Talburt: indicated by the Greek letter sigma.
+
+667
+01:06:43.210 --> 01:06:45.659
+John Talburt: Lowercase Greek letter sigma.
+
+668
+01:06:46.490 --> 01:06:52.999
+John Talburt: We have this formula, so we say that sigma is calculated by summing.
+
+669
+01:06:53.860 --> 01:06:56.670
+John Talburt: The squares of the difference, so we're not…
+
+670
+01:06:56.880 --> 01:07:03.929
+John Talburt: We're not just adding the differences, because we just added all the differences of each value minus mu.
+
+671
+01:07:04.120 --> 01:07:09.570
+John Talburt: Again, that sum would be zero, but by squaring it, we get a… we get a positive number.
+
+672
+01:07:10.560 --> 01:07:24.130
+John Talburt: But we take that number and divide by the number of the size of the population, and we take the square root, because we've been taking the squares in here all along. So in the end, we take the square root. So that's the formula.
+
+673
+01:07:24.290 --> 01:07:27.340
+John Talburt: For calculating the standard deviation.
+
+674
+01:07:29.780 --> 01:07:37.089
+John Talburt: Of a population. We take every member of the population, subtract the mean of the population from it.
+
+675
+01:07:37.500 --> 01:07:40.029
+John Talburt: Square that, add those together.
+
+676
+01:07:40.150 --> 01:07:46.239
+John Talburt: Divide that by the number of items in the population, and then take the square root of that.
+
+677
+01:07:47.040 --> 01:07:50.009
+John Talburt: So we're squaring and then taking the square root.
+
+678
+01:07:51.590 --> 01:07:52.510
+John Talburt: Now.
+
+679
+01:07:52.900 --> 01:07:58.570
+John Talburt: Here's… this may be surprising, but it's… it's important, and it's a fact.
+
+680
+01:07:59.710 --> 01:08:03.739
+John Talburt: The sample of a standard deviation is sort of the same.
+
+681
+01:08:04.330 --> 01:08:06.220
+John Talburt: Except there's a big difference.
+
+682
+01:08:07.540 --> 01:08:15.009
+John Talburt: Again, first of all, we're using a letter S instead of Sigma. We're not using a Greek letter because this is a
+
+683
+01:08:15.120 --> 01:08:16.760
+John Talburt: Sample statistic.
+
+684
+01:08:18.300 --> 01:08:23.740
+John Talburt: And again, we're using the mean of the sample statistic, which, remember, was X bar.
+
+685
+01:08:23.890 --> 01:08:25.850
+John Talburt: That's the mean of the sample.
+
+686
+01:08:26.080 --> 01:08:28.500
+John Talburt: So we take each sample member.
+
+687
+01:08:28.850 --> 01:08:36.180
+John Talburt: And we subtract the mean from it and then square it just like we did, add all those together, but here's the big difference.
+
+688
+01:08:37.000 --> 01:08:42.899
+John Talburt: Instead of dividing by the size of the sample, which is n, we divide by n minus 1.
+
+689
+01:08:44.779 --> 01:08:49.179
+John Talburt: Go figure, I don't… you have to ask a statistician why they do that.
+
+690
+01:08:50.029 --> 01:08:57.609
+John Talburt: I mean, what they tell me is it sort of compensates by dividing by a slightly smaller number than n, n minus 1.
+
+691
+01:08:57.960 --> 01:09:02.170
+John Talburt: It sort of makes this number bigger, the overall fraction bigger.
+
+692
+01:09:02.350 --> 01:09:09.279
+John Talburt: Which… can be… Compensating for the fact that we're using a sample of the population.
+
+693
+01:09:09.439 --> 01:09:14.119
+John Talburt: But we don't do it on other things, but anyway, we always do it on standard deviation.
+
+694
+01:09:14.279 --> 01:09:23.969
+John Talburt: So again, standard deviation of a sample is calculated differently than the standard deviation of the population.
+
+695
+01:09:24.950 --> 01:09:29.399
+John Talburt: In the case of the sample, we divide by the sample size minus 1.
+
+696
+01:09:29.800 --> 01:09:35.060
+John Talburt: Whereas for the population, we divide by the entire population size.
+
+697
+01:09:40.220 --> 01:09:44.550
+John Talburt: So, this one's a little harder to do in our head, so.
+
+698
+01:09:44.830 --> 01:09:50.260
+John Talburt: What is the standard deviation of that member that this is similar, but it's not the same.
+
+699
+01:09:50.510 --> 01:09:52.030
+John Talburt: This is a different set.
+
+700
+01:09:52.350 --> 01:09:57.800
+John Talburt: The other one started with 3, but anyway, we'll take these, this set of values.
+
+701
+01:09:58.180 --> 01:09:59.900
+John Talburt: And again, there's 5 of them.
+
+702
+01:10:00.480 --> 01:10:07.360
+John Talburt: So the first job we have to do is calculate the, The mean value…
+
+703
+01:10:07.740 --> 01:10:11.469
+John Talburt: So you can see the first 3 values add up to 10.
+
+704
+01:10:12.680 --> 01:10:16.400
+John Talburt: And the second, I use
+
+705
+01:10:17.000 --> 01:10:24.190
+John Talburt: add up to 20. So again, this all adds up to 30. So again, this means that the mean of this sample is 6.
+
+706
+01:10:25.520 --> 01:10:35.429
+John Talburt: But here's the issue, if we consider this the entire population, we're going to do 1 calculation.
+
+707
+01:10:35.590 --> 01:10:40.879
+John Talburt: But if we consider this only a sample of the population, we would do another calculation.
+
+708
+01:10:41.230 --> 01:10:50.609
+John Talburt: So it's important to know the context. Are the set of values we're looking at, are they the whole population or are they just a sample of the population?
+
+709
+01:10:50.920 --> 01:10:57.930
+John Talburt: So here's the answer. It's true, these all add up to 30, which means their mean or their average is 6.
+
+710
+01:10:58.320 --> 01:11:02.769
+John Talburt: So again, what I do is I go and take each member of the, of the.
+
+711
+01:11:03.110 --> 01:11:16.429
+John Talburt: In this case, the population. We're considering this the whole population, the 5 values. We take each value and subtract 6 from it, so 2 minus 6, 2… and then we multiply it times itself to get the square.
+
+712
+01:11:17.290 --> 01:11:20.090
+John Talburt: So 4 minus 6 times 4 minus 6.
+
+713
+01:11:20.500 --> 01:11:29.449
+John Talburt: So forth and so on. When we do that, we'll get 64 but then remember we divide by the total size of the population.
+
+714
+01:11:29.770 --> 01:11:31.169
+John Talburt: Which is 5.
+
+715
+01:11:31.630 --> 01:11:34.700
+John Talburt: So we take 64 divided by 5,
+
+716
+01:11:35.070 --> 01:11:41.290
+John Talburt: And then we normalize that fraction is 8 times the square root of 5 divided by 5.
+
+717
+01:11:41.450 --> 01:11:45.710
+John Talburt: Which if we calculate it out is about 3.578.
+
+718
+01:11:45.900 --> 01:11:53.979
+John Talburt: So that means we know the answer. This is the entire population. Its average value is 3.578.
+
+719
+01:11:54.500 --> 01:11:59.540
+John Talburt: On the other hand, if the five numbers are only a sample, what's the difference?
+
+720
+01:11:59.820 --> 01:12:08.499
+John Talburt: The difference is we still go through the top calculation of the mean is not changed. The mean is still six.
+
+721
+01:12:09.170 --> 01:12:17.110
+John Talburt: And we still take each value and subtract 6 from it, so we still get the 64 in the numerator, but the difference is now.
+
+722
+01:12:17.330 --> 01:12:22.360
+John Talburt: The denominator of that fraction is not 5, it's 5 minus 1, or 4.
+
+723
+01:12:22.930 --> 01:12:29.130
+John Talburt: And so, 64 divided by 4 is 16, and we can take the square root of that, we know that that's 4.
+
+724
+01:12:29.260 --> 01:12:37.370
+John Talburt: So we see, then, that the standard deviation of that set of values as a sample is… is higher
+
+725
+01:12:37.470 --> 01:12:40.439
+John Talburt: Than it would be if that was the entire population.
+
+726
+01:12:41.320 --> 01:12:43.840
+John Talburt: So anyway, it's an important point to remember.
+
+727
+01:12:45.270 --> 01:12:50.849
+John Talburt: And this is only as far as I got in the lecture yesterday.
+
+728
+01:12:50.980 --> 01:12:52.929
+John Talburt: To the variance of data set.
+
+729
+01:12:53.190 --> 01:13:03.919
+John Talburt: So I think then I'm going to conclude the recording here, and then we'll be all on an equal footing when we resume. But we… I don't think we'll have time to resume this discussion.
+
+730
+01:13:04.390 --> 01:13:06.299
+John Talburt: On Thursday.
+
+731
+01:13:06.520 --> 01:13:08.869
+John Talburt: Because we're gonna have a guest speaker.
+
+732
+01:13:09.360 --> 01:13:14.299
+John Talburt: And so, so we'll pick this up probably, next.
+
+733
+01:13:14.460 --> 01:13:16.240
+John Talburt: Tuesday.
+
+734
+01:13:19.660 --> 01:13:25.289
+John Talburt: So with that, I'm going to Stop the recording.
+
+735
+01:13:26.580 --> 01:13:27.459
+John Talburt: So this,
+

@@ -85,6 +85,15 @@
     }
     nav.appendChild(home);
 
+    var search = createActivityLink("Search", root + "search.html",
+      "<circle cx=\"10.5\" cy=\"10.5\" r=\"6\"/><path d=\"m15 15 5.5 5.5\"/>");
+    search.classList.add("activity-bar__link--search");
+    if (search.pathname === window.location.pathname) {
+      search.classList.add("activity-bar__link--active");
+      search.setAttribute("aria-current", "page");
+    }
+    nav.appendChild(search);
+
     CLASSES.forEach(function (course) {
       var link = createActivityLink(course.label, root + "classes/" + course.slug + "/" + course.home, course.icon);
       if (isCurrentClass(course.slug)) {
@@ -164,6 +173,89 @@
     });
   }
 
+  function slugify(text) {
+    // Must match slugify() in scripts/build-search-index.py.
+    return text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+  }
+
+  function isSearchPage() {
+    return new URL("search.html", siteRoot).pathname === window.location.pathname;
+  }
+
+  // Search results link to "#h-<heading-slug>" or "#term-<term-slug>" when the
+  // heading or vocabulary term has no id of its own; resolve those here.
+  function resolveSearchAnchor() {
+    var hash = decodeURIComponent(window.location.hash.slice(1));
+    var match = /^(h|term)-(.+)$/.exec(hash);
+    if (!match || document.getElementById(hash)) {
+      return;
+    }
+    var selector = match[1] === "term" ? "dt" : "h1, h2, h3, h4";
+    var candidates = document.querySelectorAll(selector);
+    for (var i = 0; i < candidates.length; i += 1) {
+      var text = candidates[i].textContent.replace(/\s+/g, " ").trim();
+      if (slugify(text) === match[2]) {
+        var target = candidates[i];
+        if (target.tagName === "H4" && target.parentNode.classList.contains("entity-subsection")) {
+          target = target.parentNode; // the h4 is replaced by a toggle button below
+        }
+        target.id = hash;
+        target.classList.add("search-target");
+        window.requestAnimationFrame(function () {
+          target.scrollIntoView();
+        });
+        return;
+      }
+    }
+  }
+
+  function addHeaderSearch(header) {
+    if (isSearchPage() || header.querySelector(".site-search")) {
+      return;
+    }
+    var form = document.createElement("form");
+    form.className = "site-search";
+    form.setAttribute("role", "search");
+    form.action = siteRoot + "search.html";
+    form.method = "get";
+
+    var input = document.createElement("input");
+    input.type = "search";
+    input.name = "q";
+    input.className = "site-search__input";
+    input.placeholder = "Search notes, terms, transcripts  ( / )";
+    input.setAttribute("aria-label", "Search the site");
+    form.appendChild(input);
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      var query = input.value.trim();
+      window.location.href = siteRoot + "search.html" + (query ? "?q=" + encodeURIComponent(query) : "");
+    });
+
+    header.insertBefore(form, header.firstChild);
+  }
+
+  function addSearchShortcut() {
+    document.addEventListener("keydown", function (event) {
+      if (event.key !== "/" || event.ctrlKey || event.metaKey || event.altKey) {
+        return;
+      }
+      var active = document.activeElement;
+      if (active && (active.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName))) {
+        return;
+      }
+      var box = document.querySelector("#search-query, .site-search__input");
+      event.preventDefault();
+      if (box) {
+        box.focus();
+        box.select();
+      } else {
+        window.location.href = siteRoot + "search.html";
+      }
+    });
+  }
+
   function updateHeaderOffset() {
     var header = document.querySelector(".site-header");
     if (!header) {
@@ -178,7 +270,12 @@
 
   function wrapSiteHeader() {
     var breadcrumb = document.querySelector("main .breadcrumb");
-    if (!breadcrumb || breadcrumb.closest(".site-header")) {
+    if (!breadcrumb) {
+      updateHeaderOffset();
+      return;
+    }
+    if (breadcrumb.closest(".site-header")) {
+      addHeaderSearch(breadcrumb.closest(".site-header"));
       updateHeaderOffset();
       return;
     }
@@ -202,6 +299,7 @@
       header.appendChild(buildClassNav(root));
     }
 
+    addHeaderSearch(header);
     updateHeaderOffset();
   }
 
@@ -343,7 +441,9 @@
     });
   }
 
+  resolveSearchAnchor();
   addActivityBar();
+  addSearchShortcut();
   if (document.querySelector(".breadcrumb")) {
     wrapSiteHeader();
     addVisitCounter();
