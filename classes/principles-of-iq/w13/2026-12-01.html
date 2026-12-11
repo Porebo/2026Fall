@@ -23,21 +23,62 @@
       <p>The tradeoff is that generative models are probabilistic, so the same input may produce different results or an incorrect &quot;hallucination.&quot; The instructor favored hybrid systems: use conventional rules for fast, deterministic validation; use agents where semantic judgment helps; log decisions, test changes, and escalate uncertain or high-impact actions to a person. The appropriate level of autonomy depends on the consequences and reversibility of an action.</p>
       <p>Related handout: <a href="../Lecture%20Slides/%28Y%29%20Agentic%20DQ.pdf">(Y) Agentic DQ.pdf</a>. <a href="../archive/recordings/2026-12-01/GMT20261201-194135_Recording.transcript.vtt">Zoom transcript</a> · <a href="../archive/recordings/2026-12-01/GMT20261201-194135_Recording.cc.vtt">captions</a>.</p>
     </section>
+    <section class="card" id="agentic-dq-details">
+      <h2>Lecture Details (not on the final)</h2>
+      <h3>The Virtuous Cycle</h3>
+      <p>Data quality improves AI, and AI can improve data quality, so the two can rise together. Many companies delay AI projects to get data &ldquo;AI ready&rdquo;; about half the talks at the recent Data Governance and Information Quality conference were on that side. This lecture covers the other side: using agentic AI to improve data. (~05:00&ndash;09:00)</p>
+      <h3>Three Modes of Operation</h3>
+      <ul>
+        <li><strong>Prompt and response:</strong> each prompt is a manual input from a person.</li>
+        <li><strong>Pipeline:</strong> a fixed sequence of processes with fairly fixed decisions; stable and safe. A common use is converting unstructured text (contracts, invoices) into structured data.</li>
+        <li><strong>Agentic process:</strong> a language model plus local context (RAG, vector databases), agents with specific roles, and an orchestration layer; MCP defines the interface to tools, data stores, and people (human in the loop). Agents can be kept in a library and reused.</li>
+      </ul>
+      <p>Models are &ldquo;a mile wide but an inch deep&rdquo;; local context gives them depth. (~15:00&ndash;25:00)</p>
+      <h3>Where Agents Fit in Data Quality Management</h3>
+      <p>The instructor reviewed the DQM picture: consumer and chief data officer (data strategy, which products to build), data producers, cleansing/standardization, integration, augmentation, developers, product manager (feedback), data stewards reporting to a data quality manager under data governance, ticketing (e.g., JIRA) for anomalies, quality control (product requirements), quality assurance (in-process checks), and continuous improvement (a data analyst summarizes logged issues to find root causes). AI has traditionally been used at the ends (structuring inputs, personalizing outputs such as emails); agentic DQ targets the middle: cleansing, integration, augmentation, monitoring, and ticket creation. (~25:00&ndash;40:00)</p>
+      <p>Agents can detect anomalies (missing, invalid, misfielded, out-of-range values), route them to specialized agents, correct when permitted, and escalate otherwise. Human-in-the-loop needs depend on the risk of damage and whether the action is reversible: banks require approval of every money transfer; routine emails need little oversight. Decisions are logged so agents can learn from corrections. (~40:00&ndash;44:50)</p>
+      <h3>Rules vs. Agents: Use a Hybrid</h3>
+      <div class="table-wrap">
+        <table class="assignment-table">
+          <thead><tr><th scope="col">Aspect</th><th scope="col">Conventional rules</th><th scope="col">Agentic DQ</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Aspect">Best at</td><td data-label="Conventional rules">Deterministic validation at high volume (e.g., state codes)</td><td data-label="Agentic DQ">Ambiguous cases needing semantics; explaining actions</td></tr>
+            <tr><td data-label="Aspect">Operating pattern</td><td data-label="Conventional rules">Batch, fixed sequential decisions</td><td data-label="Agentic DQ">Goal-driven; agents use tools</td></tr>
+            <tr><td data-label="Aspect">Change</td><td data-label="Conventional rules">Recode; change management, testing, cutover</td><td data-label="Agentic DQ">Reconfigure context, instructions, tool permissions</td></tr>
+            <tr><td data-label="Aspect">Awareness</td><td data-label="Conventional rules">Syntax (strings and patterns)</td><td data-label="Agentic DQ">Semantics (Bob = Robert; &ldquo;Smith, John&rdquo; = John Smith)</td></tr>
+            <tr><td data-label="Aspect">Weakness</td><td data-label="Conventional rules">Brittle; everything must be programmed</td><td data-label="Agentic DQ">Probabilistic errors, latency, token cost, governance burden</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Don&rsquo;t replace every rule: &ldquo;going 100% AI&rdquo; is a mistake for now. (~45:00&ndash;52:00)</p>
+      <h3>Agent Library and Design</h3>
+      <p>Example agents: profiling, schema, anomaly, entity, reference (accuracy needs comparison to a trusted reference source, not just validation), correction (minimal, reversible remediation with confidence and evidence), policy (enforcing written governance), and stewardship (tickets, summaries). Like software modules, agents should have high cohesion and low coupling: one specific purpose each. Considerations: accuracy and trust, scalability, execution time, maintainability and reuse, interoperability, security. (~52:00&ndash;56:00)</p>
+      <h3>Trust and Error Correction</h3>
+      <p>Strategies: one model evaluates another; real-time monitoring and logging for model drift and data drift; deterministic rules that check agent changes; testing before deployment, including red teaming. Error correction: self-correction, human in the loop scaled to criticality and reversibility, retries with circuit breakers to avoid endless loops. The emphasis has shifted from prompt engineering to <strong>context engineering</strong>: grounding a pre-built model with accurate, relevant company context has the biggest impact. (~56:00&ndash;01:01:00)</p>
+      <h3>Scalability and Execution Time</h3>
+      <p>Inference is typically 2&ndash;3 orders of magnitude slower than conventional code (seconds vs. milliseconds per operation), and errors can cascade across linked agents. Remedies: local processing, more GPUs and in-memory processing, hybrid rules, distributed parallel small or distilled language models, and embeddings. Embedding models turn text into long numeric vectors that capture syntax and meaning; cosine distance between vectors then gives fast similarity for entity resolution (duplicate detection with a threshold) and semantic search. (~01:01:00&ndash;01:05:30)</p>
+      <h3>Governance and the Agent Life Cycle</h3>
+      <p>Agents should be governed like employees: registered and tested before deployment, subject to the SDLC, human oversight, zero-trust least-privilege access, auditable logs, role-based intent, named accountability, and continuous monitoring. Life cycle: business case, design, test, approve under governance, deploy, monitor, retire, paralleling the POSMAD data life cycle. (~01:05:30&ndash;01:08:30)</p>
+      <h3>Discussion</h3>
+      <p>Lester asked how long-established businesses accept AI. The instructor described a spectrum (most companies experimenting, few heavily invested), driven partly by fear of being left behind, similar to data warehousing and cloud migration, but with an added cultural dimension: polarized views of AI. Lester noted new graduates adopt AI much faster than experienced workers. (~01:08:31&ndash;01:14:00)</p>
+    </section>
     <section class="card" id="final-exam-announcement">
       <h2>Instructor Announcement</h2>
       <p>The instructor announced that the December 1 lecture was the last class meeting of the semester because he would be attending another conference that Thursday. The Agentic DQ lecture was not included on the final exam.</p>
-      <p>The multiple-choice final exam was to be deployed online on Thursday morning, December 10, and remain open until midnight on Saturday, December 12.</p>
+      <p>The multiple-choice final exam was to be deployed online on Thursday morning, December 10 (the official final exam slot is 1:30 PM that day), and remain open through midnight Saturday, December 12, Central time. It is run like the online midterm, so it does not have to be taken during the class period. (~00:00&ndash;01:30, ~01:15:40)</p>
       <h3>Final Exam Coverage</h3>
+      <p>Everything since the midterm, except the December 1 lecture (~01:15:54):</p>
       <ol>
         <li>Descriptive Statistics</li>
         <li>Probability</li>
-        <li>Inferential Statistics</li>
+        <li>Inferential Statistics (confidence intervals and hypothesis testing)</li>
         <li>Statistical Process Control</li>
-        <li>IQ Measurement &amp; Improvement</li>
+        <li>IQ Measurement &amp; Improvement (metrics)</li>
       </ol>
-      <p>The instructor's recording also mentions 1:30 on December 10 before describing the online availability window. Check Blackboard for the exam's exact opening time.</p>
+      <h3 id="exam-format">No Calculator: Choose the Setup</h3>
+      <p>Asked whether there would be calculation questions, the instructor said that for complex items, such as a confidence interval, the answer choices are <strong>setups of the equation</strong>, not numbers: four ways to solve it, and you pick the correct one. Students need to know the method, not compute the result, so no calculator, Excel, or normal tables are needed. (~02:43&ndash;03:49, ~01:16:04)</p>
       <p><a href="../final-exam-review.html">Open the final exam review</a>.</p>
-      <p class="deadline-empty">Source: Blackboard course announcement from John Talburt, December 1, 2026, 1:43 PM.</p>
+      <p class="deadline-empty">Sources: Blackboard course announcement from John Talburt, December 1, 2026, 1:43 PM; December 1 Zoom recording.</p>
     </section>
   </main>
   <script src="../../../scripts/site-nav.js?v=activity-bar-6"></script>
