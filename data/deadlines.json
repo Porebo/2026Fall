@@ -525,7 +525,11 @@
       "course": "principles-of-iq",
       "type": "exam",
       "title": "Final exam (online, Dec 10-12)",
-      "url": "classes/principles-of-iq/final-exam-review.html"
+      "status": "Submitted",
+      "submitted": true,
+      "submittedDate": "2026-12-11",
+      "submittedTime": "8:38 PM CST",
+      "url": "classes/principles-of-iq/final-exam.html"
     },
     {
       "id": "iq-commencement",
