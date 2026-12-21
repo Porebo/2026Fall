@@ -5,6 +5,7 @@ Static website for the Fall 2026 college term.
 ## Site structure
 
 - `/index.html` — semester gateway with links to each class
+- `/homework.html` — all-class homework tracker, linked from the semester gateway
 - `/classes/<course-slug>/home-<course-slug>.html` — class landing page
 - `/classes/<course-slug>/meetings/` or dated pages — lecture and session notes
 - `/classes/<course-slug>/assignments/` or week folders — homework pages
@@ -87,6 +88,18 @@ It skips `archive/raw/`, `templates/`, `classes/Books/`, `classes/master-thesis/
 
 - Meeting pages use `YYYY-MM-DD.html` where possible (e.g. `2026-08-25.html`) and live inside that week's folder (`w01/`, `w02/`, etc.) alongside any assignment/lab files for that week.
 - Breadcrumbs follow: Home → Class → Page.
+
+## Site builds
+
+Review and merge the pull request as usual. No release commands are needed. GitHub Actions builds and checks pull requests without publishing them. When a change reaches `main`, the [Publish site workflow](.github/workflows/publish-site.yml):
+
+1. Assigns a `YYYY-MM-DD-N` version using the Pacific calendar date. `N` starts at 1 each day.
+2. Adds a short summary from the merged PR or commit titles to the site's build log and deploys to GitHub Pages.
+3. Verifies that the version is live, then saves the same version and summary as an annotated Git tag on the published commit.
+
+The [source build log](build-log.json) is a placeholder for local previews. The workflow rebuilds the published log from Git tags. GitHub Pages must use **GitHub Actions** as its publishing source.
+
+The activity bar's gear shows the running version and opens **About** with the build log. A blue **1** means a newer build is available. **Restart to update** reloads the current page rather than sending you back to Home.
 
 ## Reference
 

@@ -163,3 +163,72 @@
   box-shadow: none;
   color: inherit;
 }
+
+.activity-bar__settings {
+  position: absolute;
+  inset: auto 0 0.4rem;
+}
+
+.has-activity-bar:not(.has-activity-bar--expanded) .activity-bar__settings [aria-expanded="true"] .activity-bar__tooltip {
+  visibility: hidden;
+}
+
+.activity-bar__update-badge {
+  position: absolute;
+  top: 0.35rem;
+  left: 2rem;
+  min-width: 1.1rem;
+  border-radius: 999px;
+  background: #007acc;
+  color: #fff;
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.activity-bar__build-panel {
+  position: absolute;
+  bottom: 0;
+  left: 100%;
+  width: 15rem;
+  padding: 0.75rem;
+  border: 1px solid #64748b;
+  border-radius: 0 4px 4px 0;
+  background: #252b33;
+  color: #fff;
+  font: 0.9rem/1.4 Arial, sans-serif;
+}
+
+.activity-bar__build-panel button,
+.site-build-about button {
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #87b9ff;
+  border-radius: 4px;
+  background: #343e4a;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.activity-bar__build-panel button + button {
+  margin-left: 0.5rem;
+}
+
+.activity-bar__build-panel button:focus-visible,
+.site-build-about button:focus-visible {
+  outline: 2px solid #87b9ff;
+  outline-offset: 2px;
+}
+
+.site-build-about {
+  max-width: 36rem;
+  max-height: 75vh;
+  padding: 1.5rem;
+  border: 1px solid #64748b;
+  border-radius: 8px;
+  background: #252b33;
+  color: #fff;
+}
+
+.site-build-about::backdrop {
+  background: rgba(0, 0, 0, 0.55);
+}
