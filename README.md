@@ -89,6 +89,16 @@ It skips `archive/raw/`, `templates/`, `classes/Books/`, `classes/master-thesis/
 - Meeting pages use `YYYY-MM-DD.html` where possible (e.g. `2026-08-25.html`) and live inside that week's folder (`w01/`, `w02/`, etc.) alongside any assignment/lab files for that week.
 - Breadcrumbs follow: Home → Class → Page.
 
+## Site builds
+
+A release that adds or changes functionality or content gets a `YYYY-MM-DD-N` version. The date comes from the release machine's local clock and `N` starts at 1 each day.
+
+1. Start from the latest `main`. Before submitting the release PR, run `node scripts/site-build.js prepare "Short summary of the changes"` once. Commit the updated `build-log.json` and `scripts/site-nav.js` with the release. If another release lands first, sync with `main` and prepare a version from the updated log.
+2. Merge the PR. GitHub Pages deploys `main`; the PR alone is not a published build.
+3. Before publishing another change, run `node scripts/site-build.js tag` from an authenticated GitHub CLI checkout. It checks the deployed commit and live build log, then pushes the identical version as a Git tag. If Pages has not caught up yet, rerun the command after deployment.
+
+The activity bar's gear shows the running version and opens **About** with the build log. A blue **1** means a newer build is available. **Restart to update** reloads the current page rather than sending you back to Home.
+
 ## Reference
 
 - [MS in Information Science graduation requirements](https://ualr.edu/informationscience/ms-in-information-science/graduation-requirements-for-master-of-science-in-information-science/)

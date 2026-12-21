@@ -1,5 +1,7 @@
 (function () {
-  var siteRoot = new URL("../", document.currentScript.src).href;
+  var scriptUrl = document.currentScript.src;
+  var siteRoot = new URL("../", scriptUrl).href;
+  var SITE_BUILD = "2026-12-20-1";
   var CLASSES = [
     { label: "Graduate Project", slug: "graduate-project", home: "home-graduate-project.html",
       icon: "<path d=\"M3 7h7l2 2h9v10H3z\"/><path d=\"m9 14 2 2 4-4\"/>",
@@ -63,6 +65,180 @@
     link.href = href;
     setActivityIconAndLabel(link, label, icon);
     return link;
+  }
+
+  function addBuildMenu(nav) {
+    var settings = document.createElement("div");
+    settings.className = "activity-bar__settings";
+
+    var gear = document.createElement("button");
+    gear.type = "button";
+    gear.className = "activity-bar__link activity-bar__toggle";
+    gear.setAttribute("aria-expanded", "false");
+    gear.setAttribute("aria-controls", "site-build-panel");
+    setActivityIconAndLabel(gear, "Manage site",
+      "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M10 3h4l.6 2.5 1.8 1 2.5-.7 2 3.4-1.9 1.8v2l1.9 1.8-2 3.4-2.5-.7-1.8 1L14 21h-4l-.6-2.5-1.8-1-2.5.7-2-3.4L5 13v-2L3.1 9.2l2-3.4 2.5.7 1.8-1z\"/>");
+    var badge = document.createElement("span");
+    badge.className = "activity-bar__update-badge";
+    badge.textContent = "1";
+    badge.setAttribute("aria-hidden", "true");
+    badge.hidden = true;
+    gear.appendChild(badge);
+
+    var panel = document.createElement("div");
+    panel.id = "site-build-panel";
+    panel.className = "activity-bar__build-panel";
+    panel.hidden = true;
+    var version = document.createElement("strong");
+    version.textContent = "Version " + SITE_BUILD;
+    var status = document.createElement("p");
+    status.setAttribute("role", "status");
+    var restart = document.createElement("button");
+    restart.type = "button";
+    restart.textContent = "Restart to update";
+    restart.hidden = true;
+    var about = document.createElement("button");
+    about.type = "button";
+    about.textContent = "About";
+    panel.append(version, status, restart, about);
+    settings.append(gear, panel);
+    nav.appendChild(settings);
+
+    var dialog = document.createElement("dialog");
+    dialog.className = "site-build-about";
+    dialog.setAttribute("aria-labelledby", "site-build-about-title");
+    var heading = document.createElement("h2");
+    heading.id = "site-build-about-title";
+    heading.textContent = "About 2026 Fall Classes";
+    var description = document.createElement("p");
+    description.textContent = "College term portal. Running version " + SITE_BUILD + ".";
+    var logHeading = document.createElement("h3");
+    logHeading.textContent = "Build log";
+    var log = document.createElement("div");
+    log.setAttribute("aria-live", "polite");
+    var close = document.createElement("button");
+    close.type = "button";
+    close.textContent = "Close";
+    close.addEventListener("click", function () { dialog.close(); });
+    dialog.append(heading, description, logHeading, log, close);
+    document.body.appendChild(dialog);
+
+    var versionPattern = /^(\d{4}-\d{2}-\d{2})-([1-9]\d*)$/;
+    var loaded = versionPattern.exec(SITE_BUILD);
+    var update = null;
+    var pending;
+    function checkBuilds() {
+      if (pending) {
+        return pending;
+      }
+      if (window.location.protocol === "file:") {
+        status.textContent = "Serve the site over HTTP to check for builds.";
+        log.textContent = "Build history is unavailable when opened as a local file.";
+        return Promise.resolve();
+      }
+      var url = new URL("build-log.json", siteRoot);
+      url.searchParams.set("check", Date.now());
+      pending = fetch(url, { cache: "no-store" })
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error("Build log returned HTTP " + response.status);
+          }
+          return response.json();
+        })
+        .then(function (builds) {
+          if (!Array.isArray(builds) || !builds.length || !builds.every(function (build) {
+            return build && versionPattern.test(build.version) && typeof build.summary === "string";
+          })) {
+            throw new Error("Invalid build log");
+          }
+          var latest = versionPattern.exec(builds[0].version);
+          update = loaded && (latest[1] > loaded[1] ||
+            (latest[1] === loaded[1] && Number(latest[2]) > Number(loaded[2]))) ? latest[0] : null;
+          badge.hidden = restart.hidden = !update;
+          gear.setAttribute("aria-label", update ? "Manage site (update available)" : "Manage site");
+          status.textContent = update ? "Version " + update + " is available." : "No newer build found.";
+          var list = document.createElement("ul");
+          builds.forEach(function (build) {
+            var item = document.createElement("li");
+            item.textContent = build.version + " - " + build.summary;
+            list.appendChild(item);
+          });
+          log.replaceChildren(list);
+        })
+        .catch(function (error) {
+          console.warn("Could not check for a site build:", error);
+          status.textContent = "Could not check for updates. Reopen this panel to retry.";
+          if (!log.firstElementChild) {
+            log.textContent = "Could not load the build log.";
+          }
+        })
+        .finally(function () { pending = null; });
+      return pending;
+    }
+
+    function setPanel(open) {
+      panel.hidden = !open;
+      gear.setAttribute("aria-expanded", String(open));
+      if (open) {
+        checkBuilds();
+      }
+    }
+    gear.addEventListener("click", function () { setPanel(panel.hidden); });
+    document.addEventListener("click", function (event) {
+      if (!panel.hidden && !settings.contains(event.target) && !dialog.open) {
+        setPanel(false);
+      }
+    });
+    settings.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && !panel.hidden) {
+        setPanel(false);
+        gear.focus();
+      }
+    });
+    about.addEventListener("click", function () {
+      dialog.showModal();
+      checkBuilds();
+    });
+    restart.addEventListener("click", function () {
+      if (!update) {
+        return;
+      }
+      var target = update;
+      restart.disabled = true;
+      status.textContent = "Loading version " + target + "...";
+      // Refresh the shared script at the exact URL the current page uses.
+      fetch(scriptUrl, { cache: "reload" })
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error("Navigation script returned HTTP " + response.status);
+          }
+          return response.text();
+        })
+        .then(function (source) {
+          if (!source.includes('var SITE_BUILD = "' + target + '";')) {
+            throw new Error("GitHub Pages is still serving a different build");
+          }
+          var page = new URL(window.location.href);
+          page.searchParams.set("build", target);
+          window.location.replace(page.href);
+        })
+        .catch(function (error) {
+          console.warn("Could not apply the site build:", error);
+          status.textContent = "The new build could not be loaded yet. Try again shortly.";
+          restart.disabled = false;
+        });
+    });
+    checkBuilds();
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden) {
+        checkBuilds();
+      }
+    });
+    window.setInterval(function () {
+      if (!document.hidden && window.location.protocol !== "file:") {
+        checkBuilds();
+      }
+    }, 60000);
   }
 
   function addActivityBar() {
@@ -134,6 +310,7 @@
       }
     });
 
+    addBuildMenu(nav);
     document.body.insertBefore(nav, document.body.firstChild);
     document.body.classList.add("has-activity-bar");
 
