@@ -5,6 +5,7 @@ Static website for the Fall 2026 college term.
 ## Site structure
 
 - `/index.html` — semester gateway with links to each class
+- `/homework.html` — all-class homework tracker, linked from the semester gateway
 - `/classes/<course-slug>/home-<course-slug>.html` — class landing page
 - `/classes/<course-slug>/meetings/` or dated pages — lecture and session notes
 - `/classes/<course-slug>/assignments/` or week folders — homework pages
