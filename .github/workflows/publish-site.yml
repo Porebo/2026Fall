@@ -1,0 +1,120 @@
+name: Publish site
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.event_name == 'pull_request' && github.ref || 'publish-site' }}
+  queue: max
+
+jobs:
+  build:
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      version: ${{ steps.release.outputs.version }}
+      summary: ${{ steps.release.outputs.summary }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Test build numbering
+        run: node --test scripts/site-build.test.js
+      - name: Read Pages configuration
+        if: github.ref == 'refs/heads/main'
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Generate the version and build log
+        id: release
+        env:
+          BUILD_PREVIEW: ${{ github.event_name == 'pull_request' }}
+          BUILD_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: node scripts/site-build.js prepare
+      - name: Build with Jekyll
+        if: steps.release.outputs.version != ''
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check that the generated build is in the site
+        if: steps.release.outputs.version != ''
+        run: |
+          cmp build-log.json _site/build-log.json
+          cmp scripts/site-nav.js _site/scripts/site-nav.js
+          test -f _site/homework.html
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main' && steps.release.outputs.version != ''
+        uses: actions/upload-pages-artifact@v4
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.version != ''
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    outputs:
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Reject stale deployment retries
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_VERSION: ${{ needs.build.outputs.version }}
+        run: |
+          tags=$(gh api --paginate "repos/$GITHUB_REPOSITORY/tags" \
+            --jq '.[].name | select(test("^[0-9]{4}-[0-9]{2}-[0-9]{2}-[1-9][0-9]*$"))')
+          latest=$(printf '%s\n' "$tags" "$BUILD_VERSION" | sort -V | tail -n 1)
+          if [[ "$latest" != "$BUILD_VERSION" ]] || grep -Fxq "$BUILD_VERSION" <<< "$tags"; then
+            echo "::error::This build has already been published or superseded."
+            exit 1
+          fi
+      - name: Deploy to GitHub Pages
+        id: pages
+        uses: actions/deploy-pages@v4
+
+  record:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      SITE_URL: ${{ needs.deploy.outputs.url }}
+      BUILD_VERSION: ${{ needs.build.outputs.version }}
+      BUILD_SUMMARY: ${{ needs.build.outputs.summary }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Verify the deployed build
+        run: node scripts/site-build.js verify "$SITE_URL" "$BUILD_VERSION"
+      - name: Tag the published commit
+        run: |
+          tag="refs/tags/$BUILD_VERSION"
+          existing=$(git ls-remote origin "$tag^{}" | cut -f 1)
+          if [[ "$existing" != "$GITHUB_SHA" ]]; then
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              tag -a "$BUILD_VERSION" "$GITHUB_SHA" -m "$BUILD_SUMMARY" --cleanup=verbatim
+            git push origin "$tag"
+          fi
+          printf 'Published [%s](%s) and recorded its Git tag.\n' "$BUILD_VERSION" "$SITE_URL" >> "$GITHUB_STEP_SUMMARY"

@@ -91,11 +91,13 @@ It skips `archive/raw/`, `templates/`, `classes/Books/`, `classes/master-thesis/
 
 ## Site builds
 
-A release that adds or changes functionality or content gets a `YYYY-MM-DD-N` version. The date comes from the release machine's local clock and `N` starts at 1 each day.
+Review and merge the pull request as usual. No release commands are needed. GitHub Actions builds and checks pull requests without publishing them. When a change reaches `main`, the [Publish site workflow](.github/workflows/publish-site.yml):
 
-1. Start from the latest `main`. Before submitting the release PR, run `node scripts/site-build.js prepare "Short summary of the changes"` once. Commit the updated `build-log.json` and `scripts/site-nav.js` with the release. If another release lands first, sync with `main` and prepare a version from the updated log.
-2. Merge the PR. GitHub Pages deploys `main`; the PR alone is not a published build.
-3. Before publishing another change, run `node scripts/site-build.js tag` from an authenticated GitHub CLI checkout. It checks the deployed commit and live build log, then pushes the identical version as a Git tag. If Pages has not caught up yet, rerun the command after deployment.
+1. Assigns a `YYYY-MM-DD-N` version using the Pacific calendar date. `N` starts at 1 each day.
+2. Adds a short summary from the merged PR or commit titles to the site's build log and deploys to GitHub Pages.
+3. Verifies that the version is live, then saves the same version and summary as an annotated Git tag on the published commit.
+
+The [source build log](build-log.json) is a placeholder for local previews. The workflow rebuilds the published log from Git tags. GitHub Pages must use **GitHub Actions** as its publishing source.
 
 The activity bar's gear shows the running version and opens **About** with the build log. A blue **1** means a newer build is available. **Restart to update** reloads the current page rather than sending you back to Home.
 

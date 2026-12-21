@@ -1,7 +1,7 @@
 (function () {
   var scriptUrl = document.currentScript.src;
   var siteRoot = new URL("../", scriptUrl).href;
-  var SITE_BUILD = "2026-12-20-1";
+  var SITE_BUILD = "unversioned";
   var CLASSES = [
     { label: "Graduate Project", slug: "graduate-project", home: "home-graduate-project.html",
       icon: "<path d=\"M3 7h7l2 2h9v10H3z\"/><path d=\"m9 14 2 2 4-4\"/>",
@@ -146,24 +146,25 @@
           return response.json();
         })
         .then(function (builds) {
-          if (!Array.isArray(builds) || !builds.length || !builds.every(function (build) {
+          if (!Array.isArray(builds) || !builds.every(function (build) {
             return build && versionPattern.test(build.version) && typeof build.summary === "string";
           })) {
             throw new Error("Invalid build log");
           }
-          var latest = versionPattern.exec(builds[0].version);
-          update = loaded && (latest[1] > loaded[1] ||
+          var latest = builds.length && versionPattern.exec(builds[0].version);
+          update = loaded && latest && (latest[1] > loaded[1] ||
             (latest[1] === loaded[1] && Number(latest[2]) > Number(loaded[2]))) ? latest[0] : null;
           badge.hidden = restart.hidden = !update;
           gear.setAttribute("aria-label", update ? "Manage site (update available)" : "Manage site");
-          status.textContent = update ? "Version " + update + " is available." : "No newer build found.";
+          status.textContent = update ? "Version " + update + " is available."
+            : latest ? "No newer build found." : "No builds have been published.";
           var list = document.createElement("ul");
           builds.forEach(function (build) {
             var item = document.createElement("li");
             item.textContent = build.version + " - " + build.summary;
             list.appendChild(item);
           });
-          log.replaceChildren(list);
+          log.replaceChildren(builds.length ? list : "No builds have been published.");
         })
         .catch(function (error) {
           console.warn("Could not check for a site build:", error);
